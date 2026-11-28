@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-28T22:08:00Z",
+ "generated_at": "2026-11-28T22:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 333,
-   "last_ok": "2026-11-28T22:08:00.676697+00:00"
+   "items": 335,
+   "last_ok": "2026-11-28T22:38:00.677301+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 371,
-   "last_ok": "2026-11-28T22:08:00.676697+00:00"
+   "items": 372,
+   "last_ok": "2026-11-28T22:38:00.677301+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
    "items": 80,
-   "last_ok": "2026-11-28T22:08:00.676697+00:00"
+   "last_ok": "2026-11-28T22:38:00.677301+00:00"
   }
  },
  "watchlist": [
@@ -243,23 +243,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/206724481718?_skw=ssd&hash=item3021bd42b6:g:9xoAAeSw1y5rBXep",
    "posted_at": "2026-11-24T11:41:43+00:00"
-  },
-  {
-   "title": "Kit mémoire RAM Corsair Vengeance Black RGB LED Pro DDR4 3200MHz 2x16 Go (CMW32GX4M2E3200C16)",
-   "model": "RAM:DDR4-32Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 259.99,
-   "shipping_eur": null,
-   "effective_eur": 259.99,
-   "median_eur": 382.91,
-   "discount_pct": 32.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/corsair-vengeance-black-rgb-led-pro-ddr4-3200mhz-2x16-go-cmw32gx4m2e3200c16-3473801",
-   "posted_at": "2026-11-28T15:08:15+00:00"
   },
   {
    "title": "Mémoire RAM ADATA Premier 5600 Mhz 1 x 32GB DDR5 AD5U560032G-S DIMM- NEUF",
@@ -496,7 +479,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 686 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYg4Ne3zJJB7NX5yZ2IWRF7XfuPhoLwWmIwSkgmhufSQ6inZeC6Sey8cACyRCNZkk7IPKkA6jpU9ja0CYeASRzyu%2B489Csqaovf%2BzyTbGBrTMt2LQBk39c6GGaWfFtnjIkhrWWXSObQ%2FgaOq0n%2Fcd3Am",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYg%2BL2gTdqoCbZVsRnFclBUQYnFCQZaobnMn%2FNfDjzbiMBazAw2%2BU280yeTRpwG92SkXvVlKNIMnnHbAuYSL37BahbYTRcn%2Ble8YQZi%2BY%2FvhLcEjzjMgKpYKVevtpwbGseja1gEA6l7pX3rG3180VlQN",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -551,6 +534,23 @@
    "posted_at": "2026-11-27T04:24:07+00:00"
   },
   {
+   "title": "Corsair Vengeance LPX Series Low Profile 32 Go (2x 16 Go) DDR4 3200 MHz CL16",
+   "model": "RAM:DDR4-32Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 208.99,
+   "shipping_eur": null,
+   "effective_eur": 208.99,
+   "median_eur": 259.99,
+   "discount_pct": 19.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Rue du Commerce",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/corsair-vengeance-lpx-series-low-profile-32-go-2x-16-go-ddr4-3200-mhz-cl16-3474111",
+   "posted_at": "2026-11-28T22:38:04+00:00"
+  },
+  {
    "title": "Samsung 870 EVO 500GB 2,5 Zoll SATA III SSD Testés et formatés ",
    "model": "SSD:SATA-500Go",
    "category": "SSD",
@@ -583,6 +583,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/237194296918?_skw=ssd&hash=item3739e1be56:g:P3IAAeSw45trABxZ",
    "posted_at": "2026-11-20T10:13:01+00:00"
+  },
+  {
+   "title": "SSD M.2 NVMe PCIe 3.0 1To 2To 3500 Mo/s 2280 3D NAND Disque Dur Interne PC Neuf",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 122.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 122.99,
+   "median_eur": 149.99,
+   "discount_pct": 18.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · mazkar55 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137956127354?_skw=ssd&hash=item201ed3727a:g:Tu4AAeSwq-BrBGVt&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nqQIpqCikli25aQCQrWSei29nqupAhIz9C2Bwzh1Vp7vEvAXfwEL8QDfm%2BkZ8T97LQhH4UEGvnA44uxsW%2F3M1Im2pRpfe7RfDRXuZGlmT%2BFjZT9bg7QF1QNZamVlyUJXObzz0oNB%2FGwXDdJHBYANX6qEiun8PTFAKPQxdlFThguwVkZzRhOV3wO5WKMeNvyLu3WmLQmiDwNYQNqhseSLPcO3fzCtXYBHE0c9%2BSyZh8wTmi21ggJNtQq8naU%2F0QSbT2KPwkpOllPNniJlzMX2LlmEnvg59zXt1MG4KbV7eZmg%3D%3D",
+   "posted_at": "2026-11-23T16:10:19+00:00"
   },
   {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
@@ -670,23 +687,6 @@
    "posted_at": "2026-11-27T19:52:29+00:00"
   },
   {
-   "title": "SSD NVMe PC SN5000S WD 512GB",
-   "model": "SSD:NVMe-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 48.54,
-   "shipping_eur": 0.0,
-   "effective_eur": 48.54,
-   "median_eur": 57.7,
-   "discount_pct": 15.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · infoluc53 (100,0 %, 625 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198808286996?_skw=ssd&hash=item2e49e5b714:g:stEAAeSw4pJq~yk9",
-   "posted_at": "2026-11-19T16:57:24+00:00"
-  },
-  {
    "title": "SSD M.2 2280 Acer Predator GM6 512 Go PCIe Gen4x4 NVMe 2.0 (vendeur tiers)",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -722,6 +722,27 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Ddr5 32 go so-dimm",
+   "price_raw": "344,05€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ddr5-5-so-dimm-3474106",
+   "posted_at": "2026-11-28T22:31:55+00:00"
+  },
+  {
+   "title": "Switch HDMI bidirectionnel Ugreen – 4K 60Hz, 2 entrées/1 sortie ou 1 entrée/2 sorties, HDR, CEC, Dolby Atmos (vendeur tiers)",
+   "price_raw": "7,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/switch-hdmi-bidirectionnel-ugreen-4k-60hz-2-entrees1-sortie-ou-1-entree2-sorties-hdr-cec-dolby-atmos-3474105",
+   "posted_at": "2026-11-28T22:30:42+00:00"
+  },
+  {
+   "title": "Tablette Tactile 13\" Lenovo Idea Tab Pro Gen 2 - 3.5K 144 Hz, Snapdragon 8s Gen 4, 8/128 Go, Wi-Fi 7, Stylet Inclus (via Retrait uniquement)",
+   "price_raw": "359,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-tactile-13-lenovo-idea-tab-pro-gen-2-35k-144-hz-snapdragon-8s-gen-4-8128-go-wi-fi-7-stylet-tab-pen-plus-inclus-3474096",
+   "posted_at": "2026-11-28T22:17:49+00:00"
+  },
   {
    "title": "PC Portable 15,6'' Lenovo IdeaPad Slim 3 15AMN8 - Full HD IPS, Ryzen 5 40, RAM 16 Go, SSD 512 Go, 47 Wh, Sans OS",
    "price_raw": "449,99€",
@@ -782,7 +803,7 @@
    "title": "Lot x 10 RAM 8 go DDR4 Pour Pc Portable",
    "price_raw": "257.66 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860185290095?_skw=ddr4&hash=itemc84709e56f:g:rC4AAeSwUdlrCxT3&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lDljGZc2BhR3Wxe356GGtUa42TIsK%2BmhSZTenUBedC7M0uX%2B7tkNA%2Bl5tr%2F4q937D0PYKkW2jMtLH6SlfQyMxVuT%2FsDFwiXuHuT7aw3uI%2FjACUrpCoQWVfFbZ9MIj7S13zhCgguDjN6oyi5dQ1TCesZntVX8ulnfdO4dMzearkt5M3IC4XPFc3rdyLYD4tsMBexZXoktRgzMZtbhNcL7nkBBtiRwzdYl%2BrroEA%2ByGwDkuwz0dQNmGd4A7QHiGFdsPSnXA3h86rtnywEW--uXKi7J74C5NrqBTyijYiZm5mGw%3D%3D",
+   "url": "https://www.ebay.fr/itm/860185290095?_skw=ddr4&hash=itemc84709e56f:g:rC4AAeSwUdlrCxT3&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lDljGZc2BhR3Wxe356GGtUa42TIsK%2BmhSZTenUBedC7M0uX%2B7tkNA%2Bl5tr%2F4q937D0PYKkW2jMtLH6SlfQyMxVuT%2FsDFwiXuHuT7aw3uI%2FjACUrpCoQWVfFbZ9MIj7S13lJz7HgKsCIBYvuaPE8f4tgzxIB0%2FIX3RNKEusAA1LWBtFRU3%2Bg%2BmLWaaHSdP%2Bl19SmY7WBJjAd9CJKo2IuEKIOnD7%2Fr5QksXEHbNeeqGQOL41A6UsW649aqx%2B8ccBn3GE74GjkD3k34gJYpl5wfgYUQlUxRx2A0D%2BdJGYmOk7aw%3D%3D",
    "posted_at": "2026-11-28T17:53:20+00:00"
   },
   {
@@ -894,7 +915,7 @@
    "title": "Logitech G915 X LIGHTSPEED TKL clavier gamer illuminé AZERTY FR sans fil noir",
    "price_raw": "99.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206732402495?_skw=clavier&hash=item3022361f3f:g:ynkAAeSwsqZrCsGP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kRL97d4Ocmeir%2FrdPfscnJuEDMC6MYyS4rAPPu8BZKeNEiIjzjvGbsj66JdGC634RdWsnSIp3T9D1W2HGUR1Dnrey4%2FiI6T3aaf%2Bny8EEIFUCJCwtgaB7qo%2BBlJdgSKppGFIS4gCaHzjrFgx%2BiAjZj7IxhfGtDdrZi4aq4kUELeOFxL3c5p5JZBhnJTXNLNO052ieH4NY82vwiNimRSRLiF5JY8F999Hv%2FMeM1UoR14%2Beu7qkIx8Y89uW3DEg9XTHJCebd7MzKC5mcalv6RnNn6VKHDCY8g9vz0caubRsV5g%3D%3D",
+   "url": "https://www.ebay.fr/itm/206732402495?_skw=clavier&hash=item3022361f3f:g:ynkAAeSwsqZrCsGP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kRL97d4Ocmeir%2FrdPfscnJuEDMC6MYyS4rAPPu8BZKeNEiIjzjvGbsj66JdGC634RdWsnSIp3T9D1W2HGUR1Dnrey4%2FiI6T3aaf%2Bny8EEIFUCJCwtgaB7qo%2BBlJdgSKppHNEZBEOQ7k41g4WGUu64sU%2FBhFkizx%2FJWHq%2FjvHCv0GKx9E0vAHx%2BviHMiKAEqYDZr0fWZLKNV8M1Mn9dxJFhXY3NBJTyBJNh6khnQh0wCYt7p%2Fq79jcGP%2FhB9XI1vRmTwyeBBYO6KWFWxkj0VzUSK8kT5GO8goyoSLmb3xiNbw%3D%3D",
    "posted_at": "2026-11-28T11:57:27+00:00"
   },
   {
@@ -999,7 +1020,7 @@
    "title": "GIGABYTE Carte graphique gv-n6700c-2gb-rev-1.0",
    "price_raw": "56.86 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366455233433?_skw=carte+graphique&hash=item55526f1b99:g:k3UAAeSwPZdqIXJX&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n0AWnrYIJMVfcdTdoQprr9eOk4ykPWK5O%2FidEvmzejs9ObkL3oSmTsAa9y1e25RN6xfARpiDo4Ogyd5M066c1kTOg%2B1zyDz8ETRqwWdmJVZDIDO8kxxFAl3Qj%2F93qI9nbaX2GkWXCSNlnHW0eSdz%2Bs%2FUEAQ8Lc%2FiAoYQ%2BUbUitaobpBphHhNPfwRualBTZjRDvQaYL3fcHIO456al2Vw1vMvbhm8cMuHncDlzvLB6iu7AFWMjhUt1MIYaxJyE%2BXs40as9apNCIB9eZw0DneQ3c2FayE5UzntiRSHQZ6qyYZA%3D%3D",
+   "url": "https://www.ebay.fr/itm/366455233433?_skw=carte+graphique&hash=item55526f1b99:g:k3UAAeSwPZdqIXJX&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n0AWnrYIJMVfcdTdoQprr9eOk4ykPWK5O%2FidEvmzejs9ObkL3oSmTsAa9y1e25RN6xfARpiDo4Ogyd5M066c1kTOg%2B1zyDz8ETRqwWdmJVZDIDO8kxxFAl3Qj%2F93qI9nZXJym9gzWgKUJ4hLsbLQ7OXK9QLi2wtiM4SN7krbW7OqA5A0jkdYFQaMF25c0xpUeIkFmX19ZwWlaBqyFA44w8aPm2fcQyC7ZFYibHdVlQdJNPGWssVXHQoIqbddzK%2Fc8iDIu%2BujlKrjW8WbatR4fcFzeUIC4eBhPljIu4YGA%2BEw%3D%3D",
    "posted_at": "2026-06-04T12:48:52+00:00"
   },
   {
@@ -1050,31 +1071,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-gamer-acer-nitro-kg270u-p1-27-pouces-1ms-vrb-3473378",
    "posted_at": "2026-11-28T07:45:43+00:00"
-  },
-  {
-   "title": "Tablette 10\" Android 15 - Avec 30 Go RAM + 2 To ROM Ext, Widevine L1 (Vendeur Tiers)",
-   "price_raw": "99,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-10-pouces-android-15-3473288",
-   "posted_at": "2026-11-28T05:28:09+00:00"
-  },
-  {
-   "title": "PC de bureau Banger - Ryzen 5 5600, 16 Go Ram, 1 To, RTX 5060",
-   "price_raw": "1 007,31€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-banger-geforce-rtx-5060-3473251",
-   "posted_at": "2026-11-28T00:51:43+00:00"
-  },
-  {
-   "title": "Écran PC 27\" TCL 27C2A IPS, Mini-LED, 4K, Dual-Mode (gentlemates.com)",
-   "price_raw": "349€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-pc-27-tcl-27c2a-mini-led-4k-3473221",
-   "posted_at": "2026-11-27T23:49:55+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1958,
+  "listings_seen": 1960,
   "models_with_reference": 87
  }
 }
