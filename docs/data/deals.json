@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-29T16:08:00Z",
+ "generated_at": "2026-11-29T16:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 342,
-   "last_ok": "2026-11-29T16:08:00.672150+00:00"
+   "last_ok": "2026-11-29T16:38:00.628510+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 382,
-   "last_ok": "2026-11-29T16:08:00.672150+00:00"
+   "items": 381,
+   "last_ok": "2026-11-29T16:38:00.628510+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 60,
-   "last_ok": "2026-11-29T16:08:00.672150+00:00"
+   "items": 80,
+   "last_ok": "2026-11-29T16:38:00.628510+00:00"
   }
  },
  "watchlist": [
@@ -40,23 +40,6 @@
   }
  ],
  "opportunities": [
-  {
-   "title": "fanxiang S500 Pro 512GB SSD interne M.2 2280 NVMe PCIe Gen3 x4",
-   "model": "SSD:NVMe-512Go",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 130.16,
-   "shipping_eur": 0.0,
-   "effective_eur": 130.16,
-   "median_eur": 378.17,
-   "discount_pct": 65.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · walterbeyrman (98,5 %, 64 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237215287708?_skw=ssd&hash=item373b22099c:g:sroAAeSwh3drDAwY",
-   "posted_at": "2026-11-29T11:33:04+00:00"
-  },
   {
    "title": "Écran PC gamer 27\" Acer KG273UW2bmiippx - WQHD IPS (2560 x 1440), 240 Hz, 1 ms, HDR10, FreeSync Premium",
    "model": "MON:27-QHD-240Hz",
@@ -90,6 +73,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b860m-e-micro-atx-socket-lga-1851-intel-core-ultra-serie-2-ddr5-8800-mhz-oc-2-m2-pcie-40-3474589",
    "posted_at": "2026-11-29T14:31:30+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 43.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 43.99,
+   "median_eur": 103.89,
+   "discount_pct": 57.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "Écran PC 27” Lenovo Legion 27Q-18 - QHD, IPS, 240 Hz, 1 ms, pied réglable",
@@ -139,7 +139,7 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBTwiSeO1Ywzh77PvEagMSM3wHEzLF8vwqwzNAusIc2roiQygnMcjqvd8VQ3ZpdST9uNIJzrbBI9pjkz5pubq12BOzfBJaLBvwu67Ts8ja%2Ba59QIB5nmvDYg0gw3EK4dcJ9dsxKys5UVqj%2BsYp33TKQWxCw6IYqULbJvCq3uWCOFd5TB4g9uYDxm4eNdTIH6FXaUehHFYbnRjuHTOzo3Au8hyx%2Fj1amxgZMfsAIJeM4WnEuM776%2FkQ0LOie1ur0LHE",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBTwiSeO1Ywzh77PvEagMSM3wHEzLF8vwqwzNAusIc2roiQygnMcjqvd8VQ3ZpdST9uNIJzrbBI9pjkz5pubq12BOzfBJaLBvwu67Ts8ja%2Ba4Bzl1JCMYXTtkgirp9vSJ8G%2FkPY3%2BvinKSLpQXM5rTu26wZjLeW%2FB4q2Qo58uIwIdKeAoY6uuC0QkOe26VFTm59A2MPeJjgHdTOzik%2BJeiTKpVyTZB72tjjlegU9vQq3bVxYgAt0cosL28tA1isG1I",
    "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
@@ -275,25 +275,8 @@
    "suspect": false,
    "merchant": "eBay · bonoitec-france (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/375566480269?_skw=ssd&hash=item577181b38d:g:yaQAAOSwt29m1KL1&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGYl5uewTlfcyDsnU05NMTiCWZY0R1LytosgoUO4z9Mkx458kCbpXnwWa0M67dil2KuKjH96a22ByfFsEt1O%2BHsCfPX5g3d%2FmjUOYQP5OpNbQFB%2FOIVXuVasPdISlL%2B7FJYMn%2BtaKosdLD6CNkoME9ns1mq%2FMWK2fM2lTA8ihENFu%2FB8lnopNsQqYxrYJg2grFezgcVoOGAASGM3E2urdu%2Fn0ewkTaIzDisStdb8Sd9yDf%2Fb0gt55bwxLAnb%2B1I2J9SkLmAOCx5XaFtUeBWzSi",
+   "url": "https://www.ebay.fr/itm/375566480269?_skw=ssd&hash=item577181b38d:g:yaQAAOSwt29m1KL1&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGYl5uewTlfcyDsnU05NMTiCWZY0R1LytosgoUO4z9Mkx458kCbpXnwWa0M67dil2KuKjH96a22ByfFsEt1O%2BHsCfPX5g3d%2FmjUOYQP5OpNbQFB%2FOIVXuVasPdISlL%2B7FLmWHfRYY%2Brob5HtdZl3u9J6KL4aCKQEVv9hWsFwPzwbhBQfi3sEavGtfJ1%2FPPIpCIjyOIJ33VUvNMwczTnPkgog7nYSjZVborS%2FUZn%2FAz48omioMnDdLgnJbCLo2ARIjHgJUI6zptJTBMx62NQu1z",
    "posted_at": "2024-08-01T00:18:40+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 69.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 69.99,
-   "median_eur": 103.89,
-   "discount_pct": 32.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "Mémoire RAM ADATA Premier 5600 Mhz 1 x 32GB DDR5 AD5U560032G-S DIMM- NEUF",
@@ -398,23 +381,6 @@
    "posted_at": "2026-11-26T16:11:56+00:00"
   },
   {
-   "title": "SSD Interne PNY CS1030 M.2 NVMe PCIe - 250 Go",
-   "model": "SSD:NVMe-250Go",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 49.99,
-   "shipping_eur": null,
-   "effective_eur": 49.99,
-   "median_eur": 67.99,
-   "discount_pct": 26.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ssd-interne-pny-cs1030-m2-nvme-pcie-250go-2-pour-89eur-3465433",
-   "posted_at": "2026-11-22T16:19:39+00:00"
-  },
-  {
    "title": "Carte graphique Inno3D GeForce RTX 5060 Twin X2 V2 8 Go GDDR7 DLSS 4",
    "model": "GPU:RTX 5060",
    "category": "GPU",
@@ -513,7 +479,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 686 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYgoP1ooQY9Ktoe%2FMJkP3j2rwfDB5NDUE8Zhu0SmV0EF7kKw%2FKxBwrdpGj7H%2BJAnjn%2BOW1hgy6a6fUeP58rjyyTggvA78BoHWPQZH8uUMIh77uDzPS6oFq43fx%2BkJPUrUmA9Rdg6xq3vJM4bkLihR5xf",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYgXbBGCaAKRmH7x4GfYMc0LBkSXcdblP%2FY4qB40wo162CTOZDyP3MxyehLErWInandl%2BrcIDN0yyklcMB4CAXP%2F8Q7fn5ji0UPbpmjyh52idoP%2BPyfPxQrDVT%2FckC%2FTSElNp8urDrFjr56Mqe7c90KI",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -549,23 +515,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407379980331?_skw=ssd&hash=item5ed9bd302b:g:KzwAAeSwqqFq50xE",
    "posted_at": "2026-11-21T20:54:35+00:00"
-  },
-  {
-   "title": "SSD M.2 NVMe PCIe 3.0 1To 2To 3500 Mo/s 2280 3D NAND Disque Dur Interne PC Neuf",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 122.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 122.99,
-   "median_eur": 149.99,
-   "discount_pct": 18.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · mazkar55 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137956127354?_skw=ssd&hash=item201ed3727a:g:Tu4AAeSwq-BrBGVt&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nqQIpqCikli25aQCQrWSei29nqupAhIz9C2Bwzh1Vp7vEvAXfwEL8QDfm%2BkZ8T97LQhH4UEGvnA44uxsW%2F3M1Im2pRpfe7RfDRXuZGlmT%2BFjZT9bg7QF1QNZamVlyUJXNgKR5W0FMKkub%2B5Zu3nLscKgfnz567U5--%2FYhxEn%2BVYSIoyu7J9aEMsYhsStkOCxk%2FQMDhD8zVcnJn80SDQtuDKs6unsaI2lHWDVsnf0MQGHe8%2B1iLnanlBqeR1xHbsj6Yu%2Fpv5%2B9IwfcsAyFpJeZOC8D%2BHrRbWcw7ZjOMBuEJLQ%3D%3D",
-   "posted_at": "2026-11-23T16:10:19+00:00"
   },
   {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
@@ -740,6 +689,27 @@
  ],
  "unclassified": [
   {
+   "title": "Écran PC 34\" MPG 341CQPX - QD-OLED, 240Hz, Adaptive Sync, 1800R, 2K",
+   "price_raw": "649,90€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ecran-qd-oled-34-3440x1440-uwqhd-hdr-trueblack400-hdr1000-usb-c-98w-msi-mpg-341cqpx-qd-oled-1800r-3474666",
+   "posted_at": "2026-11-29T16:33:21+00:00"
+  },
+  {
+   "title": "Support de Refroidissement Razer Laptop Cooling Pad - PC Portable de 14\" à 18\"",
+   "price_raw": "101,79€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/razer-laptop-cooling-pad-support-de-refroidissement-intelligent-pour-ordinateurs-portables-de-14-a-18-pouces-chambre-de-pression-etanche-3474664",
+   "posted_at": "2026-11-29T16:31:51+00:00"
+  },
+  {
+   "title": "Pour Imprimante HP 2015 Carte mère PCB Ref Q7805-60002",
+   "price_raw": "18.29 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168894122971?_skw=carte+m%C3%A8re&hash=item2752dfcbdb:g:u34AAeSwUfdrDFEy",
+   "posted_at": "2026-11-29T16:30:14+00:00"
+  },
+  {
    "title": "Samsung 16Go DDR5 SODIMM 5600 MHz PC5-5600B M425R1GB4PB0-CWMOD – RAM PC portable",
    "price_raw": "202.00 EUR",
    "source": "ebay",
@@ -827,7 +797,7 @@
    "title": "Module mémoire RAM  Crucial 16 Go DDR4-3200 pour pc portable ou compatible",
    "price_raw": "82.34 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147703860005?_skw=ddr4&hash=item2263d60b25:g:OWkAAeSwtzFrDC73&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7ljvZKYYrE1ixiHRakBGQ0%2BGjXdqTOBVDGLOM4DrS9bYQXQd0%2BAsC8NDfTWP%2F4M7sbfVdUAeIJSYHPE%2FO6cjwclkj4zFeXkwfJ2lcPRsVYwG1SzJlw7Fp5r5WEEUuhZMXvGY23L9oFvF2fy293RRpQajK72fYYNaJeGco3RRk3F09CzQ98u0B4dfdXLJIlpsgc1EcjgJFomd829pkpsUb2MBz3NMDm%2BLzShKtFCMaKtHEpb7UdFiCcfQFnptgsujXmZ9CzAcnCokZQRHd6TnW3V",
+   "url": "https://www.ebay.fr/itm/147703860005?_skw=ddr4&hash=item2263d60b25:g:OWkAAeSwtzFrDC73&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7ljvZKYYrE1ixiHRakBGQ0%2BGjXdqTOBVDGLOM4DrS9bYQXQd0%2BAsC8NDfTWP%2F4M7sbfVdUAeIJSYHPE%2FO6cjwclkj4zFeXkwfJ2lcPRsVYwG1SzJlw7Fp5r5WEEUuhZMXuBw%2FFXFZsyHuAiYySxXD5TbpRDmssT8Vjw%2FMUtMfjzLu6Hc8tuah2idLVVpqCZFzA%2FC%2B5s7dm5JxnIFO%2F4VJ5KdBzOOESsSSeXdGXbJsIf4Bws94aNNlIKIUK1hJOZu2lYvYF7oOBi1nsVbNJmGAeh",
    "posted_at": "2026-11-29T14:07:49+00:00"
   },
   {
@@ -929,6 +899,13 @@
    "posted_at": "2026-11-29T10:16:00+00:00"
   },
   {
+   "title": "GeeekPi Boîtier Raspberry Pi 3B/3B+ ABS avec Alimentation USB C 18W Ventilateur",
+   "price_raw": "31.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820412701975?_skw=boitier+pc&hash=itembf04685d17:g:7UMAAeSwyLNrC~4g",
+   "posted_at": "2026-11-29T10:27:57+00:00"
+  },
+  {
    "title": "Bluestork KB Office R2 Clavier Sans Fil Bluetooth 2,4 GHz AZERTY Neuf",
    "price_raw": "23.90 EUR",
    "source": "ebay",
@@ -960,7 +937,7 @@
    "title": "Ecran PC AOC G4 Q27G4ZR 27\" 2560 x 1440 Quad HD LED Noir et Rouge",
    "price_raw": "215.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237215102624?_skw=%C3%A9cran+pc&hash=item373b1f36a0:g:G40AAeSwBllrC-p6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lbMRw3aoruHSHgpDkGwB30X5IxxJ7fEudiuXx9VFfCOo6kssGPqm8yKmSX%2BLNsMWsHgouR1XYwlSbDarhgv5%2Bmsw9gpDTctToUA5xluKZetQlBx7il12oxOstmQR17slfRAkgty6eohylRCjuhZ2Aus5kzfN3SSOE0qU1QYFxns5eZKZYvatylQWbhnrhf6l2Sovhh2pVX0UiVB4v9uq4dbG6bPbGblikrVIgYEWY9aQt9RVKWpp1EJAzS3xLEuUm%2B0J1Tya%2FCkRo%2BV7awfcJI%2Bb9XJwXCQB1MKReYhVPnaA%3D%3D",
+   "url": "https://www.ebay.fr/itm/237215102624?_skw=%C3%A9cran+pc&hash=item373b1f36a0:g:G40AAeSwBllrC-p6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lbMRw3aoruHSHgpDkGwB30X5IxxJ7fEudiuXx9VFfCOo6kssGPqm8yKmSX%2BLNsMWsHgouR1XYwlSbDarhgv5%2Bmsw9gpDTctToUA5xluKZetQlBx7il12oxOstmQR17slf0i5MijXmmhAv5%2Fwq448pnEavWRMmtQGBkU1oUBxXRSKt8E5IndMxfiENstlimrTxz%2FAvKITyeS3pZwSHDyWHQCENSXJRC2BaRgo0KTLByxo4zf8V6Djc%2Fl4b6zLqV%2FOC3pMSq%2F206OLv%2Fb8Kef7ZQvPU8yFln7%2BSGURyeNQcjPg%3D%3D",
    "posted_at": "2026-11-29T09:03:48+00:00"
   },
   {
@@ -1060,34 +1037,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-logitech-mx-master-4-gris-3474121",
    "posted_at": "2026-11-28T22:47:41+00:00"
-  },
-  {
-   "title": "Webcam Logitech C920 HD Pro – Full HD 1080p, autofocus et double microphone stéréo",
-   "price_raw": "54,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/webcam-logitech-c920-hd-pro-full-hd-1080p-autofocus-et-double-microphone-stereo-3474119",
-   "posted_at": "2026-11-28T22:43:59+00:00"
-  },
-  {
-   "title": "Switch HDMI bidirectionnel Ugreen – 4K 60Hz, 2 entrées/1 sortie ou 1 entrée/2 sorties, HDR, CEC, Dolby Atmos (vendeur tiers)",
-   "price_raw": "7,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/switch-hdmi-bidirectionnel-ugreen-4k-60hz-2-entrees1-sortie-ou-1-entree2-sorties-hdr-cec-dolby-atmos-3474105",
-   "posted_at": "2026-11-28T22:30:42+00:00"
-  },
-  {
-   "title": "Tablette Tactile 13\" Lenovo Idea Tab Pro Gen 2 - 3.5K 144 Hz, Snapdragon 8s Gen 4, 8/128 Go, Wi-Fi 7, Stylet Inclus (via Retrait uniquement)",
-   "price_raw": "359,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-tactile-13-lenovo-idea-tab-pro-gen-2-35k-144-hz-snapdragon-8s-gen-4-8128-go-wi-fi-7-stylet-tab-pen-plus-inclus-3474096",
-   "posted_at": "2026-11-28T22:17:49+00:00"
-  },
-  {
-   "title": "PC Portable 15,6'' Lenovo IdeaPad Slim 3 15AMN8 - Full HD IPS, Ryzen 5 40, RAM 16 Go, SSD 512 Go, 47 Wh, Sans OS",
-   "price_raw": "449,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-156-lenovo-ideapad-slim-3-15amn8-full-hd-ips-ryzen-5-40-ram-16-go-ssd-512-go-47-wh-sans-os-3474092",
-   "posted_at": "2026-11-28T22:07:04+00:00"
   }
  ],
  "stats": {
