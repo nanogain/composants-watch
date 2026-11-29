@@ -180,6 +180,11 @@ prix de lancement sont les prix conseillés américains hors taxes. Pour ajouter
 une fiche de la même catégorie ; `tests/formation.test.js` vérifie identifiants, concurrents,
 sockets et format des modèles.
 
+Après toute modification d'un fichier `docs/*.js` ou de `docs/style.css`, incrémente le
+`?v=` de **tous** les scripts et de la feuille de style dans `docs/index.html` : GitHub Pages
+garde les fichiers 10 minutes en cache, et une page neuve avec un ancien script peut s'afficher
+vide. `tests/test_site.py` vérifie que toutes les références portent la même version.
+
 ## Mise en place de GitHub (une fois)
 
 Dépôt : <https://github.com/nanogain/composants-watch> (public).

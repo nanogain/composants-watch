@@ -19,7 +19,7 @@ class FormationPageTest(unittest.TestCase):
         self.assertIn('data-tab="formation"', self.html)
         for ident in ('id="tab-formation"', 'id="fm-nav"', 'id="fm-view"'):
             self.assertIn(ident, self.html)
-        self.assertLess(self.html.index('src="formation.js"'), self.html.index('src="config.js"'))
+        self.assertLess(self.html.index('src="formation.js'), self.html.index('src="config.js'))
 
     def test_no_html_injection_and_relative_fetch(self):
         self.assertNotIn("innerHTML", self.js)

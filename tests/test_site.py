@@ -11,8 +11,8 @@ class SiteTest(unittest.TestCase):
         self.js = (DOCS / "app.js").read_text(encoding="utf-8")
 
     def test_assets_are_relative(self):
-        self.assertRegex(self.html, r'<script[^>]+src="app\.js"')
-        self.assertRegex(self.html, r'<link[^>]+href="style\.css"')
+        self.assertRegex(self.html, r'<script[^>]+src="app\.js\?v=\d+"')
+        self.assertRegex(self.html, r'<link[^>]+href="style\.css\?v=\d+"')
 
     def test_no_third_party_requests(self):
         for tag in re.findall(r"<(?:script|link|img|iframe)[^>]*>", self.html):
@@ -29,8 +29,8 @@ class SiteTest(unittest.TestCase):
     def test_tabs_and_scripts(self):
         self.assertIn("Bonnes affaires", self.html)
         self.assertIn("Configurateur", self.html)
-        self.assertRegex(self.html, r'<script[^>]+src="compat\.js"')
-        self.assertRegex(self.html, r'<script[^>]+src="config\.js"')
+        self.assertRegex(self.html, r'<script[^>]+src="compat\.js\?v=\d+"')
+        self.assertRegex(self.html, r'<script[^>]+src="config\.js\?v=\d+"')
         cfg = (DOCS / "config.js").read_text(encoding="utf-8")
         self.assertNotIn("innerHTML", cfg)
         self.assertNotIn("insertAdjacentHTML", cfg)
@@ -52,7 +52,7 @@ class SiteTest(unittest.TestCase):
                       'id="s-count"', 'id="all-table"', 'id="all-empty"'):
             self.assertIn(ident, self.html)
         self.assertIn("Toutes les annonces", self.html)
-        self.assertLess(self.html.index('src="search.js"'), self.html.index('src="app.js"'))
+        self.assertLess(self.html.index('src="search.js'), self.html.index('src="app.js'))
         self.assertLess(self.html.index('id="opps"'), self.html.index('id="all"'))
         self.assertLess(self.html.index('id="all"'), self.html.index('id="unclassified"'))
         js = (DOCS / "search.js").read_text(encoding="utf-8")
@@ -63,11 +63,18 @@ class SiteTest(unittest.TestCase):
                       'id="ai-status"', 'id="ai-result"', 'id="ai-model"', 'id="ai-cost"'):
             self.assertIn(ident, self.html)
         self.assertIn("Générer une configuration", self.html)
-        self.assertLess(self.html.index('src="advisor.js"'), self.html.index('src="config.js"'))
+        self.assertLess(self.html.index('src="advisor.js'), self.html.index('src="config.js'))
         self.assertLess(self.html.index('id="ai"'), self.html.index('class="cfg-grid"'))
         js = (DOCS / "advisor.js").read_text(encoding="utf-8")
         self.assertNotIn("innerHTML", js)
         self.assertIn("https://api.anthropic.com/v1/messages", js)
+
+    def test_assets_versioned_together(self):
+        # un index.html neuf ne doit jamais tourner avec un script resté en cache (max-age=600 sur Pages)
+        refs = re.findall(r'(?:src|href)="(\w+\.(?:js|css))(?:\?v=(\d+))?"', self.html)
+        self.assertGreaterEqual(len(refs), 7)
+        self.assertTrue(all(v for _, v in refs), refs)
+        self.assertEqual(len({v for _, v in refs}), 1, refs)
 
 
 if __name__ == "__main__":
