@@ -72,3 +72,40 @@ input.search.price { width:7em; }
 #ai-budget { width:7em; }
 .ai-warn { color:var(--warn); font-weight:600; }
 .ai-picks { margin:8px 0; padding-left:1.2em; }
+
+.fm-nav { display:flex; gap:6px; flex-wrap:wrap; margin:4px 0 16px; }
+.fm-pill { padding:4px 12px; border:1px solid var(--line); border-radius:999px; background:var(--card); color:var(--fg);
+           text-decoration:none; font-size:.9rem; }
+.fm-pill.active { background:var(--accent); border-color:var(--accent); color:var(--bg); font-weight:600; }
+.fm-compare-pill { border-style:dashed; }
+.fm-cards { margin-bottom:12px; }
+.fm-card { color:var(--fg); text-decoration:none; display:block; }
+.fm-card:hover { border-color:var(--accent); }
+.fm-card p { margin:4px 0; font-size:.9rem; }
+.fm-guide { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:4px 14px; margin:8px 0; }
+.fm-guide summary h3 { display:inline-block; margin:8px 0; font-size:1rem; }
+.fm-guide .table-wrap { margin:8px 0 12px; }
+.fm-intro { max-width:70ch; }
+.fm-table th { cursor:default; white-space:normal; }
+.fm-table td a.fm-name { font-weight:600; }
+.fm-sum { font-size:.85rem; }
+.fm-metric { min-width:120px; }
+.fm-bar { position:relative; height:18px; background:var(--line); border-radius:4px; overflow:hidden; min-width:90px; }
+.fm-bar span { position:absolute; inset:0 auto 0 0; background:var(--accent); opacity:.45; }
+.fm-bar b { position:relative; padding:0 6px; font-size:.8rem; font-variant-numeric:tabular-nums; line-height:18px; }
+.fm-title { font-size:1.3rem; margin:4px 0 12px; }
+.fm-badge { background:var(--line); color:var(--fg); }
+.fm-grid { display:grid; grid-template-columns:minmax(0, 3fr) minmax(240px, 2fr); gap:16px; align-items:start; }
+@media (max-width:800px) { .fm-grid { grid-template-columns:1fr; } }
+.fm-specs th { width:45%; font-weight:500; color:var(--muted); }
+.fm-block { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:4px 14px 10px; margin:0 0 12px; }
+.fm-block h4, .fm-grid h4 { margin:10px 0 8px; }
+.fm-perf { display:grid; grid-template-columns:minmax(0, 1fr); gap:4px; margin-bottom:10px; }
+.fm-pc, .fm-compat { padding-left:1.2em; margin:6px 0; }
+.fm-pc li, .fm-compat li { margin:3px 0; }
+.fm-pro::marker { content:"+  "; color:var(--ok); font-weight:700; }
+.fm-con::marker { content:"−  "; color:var(--down); font-weight:700; }
+.fm-warn { color:var(--warn); }
+.fm-btn { font:inherit; padding:6px 12px; border-radius:6px; border:1px solid var(--accent); background:var(--card); color:var(--accent); cursor:pointer; }
+.fm-disclaimer { margin-top:16px; font-size:.85rem; }
+@media (max-width:640px) { .fm-table th, .fm-table td { display:table-cell; } .fm-table .fm-msrp { display:none; } .fm-sum { display:none; } }

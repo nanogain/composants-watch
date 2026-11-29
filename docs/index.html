@@ -15,6 +15,7 @@
     <nav id="tabs" class="tabs">
       <button type="button" class="tab active" data-tab="deals">Bonnes affaires</button>
       <button type="button" class="tab" data-tab="config">Configurateur</button>
+      <button type="button" class="tab" data-tab="formation">Formation</button>
     </nav>
   </header>
 
@@ -165,6 +166,15 @@
     </section>
   </main>
 
+  <main id="tab-formation" hidden>
+    <section>
+      <h2>Formation hardware</h2>
+      <p class="sub">Les gammes de processeurs, cartes graphiques, cartes mères, mémoire, stockage, alimentations et refroidissement : caractéristiques, performances, classement, génération, concurrence et compatibilité.</p>
+      <nav id="fm-nav" class="fm-nav" aria-label="Rubriques de la formation"></nav>
+      <div id="fm-view"></div>
+    </section>
+  </main>
+
   <footer>
     <p>Sources : flux RSS Dealabs, flux Reddit r/buildapcsales, API eBay (si configurée). Aucune donnée personnelle, aucun traceur. Le conseiller IA n'appelle l'API Anthropic qu'à ta demande, avec ta clé.</p>
   </footer>
@@ -172,6 +182,7 @@
   <script src="search.js"></script>
   <script src="app.js"></script>
   <script src="advisor.js"></script>
+  <script src="formation.js"></script>
   <script src="config.js"></script>
 </body>
 </html>

@@ -154,6 +154,32 @@ clavier restent ceux que tu as choisis.
   conforme est affichée avec un avertissement.
 - Rien ne change dans ta configuration tant que tu ne cliques pas sur **Appliquer**.
 
+## Formation
+
+L'onglet **Formation** est une base de connaissances pour apprendre le matériel, rédigée à
+la main dans `docs/data/formation.json` (aucune donnée tirée du Pi, rien n'est publié à chaque
+passe) :
+
+- **Les bases** : lire un nom de processeur ou de carte graphique, sockets et durée de vie des
+  plateformes, que choisir selon l'usage, bande passante PCIe, points de vigilance en occasion
+  (Core 13e/14e, connecteur 12V-2x6, BIOS…), lexique et méthode.
+- **Fiches** par gamme : processeurs (AM4, AM5, LGA1700, LGA1851), cartes graphiques (RTX 30 à
+  50, RX 6000 à 9000, Arc), chipsets de cartes mères, mémoire (DDR4/DDR5), SSD, alimentations et
+  refroidissement. Chaque fiche donne les caractéristiques, la génération, des indices de
+  performance avec le classement dans sa catégorie, les concurrents avec l'écart, la
+  compatibilité (chipsets du même socket, BIOS, alimentation conseillée, PCIe x8, Resizable
+  BAR, hauteur du ventirad…), les points forts et faibles.
+- **Prix actuel** : pour les fiches liées à un modèle canonique (`models`), meilleur prix neuf et
+  occasion parmi les annonces de `catalog.json`, et euros par point d'indice. Le bouton
+  « Voir les annonces » ouvre la recherche de *Toutes les annonces*.
+- **Comparer** : jusqu'à 3 fiches côte à côte (cases ⇄ des listes).
+
+Les indices sont des ordres de grandeur synthétisés à partir de tests publics (processeurs :
+jeu en 1080p, meilleur = 100, et multithread ; cartes graphiques : 1440p, RTX 5090 = 100). Les
+prix de lancement sont les prix conseillés américains hors taxes. Pour ajouter une fiche, copier
+une fiche de la même catégorie ; `tests/formation.test.js` vérifie identifiants, concurrents,
+sockets et format des modèles.
+
 ## Mise en place de GitHub (une fois)
 
 Dépôt : <https://github.com/nanogain/composants-watch> (public).
