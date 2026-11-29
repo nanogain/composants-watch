@@ -25,6 +25,7 @@ class El {
   get textContent() { return this._text + this.children.map((c) => c.textContent).join(""); }
   addEventListener(t, f) { (this.listeners[t] ||= []).push(f); }
   dispatch(t) { for (const f of this.listeners[t] || []) f({ target: this, preventDefault() {} }); }
+  dispatchEvent(e) { this.dispatch(e.type); return true; }
   get options() { return this.children.filter((c) => c.tagName === "OPTION"); }
   walk(fn, out = []) { if (fn(this)) out.push(this); for (const c of this.children) if (c instanceof El) c.walk(fn, out); return out; }
   querySelectorAll(sel) {
@@ -153,6 +154,49 @@ const scenarios = {
     input.value = "5600"; input.dispatch("input");
     return { opts: sel(env, "cpu").options.map((o) => o.value) };
   },
+  async formation() {
+    const env = formationEnv("#formation"); await tick();
+    const doc = env.document, text = () => doc.getElementById("fm-view").textContent;
+    const db = JSON.parse(fs.readFileSync(path.join(ROOT, "docs/data/formation.json"), "utf8"));
+    const out = { pills: doc.getElementById("fm-nav").children.length, guides: doc.querySelectorAll("details").length,
+      homePcie: text().includes("31,5 Go/s") };
+    await env.go("#formation/cpu");
+    const rows = () => doc.querySelectorAll("tr[data-id]");
+    out.cpuRows = rows().length; out.cpuFirst = rows()[0].dataset.id;
+    out.cpuPrice = rows().find((r) => r.dataset.id === "r7-7800x3d").textContent.includes("349,00");
+    const input = doc.getElementById("fm-text"); input.value = "intel"; input.dispatch("input");
+    out.intelRows = rows().length; out.count = doc.getElementById("fm-count").textContent;
+    const sort = doc.getElementById("fm-sort"); sort.value = "price"; sort.dispatch("change");
+    out.byPriceFirst = rows()[0].dataset.id;
+    await env.go("#formation/ram");
+    out.ramFirst = rows()[0].dataset.id;
+    out.lists = {};
+    for (const c of db.categories) { await env.go("#formation/" + c.id.toLowerCase()); out.lists[c.id] = rows().length; }
+    out.details = 0; out.badDetails = [];
+    for (const i of db.items) {
+      await env.go("#formation/" + i.cat.toLowerCase() + "/" + i.id);
+      const t = text();
+      if (t.includes(i.name) && t.includes("Caractéristiques") && !t.includes("introuvable")) out.details++; else out.badDetails.push(i.id);
+    }
+    await env.go("#formation/cpu/r7-9800x3d");
+    const t = text();
+    out.detail = { compat: t.includes("Compatibilité") && t.includes("X870E"), rivals: t.includes("Ryzen 7 9850X3D"),
+      rank: t.includes("classé 2e sur 51"), noListing: t.includes("Aucune annonce récente") };
+    await env.go("#formation/cpu/r7-7800x3d");
+    out.livePrice = text().includes("349,00");
+    doc.getElementById("fm-listings").dispatch("click");
+    out.listings = { text: doc.getElementById("s-text").value, cat: doc.getElementById("s-cat").value, hash: env.location.hash };
+    await env.go("#formation/cpu");
+    const cb = doc.querySelectorAll("input[data-compare]");
+    for (const k of [0, 1, 2, 3]) { cb[k].checked = true; cb[k].dispatch("change"); }
+    const pill = doc.querySelectorAll("a.fm-compare-pill")[0];
+    out.comparePill = pill && pill.getAttribute("href");
+    await env.go(out.comparePill);
+    out.compareCols = doc.querySelectorAll("th").length;
+    await env.go("#formation/gpu/inconnu");
+    out.missing = text().includes("introuvable");
+    return out;
+  },
   async all_search() {
     const env = makeEnv({ fetchImpl: (url) => (url === "data/catalog.json" ? okFetch() : Promise.resolve({ ok: false, status: 404 })) });
     const deals = env.document.getElementById("tab-deals");
@@ -217,6 +261,32 @@ const scenarios = {
     return { after, forgotten: env.store["cw-ai-key"] ?? null, statusForget: env.document.getElementById("ai-status").textContent };
   },
 };
+
+function formationEnv(hash) {
+  const body = new El("body");
+  const mk = (tag, id, parent = body) => { const e = new El(tag); if (id) e.id = id; parent.append(e); return e; };
+  const deals = mk("main", "tab-deals"); mk("input", "s-text", deals); mk("select", "s-cat", deals); mk("section", "all", deals);
+  const fm = mk("main", "tab-formation"); mk("nav", "fm-nav", fm); mk("div", "fm-view", fm);
+  const listeners = {};
+  const files = { "data/formation.json": path.join(ROOT, "docs/data/formation.json"), "data/catalog.json": path.join(__dirname, "fixtures/catalog_demo.json") };
+  const env = {
+    document: { body, createElement: (t) => new El(t), createTextNode: (t) => new Text(t),
+      getElementById: (id) => body.walk((e) => e.id === id)[0] || null,
+      querySelectorAll: (s) => body.querySelectorAll(s), querySelector: (s) => body.querySelector(s) },
+    location: { hash },
+    fetch: (u) => (files[u] ? Promise.resolve({ ok: true, json: () => Promise.resolve(JSON.parse(fs.readFileSync(files[u], "utf8"))) })
+      : Promise.resolve({ ok: false, status: 404 })),
+    addEventListener: (t, f) => { (listeners[t] ||= []).push(f); },
+    go: async (h) => { env.location.hash = h; for (const f of listeners.hashchange || []) f(); await tick(); },
+  };
+  env.window = env;
+  for (const k of ["document", "location", "fetch", "window"]) Object.defineProperty(global, k, { value: env[k], configurable: true, writable: true });
+  global.addEventListener = env.addEventListener;
+  global.Node = El;
+  global.Event = class { constructor(type) { this.type = type; } };
+  new Function(fs.readFileSync(path.join(ROOT, "docs/formation.js"), "utf8"))();
+  return env;
+}
 
 function loadApp(env) {
   for (const k of ["document", "location", "localStorage", "navigator", "fetch", "window"]) {

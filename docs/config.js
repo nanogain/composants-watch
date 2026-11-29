@@ -257,18 +257,22 @@
   bindAi();
 
   // ── onglets ──────────────────────────────────────────────────────────────
+  const TAB_HASH = { config: "#config", formation: "#formation" };
+  const tabOf = (h) => (h === "#config" ? "config" : /^#formation(\/|$)/.test(h) ? "formation" : "deals");
   function show(tab) {
-    document.getElementById("tab-deals").hidden = tab !== "deals";
-    document.getElementById("tab-config").hidden = tab !== "config";
+    for (const t of ["deals", "config", "formation"]) {
+      const m = document.getElementById("tab-" + t);
+      if (m) m.hidden = tab !== t;
+    }
     for (const b of document.querySelectorAll("button.tab")) b.classList.toggle("active", b.dataset.tab === tab);
     if (tab === "config") loadCatalog();
   }
   for (const b of document.querySelectorAll("button.tab")) {
     b.addEventListener("click", () => {
-      location.hash = b.dataset.tab === "config" ? "#config" : "";
+      location.hash = TAB_HASH[b.dataset.tab] || "";
       show(b.dataset.tab);
     });
   }
-  addEventListener("hashchange", () => show(location.hash === "#config" ? "config" : "deals"));
-  show(location.hash === "#config" ? "config" : "deals");
+  addEventListener("hashchange", () => show(tabOf(location.hash)));
+  show(tabOf(location.hash));
 })();
