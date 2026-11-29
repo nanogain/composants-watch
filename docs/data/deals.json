@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-29T06:38:00Z",
+ "generated_at": "2026-11-29T07:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 339,
-   "last_ok": "2026-11-29T06:38:00.673608+00:00"
+   "last_ok": "2026-11-29T07:08:00.665794+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 385,
-   "last_ok": "2026-11-29T06:38:00.673608+00:00"
+   "last_ok": "2026-11-29T07:08:00.665794+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-11-29T06:38:00.673608+00:00"
+   "items": 75,
+   "last_ok": "2026-11-29T07:08:00.665794+00:00"
   }
  },
  "watchlist": [
@@ -90,23 +90,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/lenovo-legion-27q-10-27-pouces-qhd-ips-240hz-3472506",
    "posted_at": "2026-11-27T14:44:07+00:00"
-  },
-  {
-   "title": "SSD NVMe M.2 2280 PCIe 3.0 x4 128Go 256Go 512Go 1To 2To Disque Dur Interne Neuf",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 66.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 66.99,
-   "median_eur": 149.99,
-   "discount_pct": 55.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · mazkar55 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBTwiSeO1Ywzh77PvEagMSM3wHEzLF8vwqwzNAusIc2roiQygnMcjqvd8VQ3ZpdST9uNIJzrbBI9pjkz5pubq12BOzfBJaLBvwu67Ts8ja%2Ba4kGEtLYeBFjoe8Io1JxyP1Ns2jDHS9ZARS0L21KdkLwdSzpEq59URMkJGB9D5U51Pz%2FMq9IF7EIhRvYii9FVX%2FsREwkrZUFVuixyqr2SXbdMoym52Jl0ZDcl3JLjulSVsjIsFaQuw8mTJrOWNSPSeX",
-   "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
    "title": "Carte Mère COLORFUL BATTLE-AX B850M-T WIFI V14 (Micro-ATX, WiFi 6E, DDR5, etc)",
@@ -194,6 +177,23 @@
    "posted_at": "2026-11-22T22:16:21+00:00"
   },
   {
+   "title": "SSD NVMe M.2 2280 PCIe 3.0 x4 128Go 256Go 512Go 1To 2To Disque Dur Interne Neuf",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 93.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 93.99,
+   "median_eur": 149.99,
+   "discount_pct": 37.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · mazkar55 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBTwiSeO1Ywzh77PvEagMSM3wHEzLF8vwqwzNAusIc2roiQygnMcjqvd8VQ3ZpdST9uNIJzrbBI9pjkz5pubq12BOzfBJaLBvwu67Ts8ja%2Ba61D2JzLYX5c3yEeipLMq%2B9L5EwOgKbgyeijBMuMOVGHYD0XIAmewBG5%2BFjbvyOQp2ki1YPX9%2FJYAulb72usss%2FLiMySyvKrRCGM01RLEGdqWGL1miXzMktUxIdQFt8%2FSTFjF0C0H6WSeRD2gMplNFn",
+   "posted_at": "2026-11-19T18:54:22+00:00"
+  },
+  {
    "title": "SSD interne 2.5\" PNY CS900 - 2 To",
    "model": "SSD:NVMe-2To",
    "category": "SSD",
@@ -224,7 +224,7 @@
    "suspect": false,
    "merchant": "eBay · bonoitec-france (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/375566480269?_skw=ssd&hash=item577181b38d:g:yaQAAOSwt29m1KL1&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGYl5uewTlfcyDsnU05NMTiCWZY0R1LytosgoUO4z9Mkx458kCbpXnwWa0M67dil2KuKjH96a22ByfFsEt1O%2BHsCfPX5g3d%2FmjUOYQP5OpNbQFB%2FOIVXuVasPdISlL%2B7FYTCIox7Y9t%2BJVVMJzDxDGKFhcbCqkFjnK3ZUwVvPq5HuqRiKERmwY67PapL1ZhZV4pS%2BOW5aVIo%2FlWuJMKsBiFTFz1IZeX9eIKQQBFJCzPX8%2F0i4Wyx%2BP0SBqvndYKyG6k1rAkNGxd%2FCEdJKU3g5Q",
+   "url": "https://www.ebay.fr/itm/375566480269?_skw=ssd&hash=item577181b38d:g:yaQAAOSwt29m1KL1&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGYl5uewTlfcyDsnU05NMTiCWZY0R1LytosgoUO4z9Mkx458kCbpXnwWa0M67dil2KuKjH96a22ByfFsEt1O%2BHsCfPX5g3d%2FmjUOYQP5OpNbQFB%2FOIVXuVasPdISlL%2B7HnYhN9UXVMLXJ0sy03dTTK1byF%2Fm7Kr8xXpMUNR6zdWsPFaoxJPLRp6GEsEfy78eYFAmBK8lW1BAqkoTntdBTQa7H1x6BKBw5ixHX9vO23E9Fy%2FMQyzxWGGQQajH%2B1Hgkrd%2Fd7m9mrIcojGqw1x4ac",
    "posted_at": "2024-08-01T00:18:40+00:00"
   },
   {
@@ -445,7 +445,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 686 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYg1icyMqFeFzeNKuoYYILMMbfRTZe20gb2ytoX%2FE038%2Fx%2B%2FcWtKzL1EAHL34X28Lmjw0uaJKNryDqdYJENPaRnTV%2FyFQJexTKoUqJa%2BZYRhNN8odSAJRdZCAd%2Fh1IaeeL6V25bPQbbJkziN7EsZfLT2",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYhKzKqo8TXvo5c3MSLnSS3Yuxn21siHEEPpt1Uez5vSL9FbqxkeHZ8gwLZBIvRVP3Ob%2FbKb4D4gxU57reT4rdVMDpTKgrfYzPRu04pSfAYXGZO1iXucK%2FStEFlH0i19lRY5Ejkyd81nhTluexQiHVZs",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -534,6 +534,23 @@
    "posted_at": "2026-11-20T10:13:01+00:00"
   },
   {
+   "title": "SSD M.2 NVMe PCIe 3.0 1To 2To 3500 Mo/s 2280 3D NAND Disque Dur Interne PC Neuf",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 122.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 122.99,
+   "median_eur": 149.99,
+   "discount_pct": 18.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · mazkar55 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137956127354?_skw=ssd&hash=item201ed3727a:g:Tu4AAeSwq-BrBGVt&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nqQIpqCikli25aQCQrWSei29nqupAhIz9C2Bwzh1Vp7vEvAXfwEL8QDfm%2BkZ8T97LQhH4UEGvnA44uxsW%2F3M1Im2pRpfe7RfDRXuZGlmT%2BFjZT9bg7QF1QNZamVlyUJXMnAMRBdLAxcGQ%2FEXROtjl6UXj9dHImpnmVFLFaeCr2lBnZisQWonV%2FEm%2BqOrBFNTOcDo6xMa08yGd--08YqY5TRMPrjEDbLDvV366ZgxNOlndMDOBb5QMeiwwUrtUJUBFOmzUtEsxVLw5eISjXDtpEAVjOgWfMQPmtC60ZcELELA%3D%3D",
+   "posted_at": "2026-11-23T16:10:19+00:00"
+  },
+  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -583,23 +600,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-incurve-34-hkc-v3419us-uwqhd-3440-x-1440-va-1500r-120-hz-1-ms-hdr400-freesync-3466459",
    "posted_at": "2026-11-23T13:10:07+00:00"
-  },
-  {
-   "title": "Écran PC 27\" HKC B2742A - UHD (3840 x 2160), 60Hz, Dalle IPS, USB-C 65 W, 5 ms",
-   "model": "MON:27-UHD-60Hz",
-   "category": "MON",
-   "condition": "new",
-   "price_eur": 119.99,
-   "shipping_eur": null,
-   "effective_eur": 119.99,
-   "median_eur": 143.79,
-   "discount_pct": 16.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Cdiscount",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-pc-27-hkc-b2742a-uhd-3840-x-2160-60hz-dalle-ips-usb-c-65-w-5-ms-3472365",
-   "posted_at": "2026-11-27T13:26:13+00:00"
   },
   {
    "title": "Ecran PC 24\" Koorui - Dalle VA, FHD, 100Hz, Eye Care Moniteur",
@@ -655,6 +655,27 @@
  ],
  "unclassified": [
   {
+   "title": "Moniteur Samsung IPS LED 27\" 4K UHD - Écran plat - Format 16:9 - Luminosité 300 cd/m² - Contraste 1000:1",
+   "price_raw": "161,50€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/moniteur-samsung-ips-led-27-4k-uhd-ecran-plat-format-169-luminosite-300-cdm2-contraste-10001-3474253",
+   "posted_at": "2026-11-29T06:41:06+00:00"
+  },
+  {
+   "title": "4Go RAM Mémoire HP-Compaq Pavilion 690-0040nf (DDR4-21300 (PC4-2666) - Non-ECC)",
+   "price_raw": "41.98 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/295692719758?_skw=ddr4&hash=item44d8a8d68e:g:nTkAAOSwPaJgeGLP&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7m7M3%2FmkoVPM5ZZosPXkGmWf7nZ0tw3URqJ%2FfUZuV28Ev3FQ804rTK2%2BkUqN7w3GSTkBvOoYxRNG1BsrpOIdn0CiM8Mh%2FsTxW7NM8zrS%2BziTNSWv3NW0kQ714pD0K5ztk4dK0ktxMmu6wSYlw8IyVRrlWEfX2f6fJGnMbSEfaCffMFhvwCH82cC9A7PZ0qPFT%2Fg2yKrFBIvfcSQz%2BXt7jUXWUeXiOUwe0PtTicPD6Yld3Z704FcfbetwrLOy6VUMSi8s07A%2BqUbjL7qCsOuPtQD",
+   "posted_at": "2023-05-11T16:27:30+00:00"
+  },
+  {
+   "title": "Carte Mère Biostar A68MHE mATX FM2+ MicroATX AMD, 2 Emplacements Mémoire",
+   "price_raw": "59.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307294552523?_skw=carte+m%C3%A8re&hash=item478c2ec1cb:g:wsgAAeSwFpBrAc1A&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mqlanw0gvrgg5lpZN8uOWDigsdEEdoRPQB0ORuRceVU8yEf7d67GhOMrcDPk6F6pD6X7cIqECQ%2BwNHGyLgEOVn7MpzRdjiW6o8CZNPJhw8BEjGaE4uHLK9BVIfvJhyd7WfF1fYuLw7VQNkOY60C3bM%2BFsiy7QYp9KHGyiYMo4lrQqdCaU4w6MOzpwU%2BwHRHPkZQmhlDWpRiZimN2VNWgYju2HONCtBpmim2d1NJVg0etBr%2BtKuzEqLAhL5nTcEjSChBSxuPYavjI93LXw8x02GCg1sndEot3AuFZ16GaERiA%3D%3D",
+   "posted_at": "2026-11-22T01:05:42+00:00"
+  },
+  {
    "title": "PC Portable 14\" ASUS Zenbook 14 UX3480QA-U1155W - Snapdragon X, 16 Go LPDDR5X, SSD 256 Go, Windows 11, AZERTY",
    "price_raw": "799,99€",
    "source": "dealabs",
@@ -662,32 +683,11 @@
    "posted_at": "2026-11-29T06:17:31+00:00"
   },
   {
-   "title": "CRUA Écran 27 Pouces 4K UHD IPS 60Hz, 3840x2160",
-   "price_raw": "134,38€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/crua-ecran-27-pouces-4k-uhd-ips-60hz-3840x2160-3474240",
-   "posted_at": "2026-11-29T06:01:44+00:00"
-  },
-  {
-   "title": "Processeur Dual-Core Intel Pentium G3250 2x 3,20GHz Socket 1150",
-   "price_raw": "10.94 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237214821015?_skw=processeur&hash=item373b1aea97:g:bOoAAOSwANhia-Hr",
-   "posted_at": "2026-11-29T05:05:27+00:00"
-  },
-  {
    "title": "Micron 4 Go DDR4",
    "price_raw": "14.01 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/188385763279?_skw=ddr4&hash=item2bdcaa9fcf:g:cBIAAeSw3UtqBx5o",
    "posted_at": "2026-05-15T13:26:57+00:00"
-  },
-  {
-   "title": "4Go RAM Mémoire HP-Compaq Omen 870-203la (DDR4-17000 - Non-ECC)",
-   "price_raw": "42.39 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/115537577458?_skw=ddr4&hash=item1ae69385f2:g:nTkAAOSwPaJgeGLP&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mLLfdXDi8LXbBr0mVz6RQMfZrFzsbnoobXdVz2IUhO6D3hWVGdCX662SAbLNJ5KwjcASJuCxZDC1V49I5WZfL%2FtfwaDB8ilmJCc%2BkSefSgBiNGKBi2ppQSDM%2BfeJzLG9miCyp%2FaEzwa%2BM3qstEjKiHq7Bbgyap%2Bd%2Fm06j6OVb4PL6Ixukcmm0WhD%2Bs2ao4Apnnohavp%2BfqfrrZmwCVuQg3w5XZKiukRqdGySJ2DWgDtcV%2B3zU3frMsGsIw0Eu6Gg7GxHfHuvWXbb1gEt%2F2lLcH",
-   "posted_at": "2022-09-23T16:47:10+00:00"
   },
   {
    "title": "Alimentation PC modulaire MSI MAG A750GLS PCIE5 ATX 3.1, 80 PLUS Gold",
@@ -1006,7 +1006,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1947,
-  "models_with_reference": 85
+  "listings_seen": 1949,
+  "models_with_reference": 86
  }
 }
