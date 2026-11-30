@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-30T22:38:00Z",
+ "generated_at": "2026-11-30T23:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 343,
-   "last_ok": "2026-11-30T22:38:00.681852+00:00"
+   "last_ok": "2026-11-30T23:08:00.618180+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 378,
-   "last_ok": "2026-11-30T22:38:00.681852+00:00"
+   "items": 386,
+   "last_ok": "2026-11-30T23:08:00.618180+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-11-30T22:38:00.681852+00:00"
+   "items": 68,
+   "last_ok": "2026-11-30T23:08:00.618180+00:00"
   }
  },
  "watchlist": [
@@ -65,8 +65,8 @@
    "price_eur": 79.24,
    "shipping_eur": null,
    "effective_eur": 79.24,
-   "median_eur": 194.59,
-   "discount_pct": 59.3,
+   "median_eur": 194.07,
+   "discount_pct": 59.2,
    "target_hit": false,
    "suspect": false,
    "merchant": "Amazon",
@@ -194,23 +194,6 @@
    "posted_at": "2026-11-18T18:28:36+00:00"
   },
   {
-   "title": "Alimentation PC ATX HK380-12GP S2 280w",
-   "model": "PSU:280W",
-   "category": "PSU",
-   "condition": "used",
-   "price_eur": 10.8,
-   "shipping_eur": 5.6,
-   "effective_eur": 16.4,
-   "median_eur": 26.89,
-   "discount_pct": 39.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · amilthon44 (100,0 %, 718 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B%2FHKMW4CKEi4gyb%2BLREU5fc9w1uaOe2j57W1OxvbwMFLCX3X6JsyZdTiGR5gQpRYptIVgQ4BAEYqzUVP%2BwEEjW9mHCM1NDrd7xw0d03Gs6N4%2Bc6PYU02Lv7Vo4381mQEh3h4PzQukwf3xdRPmrB59qmrn8KLUesKXF4%2BMnFdSHJug%3D%3D",
-   "posted_at": "2025-03-08T16:56:06+00:00"
-  },
-  {
    "title": "ASRock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 Ram - BTO Carte Mère Socket AM4",
    "model": "MB:B450",
    "category": "MB",
@@ -243,6 +226,57 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-interne-pny-cs900-250-go-sata-iii-25-3475191",
    "posted_at": "2026-11-30T10:08:33+00:00"
+  },
+  {
+   "title": "SSD NVMe M.2 2280 PCIe 3.0 x4 128Go 256Go 512Go 1To 2To Disque Dur Interne Neuf",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 93.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 93.99,
+   "median_eur": 149.99,
+   "discount_pct": 37.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · mazkar55 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBTwiSeO1Ywzh77PvEagMSM3wHEzLF8vwqwzNAusIc2roiQygnMcjqvd8VQ3ZpdST9uNIJzrbBI9pjkz5pubq12BOzfBJaLBvwu67Ts8ja%2Ba40BX6qDVR%2FdwFW6C2Sp1CYQ2%2BWE7%2Bq3M18C1UeXVOsf9LXsf5qqJ8JA9OErD1wirDU1s49WF8rXUI%2BAS8jq2RgdzYRd5baQio1I9KKB7%2Fyll7IAY5A9%2F30C4Z2yjI2V0trlSpYiyKgAl3QKa6ldcpe",
+   "posted_at": "2026-11-19T18:54:22+00:00"
+  },
+  {
+   "title": "Kingston NV2 SSD interne 500 Go M.2 NVMe PCI Express SNV2S/500G",
+   "model": "SSD:NVMe-500Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 52.7,
+   "shipping_eur": 0.0,
+   "effective_eur": 52.7,
+   "median_eur": 82.77,
+   "discount_pct": 36.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · lamaletale (100,0 %, 535 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/117534347291?_skw=ssd&hash=item1b5d97d01b:g:GJIAAeSwKehrAbx4",
+   "posted_at": "2026-11-21T15:45:59+00:00"
+  },
+  {
+   "title": "MSI PRO B840M-B carte mère AMD B840 Emplacement AM5 micro ATX",
+   "model": "MB:B840",
+   "category": "MB",
+   "condition": "new",
+   "price_eur": 118.13,
+   "shipping_eur": 0.0,
+   "effective_eur": 118.13,
+   "median_eur": 183.52,
+   "discount_pct": 35.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · nexiusone (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307311110207?_skw=carte+m%C3%A8re&hash=item478d2b683f:g:wdsAAeSwiDNrDf8N",
+   "posted_at": "2026-11-30T22:52:11+00:00"
   },
   {
    "title": "SSD interne 2.5\" PNY CS900 - 2 To",
@@ -279,6 +313,23 @@
    "posted_at": "2026-09-14T15:20:30+00:00"
   },
   {
+   "title": "GIGABYTE B840M D3HP Carte Mère – Processeurs AMD Ryzen 9000, VRM 8+2+2 phases,",
+   "model": "MB:B840",
+   "category": "MB",
+   "condition": "new",
+   "price_eur": 126.47,
+   "shipping_eur": 0.0,
+   "effective_eur": 126.47,
+   "median_eur": 183.52,
+   "discount_pct": 31.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · nexiusone (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307311110197?_skw=carte+m%C3%A8re&hash=item478d2b6835:g:acUAAeSwbDlrDf6a",
+   "posted_at": "2026-11-30T22:52:11+00:00"
+  },
+  {
    "title": "2X Barrette de RAM - M MEMORY - 16GB DDR4-3200 SODIMM (2X8)",
    "model": "RAM:DDR4-16Go-3200",
    "category": "RAM",
@@ -296,23 +347,6 @@
    "posted_at": "2026-11-09T09:29:42+00:00"
   },
   {
-   "title": "OCZ Trion 150 SSD interne 120 Go 2,5\" SATA III",
-   "model": "SSD:SATA-120Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 12.9,
-   "shipping_eur": 3.9,
-   "effective_eur": 16.8,
-   "median_eur": 23.79,
-   "discount_pct": 29.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fastseller59 (99,6 %, 281 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206724481718?_skw=ssd&hash=item3021bd42b6:g:9xoAAeSw1y5rBXep",
-   "posted_at": "2026-11-24T11:41:43+00:00"
-  },
-  {
    "title": "SSD Sata 2,5p Western Digital WD Green / 120Go /  WDS120G1G0A",
    "model": "SSD:SATA-120Go",
    "category": "SSD",
@@ -328,23 +362,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/237215490471?_skw=ssd&hash=item373b2521a7:g:YzIAAeSwCL5rDC9B",
    "posted_at": "2026-11-29T13:59:43+00:00"
-  },
-  {
-   "title": "SSD 1 To Sandisk (Frontaliers Belgique)",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 109.99,
-   "shipping_eur": null,
-   "effective_eur": 109.99,
-   "median_eur": 149.99,
-   "discount_pct": 26.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/sandisk-ssd-1to-amazon-belgique-3470471",
-   "posted_at": "2026-11-26T16:11:56+00:00"
   },
   {
    "title": "Carte graphique Inno3D GeForce RTX 5060 Twin X2 V2 8 Go GDDR7 DLSS 4",
@@ -379,6 +396,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/920192153727?_skw=ssd&hash=itemd63fb9f87f:g:Sc8AAeSwca1rCegS",
    "posted_at": "2026-11-27T20:30:46+00:00"
+  },
+  {
+   "title": "ASUS PRIME B860M-K Intel B860 LGA 1851 (Socket V1) micro ATX",
+   "model": "MB:B860",
+   "category": "MB",
+   "condition": "new",
+   "price_eur": 146.73,
+   "shipping_eur": 0.0,
+   "effective_eur": 146.73,
+   "median_eur": 194.07,
+   "discount_pct": 24.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · nexiusone (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307311110200?_skw=carte+m%C3%A8re&hash=item478d2b6838:g:3iAAAeSwK1VrDgA~",
+   "posted_at": "2026-11-30T22:52:11+00:00"
   },
   {
    "title": "RAM AVANT 8Go DDR4 3200MHz SO-DIMM PC4-25600 1Rx16 AOJ641GU49J2320NE-MTF",
@@ -598,7 +632,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYj49COblIFstRAj7DTNCR1H5Jpiidlc3eIU1DAf6m5KB9xmKqLRiwl0X8akQY4MovPlb5WrjLFwVF1OCCREv9EVWtRzlL%2BLV309aUQLhxmxMzL7ZWlSbpKiQYa48EVdcEpbCi43H7q%2BXzfOZzAKncPY",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYh%2FQUCekQH8fpGC5LKi4Ww5CdybyY65MkgkMYu5NmbRBeGHzvKSjJD8iQA8vGaEzNXebhkhpcSpEyML%2BRYz%2FZkrxlssYh%2Fy07BRKyENtdvrE9rlLZExgY%2BC14NcSMmpcKgn34CbUpwr0akMAkng3BXa",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -670,6 +704,23 @@
    "posted_at": "2026-11-29T17:48:24+00:00"
   },
   {
+   "title": "Transcend 112S 512 Go SSD M.2 3D NAND NVMe PCIe 3.0",
+   "model": "SSD:NVMe-512Go",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 75.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 75.0,
+   "median_eur": 378.17,
+   "discount_pct": 80.2,
+   "target_hit": false,
+   "suspect": true,
+   "merchant": "eBay · jeanphif1 (100,0 %, 236 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327478846120?_skw=ssd&hash=item4c3f42a2a8:g:0MEAAeSw8-hrCHoy",
+   "posted_at": "2026-11-26T18:35:46+00:00"
+  },
+  {
    "title": "SSD M.2 2280 Acer Predator GM6 512 Go PCIe Gen4x4 NVMe 2.0 (vendeur tiers)",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -689,6 +740,104 @@
  ],
  "unclassified": [
   {
+   "title": "AMD Ryzen 3 1200 CPU Processeur pour PC de bureau",
+   "price_raw": "16.15 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327485757439?_skw=processeur&hash=item4c3fac17ff:g:HwgAAeSwgmdrDfq0",
+   "posted_at": "2026-11-30T22:38:28+00:00"
+  },
+  {
+   "title": "Samsung Portable SSD T7 2 To USB Type-C 3.2 Gen 2 (3.1 Gen 2) Gris",
+   "price_raw": "470.41 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307311109950?_skw=ssd&hash=item478d2b673e:g:n2cAAeSwNARrDf7e",
+   "posted_at": "2026-11-30T22:52:09+00:00"
+  },
+  {
+   "title": "Boîtier PC Gamer Avec Lecteur DVD Inclus",
+   "price_raw": "16.15 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327485769618?_skw=boitier+pc&hash=item4c3fac4792:g:pcMAAeSwRhtrDf67",
+   "posted_at": "2026-11-30T22:57:03+00:00"
+  },
+  {
+   "title": "Kolink Void X ARGB Noir - Boîtier PC moyen tour E-ATX",
+   "price_raw": "81.22 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307311110047?_skw=boitier+pc&hash=item478d2b679f:g:g60AAeSwtQlrDf4h",
+   "posted_at": "2026-11-30T22:52:10+00:00"
+  },
+  {
+   "title": "Corsair 3500X RS-R ARGB - Boîtier PC mi-tour panoramique avec 3 ventilateurs",
+   "price_raw": "153.17 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307311110030?_skw=boitier+pc&hash=item478d2b678e:g:3vYAAeSw2INrDf4h",
+   "posted_at": "2026-11-30T22:52:09+00:00"
+  },
+  {
+   "title": "GIGABYTE C201 PANORAMIC Boîtier PC – Tour Moyenne, m-ATX, prise en charge",
+   "price_raw": "80.68 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307311110051?_skw=boitier+pc&hash=item478d2b67a3:g:Zw4AAeSw6hxrDf~E",
+   "posted_at": "2026-11-30T22:52:10+00:00"
+  },
+  {
+   "title": "Noctua NH-U12S redux, Ventirad CPU Simple Tour Silencieux et Performant",
+   "price_raw": "70.38 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307219970572?_skw=ventirad&hash=item4787bcba0c:g:0GkAAeSwwj9rDf5r",
+   "posted_at": "2026-10-07T21:51:02+00:00"
+  },
+  {
+   "title": "ASUS EyeCare VA279QG écran plat de PC 68,6 cm (27\") 1920 x 1080 pixels Full HD",
+   "price_raw": "167.32 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307311109647?_skw=%C3%A9cran+pc&hash=item478d2b660f:g:FM4AAeSwqJFrDgBr",
+   "posted_at": "2026-11-30T22:52:06+00:00"
+  },
+  {
+   "title": "DELL UltraSharp U2724D écran plat de PC 68,6 cm (27\") 2560 x 1440 pixels Quad HD",
+   "price_raw": "444.89 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307311109656?_skw=%C3%A9cran+pc&hash=item478d2b6618:g:9hUAAeSwz-1rDgA7",
+   "posted_at": "2026-11-30T22:52:06+00:00"
+  },
+  {
+   "title": "DELL UltraSharp U2725QE écran plat de PC 68,6 cm (27\") 3840 x 2160 pixels 4K",
+   "price_raw": "770.97 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307311109652?_skw=%C3%A9cran+pc&hash=item478d2b6614:g:anwAAeSwLf5rDf8f",
+   "posted_at": "2026-11-30T22:52:06+00:00"
+  },
+  {
+   "title": "iiyama G-MASTER GCB4986DQSNP-B1\" 49\" Gold VA 1000R 24 écran plat de PC 124,5 cm",
+   "price_raw": "879.77 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307311109648?_skw=%C3%A9cran+pc&hash=item478d2b6610:g:MH8AAeSwL3JrDf8~",
+   "posted_at": "2026-11-30T22:52:06+00:00"
+  },
+  {
+   "title": "DELL Pro Plus P3425WE écran plat de PC 86,6 cm (34.1\") 3440 x 1440 pixels Wide",
+   "price_raw": "545.29 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307311109667?_skw=%C3%A9cran+pc&hash=item478d2b6623:g:UicAAeSwa2lrDgCu",
+   "posted_at": "2026-11-30T22:52:06+00:00"
+  },
+  {
+   "title": "iiyama ProLite XUB2293HS-B6 écran plat de PC 54,6 cm (21.5\") 1920 x 1080 pixels",
+   "price_raw": "143.33 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307195440640?_skw=%C3%A9cran+pc&hash=item4786466e00:g:AU4AAeSwGuhrDf~K",
+   "posted_at": "2026-09-23T21:50:58+00:00"
+  },
+  {
+   "title": "iiyama GCB3482WQSU-B1 écran plat de PC 86,4 cm (34\") 3440 x 1440 pixels",
+   "price_raw": "220.59 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307195440573?_skw=%C3%A9cran+pc&hash=item4786466dbd:i:307195440573",
+   "posted_at": "2026-09-23T21:50:58+00:00"
+  },
+  {
    "title": "Carte graphique NVIDIA RIVA TNT2 M64 32 Mo SDR AGP VGA DirectX 6.0 ",
    "price_raw": "12.94 EUR",
    "source": "ebay",
@@ -701,6 +850,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198836151046?_skw=carte+graphique&hash=item2e4b8ee306:g:NsgAAeSwjwxrDfDJ",
    "posted_at": "2026-11-30T21:58:58+00:00"
+  },
+  {
+   "title": " Carte Graphique AMD W5170M (2 Go) – iMac 21,5\", 24\" et 27\" (2009 & 2010)",
+   "price_raw": "199.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/405972061335?_skw=carte+graphique&hash=item5e85d20c97:g:DA8AAOSwxURoT1rM&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nyvBMdndT0jbMv2IxmCvPXNgK5fuHYcUaWJnXUJQob8CLL%2FZxD9MnP%2Bbzs0vOBKlkIZOq4Q3dXAT50EIYfVOIAQTIrWNHnhXZcR%2B%2BP6AdhqoKh0krdETAndMZM3xYDjvyb5WA9sA2KL1Nf93PhjiyPJ9Bza4BQtyB75vHkszo6ot01ii5peDJFH2HZyLNWikIRhCvd4sNw08ZZcyM0VaREhpVBo0rrHvbbLl2vRdZluS6mrCYGtkmpsfWGuaRVBO5xtbGrNYX6l6rFM9oPksuVPKzeUpDKVSmVK%2F0sIds%2BZQ%3D%3D",
+   "posted_at": "2025-06-17T08:13:07+00:00"
   },
   {
    "title": "Micron 16Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
@@ -729,13 +885,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860191353348?_skw=ddr4&hash=itemc847666a04:g:dt8AAeSwPqVrAxIZ",
    "posted_at": "2026-11-30T20:48:22+00:00"
-  },
-  {
-   "title": "Écran PC ordinateur - DELL E1912H - LCD 18.5\" 16:9 - VGA - Test OK",
-   "price_raw": "26.60 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/196507486177?_skw=%C3%A9cran+pc&hash=item2dc0c247e1:g:IIkAAOSwMA5mmA9R",
-   "posted_at": "2024-07-17T18:40:30+00:00"
   },
   {
    "title": "Souris gaming sans fil Logitech G PRO X2 Superstrike Blanc et Noir",
@@ -787,13 +936,6 @@
    "posted_at": "2026-11-30T18:25:06+00:00"
   },
   {
-   "title": "Kingston DDR5 RAM 16GB 5600MT/s SO-DIMM CL46 1,1V Non-ECC",
-   "price_raw": "365.80 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407400112859?_skw=ddr5&hash=item5edaf062db:g:EboAAeSwZ21q~kJd",
-   "posted_at": "2026-11-30T18:07:27+00:00"
-  },
-  {
    "title": "Tapis de souris gaming Razer Gigantus V2 - Taille Large (450 x 400 x 3 mm)",
    "price_raw": "11,29€",
    "source": "dealabs",
@@ -813,13 +955,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/imprimante-multifonctions-epson-ecotank-et-2922-noir-avec-odr-epson-3475558",
    "posted_at": "2026-11-30T17:06:34+00:00"
-  },
-  {
-   "title": "Carte mère MSI X79A-GD65(8D) socket LGA 2011, xeon E5-2643 v2 3,5/3,8 mhz 6C/12T",
-   "price_raw": "167.10 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900134806169?_skw=carte+m%C3%A8re&hash=itemd194372299:g:ZRkAAeSwUxlrDac9",
-   "posted_at": "2026-11-30T16:46:37+00:00"
   },
   {
    "title": "Corsair DOMINATOR TITANIUM RGB 96 GB Kit DDR5 DRAM 6600 CL32 ",
@@ -862,13 +997,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/moniteur-interphone-urmet-miro-175016-3475455",
    "posted_at": "2026-11-30T14:37:24+00:00"
-  },
-  {
-   "title": "PC Portable 13\" Apple MacBook Air - Puce M5, RAM 16 Go, SSD 512 Go, Retina True Tone",
-   "price_raw": "1 199€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/apple-macbook-air-13-retina-true-tone-m5-cpu-10-coeurs-gpu-8-coeurs-16-go-ram-ssd-512-go-3475351",
-   "posted_at": "2026-11-30T12:10:26+00:00"
   },
   {
    "title": "PC Portable 15,6\" Lenovo 82XQ01X5FR - Full HD, Ryzen 5 40, 8 Go RAM, 512 Go SSD",
@@ -930,7 +1058,7 @@
    "title": "Samsung 32Go DDR5 SO-DIMM PC5-5600B Non-ECC 262 Broches M425R4GA3PB0",
    "price_raw": "286.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880164901853?_skw=ddr5&hash=itemccedea93dd:g:8AwAAeSwQRRq~jux&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mAD3aubWIHNJJBC8hOadDEolxZ28Cs%2BmkIgeS0uWzr134yg8Vwn%2Fk%2FGb%2FpizqhnPzaQMKoqL80gjO2jx4bH7Bi0DA6ZMuIQ%2BSCE7iLI%2BsovzDJ98svz%2BQwOPv4tLAWj2WL2t1AISBUOpFf1Jl%2BkQeIqYVGu3PmfoqyyjcbeNOV0%2Fl8d68ss7nhiXJuSVWHenXKq%2Far%2BBVo1g8xSQsU%2B3O3U5Nv8w5FnMg34sc7yhKW%2BSIoV9JcBQkQPlPRkc3Z3I97xlIU5H89d2VAMT1Oif%2FQ",
+   "url": "https://www.ebay.fr/itm/880164901853?_skw=ddr5&hash=itemccedea93dd:g:8AwAAeSwQRRq~jux&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mAD3aubWIHNJJBC8hOadDEolxZ28Cs%2BmkIgeS0uWzr134yg8Vwn%2Fk%2FGb%2FpizqhnPzaQMKoqL80gjO2jx4bH7Bi0DA6ZMuIQ%2BSCE7iLI%2BsovzDJ98svz%2BQwOPv4tLAWj2WgqH55G7aXAG2BsJrae7Kor6UBEXIOoYKq0pZ53eaWsKFHB0vhhpIDy4%2FO4RtGysuuBBQtiBWyJgjzbH%2FqkOjV75%2BNQGClYLBTvmJwVW6Poz%2F1a5huo9iF95ykAyC8qYvz%2BRxiPLQi7pVBL8F0xnCH",
    "posted_at": "2026-11-30T09:54:46+00:00"
   },
   {
@@ -955,92 +1083,15 @@
    "posted_at": "2026-11-30T09:01:29+00:00"
   },
   {
-   "title": "PC portable 14\" HP OmniBook - WUXGA OLED tactile (1920 x 1200), Core Ultra 7 256V, 16Go RAM, 512Go SSD, 59 Wh, Win 11 (+ 60€ offerts en CC)",
-   "price_raw": "810,09€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-14-hp-omnibook-wuxga-oled-tactile-1920-x-1200-core-ultra-7-256v-16go-ram-512go-ssd-59-wh-win-11-60eur-offerts-en-cc-3475096",
-   "posted_at": "2026-11-30T08:49:43+00:00"
-  },
-  {
    "title": "Pc Portable 14\" Asus Zenbook 14 UX3480QA-U1090W - OLED FHD, Châssis Alu, Snapdragon X, 16Go RAM, 256Go SSD (+60€ offerts en carte cadeau)",
    "price_raw": "630,44€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-14-asus-zenbook-14-ux3480qa-u1090w-oled-fhd-chassis-alu-snapdragon-x-16go-ram-256go-ssd-60eur-offerts-en-carte-cadeau-3475095",
    "posted_at": "2026-11-30T08:49:24+00:00"
-  },
-  {
-   "title": "PC Portable 18\" GIGABYTE A18 Pro DYJG3FRBC4SH - RTX 5080, Intel Core 7 240H, 32 Go RAM, 1To SSD",
-   "price_raw": "2 499,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-gigabyte-a18-pro-dyjg3frbc4sh-rtx-5080-intel-core-7-240h-32-gb-ram-1to-3475082",
-   "posted_at": "2026-11-30T08:41:35+00:00"
-  },
-  {
-   "title": "Console Portable 7\" Asus ROG Xbox Ally - AMD Ryzen Z2 A, RAM 16 Go, SSD 512 Go, Full HD, 120Hz, Touchscreen, Windows 11 (Import Chargeur UK)",
-   "price_raw": "472,47€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/asus-rog-xbox-ally-import-chargeur-uk-3475076",
-   "posted_at": "2026-11-30T08:30:09+00:00"
-  },
-  {
-   "title": "PC Portable gaming 16\" Gigabyte AERO X16 3WHL3FRC94AH - WQXGA (2560x1600) 165Hz, Ryzen AI 9, RAM 16Go, SSD 1To, RTX 5070 85W (+ 120€ en CC)",
-   "price_raw": "1 440,42€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-gaming-16-gigabyte-aero-x16-3whl3frc94ah-wqxga-2560x1600-165hz-ryzen-ai-9-ram-16-go-ssd-1-to-rtx-5070-windows-11-3475080",
-   "posted_at": "2026-11-30T08:36:16+00:00"
-  },
-  {
-   "title": "Ecran PC 27\" ASUS TUF Gaming 5 VG27AQME5F",
-   "price_raw": "159,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/asus-ecran-pc-gamer-tuf-gaming-5-vg27aqme5f-3475078",
-   "posted_at": "2026-11-30T08:31:35+00:00"
-  },
-  {
-   "title": "10% de réduction supplémentaire dès 600€ d'achat sur l'univers Informatique (hors Apple)",
-   "price_raw": "",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/10-de-reduction-supplementaire-des-600eur-dachat-sur-lunivers-informatique-hors-apple-3475074",
-   "posted_at": "2026-11-30T08:28:07+00:00"
-  },
-  {
-   "title": "Coffret 4K Ultra HD Star wars Episode 1 - 3",
-   "price_raw": "41,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/star-wars-episode-1-3-coffrer-4k-ultra-hd-3475068",
-   "posted_at": "2026-11-30T08:23:54+00:00"
-  },
-  {
-   "title": "CrossOver+ sur Mac (Dématérialisé - codeweavers.com)",
-   "price_raw": "18,50€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/crossover-jeux-windows-sur-mac-3475060",
-   "posted_at": "2026-11-30T08:20:25+00:00"
-  },
-  {
-   "title": "PC Portable 14\" Chromebook Lenovo Gen 10 - Core3, RAM 8 Go, SSD 256 Go, Écran PC 27\" Lenovo L27-41, FHD & Souris Bluetooth Silencieuse 600",
-   "price_raw": "599€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pack-chromebook-lenovo-2-en-1-gen-10-14-tactile-ecran-lenovo-l27-41-27-fhd-souris-bluetooth-silencieuse-600-3475030",
-   "posted_at": "2026-11-30T07:49:52+00:00"
-  },
-  {
-   "title": "Souris sans fil Logitech M185 - 2.4 GHz, avec Mini Récepteur USB, 1000 PPP",
-   "price_raw": "8,31€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-logitech-m185-24-ghz-avec-mini-recepteur-usb-1000-ppp-3474980",
-   "posted_at": "2026-11-30T06:38:44+00:00"
-  },
-  {
-   "title": "Cooler Master I30 I50 I50C ventirad CPU 92 mm silencieux LGA 115x 1200",
-   "price_raw": "74.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137974929201?_skw=ventirad&hash=item201ff25731:g:Sp8AAeSwbW5rDRqs&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mJEQdaPDEdisAww2b3fgp1zE0SdBjR6zcYrk%2BK2LzaSnmCWKAWESAT1lKqpK69NlM2NQqeBmVd6K4nRGL%2BFvo6kBpdSplRfLzg04FlJpjlIFhVL%2FsgpHT%2FZFsz4JzNWBGV0hTyHtYix7Tdn27qnhenamXglGSVuO0WVovZzIQW1TP5zaFNjq7WGY1d9R%2BIJS42vdjqUrPlhVj2koUFH5vF%2FSQLfWB4PpKFzn9E0Y1dAn1ZUTolJgKzN8Bz1lOVGxNu7o6TtCsyT7zzZ%2BHgB188hXKXIIjYG%2FiGYPbGMLJU%2Fw%3D%3D",
-   "posted_at": "2026-11-30T06:42:50+00:00"
   }
  ],
  "stats": {
   "listings_seen": 1890,
-  "models_with_reference": 84
+  "models_with_reference": 81
  }
 }
