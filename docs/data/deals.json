@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-30T23:08:00Z",
+ "generated_at": "2026-11-30T23:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 343,
-   "last_ok": "2026-11-30T23:08:00.618180+00:00"
+   "last_ok": "2026-11-30T23:38:00.674558+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 386,
-   "last_ok": "2026-11-30T23:08:00.618180+00:00"
+   "last_ok": "2026-11-30T23:38:00.674558+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 68,
-   "last_ok": "2026-11-30T23:08:00.618180+00:00"
+   "items": 22,
+   "last_ok": "2026-11-30T23:38:00.674558+00:00"
   }
  },
  "watchlist": [
@@ -228,23 +228,6 @@
    "posted_at": "2026-11-30T10:08:33+00:00"
   },
   {
-   "title": "SSD NVMe M.2 2280 PCIe 3.0 x4 128Go 256Go 512Go 1To 2To Disque Dur Interne Neuf",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 93.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 93.99,
-   "median_eur": 149.99,
-   "discount_pct": 37.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · mazkar55 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBTwiSeO1Ywzh77PvEagMSM3wHEzLF8vwqwzNAusIc2roiQygnMcjqvd8VQ3ZpdST9uNIJzrbBI9pjkz5pubq12BOzfBJaLBvwu67Ts8ja%2Ba40BX6qDVR%2FdwFW6C2Sp1CYQ2%2BWE7%2Bq3M18C1UeXVOsf9LXsf5qqJ8JA9OErD1wirDU1s49WF8rXUI%2BAS8jq2RgdzYRd5baQio1I9KKB7%2Fyll7IAY5A9%2F30C4Z2yjI2V0trlSpYiyKgAl3QKa6ldcpe",
-   "posted_at": "2026-11-19T18:54:22+00:00"
-  },
-  {
    "title": "Kingston NV2 SSD interne 500 Go M.2 NVMe PCI Express SNV2S/500G",
    "model": "SSD:NVMe-500Go",
    "category": "SSD",
@@ -345,6 +328,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860127365977?_skw=ddr4&hash=itemc843960b59:g:HckAAeSwSulq8ZJd",
    "posted_at": "2026-11-09T09:29:42+00:00"
+  },
+  {
+   "title": "OCZ Trion 150 SSD interne 120 Go 2,5\" SATA III",
+   "model": "SSD:SATA-120Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 12.9,
+   "shipping_eur": 3.9,
+   "effective_eur": 16.8,
+   "median_eur": 23.79,
+   "discount_pct": 29.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fastseller59 (99,6 %, 281 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206724481718?_skw=ssd&hash=item3021bd42b6:g:9xoAAeSw1y5rBXep",
+   "posted_at": "2026-11-24T11:41:43+00:00"
   },
   {
    "title": "SSD Sata 2,5p Western Digital WD Green / 120Go /  WDS120G1G0A",
@@ -632,7 +632,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYh%2FQUCekQH8fpGC5LKi4Ww5CdybyY65MkgkMYu5NmbRBeGHzvKSjJD8iQA8vGaEzNXebhkhpcSpEyML%2BRYz%2FZkrxlssYh%2Fy07BRKyENtdvrE9rlLZExgY%2BC14NcSMmpcKgn34CbUpwr0akMAkng3BXa",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYgLrBOEbSHMrt4GblOhcybOjRsIlDRCCQoYHTcjus27MSdRKB14C6s%2FXCSwOT4mqQXUhO%2F7m5ehC8r36jA9bycE9ido98sKoCyZlBjMpoys3NlAZZMXXYlCUtmOuepZ%2Bksn1j9H23vNsoDfUNxXR0PV",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -736,9 +736,40 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/acer-predator-gm6-512-go-ssd-m2-2280-pcie-gen4x4-nvme-20-3467902",
    "posted_at": "2026-11-24T15:47:23+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 29.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 29.99,
+   "median_eur": 103.89,
+   "discount_pct": 71.1,
+   "target_hit": false,
+   "suspect": true,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "Processeur Intel pentium 4, 3 GHz, SL7E4, Socket 478",
+   "price_raw": "19.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/257231733379?_skw=processeur&hash=item3be434c283:g:Y4cAAeSwFo1pKB6j&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l39xLX0lNXvI%2F9Iqt2xxq8MkTcHDrB3EvA%2BY%2BKMj5VMpgoglTSvgKETtoWpXqvXnePVSVn5lll6Xo%2FqaBeKmGQSbmtE1W19gQEkS%2FYB4x7e%2FL%2FjsmEtLjBmGCOtO3sY1ctJPxOB1Ir819PZnf2YlaJ9vEsyJTu9aftWbnFmyaAKEUJgMXfAsy%2Bly4YmlmHgGxFM%2FQtZrmozdRg%2B9TK4NUQYtd92h1AM%2BC8XbJICqhpV9ZGS4zDT%2F9ux78WgEu6NCFm9oUJrAytg4WVBbWczYA%2F",
+   "posted_at": "2025-11-27T09:50:58+00:00"
+  },
+  {
+   "title": "Mobility Lab KMF1000W Clavier Sans Fil AZERTY Français Mac iMac Neuf",
+   "price_raw": "29.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227640324829?_skw=clavier&hash=item35006bb2dd:g:BfMAAeSw78xrDgbm",
+   "posted_at": "2026-11-30T23:31:46+00:00"
+  },
   {
    "title": "AMD Ryzen 3 1200 CPU Processeur pour PC de bureau",
    "price_raw": "16.15 EUR",
@@ -834,7 +865,7 @@
    "title": "iiyama GCB3482WQSU-B1 écran plat de PC 86,4 cm (34\") 3440 x 1440 pixels",
    "price_raw": "220.59 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307195440573?_skw=%C3%A9cran+pc&hash=item4786466dbd:i:307195440573",
+   "url": "https://www.ebay.fr/itm/307195440573?_skw=%C3%A9cran+pc&hash=item4786466dbd:g:AFoAAeSwLSdrDgHo",
    "posted_at": "2026-09-23T21:50:58+00:00"
   },
   {
@@ -855,7 +886,7 @@
    "title": " Carte Graphique AMD W5170M (2 Go) – iMac 21,5\", 24\" et 27\" (2009 & 2010)",
    "price_raw": "199.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/405972061335?_skw=carte+graphique&hash=item5e85d20c97:g:DA8AAOSwxURoT1rM&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nyvBMdndT0jbMv2IxmCvPXNgK5fuHYcUaWJnXUJQob8CLL%2FZxD9MnP%2Bbzs0vOBKlkIZOq4Q3dXAT50EIYfVOIAQTIrWNHnhXZcR%2B%2BP6AdhqoKh0krdETAndMZM3xYDjvyb5WA9sA2KL1Nf93PhjiyPJ9Bza4BQtyB75vHkszo6ot01ii5peDJFH2HZyLNWikIRhCvd4sNw08ZZcyM0VaREhpVBo0rrHvbbLl2vRdZluS6mrCYGtkmpsfWGuaRVBO5xtbGrNYX6l6rFM9oPksuVPKzeUpDKVSmVK%2F0sIds%2BZQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/405972061335?_skw=carte+graphique&hash=item5e85d20c97:g:DA8AAOSwxURoT1rM&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nyvBMdndT0jbMv2IxmCvPXNgK5fuHYcUaWJnXUJQob8CLL%2FZxD9MnP%2Bbzs0vOBKlkIZOq4Q3dXAT50EIYfVOIAQTIrWNHnhXZcR%2B%2BP6AdhqoKh0krdETAndMZM3xYDjvydX41T%2BaIW15uHwBVw7%2FMW6anTsPpThlqc%2BskVcdJJJ38ktEgdXV6Xf1pABU%2BRuNAJJWbdD2NM8g9EKxME3cjNDJT5Uw1uRXZNL1KwNVcggG3g5CuEi4s8xaVrMVLUcK0BKzfsi0DLFt%2BF4MTaUDRfIZapqcP2tJQeNdXK60%2FCkg%3D%3D",
    "posted_at": "2025-06-17T08:13:07+00:00"
   },
   {
@@ -1058,7 +1089,7 @@
    "title": "Samsung 32Go DDR5 SO-DIMM PC5-5600B Non-ECC 262 Broches M425R4GA3PB0",
    "price_raw": "286.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880164901853?_skw=ddr5&hash=itemccedea93dd:g:8AwAAeSwQRRq~jux&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mAD3aubWIHNJJBC8hOadDEolxZ28Cs%2BmkIgeS0uWzr134yg8Vwn%2Fk%2FGb%2FpizqhnPzaQMKoqL80gjO2jx4bH7Bi0DA6ZMuIQ%2BSCE7iLI%2BsovzDJ98svz%2BQwOPv4tLAWj2WgqH55G7aXAG2BsJrae7Kor6UBEXIOoYKq0pZ53eaWsKFHB0vhhpIDy4%2FO4RtGysuuBBQtiBWyJgjzbH%2FqkOjV75%2BNQGClYLBTvmJwVW6Poz%2F1a5huo9iF95ykAyC8qYvz%2BRxiPLQi7pVBL8F0xnCH",
+   "url": "https://www.ebay.fr/itm/880164901853?_skw=ddr5&hash=itemccedea93dd:g:8AwAAeSwQRRq~jux",
    "posted_at": "2026-11-30T09:54:46+00:00"
   },
   {
@@ -1074,24 +1105,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/disque-dur-usb-30-2to-hdd-3475120",
    "posted_at": "2026-11-30T09:08:53+00:00"
-  },
-  {
-   "title": "PC Portable 17,3\" HP OmniBook 3 17-dp0029nf - Windows 11, FHD IPS, Ryzen 7 160, RAM 24 Go, Stockage 512 Go SSD, AZERTY",
-   "price_raw": "739,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-hp-omnibook-3-17-dp0029nf-windows-11-173-fhd-ips-ryzen-7-160-ram-24go-stockage-512go-ssd-azerty-3475109",
-   "posted_at": "2026-11-30T09:01:29+00:00"
-  },
-  {
-   "title": "Pc Portable 14\" Asus Zenbook 14 UX3480QA-U1090W - OLED FHD, Châssis Alu, Snapdragon X, 16Go RAM, 256Go SSD (+60€ offerts en carte cadeau)",
-   "price_raw": "630,44€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-14-asus-zenbook-14-ux3480qa-u1090w-oled-fhd-chassis-alu-snapdragon-x-16go-ram-256go-ssd-60eur-offerts-en-carte-cadeau-3475095",
-   "posted_at": "2026-11-30T08:49:24+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1890,
-  "models_with_reference": 81
+  "listings_seen": 1876,
+  "models_with_reference": 80
  }
 }
