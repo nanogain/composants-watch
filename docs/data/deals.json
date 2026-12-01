@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-01T21:08:00Z",
+ "generated_at": "2026-12-01T21:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 345,
-   "last_ok": "2026-12-01T21:08:00.674144+00:00"
+   "last_ok": "2026-12-01T21:38:00.631591+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 374,
-   "last_ok": "2026-12-01T21:08:00.674144+00:00"
+   "items": 379,
+   "last_ok": "2026-12-01T21:38:00.631591+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 78,
-   "last_ok": "2026-12-01T21:08:00.674144+00:00"
+   "items": 70,
+   "last_ok": "2026-12-01T21:38:00.631591+00:00"
   }
  },
  "watchlist": [
@@ -40,23 +40,6 @@
   }
  ],
  "opportunities": [
-  {
-   "title": "Carte mère Gigabyte B860M E - Micro-ATX, Socket LGA 1851, Intel Core Ultra Série 2, DDR5 8800 MHz (OC), 2× M.2 PCIe 4.0",
-   "model": "MB:B860",
-   "category": "MB",
-   "condition": "new",
-   "price_eur": 79.24,
-   "shipping_eur": null,
-   "effective_eur": 79.24,
-   "median_eur": 194.07,
-   "discount_pct": 59.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b860m-e-micro-atx-socket-lga-1851-intel-core-ultra-serie-2-ddr5-8800-mhz-oc-2-m2-pcie-40-3474589",
-   "posted_at": "2026-11-29T14:31:30+00:00"
-  },
   {
    "title": "Mémoire Lexar SODIMM DDR4 RAM 8 Go 3200 MHz (Frontaliers Belgique)",
    "model": "RAM:DDR4-8Go-3200",
@@ -156,7 +139,7 @@
    "suspect": false,
    "merchant": "eBay · amilthon44 (100,0 %, 718 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B%2BrCgP%2FqNWr%2F8fF34LVIVgDQZhj12VJ%2BkPeAaX53sYvpEJPsjlbP5HK8Y16KYIVPzlooi9RYqFNM0%2BPRRy8CylrnF%2BumO5bAS5zViYBI69LP%2BqNJz1l9hespqHcfzvgfSFw%2BBPZS7ndNHncq68eXKwFo3Ac9pKiwoYelspyOHyCug%3D%3D",
+   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B9VS1ragc3Hb1fHUI3SLWvU%2Bf8CBidwdnv9xNEmmPFkTdp6qdcZeRW0nNFTsmXM1GNcQupa5roVB%2BsUbTaKCkWH5Tyqmyr1ytLiVSbbr3bXqjTREfmTU5BCz9GohjBId%2FaDOR7e8tjwlHbSjmfWZiELoiRCFQ4nh5Qvx0Rxh3f45g%3D%3D",
    "posted_at": "2025-03-08T16:56:06+00:00"
   },
   {
@@ -209,6 +192,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
+  },
+  {
+   "title": "OCZ Trion 150 SSD interne 120 Go 2,5\" SATA III",
+   "model": "SSD:SATA-120Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 12.9,
+   "shipping_eur": 3.9,
+   "effective_eur": 16.8,
+   "median_eur": 23.79,
+   "discount_pct": 29.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fastseller59 (99,6 %, 287 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206724481718?_skw=ssd&hash=item3021bd42b6:g:9xoAAeSw1y5rBXep",
+   "posted_at": "2026-11-24T11:41:43+00:00"
   },
   {
    "title": "Alimentation PC Gigabyte GP-UD1000GM PG5 V2 - 1000W 80 PLUS Gold, ATX 3.1, PCIe 5.1, Cybenetics Platinum",
@@ -377,7 +377,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYiwcfcervSiSv%2BIaSIUC%2BC120xSiYzKgeBEL5os7OEvFBrR73ANz3%2BtpnGI3NSR%2FQQLjDRoOuyjml65Oexe1Q3fuWWW8bCGq%2Fyp7Qisy7gmogY9jJePACcjA%2FXcQPIUsZNwJIKhCnmCtz91U1qqKyRn",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYgBEjCeg15uhRIR%2Fh%2FeE%2B8JaMQM6lY0gB9uFo5FycrrFHaLMuWCFzctNz2HJyJb4h3l1tYxBJEvAcdJjQmzloxtvL3fcXqrl%2FYZJ9nyBb3t%2F9Tx2EJvPqohSqH2yfmQKe8SHCw59vzrFytkRTBSMa%2B6",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -451,6 +451,27 @@
  ],
  "unclassified": [
   {
+   "title": "Tablette 11\" Xiaomi Redmi Pad 2 - WIFI, 128Go, 4Go de Ram",
+   "price_raw": "133,56€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-xiaomi-redmi-pad-2-wifi-11-3476649",
+   "posted_at": "2026-12-01T21:35:29+00:00"
+  },
+  {
+   "title": "Carte Graphique Vintage MSI NX8400GS + Boîte + CD MSI 3D + Manuel - VGA NVIDIA +",
+   "price_raw": "19.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/298662553700?_skw=carte+graphique&hash=item4589ace864:g:j34AAeSwF5BqoxJI",
+   "posted_at": "2026-09-10T20:54:33+00:00"
+  },
+  {
+   "title": "ASUS P/I-XP55T2P4 /100 carte mère Socket 7 Avec boîte ! ",
+   "price_raw": "301.26 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227641922422?_skw=carte+m%C3%A8re&hash=item3500841376:g:RzUAAeSwRZ9rDzed",
+   "posted_at": "2026-12-01T21:14:59+00:00"
+  },
+  {
    "title": "PC de bureau EZ Viper - RTX 5070 - Ryzen 7 5800X - 32 Go DDR4 - 1To - 750W",
    "price_raw": "1 599€",
    "source": "dealabs",
@@ -482,7 +503,7 @@
    "title": "Remplace carte graphique Radeon 6970 Apple iMac 12,2 27\" 2011 A1312 - 661-5968",
    "price_raw": "199.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/405766858558?_skw=carte+graphique&hash=item5e7996e73e:g:2d0AAOSw~FRn~ilq&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nZBrC1cVC8cjKzsozQaeVp2%2F9lvVJxfYbP0BZEL1bSxn%2BilCqVUFky7spuMC%2BqBdO5RhYOoLdrKRjpWz6M1JDru2sUOsBXVUXZcpraFpenLjQIDchMOENBXw4Bjx18MAuIkY7s8fIZNlMrttS%2FsBL2Yu8VUQ2W7SLw1i%2FvR70IrxK3eOQqubfZkonHmmgoGs30wMl5gmv9uJPM3sR%2F%2BROJi%2Fkc27wOfKbWPu%2F3KRGn5ZqY37AgLIDtNq5hWqLACOhxcQgnXG48xySO7UQvtMVF4xMFbiwVirMtptozgeHIzA%3D%3D",
+   "url": "https://www.ebay.fr/itm/405766858558?_skw=carte+graphique&hash=item5e7996e73e:g:2d0AAOSw~FRn~ilq&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nZBrC1cVC8cjKzsozQaeVp2%2F9lvVJxfYbP0BZEL1bSxn%2BilCqVUFky7spuMC%2BqBdO5RhYOoLdrKRjpWz6M1JDru2sUOsBXVUXZcpraFpenLjQIDchMOENBXw4Bjx18MAuZPH7KExmfHprASeZLQa7jHKlp2k2MoQ12Ipl%2BPkjOTjS%2FbP%2FtERyD9bDWPnVhAsUpBYaJigN9uV9rld9s6ATaXxdL2gf2frvRxqcpLbSglAsncFWEt0nyIJKS6UYTauIzz0%2BZqn66Mx573azbgDcipyGWcsPhR0lvYhd6wPYTjw%3D%3D",
    "posted_at": "2025-04-15T09:15:08+00:00"
   },
   {
@@ -538,7 +559,7 @@
    "title": "Thermalright Peerless Assassin 120 SE ventirad CPU 6 caloducs double",
    "price_raw": "73.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920206357254?_skw=ventirad&hash=itemd64092b306:g:kqIAAeSw-RZrDv~0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k6Sz3hzZADA%2B1H42b5VYL3Xztir1f8POaMq5U3YfzX3tzMYgHZVGZBY9UTJMKt6ZQPE%2BZzMIDmCzeIz3JwZrqIrInFyPmGLkrYY6BZzRrqAyK3HnNPAcu4y4JyybOfs7Wt8940V%2FBkrsEHp3GoqeF7RPGYpWjNENlkDez%2FTVkWB1rIYIx1Yd5EC7%2FH4ugFcVJCh6x5MBtfde3Rt7Rsv8CT5ZAsf%2Bik7Lj%2Fe3CGJmjFze3ZiQhpTR7KrrFV4QFR3I1bg4oESJG7zTXHQvLUHedfGVhACvXUPGN%2FZZltWBc57w%3D%3D",
+   "url": "https://www.ebay.fr/itm/920206357254?_skw=ventirad&hash=itemd64092b306:g:kqIAAeSw-RZrDv~0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k6Sz3hzZADA%2B1H42b5VYL3Xztir1f8POaMq5U3YfzX3tzMYgHZVGZBY9UTJMKt6ZQPE%2BZzMIDmCzeIz3JwZrqIrInFyPmGLkrYY6BZzRrqAyK3HnNPAcu4y4JyybOfs7VqXXRIj%2BLEJwD0nq0YTXzQ7NCpefa1rxX48FEx1Lnnz8--MtfOsWhnqSiwUmHGFThYksI%2FSAd1zY8QEG7EeaS2bhAzQI%2BgAjrAEyeQwSkNHWyPfS0vH7CeruvlhrQ8d1ElthOLhn1Av%2B2BLRTCO%2B6rnoRpFMyi0VZkCkE9NjyNVA%3D%3D",
    "posted_at": "2026-12-01T17:12:31+00:00"
   },
   {
@@ -575,13 +596,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/acemagic-pc-portable-16-fhd-amd-r7-7735hs-16go-ddr5-512go-ssd-3476322",
    "posted_at": "2026-12-01T15:13:57+00:00"
-  },
-  {
-   "title": "Elgato Stream Deck clavier programmable illuminé 15 touches LCD noir",
-   "price_raw": "63.10 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407402069799?_skw=clavier&hash=item5edb0e3f27:g:5AwAAeSwVJJrDtOa",
-   "posted_at": "2026-12-01T14:05:15+00:00"
   },
   {
    "title": "PC Portable 16\" Blackview Gamibook 6 - AMD Ryzen 7 7735HS, RAM 16 Go, SSD 512 Go, FHD+, QWERTY avec Film AZERTY, Windows 11 (Vendeur Tiers)",
@@ -785,24 +799,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/327485757439?_skw=processeur&hash=item4c3fac17ff:g:HwgAAeSwgmdrDfq0",
    "posted_at": "2026-11-30T22:38:28+00:00"
-  },
-  {
-   "title": "Kolink Void X ARGB Noir - Boîtier PC moyen tour E-ATX",
-   "price_raw": "81.22 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307311110047?_skw=boitier+pc&hash=item478d2b679f:g:g60AAeSwtQlrDf4h",
-   "posted_at": "2026-11-30T22:52:10+00:00"
-  },
-  {
-   "title": "Corsair 3500X RS-R ARGB - Boîtier PC mi-tour panoramique avec 3 ventilateurs",
-   "price_raw": "153.17 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307311110030?_skw=boitier+pc&hash=item478d2b678e:g:3vYAAeSw2INrDf4h",
-   "posted_at": "2026-11-30T22:52:09+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1723,
-  "models_with_reference": 78
+  "listings_seen": 1724,
+  "models_with_reference": 76
  }
 }
