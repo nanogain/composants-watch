@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-01T13:08:00Z",
+ "generated_at": "2026-12-01T13:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 344,
-   "last_ok": "2026-12-01T13:08:00.665544+00:00"
+   "last_ok": "2026-12-01T13:38:00.665418+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 378,
-   "last_ok": "2026-12-01T13:08:00.665544+00:00"
+   "last_ok": "2026-12-01T13:38:00.665418+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 20,
-   "last_ok": "2026-12-01T13:08:00.665544+00:00"
+   "items": 1,
+   "last_ok": "2026-12-01T13:38:00.665418+00:00"
   }
  },
  "watchlist": [
@@ -190,7 +190,7 @@
    "suspect": false,
    "merchant": "eBay · amilthon44 (100,0 %, 718 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B%2BUyxMM%2Fm7cnQUJBAUgLls12tmHi7c7mfk1mxV2Z9y%2BcHjgrbnyWFR6E18As8VpR880X3G6JAXDI%2B4S938FVKMAr9FMaTskvgL93gNAM6sP00d7fcdJawJxm%2BznBjAWwkEt7NPGaYPjqXgnaa9XOiQo1imDD8YPX9%2BhOnQSBWgVKQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B%2FZPgE6yaG80BTL49Zh%2BAI3WwPM5MRVkREMQSVlMLDXa--DvPel9dJSpeaSBJG%2F55iap9Veyt4ODtPsTcVR7kKISIuB5ZYm%2Fl2E9djs5FQ3%2B%2FRvna%2FOTX3SfXCK4GdVezn3sjUhib6fWx1pKWCaSWCK3w7NlKoaezVJD0jGefppEw%3D%3D",
    "posted_at": "2025-03-08T16:56:06+00:00"
   },
   {
@@ -277,6 +277,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/206724481718?_skw=ssd&hash=item3021bd42b6:g:9xoAAeSw1y5rBXep",
    "posted_at": "2026-11-24T11:41:43+00:00"
+  },
+  {
+   "title": "SSD M.2 2To PCIe 4.0 NVMe 7200Mo/s PS5 Compatible 2TB 3D NAND Interne Disque Dur",
+   "model": "SSD:NVMe-2To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 215.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 215.99,
+   "median_eur": 292.67,
+   "discount_pct": 26.2,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · mazkar55 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137963202238?_skw=ssd&hash=item201f3f66be:g:RG8AAeSwhCZrB3ux&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7me3hm7kekzCoShSqUkcCLo0Ji7B2BfeDiWboosTA%2BYruCkWPEzJFeavFdKtkkPEiGD7oxhv0494S6KwB5V81W7eYc8EUu1XYB4rn6%2Foq4upsHspDBea1HHmgDRRB%2FpH2ql%2BK2uFrShGxCjXJownMTSh6JqmtOB3wuPbqmMkrpNlF1%2FtYIeW--PhEzyLiZKpeyIeE1aiLgFTZoTjGEd86dAZ9diUFwyASxiYR1rN3JPQYn9CtD40wAjB1BD9uHraBefGAE4rRYvZyx1%2FEqVQNZs",
+   "posted_at": "2026-11-26T00:22:05+00:00"
   },
   {
    "title": "Carte graphique Inno3D GeForce RTX 5060 Twin X2 V2 8 Go GDDR7 DLSS 4",
@@ -466,23 +483,6 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
-   "title": "Processeur AMD Ryzen 5 9600X - 6 cœurs, 12 threads, boost 5.4GHz, AM5, 65W, iGPU, sans ventirad",
-   "model": "CPU:Ryzen 5 9600X",
-   "category": "CPU",
-   "condition": "new",
-   "price_eur": 122.93,
-   "shipping_eur": null,
-   "effective_eur": 122.93,
-   "median_eur": 149.0,
-   "discount_pct": 17.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "AliExpress",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-5-9600x-6-coeurs-12-threads-boost-54ghz-am5-65w-igpu-sans-ventirad-3468975",
-   "posted_at": "2026-11-26T23:02:18+00:00"
-  },
-  {
    "title": "SSD Crucial BX100 500 Go (CT500BX100SSD1) – 2,5\" SATA –Mémoire MLC – Santé 100 %",
    "model": "SSD:SATA-500Go",
    "category": "SSD",
@@ -496,7 +496,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYhRlM%2FAyRq6pq30Qdh7TAEmTeGAJyvNj8hHyJPXmEj%2B%2B7myxumxl1g85enzQQgFnDlTgX90rcuXhTfTRO6FUTfQgZhP5Jan6THZTNQs4dCIdIF82OvCd4lC3LOc1iLhFJNlQ9qTd%2BOhuDutdosf1%2FyM",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYirxTVDfYwXJvgGMsG57%2BhnmJmQtUI%2FnEZRm3OBUplWsCrNmliMbSFTScI9jq7PtcOMLMP9zpbgww64T0Sk7o0TZy1qoIqOQfu9sA2ejLQxQV0WNdf5N2roL5bpJ6BXAA7Mo0dqYArTazpkCn7xPALt",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -603,6 +603,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "PC Portable 16\" Msi gaming raider 16HX - QHD+ 240 Hz, Ultra 7 251HX, 32 Go RAM DDR5, 5070 ti, 1 To SSD",
+   "price_raw": "2 229,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/msi-gaming-raider-16hx-32goddr55070ti-intel-core-ultra-7-251hx-3476226",
+   "posted_at": "2026-12-01T13:32:42+00:00"
+  },
   {
    "title": "Tapis de souris Mkeawwu - 80x30cm, Noir Blanc Rouge Bords Cousus, Imperméable, Antidérapant (vendeur tiers)",
    "price_raw": "5,69€",
@@ -945,17 +952,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/940133725173?_skw=ddr5&hash=itemdae45633f5:g:3hkAAeSwLf5rDVKw",
    "posted_at": "2026-11-30T10:44:22+00:00"
-  },
-  {
-   "title": "Carte mère Apple MacBook Pro A1707 – 16 Go RAM – SSD 250 Go – Fonctionnelle – To",
-   "price_raw": "78.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840178570167?_skw=carte+m%C3%A8re&hash=itemc39e8b93b7:g:ExUAAeSwv~xrDVch",
-   "posted_at": "2026-11-30T11:00:57+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1763,
-  "models_with_reference": 85
+  "listings_seen": 1762,
+  "models_with_reference": 84
  }
 }
