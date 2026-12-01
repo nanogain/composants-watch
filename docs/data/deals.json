@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-01T11:08:00Z",
+ "generated_at": "2026-12-01T11:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 342,
-   "last_ok": "2026-12-01T11:08:00.678613+00:00"
+   "last_ok": "2026-12-01T11:38:00.623011+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 394,
-   "last_ok": "2026-12-01T11:08:00.678613+00:00"
+   "items": 389,
+   "last_ok": "2026-12-01T11:38:00.623011+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-01T11:08:00.678613+00:00"
+   "items": 8,
+   "last_ok": "2026-12-01T11:38:00.623011+00:00"
   }
  },
  "watchlist": [
@@ -75,6 +75,23 @@
    "posted_at": "2026-11-29T14:31:30+00:00"
   },
   {
+   "title": "Mémoire Lexar SODIMM DDR4 RAM 8 Go 3200 MHz (Frontaliers Belgique)",
+   "model": "RAM:DDR4-8Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 44.0,
+   "shipping_eur": null,
+   "effective_eur": 44.0,
+   "median_eur": 107.93,
+   "discount_pct": 59.2,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Amazon.com.be",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/lexar-sodimm-ddr4-ram-8-go-3200-mhz-memoire-pour-ordinateur-portable-sodimm-260-pin-so-dimm-memoire-ram-memoire-haute-performance-3470921",
+   "posted_at": "2026-11-26T21:11:46+00:00"
+  },
+  {
    "title": "Écran PC 27” Lenovo Legion 27Q-18 - QHD, IPS, 240 Hz, 1 ms, pied réglable",
    "model": "MON:27-QHD-240Hz",
    "category": "MON",
@@ -92,23 +109,6 @@
    "posted_at": "2026-11-25T06:36:15+00:00"
   },
   {
-   "title": "Mémoire Lexar SODIMM DDR4 RAM 8 Go 3200 MHz (Frontaliers Belgique)",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 44.0,
-   "shipping_eur": null,
-   "effective_eur": 44.0,
-   "median_eur": 99.67,
-   "discount_pct": 55.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon.com.be",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/lexar-sodimm-ddr4-ram-8-go-3200-mhz-memoire-pour-ordinateur-portable-sodimm-260-pin-so-dimm-memoire-ram-memoire-haute-performance-3470921",
-   "posted_at": "2026-11-26T21:11:46+00:00"
-  },
-  {
    "title": "SSD NVMe M.2 2280 PCIe 3.0 x4 128Go 256Go 512Go 1To 2To Disque Dur Interne Neuf",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -122,7 +122,7 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBTwiSeO1Ywzh77PvEagMSM3wHEzLF8vwqwzNAusIc2roiQygnMcjqvd8VQ3ZpdST9uNIJzrbBI9pjkz5pubq12BOzfBJaLBvwu67Ts8ja%2Ba6HuagNvdMaDpBQnNZsEfxJpzTPDATQ%2FuJNQKXvpIqGWqXBv18AbV9a80LtrJbIKJ6QH%2FxFSwrAb%2BojU5vqeGItIRu3Q4URrlT%2B70m8ODtcIIfFhbMOeyfH2w%2BImfFchYEZJ1UonjX%2BBJs%2BfD8CRQqP",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBTwiSeO1Ywzh77PvEagMSM3wHEzLF8vwqwzNAusIc2roiQygnMcjqvd8VQ3ZpdST9uNIJzrbBI9pjkz5pubq12BOzfBJaLBvwu67Ts8ja%2Ba6oo4qZN%2FFYGP%2BpVYAdL%2FPj3DweqGD1jhgmsQwzVzxVdSo%2FAubkdWpIktRelTSe6e2J8POHJ1o%2BqwpZn%2FpRa%2BIcQuDQNcv4WWOgBa8UtFyyQaJx6q2IwrNiRck9qyt5oFgLyHFETYxQyUgU7PUNV7Rz",
    "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
@@ -207,7 +207,7 @@
    "suspect": false,
    "merchant": "eBay · amilthon44 (100,0 %, 718 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B8q%2BL9czmbvH1zXN5EokRfo%2FuTcOxifF2y0wFE7eT0aBF9%2Fn7S0G0n68WQ1KdH1UV9S7yy9IHImnIWig%2BAzxq58VUVUyuwuoczD4gpllfI%2BVCdMXAvNtK8Xay1JsCmt9z8lOX%2FVIVTdjeIRS53mfxwdJFHl4QA4gDouE29K%2BGrg5w%3D%3D",
+   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B%2BC8xgJlgrcTsR%2BExpPVPaObgqDKp%2Bldvs4wFCjeteYC64UwLf96KaSNtazC4ZyY9w2o1IpN8bI3lMmd41KQdDrmNCABBjiSL3Fx62L1V8fe1kHqtdlM5O2FR8CzU2HdBaRtVUDPKWW%2FBerSHkGR3hk2Y1EF18962qxAup5d2Edqw%3D%3D",
    "posted_at": "2025-03-08T16:56:06+00:00"
   },
   {
@@ -277,23 +277,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-interne-25-2to-pny-cs900-sata-3470638",
    "posted_at": "2026-11-26T17:57:49+00:00"
-  },
-  {
-   "title": "Mémoire RAM ADATA Premier 5600 Mhz 1 x 32GB DDR5 AD5U560032G-S DIMM- NEUF",
-   "model": "RAM:DDR5-32Go-5600",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 469.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 469.99,
-   "median_eur": 686.75,
-   "discount_pct": 31.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · retro-flo (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/117412302291?_skw=ddr5&hash=item1b56518dd3:g:akUAAeSwridpwzMR",
-   "posted_at": "2026-09-14T15:20:30+00:00"
   },
   {
    "title": "Carte graphique Inno3D GeForce RTX 5060 Twin X2 V2 8 Go GDDR7 DLSS 4",
@@ -513,7 +496,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYjVvPaR1GyZBjOv4KcbEyXvjN4yDKBiGQgp%2BFNisLa5wMbeMN19PjrykOZqDq3xsbgWWzLniP3boO0O51bJvmN6iAzy0fdhp90JZsgxATeyuL6Cshk0MIwiCJW0CrtIaVDxRTkTzdtfNUa0i45z368H",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYj7coT24lG8Vs0nNfvOf5J%2FTweF%2FP5Uj8j39Vg9P%2BNajzfSGSqn3UUlaZgfV2VvjziiyK2UoO3xrs6epArIkhi%2B4rhFbFzbirKNVv2cy1XkqVroR0fsiR384sUhyRqo5O92jFsSuMV339CWt5khe%2BI2",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -604,6 +587,27 @@
  ],
  "unclassified": [
   {
+   "title": "Alimentation PC ATX Modulaire CORSAIR RM750e (2025) - Compatible ATX 3.1 et PCIe 5.1",
+   "price_raw": "65,35€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/alimentation-pc-atx-modulaire-corsair-rm750e-2025-compatible-atx-31-et-pcie-51-3476119",
+   "posted_at": "2026-12-01T11:36:07+00:00"
+  },
+  {
+   "title": "Pc de bureau Black Oreo - Ryzen 5 5500F, Rx 6600, 16 Go RAM DDR4, SSD 500 Go, sans OS",
+   "price_raw": "779€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-gamer-black-oreo-ryzen-5-5500f-rx-6600-16go-ddr4-ssd-500go-sans-os-3476113",
+   "posted_at": "2026-12-01T11:32:58+00:00"
+  },
+  {
+   "title": "Miuzei Boîtier Raspberry Pi 4B Acrylique avec Ventilateur et Alimentation",
+   "price_raw": "35.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336924491988?_skw=boitier+pc&hash=item4e7243c0d4:g:wuMAAeSwu75rDqwr",
+   "posted_at": "2026-12-01T11:15:02+00:00"
+  },
+  {
    "title": "Ecran PC Incurvé 40\" Samsung G7 LS40FG756EUXEN - VA 5K",
    "price_raw": "604,94€",
    "source": "dealabs",
@@ -660,13 +664,6 @@
    "posted_at": "2026-12-01T08:55:27+00:00"
   },
   {
-   "title": "TECURS Clavier sans Fil 2,4 GHz AZERTY Français avec Repose-Poignet",
-   "price_raw": "71.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198837074342?_skw=clavier&hash=item2e4b9cf9a6:g:NsEAAeSwTyprDokF",
-   "posted_at": "2026-12-01T08:45:43+00:00"
-  },
-  {
    "title": "Webcam Ugreen - 2K, 30 FPS, 2 Micros, Rotation 360°, Cache Intégré (Vendeur tiers)",
    "price_raw": "22,74€",
    "source": "dealabs",
@@ -714,20 +711,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/bundle-dji-osmo-pocket-3-createur-vlogging-cmos-1-video-4k-120-ips-3475860",
    "posted_at": "2026-12-01T06:30:24+00:00"
-  },
-  {
-   "title": "Kingston 8Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
-   "price_raw": "35.96 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860191438859?_skw=ddr4&hash=itemc84767b80b:g:JbkAAeSwyUFrDepk",
-   "posted_at": "2026-11-30T21:29:57+00:00"
-  },
-  {
-   "title": "Samsung 8Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
-   "price_raw": "34.92 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860191381158?_skw=ddr4&hash=itemc84766d6a6:g:BzoAAeSwyw1rDeO3",
-   "posted_at": "2026-11-30T20:59:45+00:00"
   },
   {
    "title": "Alimentation PC AXXYON Legend P590S2 590Watts",
@@ -956,6 +939,6 @@
  ],
  "stats": {
   "listings_seen": 1771,
-  "models_with_reference": 86
+  "models_with_reference": 84
  }
 }
