@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-01T04:08:00Z",
+ "generated_at": "2026-12-01T04:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 341,
-   "last_ok": "2026-12-01T04:08:00.672719+00:00"
+   "last_ok": "2026-12-01T04:38:00.667626+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 396,
-   "last_ok": "2026-12-01T04:08:00.672719+00:00"
+   "items": 392,
+   "last_ok": "2026-12-01T04:38:00.667626+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 77,
-   "last_ok": "2026-12-01T04:08:00.672719+00:00"
+   "items": 0,
+   "last_ok": "2026-12-01T04:38:00.667626+00:00"
   }
  },
  "watchlist": [
@@ -29,9 +29,9 @@
    "label": "RTX 4070 Super",
    "target_eur": 550.0,
    "best": {
-    "price_eur": 1230.7,
-    "url": "https://www.ebay.fr/itm/396763035509?_skw=RTX+4070+Super&hash=item5c60eb7775:g:T7sAAOSwMrtoU80j",
-    "merchant": "eBay · ybhappycashsta-0 (100,0 %, 52 avis)",
+    "price_eur": 594.0,
+    "url": "https://www.ebay.fr/itm/227638312436?_skw=RTX+4070+Super&hash=item35004cfdf4:g:eqYAAeSwRmFrDT5e",
+    "merchant": "eBay · confort_energies (pro)",
     "source": "ebay"
    },
    "median_30d": null,
@@ -107,6 +107,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/lexar-sodimm-ddr4-ram-8-go-3200-mhz-memoire-pour-ordinateur-portable-sodimm-260-pin-so-dimm-memoire-ram-memoire-haute-performance-3470921",
    "posted_at": "2026-11-26T21:11:46+00:00"
+  },
+  {
+   "title": "SSD NVMe M.2 2280 PCIe 3.0 x4 128Go 256Go 512Go 1To 2To Disque Dur Interne Neuf",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 66.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 66.99,
+   "median_eur": 149.99,
+   "discount_pct": 55.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · mazkar55 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBTwiSeO1Ywzh77PvEagMSM3wHEzLF8vwqwzNAusIc2roiQygnMcjqvd8VQ3ZpdST9uNIJzrbBI9pjkz5pubq12BOzfBJaLBvwu67Ts8ja%2Ba6WEkAOJkf6UhEiJKDO5SOfYNF4JyZbZKEQXrMwh%2B5I2yqD%2FWfXRY8HT6P0hyl5ZjjgNlIaQCrtMaW%2Bn02GpPLz4%2Bigcayj3vRGTwUaQbeg4U%2FlewZCnkAg%2BsTvbHef1XAWaelWI5B0PPiorTBIVWDw",
+   "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
    "title": "Carte Mère COLORFUL BATTLE-AX B850M-T WIFI V14 (Micro-ATX, WiFi 6E, DDR5, etc)",
@@ -190,7 +207,7 @@
    "suspect": false,
    "merchant": "eBay · amilthon44 (100,0 %, 718 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B%2BvmH3gIwbnT9SRIeCh8XqWmtGQQGo2XaRDQRXJRYrWNmNUg5zmKG3oh563DBN2sDhyVHLE%2FMeOW8NRpegDTjwQTvZ8kDtm5LkeZvjTDgcWdCB86t3ItdOfHdZnwLcU%2B5%2B%2F1VqPwHC5PVXk%2F6OZY2IiQpDGT0sxutFUqJKfuxsSOw%3D%3D",
+   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B9uOrPwLmRiE%2FGnhLfETR2ETjGuIfEQG4Xpgdykbh9HBs3Ju5wsYFauBIYAU3XGLU2WxSrvM1hA%2BgwIIvP0UdP%2BXlWVzGXL%2BketNTdh3v4lcQOh7xH2BxobKP0b3nwNOdPJj521dLPAXCEKvLAYf%2B%2FBdwqd1wT3yDBxYS3SsOhViw%3D%3D",
    "posted_at": "2025-03-08T16:56:06+00:00"
   },
   {
@@ -226,23 +243,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-interne-pny-cs900-250-go-sata-iii-25-3475191",
    "posted_at": "2026-11-30T10:08:33+00:00"
-  },
-  {
-   "title": "SSD NVMe M.2 2280 PCIe 3.0 x4 128Go 256Go 512Go 1To 2To Disque Dur Interne Neuf",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 93.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 93.99,
-   "median_eur": 149.99,
-   "discount_pct": 37.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · mazkar55 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBTwiSeO1Ywzh77PvEagMSM3wHEzLF8vwqwzNAusIc2roiQygnMcjqvd8VQ3ZpdST9uNIJzrbBI9pjkz5pubq12BOzfBJaLBvwu67Ts8ja%2Ba61DiDvQtIKa39mZfMkZutf9SzstkSKgmk%2FwBuoZRLdtI1Veu4kx3WlyzaFV6UCM%2BV%2FbbVJUW7V4LPA0UiKYR1czxvGHbPb06CRfKavPkN6rNZTXSOBZnvIwlZoPfQxhXxLw27UrlqAAyNQYfYqWoyw",
-   "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
    "title": "Kingston NV2 SSD interne 500 Go M.2 NVMe PCI Express SNV2S/500G",
@@ -581,7 +581,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYjSJ0kdmSz%2BF94eksaKbN0RP1ZREWDUtHlK%2FOfcu%2FZShcbGKHeMraYCldwqCPX6CciCsKcBqyFvOpxdb3rJVVgl8W2Wgr%2FUWwCvreQg7cdmH6%2BtEgOEMiSSHMbCkCN8dZrmssMrCYurkqgY7f%2BlW%2BM7",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYip40BQy7RG9Y5Y2QRwXJ%2BuXVD%2FuLZXSA9S7G%2FeG61pnWQVlAablY9bVeCASvolL9oGMWZ9rDpQkgzAMfpR4KElaWSjz%2BFlWb0mH%2B4tjegWL0fT8HG5JSpBpjVZhfsB0Gi643WmWAn78i0zu4pcjB%2FF",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -791,25 +791,11 @@
    "posted_at": "2026-09-23T21:50:58+00:00"
   },
   {
-   "title": "Carte graphique NVIDIA RIVA TNT2 M64 32 Mo SDR AGP VGA DirectX 6.0 ",
-   "price_raw": "12.94 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198836213182?_skw=carte+graphique&hash=item2e4b8fd5be:g:yUgAAeSwAGNrDfiW",
-   "posted_at": "2026-11-30T22:32:33+00:00"
-  },
-  {
    "title": "Carte graphique XFX NVIDIA RIVA TNT2 M64 32 Mo SDR AGP VGA format sff ",
    "price_raw": "14.00 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198836151046?_skw=carte+graphique&hash=item2e4b8ee306:g:NsgAAeSwjwxrDfDJ",
    "posted_at": "2026-11-30T21:58:58+00:00"
-  },
-  {
-   "title": "Micron 16Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
-   "price_raw": "58.84 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860191419681?_skw=ddr4&hash=itemc847676d21:g:kSkAAeSwOF1rDeeq",
-   "posted_at": "2026-11-30T21:17:49+00:00"
   },
   {
    "title": "SK hynix 8Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx16 RAM PC Portable",
@@ -833,25 +819,11 @@
    "posted_at": "2026-11-30T20:48:22+00:00"
   },
   {
-   "title": "Samsung 16 Go DDR4 SDRAM PC4-2400T Non ECC DIMM 288 broches M378A2K43CB1",
-   "price_raw": "44.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/940134941789?_skw=ddr4&hash=itemdae468c45d:g:lOAAAeSwUD9rDde~",
-   "posted_at": "2026-11-30T20:10:26+00:00"
-  },
-  {
    "title": "Carte mère iBASE MB990VF Q170 LGA1151 ATX 8Go DDR4 2x LAN HDMI Garantie : 2 ans",
    "price_raw": "157.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/800974900023?_skw=carte+m%C3%A8re&hash=itemba7dd30b37:g:De0AAeSwnMJrCesw&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n0HG%2FnK89hEPyjI7g4WbAfTngwOmdrO%2FBu8eqrdHBNAmJwrQ9ywWEzTMUP5G%2BMglO783ZzwseoMNn3k5nEs5XlefCRjW0Ay7oMeuFXTITw922DMKmvUneV1yUxioKmpixNzj2Z%2BgOCs0cSIOqYqTw7fJZVNSWjPmsNvvJlU5osHS3OSvm0RQhmYreZlrmjf0xcyn0RQ4VO7pzFmbSafw4QMAUxPAPMsSvAwm2IjUuhBo2s03JRKfrOGlZJzHOdtqSt6kaZkRtk22%2BQX4nAqUhTdFMyfJhviSGTIE246FOZNA%3D%3D",
+   "url": "https://www.ebay.fr/itm/800974900023?_skw=carte+m%C3%A8re&hash=itemba7dd30b37:g:De0AAeSwnMJrCesw&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n0HG%2FnK89hEPyjI7g4WbAfTngwOmdrO%2FBu8eqrdHBNAmJwrQ9ywWEzTMUP5G%2BMglO783ZzwseoMNn3k5nEs5XlefCRjW0Ay7oMeuFXTITw922DMKmvUneV1yUxioKmpixrz%2Bz7Ha8kbZoURVOjYdbTyZWigK1wVxfM%2Bqk%2Ft%2F1kLgtCbdYmQBp8Jt%2FuVDoTI9bD5Ci42vcKYPWe7SkbH%2FtClR3qzxODKdFVZpZKV69Jqdk8mgU2iBZXBPipENAInhDmfFqnVdf5qnBhqQbD%2BtRJOcc6yGQSe2sWQdIZprr81g%3D%3D",
    "posted_at": "2026-11-27T21:20:14+00:00"
-  },
-  {
-   "title": "Carte mère ASRock D1800M Micro ATX Dual Core J1800 DDR3 HDMI DVI USB 3.0",
-   "price_raw": "36.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/226818046981?_skw=carte+m%C3%A8re&hash=item34cf68bc05:g:9-gAAOSw9ddoT-zE",
-   "posted_at": "2025-06-16T10:44:04+00:00"
   },
   {
    "title": "Tablette 13\" Apple iPad pro (2024) M4 Wi-Fi + - 2 To, 5G",
@@ -859,6 +831,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/apple-ipad-pro-13-pouces-2024-m4-wi-fi-5g-2-to-noir-3475647",
    "posted_at": "2026-11-30T19:45:49+00:00"
+  },
+  {
+   "title": "Mémoire SO-DIMM DDR4 16 Go - 2666v",
+   "price_raw": "62.06 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168896472264?_skw=ddr4&hash=item275303a4c8:g:o0sAAeSwoaNrDcVk",
+   "posted_at": "2026-11-30T18:52:53+00:00"
   },
   {
    "title": "Imprimante multifonctions Epson EcoTank ET-2922 Noir (via ODR Epson 20€)",
@@ -924,10 +903,17 @@
    "posted_at": "2026-11-30T10:44:22+00:00"
   },
   {
+   "title": "Carte mère Apple MacBook Pro A1707 – 16 Go RAM – SSD 250 Go – Fonctionnelle – To",
+   "price_raw": "78.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840178570167?_skw=carte+m%C3%A8re&hash=itemc39e8b93b7:g:ExUAAeSwv~xrDVch",
+   "posted_at": "2026-11-30T11:00:57+00:00"
+  },
+  {
    "title": "Samsung 32Go DDR5 SO-DIMM PC5-5600B Non-ECC 262 Broches M425R4GA3PB0",
    "price_raw": "286.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880164901853?_skw=ddr5&hash=itemccedea93dd:g:8AwAAeSwQRRq~jux&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mAD3aubWIHNJJBC8hOadDEolxZ28Cs%2BmkIgeS0uWzr134yg8Vwn%2Fk%2FGb%2FpizqhnPzaQMKoqL80gjO2jx4bH7Bi0DA6ZMuIQ%2BSCE7iLI%2BsovzDJ98svz%2BQwOPv4tLAWj2XsF2Z5P3LuRPxlKLY11CQswWpnBiY2xYSRyfDATCe3wfPvVMOTSAGxZsUnJRL%2BHm38ALYoocmcu1HuUF9VVs8mTvNoc7buZIL7xbSYRiyQG9hApLxZ2sLGtDhYz%2Fu9h1JQyZ%2FPgLUdSh67ks5a0vWH",
+   "url": "https://www.ebay.fr/itm/880164901853?_skw=ddr5&hash=itemccedea93dd:g:8AwAAeSwQRRq~jux&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mAD3aubWIHNJJBC8hOadDEolxZ28Cs%2BmkIgeS0uWzr134yg8Vwn%2Fk%2FGb%2FpizqhnPzaQMKoqL80gjO2jx4bH7Bi0DA6ZMuIQ%2BSCE7iLI%2BsovzDJ98svz%2BQwOPv4tLAWj2VJ3s9xj1%2FyEE6WSh%2BF8m42o%2FgBWCNv5N1WUVfJ%2BPGCHReP%2BY5mkrE%2FxkFxKmJH6S9U13qjJuuCqeR1IEJo11NTnl0RdqKvQidscrvrwGhR%2BtXgBLIpeumYWVHf8Hpx9OjfuctBw5yjnd6%2BVQi35%2Fuf",
    "posted_at": "2026-11-30T09:54:46+00:00"
   },
   {
@@ -994,6 +980,13 @@
    "posted_at": "2026-11-30T06:38:44+00:00"
   },
   {
+   "title": "Cooler Master I30 I50 I50C ventirad CPU 92 mm silencieux LGA 115x 1200",
+   "price_raw": "74.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137974929201?_skw=ventirad&hash=item201ff25731:g:Sp8AAeSwbW5rDRqs&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mJEQdaPDEdisAww2b3fgp1zE0SdBjR6zcYrk%2BK2LzaSnmCWKAWESAT1lKqpK69NlM2NQqeBmVd6K4nRGL%2BFvo6kBpdSplRfLzg04FlJpjlIFhVL%2FsgpHT%2FZFsz4JzNWBEVxdJd6FWYnlfmwujBZbrBg03xkGrWTltP4eRLSHKxQ1t3bOaA7nHEl7v0HByW3ukJqcpJ5tBpM6bnp%2FT7An9%2BD1p5OAuUM2TjFcQEwmiBRzUyBYtoOtMP1Y0mvg8V3dGkUV0uff7I3NbBQOl1OK6KaAoYA3TqIULYUq2az7o8Vg%3D%3D",
+   "posted_at": "2026-11-30T06:42:50+00:00"
+  },
+  {
    "title": "16Go RAM SODIMM SK HYNIX HMA82GS6DJR8N-XN 2Rx8 PC4-3200AA DDR4 (Prix TTC)",
    "price_raw": "75.00 EUR",
    "source": "ebay",
@@ -1004,14 +997,14 @@
    "title": "Carte graphique NVIDIA TESLA M60 Dual GM204 GPU 16Go GDDR5 0PK3RJ + câble d'a...",
    "price_raw": "129.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137617162673?_skw=carte+graphique&hash=item200a9f41b1:g:CzkAAeSwe5tp3PAT&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mKJls7bpw%2Bvk9FhENxMqffZ55GbwAODMCZoUkBCo2rb9ClPu5FAJ9V2liVHOr9ix7ghKjNUrq3On3qXJo0XLNsSrhtmn1Nd3hTWhgcvEyUr1ASJO2cTOg1Y%2F83N4UiPOzryv%2FWX%2B7M3newYQKeZ18zwSdLWLyR9SM0a%2BShtlVcli6jzZBeGo2Q2yXiiRAfVcHFjszGmF6e%2BVPfb29KgGCAyj7od2ddt9e5RWiMUD0aBU18KdYRhLSmcpMwa12989e9Y%2BX3QEzbwlcfKgIk1Wj%2BDR0ZOPsIFPob%2FQ8vT92kng%3D%3D",
+   "url": "https://www.ebay.fr/itm/137617162673?_skw=carte+graphique&hash=item200a9f41b1:g:CzkAAeSwe5tp3PAT&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mKJls7bpw%2Bvk9FhENxMqffZ55GbwAODMCZoUkBCo2rb9ClPu5FAJ9V2liVHOr9ix7ghKjNUrq3On3qXJo0XLNsSrhtmn1Nd3hTWhgcvEyUr1ASJO2cTOg1Y%2F83N4UiPOzA%2Fuq%2FrJWQ0Fpc3QGQwNW6AE%2FhXJBiEWsa7vEHPS%2FgMIVbDMg9oOuq2zWRwI%2Brs4s%2FsecJeIk9rvGDLw1v%2FnHgfliWFquZwH%2FDSYxQmq%2FW5TaxXprmdQXSRWfhQhocWAOtXr4NO4ZEKy4QyrkYWW0JHQ90uTI%2BUiRupBg4aRhRrg%3D%3D",
    "posted_at": "2026-08-13T14:59:24+00:00"
   },
   {
    "title": "Disque SSD Interne KingFast F9 512 Go - 2,5\" SATA III 6 Gb/s -PC Portable Bureau",
    "price_raw": "38.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960254989569?_skw=ssd&hash=itemdf93a85501:g:nJQAAeSwJp9rDLoy&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lR4GNsuvTS4cs0ohWXBCODWRcivPIaOlXxMe9yaTXGtJhCJqaidAYVHW%2FO0NGQ5w7TDLlNpUUffepSL5%2FLPJP3DfqyiP6HGqcyjgOIqPkcKZf8SSl1Wvnhm5MOGN88yqYYbdfRQUuPHoH2K9f%2BXD1MnYQMU3dV81IUGi4OG%2B1giy5YR89lbEarSaFF1TuLl%2B0Zd51xphkq3vEy8s3lGbhz6r6Ok5STBtfNNmpjZVNo3PtJRH8z8nf0F%2B3MP7zAgFvVxaqMseGtvZLU4U6wIFd7",
+   "url": "https://www.ebay.fr/itm/960254989569?_skw=ssd&hash=itemdf93a85501:g:nJQAAeSwJp9rDLoy&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lR4GNsuvTS4cs0ohWXBCODWRcivPIaOlXxMe9yaTXGtJhCJqaidAYVHW%2FO0NGQ5w7TDLlNpUUffepSL5%2FLPJP3DfqyiP6HGqcyjgOIqPkcKZf8SSl1Wvnhm5MOGN88yqao3g53D5i%2FTMq1Dyaxg9fSBuCRXnBOf2SV0flErr5eicNtu%2F8Q0cP%2BRh8CC50fW8mbZDdxvxtE6a8hip9WBlGX9d7PJKHG7ZQFtDbOmK8hdAO67S%2FCjiQtbUXvNT7INoZYz4UEo4t0wtbyg3D32F3x",
    "posted_at": "2026-11-29T23:56:27+00:00"
   },
   {
@@ -1020,10 +1013,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ordinateur-portable-medion-md600079-15-intel-core-ultra-5-228v-32-go-ram-ddr5-ssd-512-go-3474893",
    "posted_at": "2026-11-29T23:30:58+00:00"
+  },
+  {
+   "title": "Souris Sans Fil Logitech G G502 X Plus Lightspeed - Souris optique boutons hybrides Lightforce, Lightsync RVB, Capteur Hero 25K",
+   "price_raw": "79,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/logitech-g-g502-x-plus-souris-gaming-sans-fil-3474829",
+   "posted_at": "2026-11-29T21:15:55+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1769,
-  "models_with_reference": 79
+  "listings_seen": 1760,
+  "models_with_reference": 81
  }
 }
