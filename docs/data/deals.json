@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-01T00:08:00Z",
+ "generated_at": "2026-12-01T00:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 342,
-   "last_ok": "2026-12-01T00:08:00.679207+00:00"
+   "items": 341,
+   "last_ok": "2026-12-01T00:38:00.684274+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 386,
-   "last_ok": "2026-12-01T00:08:00.679207+00:00"
+   "items": 389,
+   "last_ok": "2026-12-01T00:38:00.684274+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
    "items": 80,
-   "last_ok": "2026-12-01T00:08:00.679207+00:00"
+   "last_ok": "2026-12-01T00:38:00.684274+00:00"
   }
  },
  "watchlist": [
@@ -75,6 +75,23 @@
    "posted_at": "2026-11-29T14:31:30+00:00"
   },
   {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 43.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 43.99,
+   "median_eur": 103.89,
+   "discount_pct": 57.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
+  },
+  {
    "title": "Écran PC 27” Lenovo Legion 27Q-18 - QHD, IPS, 240 Hz, 1 ms, pied réglable",
    "model": "MON:27-QHD-240Hz",
    "category": "MON",
@@ -90,23 +107,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-gamer-27-lenovo-legion-27q-18-qhd-ips-240-hz-1-ms-pied-reglable-129-eur-3468453",
    "posted_at": "2026-11-25T06:36:15+00:00"
-  },
-  {
-   "title": "Ecran PC 27\" Lenovo Legion 27Q-10 - QHD, IPS, 240Hz",
-   "model": "MON:27-QHD-240Hz",
-   "category": "MON",
-   "condition": "new",
-   "price_eur": 129.99,
-   "shipping_eur": null,
-   "effective_eur": 129.99,
-   "median_eur": 299.99,
-   "discount_pct": 56.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/lenovo-legion-27q-10-27-pouces-qhd-ips-240hz-3472506",
-   "posted_at": "2026-11-27T14:44:07+00:00"
   },
   {
    "title": "Mémoire Lexar SODIMM DDR4 RAM 8 Go 3200 MHz (Frontaliers Belgique)",
@@ -207,7 +207,7 @@
    "suspect": false,
    "merchant": "eBay · amilthon44 (100,0 %, 718 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B%2B40d%2BulyYEasRrpZQJw9isL5UsPq7A%2F3NVXbAVDBQ%2BSPpb0%2FWKixGIi%2BLJiff0NbKNhxX%2F2BXumv4Z5C%2F1DsnqWGs6RbugOSE87Xo8zI79hnxEtKGQv1B6HVLy4ahk8KHdau2C8FOnc4AMgwPOI6mpEi6C3PcmAzczFw7GWeqPlA%3D%3D",
+   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B%2BjwJmSxlwo1ATPDEnvRhDDVLPUIhl3NMTz4raEjHWK8rvYpOIJF3tDK4ZhFdPMkyEXRGhce48oYuPVAMhJcr%2Fx4QEn7%2BmXn0UJoxI1yKlcSI%2F3ElO4VwfcKBr5dooKC0LXUeHBUmObsxObE9StxP1swCi%2FxKjAgm%2Fmb2GKRjX98Q%3D%3D",
    "posted_at": "2025-03-08T16:56:06+00:00"
   },
   {
@@ -243,6 +243,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-interne-pny-cs900-250-go-sata-iii-25-3475191",
    "posted_at": "2026-11-30T10:08:33+00:00"
+  },
+  {
+   "title": "Kingston NV2 SSD interne 500 Go M.2 NVMe PCI Express SNV2S/500G",
+   "model": "SSD:NVMe-500Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 52.7,
+   "shipping_eur": 0.0,
+   "effective_eur": 52.7,
+   "median_eur": 82.77,
+   "discount_pct": 36.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · lamaletale (100,0 %, 535 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/117534347291?_skw=ssd&hash=item1b5d97d01b:g:GJIAAeSwKehrAbx4",
+   "posted_at": "2026-11-21T15:45:59+00:00"
   },
   {
    "title": "MSI PRO B840M-B carte mère AMD B840 Emplacement AM5 micro ATX",
@@ -294,23 +311,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/117412302291?_skw=ddr5&hash=item1b56518dd3:g:akUAAeSwridpwzMR",
    "posted_at": "2026-09-14T15:20:30+00:00"
-  },
-  {
-   "title": "GIGABYTE B840M D3HP Carte Mère – Processeurs AMD Ryzen 9000, VRM 8+2+2 phases,",
-   "model": "MB:B840",
-   "category": "MB",
-   "condition": "new",
-   "price_eur": 126.47,
-   "shipping_eur": 0.0,
-   "effective_eur": 126.47,
-   "median_eur": 183.52,
-   "discount_pct": 31.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · nexiusone (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307311110197?_skw=carte+m%C3%A8re&hash=item478d2b6835:g:acUAAeSwbDlrDf6a",
-   "posted_at": "2026-11-30T22:52:11+00:00"
   },
   {
    "title": "2X Barrette de RAM - M MEMORY - 16GB DDR4-3200 SODIMM (2X8)",
@@ -615,7 +615,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYg0RUFyE1UdJArPT8t29JgHEcFvQ83OyqAYZ74CTX--swk5G1lLsGUI%2FoCupYWA1D%2ByvAeto4ikmuCF4DjEPFH2soSfBQTuer63vVP6l5qQASguOR6eIf33I3g2GhAifnaJQi4e19oLFHGcHXk6BAY4",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYg7CDxTKDyS5xD%2BhsZs2fuXRpGSY3vH2Xcta9%2Bs2l19jXpXJgexjOkID8SzRx6vAVoDzC1K63UHWhs8JWjqPR4%2B1Zh9mqQjvRkQ%2F8fkkoiLSPfUab5ZQt3QDLRKuVnyWZvKOs1SESuqnMF%2BwnqEmK3n",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -687,6 +687,23 @@
    "posted_at": "2026-11-29T17:48:24+00:00"
   },
   {
+   "title": "Transcend 112S 512 Go SSD M.2 3D NAND NVMe PCIe 3.0",
+   "model": "SSD:NVMe-512Go",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 75.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 75.0,
+   "median_eur": 378.17,
+   "discount_pct": 80.2,
+   "target_hit": false,
+   "suspect": true,
+   "merchant": "eBay · jeanphif1 (100,0 %, 236 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327478846120?_skw=ssd&hash=item4c3f42a2a8:g:0MEAAeSw8-hrCHoy",
+   "posted_at": "2026-11-26T18:35:46+00:00"
+  },
+  {
    "title": "SSD M.2 2280 Acer Predator GM6 512 Go PCIe Gen4x4 NVMe 2.0 (vendeur tiers)",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -739,13 +756,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/327485757439?_skw=processeur&hash=item4c3fac17ff:g:HwgAAeSwgmdrDfq0",
    "posted_at": "2026-11-30T22:38:28+00:00"
-  },
-  {
-   "title": "Samsung Portable SSD T7 2 To USB Type-C 3.2 Gen 2 (3.1 Gen 2) Gris",
-   "price_raw": "470.41 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307311109950?_skw=ssd&hash=item478d2b673e:g:n2cAAeSwNARrDf7e",
-   "posted_at": "2026-11-30T22:52:09+00:00"
   },
   {
    "title": "Boîtier PC Gamer Avec Lecteur DVD Inclus",
@@ -853,18 +863,18 @@
    "posted_at": "2026-11-30T21:17:49+00:00"
   },
   {
+   "title": "SK hynix 8Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx16 RAM PC Portable",
+   "price_raw": "38.04 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860191408525?_skw=ddr4&hash=itemc84767418d:g:ni0AAeSwkjlrDeWF",
+   "posted_at": "2026-11-30T21:09:56+00:00"
+  },
+  {
    "title": "Micron 8Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx16 RAM PC Portable",
    "price_raw": "33.88 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860191353348?_skw=ddr4&hash=itemc847666a04:g:dt8AAeSwPqVrAxIZ",
    "posted_at": "2026-11-30T20:48:22+00:00"
-  },
-  {
-   "title": "Souris gaming sans fil Logitech G PRO X2 Superstrike Blanc et Noir (via ODR 15€)",
-   "price_raw": "84,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-gaming-sans-fil-logitech-g-pro-x2-superstrike-blanc-et-noir-3475674",
-   "posted_at": "2026-11-30T20:26:02+00:00"
   },
   {
    "title": "Samsung 16 Go DDR4 SDRAM PC4-2400T Non ECC DIMM 288 broches M378A2K43CB1",
@@ -877,7 +887,7 @@
    "title": "Carte mère iBASE MB990VF Q170 LGA1151 ATX 8Go DDR4 2x LAN HDMI Garantie : 2 ans",
    "price_raw": "157.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/800974900023?_skw=carte+m%C3%A8re&hash=itemba7dd30b37:g:De0AAeSwnMJrCesw&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n0HG%2FnK89hEPyjI7g4WbAfTngwOmdrO%2FBu8eqrdHBNAmJwrQ9ywWEzTMUP5G%2BMglO783ZzwseoMNn3k5nEs5XlefCRjW0Ay7oMeuFXTITw922DMKmvUneV1yUxioKmpiwcSn0erDDDUUK8u3Nvsxbj61iJ7rRa4DiWLtJpekziP9D38KNfJknxYf6S%2FMeZRJ8Oesq7OVAJHqK5acbEbAjPjx33B8UaJWGzRoBDEuVVioR4FwW3f1aYamkgiOugHg6jaxJDQbftfdO3yEWW7OvZ6rmmHxn%2Ba9%2BVUB7DG2OPxg%3D%3D",
+   "url": "https://www.ebay.fr/itm/800974900023?_skw=carte+m%C3%A8re&hash=itemba7dd30b37:g:De0AAeSwnMJrCesw&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n0HG%2FnK89hEPyjI7g4WbAfTngwOmdrO%2FBu8eqrdHBNAmJwrQ9ywWEzTMUP5G%2BMglO783ZzwseoMNn3k5nEs5XlefCRjW0Ay7oMeuFXTITw922DMKmvUneV1yUxioKmpiwYhPmZhA%2FlU0%2F1wKbxsBEIGXObWRbJ6hTJM7kxcyN4r%2FI7f0SNw69%2BEUcyGYMeeUD72ULsO3UdmZMgjbBaV6KXib7C2nzTEHWl85T60RCHx%2FjRgbfsrHp4VxP71%2FdGTVRqnS1Impkci7WfHSIkLm5rStOMhH0mDntxl%2Ft%2BigN6EQ%3D%3D",
    "posted_at": "2026-11-27T21:20:14+00:00"
   },
   {
@@ -1000,6 +1010,13 @@
    "posted_at": "2026-11-30T11:15:14+00:00"
   },
   {
+   "title": "Kingston 8 Go DDR4 SO-DIMM 260 broches PC4-2400T 9995624-033 A00G Memtest OK",
+   "price_raw": "30.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206736753842?_skw=ddr4&hash=item30227884b2:g:DdQAAeSwbpVrBGyI",
+   "posted_at": "2026-11-30T11:11:38+00:00"
+  },
+  {
    "title": "SSD externe SanDisk Fortnite Peely Edition 1 To – USB 3.2 Gen 2, jusqu’à 800 Mo/s, USB-C, édition limitée (via retrait magasins)",
    "price_raw": "139€",
    "source": "dealabs",
@@ -1035,17 +1052,10 @@
    "posted_at": "2026-11-30T10:44:22+00:00"
   },
   {
-   "title": "PC portable Gamer 15,1\" Lenovo Legion5 15IRX10 - WQXGA (2560x 600) OLED 165Hz, i7-13650HX, RTX 5060 115W, 16Go / 512Go, sans OS + Souris",
-   "price_raw": "1 199,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-gamer-151-lenovo-legion5-15irx10-wqxga-2560-x-1600-oled-165-hz-i7-13650hx-rtx-5060-115w-16go-512go-souris-sans-fil-3475166",
-   "posted_at": "2026-11-30T09:50:49+00:00"
-  },
-  {
    "title": "Samsung 32Go DDR5 SO-DIMM PC5-5600B Non-ECC 262 Broches M425R4GA3PB0",
    "price_raw": "286.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880164901853?_skw=ddr5&hash=itemccedea93dd:g:8AwAAeSwQRRq~jux&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mAD3aubWIHNJJBC8hOadDEolxZ28Cs%2BmkIgeS0uWzr134yg8Vwn%2Fk%2FGb%2FpizqhnPzaQMKoqL80gjO2jx4bH7Bi0DA6ZMuIQ%2BSCE7iLI%2BsovzDJ98svz%2BQwOPv4tLAWj2XuJxU6Ze4hUfnaxp46XpKeuwa3%2F0hjiUe7lssCYJy7opLodyqEWJdM8iL%2FdlUeaLEtTgKkrd3xZFQ3WTAjl83FstpHRd4TaRUfb6dWwNJIoa7T5LqDGMoQK0dQnqpUUr5iEGOF%2BeaZnMf6TLUb5L8V",
+   "url": "https://www.ebay.fr/itm/880164901853?_skw=ddr5&hash=itemccedea93dd:g:8AwAAeSwQRRq~jux&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mAD3aubWIHNJJBC8hOadDEolxZ28Cs%2BmkIgeS0uWzr134yg8Vwn%2Fk%2FGb%2FpizqhnPzaQMKoqL80gjO2jx4bH7Bi0DA6ZMuIQ%2BSCE7iLI%2BsovzDJ98svz%2BQwOPv4tLAWj2XGMlqakn4IKYr4%2BI8AdyD2kG1MljYhumtqi23cmGBUmdsPaH5UgdVYB9PhZXhZTPcYfoUBr9BbCdsUtjlhEkFGqy1U7l7M2OEBIm2Dtt11mqx%2BaBU916X4aUs6iXFydY5oUK0vMQ%2FKArQ0iQt0C%2FsL",
    "posted_at": "2026-11-30T09:54:46+00:00"
   },
   {
@@ -1054,10 +1064,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/galaxy-tab-s12-pack-keyboard-slim-10-remise-panier-direct-60-euros-en-ba-darty-3475148",
    "posted_at": "2026-11-30T09:36:00+00:00"
+  },
+  {
+   "title": "Disque dur USB 3.0 HDD - 2 To",
+   "price_raw": "79,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/disque-dur-usb-30-2to-hdd-3475120",
+   "posted_at": "2026-11-30T09:08:53+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1863,
-  "models_with_reference": 82
+  "listings_seen": 1839,
+  "models_with_reference": 80
  }
 }
