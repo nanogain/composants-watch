@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-01T01:38:00Z",
+ "generated_at": "2026-12-01T02:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 342,
-   "last_ok": "2026-12-01T01:38:00.673263+00:00"
+   "items": 341,
+   "last_ok": "2026-12-01T02:08:00.666379+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 388,
-   "last_ok": "2026-12-01T01:38:00.673263+00:00"
+   "items": 387,
+   "last_ok": "2026-12-01T02:08:00.666379+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 78,
-   "last_ok": "2026-12-01T01:38:00.673263+00:00"
+   "items": 80,
+   "last_ok": "2026-12-01T02:08:00.666379+00:00"
   }
  },
  "watchlist": [
@@ -177,6 +177,23 @@
    "posted_at": "2026-11-18T18:28:36+00:00"
   },
   {
+   "title": "Alimentation PC ATX HK380-12GP S2 280w",
+   "model": "PSU:280W",
+   "category": "PSU",
+   "condition": "used",
+   "price_eur": 10.8,
+   "shipping_eur": 5.6,
+   "effective_eur": 16.4,
+   "median_eur": 26.89,
+   "discount_pct": 39.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · amilthon44 (100,0 %, 718 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B%2B4tCYBD%2Fw0l4g8o53gUtWzfhxFBx%2BjmiN24O2Rjx8QTd45um4wSrzbNH2oVp%2FgDdlLbwvhSDl5qGgy08VKjcZ03RSepZsaFOllBY727O9mapBE6FOwJYF5qmbds9wFdtQ81fLDi0xt4WGL5hHzmpKM%2FHvCjbaz88AXGuYGsFTz5A%3D%3D",
+   "posted_at": "2025-03-08T16:56:06+00:00"
+  },
+  {
    "title": "ASRock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 Ram - BTO Carte Mère Socket AM4",
    "model": "MB:B450",
    "category": "MB",
@@ -209,23 +226,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-interne-pny-cs900-250-go-sata-iii-25-3475191",
    "posted_at": "2026-11-30T10:08:33+00:00"
-  },
-  {
-   "title": "SSD NVMe M.2 2280 PCIe 3.0 x4 128Go 256Go 512Go 1To 2To Disque Dur Interne Neuf",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 93.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 93.99,
-   "median_eur": 149.99,
-   "discount_pct": 37.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · mazkar55 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBTwiSeO1Ywzh77PvEagMSM3wHEzLF8vwqwzNAusIc2roiQygnMcjqvd8VQ3ZpdST9uNIJzrbBI9pjkz5pubq12BOzfBJaLBvwu67Ts8ja%2Ba4pLObuX2ussXzfmj5hFZlevQHvTrOYjUwqdWN8rk7N0Gn1H6Srg4hZfBz3Huz%2BL9zvbJRKnFp4gdukRyNw8QS2t0B1C%2FtYYEx3Diuk%2Ba6dJ3OWm%2F7gQIAaD1tFAMVdCdYykFyg0%2FK94iOxUxxxy7pr",
-   "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
    "title": "Kingston NV2 SSD interne 500 Go M.2 NVMe PCI Express SNV2S/500G",
@@ -345,23 +345,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/237215490471?_skw=ssd&hash=item373b2521a7:g:YzIAAeSwCL5rDC9B",
    "posted_at": "2026-11-29T13:59:43+00:00"
-  },
-  {
-   "title": "Alimentation PC Corsair RM1000e 2025 - ATX 3.1 & PCIe 5.1, 12V, 1000W, Modulaire, Cybenetics Gold",
-   "model": "PSU:1000W-Gold",
-   "category": "PSU",
-   "condition": "new",
-   "price_eur": 79.28,
-   "shipping_eur": null,
-   "effective_eur": 79.28,
-   "median_eur": 107.83,
-   "discount_pct": 26.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon.es",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/alimentation-pc-corsair-rm1000e-2025-atx-31-pcie-51-12v-1000w-modulaire-cybenetics-gold-3475340",
-   "posted_at": "2026-11-30T12:01:49+00:00"
   },
   {
    "title": "Carte graphique Inno3D GeForce RTX 5060 Twin X2 V2 8 Go GDDR7 DLSS 4",
@@ -598,7 +581,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYjgKPcC1Pv1zts8zYale%2Ftz524inmVTG4s7OI08--hENsYANS%2B7N2hf%2FaHT487aS0SBtEloeSs29UjdMKdCAyJWluUYKdfPwbjbDrT8iwUOTauzNT1KZ2v5Fenv3S5ysG2Dp89apRAGsJlJqmRLrwp4",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYjJYmcCWwNzd7%2FK%2Bk402MIQK41qspkSL%2BZXObLNvF%2Bzfs%2B0GlDq26gaQNoyBejb9XVX9MB%2FsJbH4TmSKep1ghFiEKuYp3AG2kDOS2CHhq4%2F%2BOOCspCWobwRUrmpmDUSAMnaGOuNZqzb9qT%2BaCkfKphd",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -634,23 +617,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/koorui-ecran-pc-24-pouces-va-fhd-100hz-eye-care-moniteur-3472996",
    "posted_at": "2026-11-27T19:52:29+00:00"
-  },
-  {
-   "title": "SSD Sata 2,5p Samsung 840/  120 Go 2,5\"",
-   "model": "SSD:SATA-120Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 16.15,
-   "shipping_eur": 4.0,
-   "effective_eur": 20.15,
-   "median_eur": 23.79,
-   "discount_pct": 15.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · yume_corporation (98,5 %, 3 353 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237215511133?_skw=ssd&hash=item373b25725d:g:TwwAAeSwyv9rDDQJ",
-   "posted_at": "2026-11-29T14:19:48+00:00"
   },
   {
    "title": "Western Digital PC SN730 NVMe SSD interne 256 Go M.2 PCIe Gen3 x4",
@@ -702,9 +668,33 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/acer-predator-gm6-512-go-ssd-m2-2280-pcie-gen4x4-nvme-20-3467902",
    "posted_at": "2026-11-24T15:47:23+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 29.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 29.99,
+   "median_eur": 103.89,
+   "discount_pct": 71.1,
+   "target_hit": false,
+   "suspect": true,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "Corsair Vengeance® DDR5 - 32 Go (2 x 16 Go) - 6000 MT/s C36 - AMD EXPO - Blanc",
+   "price_raw": "735.28 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336251732298?_skw=ddr5&hash=item4e4a2a414a:g:aA0AAeSwhh9rDilh",
+   "posted_at": "2025-10-25T10:14:27+00:00"
+  },
   {
    "title": "Souris sans fil Logitech MX Master 4 - 8 Boutons, Bluetooth 2.4 GHz, Récepteur USB, Graphite ou Gris pâle + 2 mois Adobe (via ODR de 15€)",
    "price_raw": "79,99€",
@@ -737,7 +727,7 @@
    "title": "Processeur Intel pentium 4, 3 GHz, SL7E4, Socket 478",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257231733379?_skw=processeur&hash=item3be434c283:g:Y4cAAeSwFo1pKB6j&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l39xLX0lNXvI%2F9Iqt2xxq8MkTcHDrB3EvA%2BY%2BKMj5VMpgoglTSvgKETtoWpXqvXnePVSVn5lll6Xo%2FqaBeKmGQSbmtE1W19gQEkS%2FYB4x7e%2FL%2FjsmEtLjBmGCOtO3sY1fameWtyBK1RlQ12bif6FQWhI9jHS6jSrabYU5jla1ItgQB4rprm6NMRgAv7OhaVclG1qdW%2B0%2BvVgBdpDBzK1W2kz35dVktXeSFfGtqnT%2F9MG805aXPu6g4yvp9ZGtAzl4EorOVWo%2BzO690pKkAtvXm",
+   "url": "https://www.ebay.fr/itm/257231733379?_skw=processeur&hash=item3be434c283:g:Y4cAAeSwFo1pKB6j&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l39xLX0lNXvI%2F9Iqt2xxq8MkTcHDrB3EvA%2BY%2BKMj5VMpgoglTSvgKETtoWpXqvXnePVSVn5lll6Xo%2FqaBeKmGQSbmtE1W19gQEkS%2FYB4x7e%2FL%2FjsmEtLjBmGCOtO3sY1cwLTmT%2Bn18im2YYGRSy3p%2F5OcIrUBtlA1TkmLBYpLdbqeqoJltCOkUC1VDWS8HKsU2mryzoHlx9ZE9Vv5hhxIno%2BF4Ggu%2BqTXiB6pmx4P481BSD%2FVIhQaY9O4N5vXFVWK05WRGymjG9xntGWBs93Cr",
    "posted_at": "2025-11-27T09:50:58+00:00"
   },
   {
@@ -891,7 +881,7 @@
    "title": "Carte mère iBASE MB990VF Q170 LGA1151 ATX 8Go DDR4 2x LAN HDMI Garantie : 2 ans",
    "price_raw": "157.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/800974900023?_skw=carte+m%C3%A8re&hash=itemba7dd30b37:g:De0AAeSwnMJrCesw&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n0HG%2FnK89hEPyjI7g4WbAfTngwOmdrO%2FBu8eqrdHBNAmJwrQ9ywWEzTMUP5G%2BMglO783ZzwseoMNn3k5nEs5XlefCRjW0Ay7oMeuFXTITw922DMKmvUneV1yUxioKmpiykb93g%2BtT5fwGOaDQTFGG%2Frdgu%2FyhyPdaWgKphYKtPDFG5edsIDGWqKyvzSYEQlx23rR%2Fn0lAj75amNvlMU0ZC3KzTRWIXrB1fUrF855JdBuQRyFpAddlXawYiviSiECo87sdf1HS%2FUzCFNOoGF7mO7CBLU6xYRmUQy1bRXtjDIA%3D%3D",
+   "url": "https://www.ebay.fr/itm/800974900023?_skw=carte+m%C3%A8re&hash=itemba7dd30b37:g:De0AAeSwnMJrCesw&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n0HG%2FnK89hEPyjI7g4WbAfTngwOmdrO%2FBu8eqrdHBNAmJwrQ9ywWEzTMUP5G%2BMglO783ZzwseoMNn3k5nEs5XlefCRjW0Ay7oMeuFXTITw922DMKmvUneV1yUxioKmpixJnWipUhLlrjm6fL9CzCyyp9twKJmguzSNRhm5VoZtEqnCHERcCASqWuflLfdKmjZDjDKQQicKBhM84HGmCoTSTOgSxXreKEbFxHhkEmpWxhPf57OPQnoy5Xr7%2FK9wLYnwu69KLWDrYK6tkTJK%2F9bFF9rE7xrtphm%2FKwASecI1NQ%3D%3D",
    "posted_at": "2026-11-27T21:20:14+00:00"
   },
   {
@@ -958,13 +948,6 @@
    "posted_at": "2026-11-30T15:22:53+00:00"
   },
   {
-   "title": "Écran PC 32\" Samsung U32J590 - 4K 3840 x 2160, Ultra HD, LED (vendeur tiers)",
-   "price_raw": "227,05€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-pc-samsung-u32j590-813-cm-32-3840-x-2160-pixels-4k-ultra-hd-led-noir-3475491",
-   "posted_at": "2026-11-30T15:20:56+00:00"
-  },
-  {
    "title": "Lot de 3 Ventilateurs de Boitier PC Arctic P12 Pro Reverse A-RGB 120 mm (Vendeur Tiers)",
    "price_raw": "31,49€",
    "source": "dealabs",
@@ -984,13 +967,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-lenovo-82xq01x5fr-156-full-hd-amd-ryzen-5-40-8-go-ram-512-go-ssd-3475334",
    "posted_at": "2026-11-30T11:49:24+00:00"
-  },
-  {
-   "title": "PC Portable 16\" Tecno T16MA - IPS, Intel Core Ultra 9, 185H, 16 Go RAM, SSD 1 To win11",
-   "price_raw": "749,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-tecno-t16ma-16-ips-intel-core-ultra-9-185h-16-go-ram-ssd-1-to-win11-inc-cagnotte-de-60eur-3475290",
-   "posted_at": "2026-11-30T11:15:14+00:00"
   },
   {
    "title": "SSD externe SanDisk Fortnite Peely Edition 1 To – USB 3.2 Gen 2, jusqu’à 800 Mo/s, USB-C, édition limitée (via retrait magasins)",
@@ -1017,7 +993,7 @@
    "title": "Samsung 32Go DDR5 SO-DIMM PC5-5600B Non-ECC 262 Broches M425R4GA3PB0",
    "price_raw": "286.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880164901853?_skw=ddr5&hash=itemccedea93dd:g:8AwAAeSwQRRq~jux&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mAD3aubWIHNJJBC8hOadDEolxZ28Cs%2BmkIgeS0uWzr134yg8Vwn%2Fk%2FGb%2FpizqhnPzaQMKoqL80gjO2jx4bH7Bi0DA6ZMuIQ%2BSCE7iLI%2BsovzDJ98svz%2BQwOPv4tLAWj2W%2BL6WiTgFB5OYZSimXmwrWVjgBJjNBT2kA34Ddt6083N4Dt%2BRbHQWjXQRu1g2dBmXj%2BSzjjdFZM7L81NPGpuwlOp9V%2BmYB8EPA2%2FHNYup5DnbVQ2uuGTlbxRElOrjd%2FwZjT%2BNtjjjWlIE2JFa9riw9",
+   "url": "https://www.ebay.fr/itm/880164901853?_skw=ddr5&hash=itemccedea93dd:g:8AwAAeSwQRRq~jux&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mAD3aubWIHNJJBC8hOadDEolxZ28Cs%2BmkIgeS0uWzr134yg8Vwn%2Fk%2FGb%2FpizqhnPzaQMKoqL80gjO2jx4bH7Bi0DA6ZMuIQ%2BSCE7iLI%2BsovzDJ98svz%2BQwOPv4tLAWj2UuwfbPwoDwgPURZUveK9TUt4hT%2FByrlWn35dgxKFLlwX8ShNaPJT4QP1HZ0hgeNLFu69KniwsPUprfyRLECGlJVMz8vsi7C5TSzGG6Ll5aCyL9QGGk24cAoWOcV0QMqnbMHL%2BgGScCUFA%2BhKrk%2FNX1",
    "posted_at": "2026-11-30T09:54:46+00:00"
   },
   {
@@ -1054,10 +1030,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-gigabyte-a18-pro-dyjg3frbc4sh-rtx-5080-intel-core-7-240h-32-gb-ram-1to-3475082",
    "posted_at": "2026-11-30T08:41:35+00:00"
+  },
+  {
+   "title": "Console Portable 7\" Asus ROG Xbox Ally - AMD Ryzen Z2 A, RAM 16 Go, SSD 512 Go, Full HD, 120Hz, Touchscreen, Windows 11 (Import Chargeur UK)",
+   "price_raw": "472,47€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/asus-rog-xbox-ally-import-chargeur-uk-3475076",
+   "posted_at": "2026-11-30T08:30:09+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1803,
-  "models_with_reference": 78
+  "listings_seen": 1777,
+  "models_with_reference": 80
  }
 }
