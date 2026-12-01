@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-30T23:38:00Z",
+ "generated_at": "2026-12-01T00:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 343,
-   "last_ok": "2026-11-30T23:38:00.674558+00:00"
+   "items": 342,
+   "last_ok": "2026-12-01T00:08:00.679207+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 386,
-   "last_ok": "2026-11-30T23:38:00.674558+00:00"
+   "last_ok": "2026-12-01T00:08:00.679207+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 22,
-   "last_ok": "2026-11-30T23:38:00.674558+00:00"
+   "items": 80,
+   "last_ok": "2026-12-01T00:08:00.679207+00:00"
   }
  },
  "watchlist": [
@@ -194,6 +194,23 @@
    "posted_at": "2026-11-18T18:28:36+00:00"
   },
   {
+   "title": "Alimentation PC ATX HK380-12GP S2 280w",
+   "model": "PSU:280W",
+   "category": "PSU",
+   "condition": "used",
+   "price_eur": 10.8,
+   "shipping_eur": 5.6,
+   "effective_eur": 16.4,
+   "median_eur": 26.89,
+   "discount_pct": 39.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · amilthon44 (100,0 %, 718 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B%2B40d%2BulyYEasRrpZQJw9isL5UsPq7A%2F3NVXbAVDBQ%2BSPpb0%2FWKixGIi%2BLJiff0NbKNhxX%2F2BXumv4Z5C%2F1DsnqWGs6RbugOSE87Xo8zI79hnxEtKGQv1B6HVLy4ahk8KHdau2C8FOnc4AMgwPOI6mpEi6C3PcmAzczFw7GWeqPlA%3D%3D",
+   "posted_at": "2025-03-08T16:56:06+00:00"
+  },
+  {
    "title": "ASRock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 Ram - BTO Carte Mère Socket AM4",
    "model": "MB:B450",
    "category": "MB",
@@ -226,23 +243,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-interne-pny-cs900-250-go-sata-iii-25-3475191",
    "posted_at": "2026-11-30T10:08:33+00:00"
-  },
-  {
-   "title": "Kingston NV2 SSD interne 500 Go M.2 NVMe PCI Express SNV2S/500G",
-   "model": "SSD:NVMe-500Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 52.7,
-   "shipping_eur": 0.0,
-   "effective_eur": 52.7,
-   "median_eur": 82.77,
-   "discount_pct": 36.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · lamaletale (100,0 %, 535 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/117534347291?_skw=ssd&hash=item1b5d97d01b:g:GJIAAeSwKehrAbx4",
-   "posted_at": "2026-11-21T15:45:59+00:00"
   },
   {
    "title": "MSI PRO B840M-B carte mère AMD B840 Emplacement AM5 micro ATX",
@@ -364,6 +364,23 @@
    "posted_at": "2026-11-29T13:59:43+00:00"
   },
   {
+   "title": "Alimentation PC Corsair RM1000e 2025 - ATX 3.1 & PCIe 5.1, 12V, 1000W, Modulaire, Cybenetics Gold",
+   "model": "PSU:1000W-Gold",
+   "category": "PSU",
+   "condition": "new",
+   "price_eur": 79.28,
+   "shipping_eur": null,
+   "effective_eur": 79.28,
+   "median_eur": 107.83,
+   "discount_pct": 26.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Amazon.es",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/alimentation-pc-corsair-rm1000e-2025-atx-31-pcie-51-12v-1000w-modulaire-cybenetics-gold-3475340",
+   "posted_at": "2026-11-30T12:01:49+00:00"
+  },
+  {
    "title": "Carte graphique Inno3D GeForce RTX 5060 Twin X2 V2 8 Go GDDR7 DLSS 4",
    "model": "GPU:RTX 5060",
    "category": "GPU",
@@ -398,21 +415,21 @@
    "posted_at": "2026-11-27T20:30:46+00:00"
   },
   {
-   "title": "ASUS PRIME B860M-K Intel B860 LGA 1851 (Socket V1) micro ATX",
-   "model": "MB:B860",
-   "category": "MB",
+   "title": "Alimentation PC Gigabyte GP-UD1000GM PG5 V2 - 1000W 80 PLUS Gold, ATX 3.1, PCIe 5.1, Cybenetics Platinum",
+   "model": "PSU:1000W-Gold",
+   "category": "PSU",
    "condition": "new",
-   "price_eur": 146.73,
-   "shipping_eur": 0.0,
-   "effective_eur": 146.73,
-   "median_eur": 194.07,
-   "discount_pct": 24.4,
+   "price_eur": 81.99,
+   "shipping_eur": null,
+   "effective_eur": 81.99,
+   "median_eur": 107.83,
+   "discount_pct": 24.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · nexiusone (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307311110200?_skw=carte+m%C3%A8re&hash=item478d2b6838:g:3iAAAeSwK1VrDgA~",
-   "posted_at": "2026-11-30T22:52:11+00:00"
+   "merchant": "Amazon",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/alimentation-pc-gigabyte-gp-ud1000gm-pg5-v2-1000w-80-plus-gold-atx-31-pcie-51-cybenetics-platinum-3473902",
+   "posted_at": "2026-11-28T17:00:26+00:00"
   },
   {
    "title": "RAM AVANT 8Go DDR4 3200MHz SO-DIMM PC4-25600 1Rx16 AOJ641GU49J2320NE-MTF",
@@ -426,7 +443,7 @@
    "discount_pct": 23.9,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 434 avis)",
+   "merchant": "eBay · sofinformatique (100,0 %, 435 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860191468020?_skw=ddr4&hash=itemc8476829f4:g:8Y0AAeSw9rJrDe~b",
    "posted_at": "2026-11-30T21:52:03+00:00"
@@ -447,23 +464,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-27-koorui-g2741l-dual-mode-4k-uhd-3840x2160-at-160hz-et-fhd-at-320hz-fast-ips-1ms-hdr-400-2xhdmi-21-dp-14-3475644",
    "posted_at": "2026-11-30T19:35:07+00:00"
-  },
-  {
-   "title": "Alimentation PC Corsair RM1000e 2025 - ATX 3.1 & PCIe 5.1, 12V, 1000W, Modulaire, Cybenetics Gold",
-   "model": "PSU:1000W-Gold",
-   "category": "PSU",
-   "condition": "new",
-   "price_eur": 79.28,
-   "shipping_eur": null,
-   "effective_eur": 79.28,
-   "median_eur": 102.37,
-   "discount_pct": 22.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon.es",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/alimentation-pc-corsair-rm1000e-2025-atx-31-pcie-51-12v-1000w-modulaire-cybenetics-gold-3475340",
-   "posted_at": "2026-11-30T12:01:49+00:00"
   },
   {
    "title": "Carte Mère MSI B760M Gaming Plus Wifi Micro-ATX, LGA 1700",
@@ -534,23 +534,6 @@
    "posted_at": "2026-11-27T04:24:07+00:00"
   },
   {
-   "title": "Alimentation PC Gigabyte GP-UD1000GM PG5 V2 - 1000W 80 PLUS Gold, ATX 3.1, PCIe 5.1, Cybenetics Platinum",
-   "model": "PSU:1000W-Gold",
-   "category": "PSU",
-   "condition": "new",
-   "price_eur": 81.99,
-   "shipping_eur": null,
-   "effective_eur": 81.99,
-   "median_eur": 102.37,
-   "discount_pct": 19.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/alimentation-pc-gigabyte-gp-ud1000gm-pg5-v2-1000w-80-plus-gold-atx-31-pcie-51-cybenetics-platinum-3473902",
-   "posted_at": "2026-11-28T17:00:26+00:00"
-  },
-  {
    "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
    "model": "SSD:NVMe-256Go",
    "category": "SSD",
@@ -579,7 +562,7 @@
    "discount_pct": 19.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 434 avis)",
+   "merchant": "eBay · sofinformatique (100,0 %, 435 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860191414958?_skw=ddr4&hash=itemc847675aae:g:ETIAAeSwDJNrDecD",
    "posted_at": "2026-11-30T21:14:35+00:00"
@@ -632,7 +615,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYgLrBOEbSHMrt4GblOhcybOjRsIlDRCCQoYHTcjus27MSdRKB14C6s%2FXCSwOT4mqQXUhO%2F7m5ehC8r36jA9bycE9ido98sKoCyZlBjMpoys3NlAZZMXXYlCUtmOuepZ%2Bksn1j9H23vNsoDfUNxXR0PV",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYg0RUFyE1UdJArPT8t29JgHEcFvQ83OyqAYZ74CTX--swk5G1lLsGUI%2FoCupYWA1D%2ByvAeto4ikmuCF4DjEPFH2soSfBQTuer63vVP6l5qQASguOR6eIf33I3g2GhAifnaJQi4e19oLFHGcHXk6BAY4",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -704,23 +687,6 @@
    "posted_at": "2026-11-29T17:48:24+00:00"
   },
   {
-   "title": "Transcend 112S 512 Go SSD M.2 3D NAND NVMe PCIe 3.0",
-   "model": "SSD:NVMe-512Go",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 75.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 75.0,
-   "median_eur": 378.17,
-   "discount_pct": 80.2,
-   "target_hit": false,
-   "suspect": true,
-   "merchant": "eBay · jeanphif1 (100,0 %, 236 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327478846120?_skw=ssd&hash=item4c3f42a2a8:g:0MEAAeSw8-hrCHoy",
-   "posted_at": "2026-11-26T18:35:46+00:00"
-  },
-  {
    "title": "SSD M.2 2280 Acer Predator GM6 512 Go PCIe Gen4x4 NVMe 2.0 (vendeur tiers)",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -736,32 +702,29 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/acer-predator-gm6-512-go-ssd-m2-2280-pcie-gen4x4-nvme-20-3467902",
    "posted_at": "2026-11-24T15:47:23+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 29.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 29.99,
-   "median_eur": 103.89,
-   "discount_pct": 71.1,
-   "target_hit": false,
-   "suspect": true,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
   }
  ],
  "unclassified": [
   {
-   "title": "Processeur Intel pentium 4, 3 GHz, SL7E4, Socket 478",
+   "title": "Sélection d'ODR Noël Logitech sur une sélection de souris, claviers, casques, volants) - 5000 participations Max (offre-noel-logitech.fr)",
+   "price_raw": "",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/odr-noel-logitech-jusqua-100eur-rembourses-sur-une-large-selection-souris-claviers-casques-volants-limite-a-5-000-participations-3475759",
+   "posted_at": "2026-11-30T23:52:14+00:00"
+  },
+  {
+   "title": "Samsung T9 - 4TB - Disque dur SSD externe / Noir - MU-PG4T0B/EU",
+   "price_raw": "560.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/128226089330?_skw=ssd&hash=item1ddaded972:g:SjIAAeSwMQJq9x9t",
+   "posted_at": "2026-11-30T23:36:55+00:00"
+  },
+  {
+   "title": "Bluestork KB Mini Mac R Clavier Bluetooth AZERTY USB-C Mac iPad Neuf",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257231733379?_skw=processeur&hash=item3be434c283:g:Y4cAAeSwFo1pKB6j&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l39xLX0lNXvI%2F9Iqt2xxq8MkTcHDrB3EvA%2BY%2BKMj5VMpgoglTSvgKETtoWpXqvXnePVSVn5lll6Xo%2FqaBeKmGQSbmtE1W19gQEkS%2FYB4x7e%2FL%2FjsmEtLjBmGCOtO3sY1ctJPxOB1Ir819PZnf2YlaJ9vEsyJTu9aftWbnFmyaAKEUJgMXfAsy%2Bly4YmlmHgGxFM%2FQtZrmozdRg%2B9TK4NUQYtd92h1AM%2BC8XbJICqhpV9ZGS4zDT%2F9ux78WgEu6NCFm9oUJrAytg4WVBbWczYA%2F",
-   "posted_at": "2025-11-27T09:50:58+00:00"
+   "url": "https://www.ebay.fr/itm/227640334226?_skw=clavier&hash=item35006bd792:g:RTkAAeSw-mJrDgl2",
+   "posted_at": "2026-11-30T23:41:27+00:00"
   },
   {
    "title": "Mobility Lab KMF1000W Clavier Sans Fil AZERTY Français Mac iMac Neuf",
@@ -883,32 +846,11 @@
    "posted_at": "2026-11-30T21:58:58+00:00"
   },
   {
-   "title": " Carte Graphique AMD W5170M (2 Go) – iMac 21,5\", 24\" et 27\" (2009 & 2010)",
-   "price_raw": "199.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/405972061335?_skw=carte+graphique&hash=item5e85d20c97:g:DA8AAOSwxURoT1rM&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nyvBMdndT0jbMv2IxmCvPXNgK5fuHYcUaWJnXUJQob8CLL%2FZxD9MnP%2Bbzs0vOBKlkIZOq4Q3dXAT50EIYfVOIAQTIrWNHnhXZcR%2B%2BP6AdhqoKh0krdETAndMZM3xYDjvydX41T%2BaIW15uHwBVw7%2FMW6anTsPpThlqc%2BskVcdJJJ38ktEgdXV6Xf1pABU%2BRuNAJJWbdD2NM8g9EKxME3cjNDJT5Uw1uRXZNL1KwNVcggG3g5CuEi4s8xaVrMVLUcK0BKzfsi0DLFt%2BF4MTaUDRfIZapqcP2tJQeNdXK60%2FCkg%3D%3D",
-   "posted_at": "2025-06-17T08:13:07+00:00"
-  },
-  {
    "title": "Micron 16Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
    "price_raw": "58.84 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860191419681?_skw=ddr4&hash=itemc847676d21:g:kSkAAeSwOF1rDeeq",
    "posted_at": "2026-11-30T21:17:49+00:00"
-  },
-  {
-   "title": "SK hynix 8Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx16 RAM PC Portable",
-   "price_raw": "38.04 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860191408525?_skw=ddr4&hash=itemc84767418d:g:ni0AAeSwkjlrDeWF",
-   "posted_at": "2026-11-30T21:09:56+00:00"
-  },
-  {
-   "title": "SK hynix 8Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
-   "price_raw": "37.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860191428699?_skw=ddr4&hash=itemc84767905b:g:3DcAAeSw~PlrDenU",
-   "posted_at": "2026-11-30T21:26:13+00:00"
   },
   {
    "title": "Micron 8Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx16 RAM PC Portable",
@@ -918,8 +860,8 @@
    "posted_at": "2026-11-30T20:48:22+00:00"
   },
   {
-   "title": "Souris gaming sans fil Logitech G PRO X2 Superstrike Blanc et Noir",
-   "price_raw": "99,99€",
+   "title": "Souris gaming sans fil Logitech G PRO X2 Superstrike Blanc et Noir (via ODR 15€)",
+   "price_raw": "84,99€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-gaming-sans-fil-logitech-g-pro-x2-superstrike-blanc-et-noir-3475674",
    "posted_at": "2026-11-30T20:26:02+00:00"
@@ -930,6 +872,20 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/940134941789?_skw=ddr4&hash=itemdae468c45d:g:lOAAAeSwUD9rDde~",
    "posted_at": "2026-11-30T20:10:26+00:00"
+  },
+  {
+   "title": "Carte mère iBASE MB990VF Q170 LGA1151 ATX 8Go DDR4 2x LAN HDMI Garantie : 2 ans",
+   "price_raw": "157.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/800974900023?_skw=carte+m%C3%A8re&hash=itemba7dd30b37:g:De0AAeSwnMJrCesw&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n0HG%2FnK89hEPyjI7g4WbAfTngwOmdrO%2FBu8eqrdHBNAmJwrQ9ywWEzTMUP5G%2BMglO783ZzwseoMNn3k5nEs5XlefCRjW0Ay7oMeuFXTITw922DMKmvUneV1yUxioKmpiwcSn0erDDDUUK8u3Nvsxbj61iJ7rRa4DiWLtJpekziP9D38KNfJknxYf6S%2FMeZRJ8Oesq7OVAJHqK5acbEbAjPjx33B8UaJWGzRoBDEuVVioR4FwW3f1aYamkgiOugHg6jaxJDQbftfdO3yEWW7OvZ6rmmHxn%2Ba9%2BVUB7DG2OPxg%3D%3D",
+   "posted_at": "2026-11-27T21:20:14+00:00"
+  },
+  {
+   "title": "Carte mère ASRock D1800M Micro ATX Dual Core J1800 DDR3 HDMI DVI USB 3.0",
+   "price_raw": "36.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/226818046981?_skw=carte+m%C3%A8re&hash=item34cf68bc05:g:9-gAAOSw9ddoT-zE",
+   "posted_at": "2025-06-16T10:44:04+00:00"
   },
   {
    "title": "Tablette 13\" Apple iPad pro (2024) M4 Wi-Fi + - 2 To, 5G",
@@ -1089,7 +1045,7 @@
    "title": "Samsung 32Go DDR5 SO-DIMM PC5-5600B Non-ECC 262 Broches M425R4GA3PB0",
    "price_raw": "286.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880164901853?_skw=ddr5&hash=itemccedea93dd:g:8AwAAeSwQRRq~jux",
+   "url": "https://www.ebay.fr/itm/880164901853?_skw=ddr5&hash=itemccedea93dd:g:8AwAAeSwQRRq~jux&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mAD3aubWIHNJJBC8hOadDEolxZ28Cs%2BmkIgeS0uWzr134yg8Vwn%2Fk%2FGb%2FpizqhnPzaQMKoqL80gjO2jx4bH7Bi0DA6ZMuIQ%2BSCE7iLI%2BsovzDJ98svz%2BQwOPv4tLAWj2XuJxU6Ze4hUfnaxp46XpKeuwa3%2F0hjiUe7lssCYJy7opLodyqEWJdM8iL%2FdlUeaLEtTgKkrd3xZFQ3WTAjl83FstpHRd4TaRUfb6dWwNJIoa7T5LqDGMoQK0dQnqpUUr5iEGOF%2BeaZnMf6TLUb5L8V",
    "posted_at": "2026-11-30T09:54:46+00:00"
   },
   {
@@ -1098,17 +1054,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/galaxy-tab-s12-pack-keyboard-slim-10-remise-panier-direct-60-euros-en-ba-darty-3475148",
    "posted_at": "2026-11-30T09:36:00+00:00"
-  },
-  {
-   "title": "Disque dur USB 3.0 HDD - 2 To",
-   "price_raw": "79,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/disque-dur-usb-30-2to-hdd-3475120",
-   "posted_at": "2026-11-30T09:08:53+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1876,
-  "models_with_reference": 80
+  "listings_seen": 1863,
+  "models_with_reference": 82
  }
 }
