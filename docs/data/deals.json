@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-02T16:08:00Z",
+ "generated_at": "2026-12-02T16:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 345,
-   "last_ok": "2026-12-02T16:08:00.678208+00:00"
+   "last_ok": "2026-12-02T16:38:00.683173+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 384,
-   "last_ok": "2026-12-02T16:08:00.678208+00:00"
+   "items": 374,
+   "last_ok": "2026-12-02T16:38:00.683173+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 75,
-   "last_ok": "2026-12-02T16:08:00.678208+00:00"
+   "items": 0,
+   "last_ok": "2026-12-02T16:38:00.683173+00:00"
   }
  },
  "watchlist": [
@@ -40,23 +40,6 @@
   }
  ],
  "opportunities": [
-  {
-   "title": "Barrette Memoire RAM 8 Go DDR4 2400 MHz PC4-19200U DIMM Micron PC Bureau OK",
-   "model": "RAM:DDR4-8Go-2400",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 12.0,
-   "shipping_eur": 1.99,
-   "effective_eur": 13.99,
-   "median_eur": 35.0,
-   "discount_pct": 60.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · aantle_swlarz (100,0 %, 156 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377696089506?_skw=ddr4&hash=item57f070f5a2:g:ooIAAeSw89drEBMc",
-   "posted_at": "2026-12-02T13:38:48+00:00"
-  },
   {
    "title": "Mémoire Lexar SODIMM DDR4 RAM 8 Go 3200 MHz (Frontaliers Belgique)",
    "model": "RAM:DDR4-8Go-3200",
@@ -88,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEHCUqCJMmEvkbC3%2F0GKGCRqbms16Q8anV%2FhBfkF32SxE35Ca1LK6aQLsHbUeZJRJyrearEFPjGq2wlAPOzpJk0ebl9XFI2zofPWyqgmZdvgxM5x6BXnkIL%2FoM%2BrUvSTKitwKTEBSWUjbByJfdy0Lbl9",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEGeO6KaU487%2F8WZdh8sHfVSin8AOrQjY79KPsHUVb5qWc8fPQKs0PL6pM98A8D1dqxTW7YJkjL%2FmmhTsTIAUbQAMSPNSIymWI0uGTuMmjs9REtofmYPMHs4%2BGQjfZGeoXnCY4tHEbELo0nxu3Uvcg9r",
    "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
@@ -107,23 +90,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-27-pouces-aoc-q27g42ze-qhd-fast-ips-240-hz-260-hz-oc-03-ms-3469743",
    "posted_at": "2026-11-26T07:39:01+00:00"
-  },
-  {
-   "title": "Barrette Memoire RAM 4 Go DDR4 2400/2666 MHz DIMM Kingston PC Bureau Testee OK",
-   "model": "RAM:DDR4-4Go-2400",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 6.0,
-   "shipping_eur": 1.99,
-   "effective_eur": 7.99,
-   "median_eur": 15.94,
-   "discount_pct": 49.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · aantle_swlarz (100,0 %, 156 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377696110294?_skw=ddr4&hash=item57f07146d6:g:W1MAAeSwgpdrECEx",
-   "posted_at": "2026-12-02T13:47:44+00:00"
   },
   {
    "title": "Écran PC gaming 27\" AOC Q27G42ZE - QHD Fast IPS, 240 Hz (260 Hz OC), 0,3 ms",
@@ -275,7 +241,7 @@
    "suspect": false,
    "merchant": "eBay · amilthon44 (100,0 %, 718 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B%2BNmWBxkx97BsEZCGeT1aoF8YobQMvDHN6BBGcDi%2FzfFjSXK%2Fvq34gBy3V8RTbljCh9%2FV3WJf5XICFfbMZ8SZyvLLIhJvUjG1p1vqMb157S5OVRlF1V5GQKENqMjuBg6mu3vmufWnvw4f%2Bac%2Fscfyzl92cT30i5JGkjUr3RdtixnQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B%2BGNoX8hqHj9AxxDUVIRrRyBhVeAEn10PBxSDw0m%2BYGMb4GHy36MuQRBfsdb2GRirXf9n9D1DC5OwXQw60Um%2BmOwCDwIh%2BIpNOnZ7lwEwROodNv1Jg73E2sWKKesw%2FTH0S11chLHEMQCGKSiE2zgeif1p%2BwUEJXB7iSuXmDr%2FUSxQ%3D%3D",
    "posted_at": "2025-03-08T16:56:06+00:00"
   },
   {
@@ -330,23 +296,6 @@
    "posted_at": "2026-12-02T15:25:11+00:00"
   },
   {
-   "title": "SK hynix 8Go DDR4 3200MHz SO-DIMM PC4-25600 260 broches HMAA1GS6CJR6N-XN ",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 27.53,
-   "shipping_eur": 0.0,
-   "effective_eur": 27.53,
-   "median_eur": 42.99,
-   "discount_pct": 36.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · wdb-parts (100,0 %, 324 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307314354339?_skw=ddr4&hash=item478d5ce8a3:g:RQ8AAeSwV9lrEC4i",
-   "posted_at": "2026-12-02T14:33:20+00:00"
-  },
-  {
    "title": "Ramaxel 8Go DDR4 3200MHz SO-DIMM PC4-25600 260 broches RMSA3320KE78HAF-3200",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -375,7 +324,7 @@
    "discount_pct": 33.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · tcorporationfr (98,5 %, 1 050 avis)",
+   "merchant": "eBay · tcorporationfr (98,5 %, 1 051 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
@@ -547,7 +496,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYgIYAZdQq%2BnbPtTX2HaTHX2PS0ongt7lIDpbEBUzYXnttSrh8j3shWE42e6Tb9wzMjJDO4b9vnMyVnKrkpePeIbaOBAtfG8uF4aEEs1%2BF99oDwE2Onp7Oz4FHvqfF9krwne8PEfrkKhR5t1mdE9YuMd",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYiI%2B1liwo%2FujtKl2IIEqEqwc7p581du4fU0wI7Y%2BQ6FvqAUIXCo6c3k7eLQS0I2UHDTLZIvKk99oRX%2FSLNaQu9z1dz%2BXP5chKzqGSJhB73kod0v4HePli14vkym%2FWnH7JrGDwKWWFLXLgcwiW5le5sO",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -638,6 +587,20 @@
  ],
  "unclassified": [
   {
+   "title": "Micron 2x32Go DDR4 ECC RDIMM PC4-3200AA MTA36ASF4G72PZ-3G2E1YEGSTG",
+   "price_raw": "372.88 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307314554061?_skw=ddr4&hash=item478d5ff4cd:g:6Q4AAeSwWJFrEELG",
+   "posted_at": "2026-12-02T16:11:41+00:00"
+  },
+  {
+   "title": "KONIX NEUF Clavier Drakkar NIFLHEIM Hybrid",
+   "price_raw": "29.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287774670818?_skw=clavier&hash=item4300b4ffe2:g:4ekAAOSwK2Nijd0w",
+   "posted_at": "2026-12-02T16:14:34+00:00"
+  },
+  {
    "title": "SK hynix 16GB 2Rx8 DDR4 SO-DIMM PC4-3200AA 260pin HMA82GS7DJR8N-XN",
    "price_raw": "39.70 EUR",
    "source": "ebay",
@@ -659,13 +622,6 @@
    "posted_at": "2026-12-02T15:03:39+00:00"
   },
   {
-   "title": "2x16GB 2Rx8 PC4 2666V SK-HYNIX",
-   "price_raw": "99.49 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307314431317?_skw=ddr4&hash=item478d5e1555:g:~Q8AAeSwnKNrEDZl",
-   "posted_at": "2026-12-02T15:21:14+00:00"
-  },
-  {
    "title": "Carte graphique AMD Radeon HD 7450 1 Go DVI, Display PCI E x16",
    "price_raw": "18.00 EUR",
    "source": "ebay",
@@ -678,13 +634,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/117554068582?_skw=ddr4&hash=item1b5ec4bc66:g:sQ4AAeSwI~9q~0TN",
    "posted_at": "2026-12-02T14:57:16+00:00"
-  },
-  {
-   "title": "Carte graphique Asus Radeon HD 5450 Silent 2 Go VGA,DVI, HDMI PCI E x16",
-   "price_raw": "28.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820426418137?_skw=carte+graphique&hash=itembf0539a7d9:g:DK0AAeSwKYprECYo",
-   "posted_at": "2026-12-02T14:07:27+00:00"
   },
   {
    "title": "Volant Logitech G G29 Driving Force pour PS5, PS4, PC et Mac",
@@ -844,21 +793,21 @@
    "title": "Boîtier PC Desktop SilverStone SST-GD08B USB 3.0 Grandia Noir",
    "price_raw": "149.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307289394447?_skw=boitier+pc&hash=item478be00d0f:g:zJ8AAeSwIuxq~ZR5&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kb82SJxxi3OUN5MyRUmAHOi72yi9Ajat4kBGwfRKobGaL9xZcqFYc0aMI5uNHntqfJP5dOhPyCKIKctClAOX9w%2BSoa%2FlennA6fIwl9PPsatQ9s1LNqTZL1%2F7qqPBZSOsgvPCJwSgJAqnLza0YihtWj1I2xsV1dP%2FW1aAOwUBQ0SsXfNK3MD8fmKMjV2e4FdPVneplFwp7QtBvEN5WW41hQ392ENLvCmzZRbPWWgM0la%2BHW6teOVQ9lmBfzfOPi2%2BDjLsjQLpkit7aX7nekOTAHOLNzva%2BUKj5ztNQjYsbpng%3D%3D",
+   "url": "https://www.ebay.fr/itm/307289394447?_skw=boitier+pc&hash=item478be00d0f:g:zJ8AAeSwIuxq~ZR5&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kb82SJxxi3OUN5MyRUmAHOi72yi9Ajat4kBGwfRKobGaL9xZcqFYc0aMI5uNHntqfJP5dOhPyCKIKctClAOX9w%2BSoa%2FlennA6fIwl9PPsatQ9s1LNqTZL1%2F7qqPBZSOsgnFXUvDNZ65W8B5vYyXk%2BY0vOyMLIffFyXsLGxdMlkCOuIoJ4vW18vBfFSjBf8n2jhcj5hiJUDWaejoKGGetUDadNnQV4VmTLdyYG%2Bz5FzxvqkPD%2Fbr20CcY6oP4kMmi7ICT14ub6DVwwQGagxHnJU7tPNV1zjKzV9R4EAuuQC7Q%3D%3D",
    "posted_at": "2026-11-18T20:45:03+00:00"
   },
   {
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257496954544?_skw=alimentation+pc&hash=item3bf403b6b0:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nuiUjVHEgrG2YzIej4EDHEEKuVjYwwhzHnoQc%2BeoLFLvRzt3ED7%2FmoA3YDySUpDrBxUOFx4w6dnZsyTzQrysjJxKq4UTZJz%2BovccVoeDNMZKmfto%2FWHT%2FlEr8yQcdYxXrtzO3kartaegCJheMLcNzKMxY%2F5kghUb4YFCfJRv4Pba3u4tLsU3bvtJYj5XXhWseCwMw5xJX3YjXovNYgOWoCrAJq7IDAydT1jMWmTNGWaQ%2FrAVIcK5AmSqS35RKgLZZ6UnMX7lGkZTTevL1QFcZDh5NbQ51Jn9%2F6lac4Q%2FYbaw%3D%3D",
+   "url": "https://www.ebay.fr/itm/257496954544?_skw=alimentation+pc&hash=item3bf403b6b0:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nuiUjVHEgrG2YzIej4EDHEEKuVjYwwhzHnoQc%2BeoLFLvRzt3ED7%2FmoA3YDySUpDrBxUOFx4w6dnZsyTzQrysjJxKq4UTZJz%2BovccVoeDNMZKmfto%2FWHT%2FlEr8yQcdYxXr%2FQM67lAKzQRIkEO5w4h8SKf6Y9oHKPXd48b%2Fsir%2BkqU4NFzKqKoilTMSh9nA604IDvKH8lKmNQoa5In7XqT0weblEBU3lUq9xHk6ADJwlaTbelcju7DAW9naeRo6bLkp%2BwMd0ImBSD2ybVRqbz4vAbNNix4GHZ65ShbOehMrtrg%3D%3D",
    "posted_at": "2026-05-08T07:28:00+00:00"
   },
   {
    "title": "Carte graphique Sapphire ATI Radeon HD 3650 512 Mo GDDR3 PCI Express 2.0 neuve",
    "price_raw": "37.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/800990888143?_skw=carte+graphique&hash=itemba7ec700cf:g:xswAAeSwLNVrD0-i&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nEnoZLiCg4Gg2hVuNNQ%2Bql91ZI1MvyAc2ghiHGM33nDJznopyFjpxLjkaDkK2JNkoEWjvEerTgY3qjOdXeXLt3167LkaNfgC2wY%2FXJvF5O0%2FHFzZrDJeLNlxLs0%2F5rncp4U738FYgUfQ%2FQhYqGUTwwtOHGiors6uNE8E7jacz8BoZAkcpYHGEZ3GRM%2FSdwxXdwi2UQcruQFYwDILix00uAqrq6DGXHciqtvTN0UJpHwJ%2F3cESwm1M1vsWyEF%2BKBGm394aFWvrUZ3NHoJmEGaUoYdTUC5hqffTIQN0Pk6zxZg%3D%3D",
+   "url": "https://www.ebay.fr/itm/800990888143?_skw=carte+graphique&hash=itemba7ec700cf:g:xswAAeSwLNVrD0-i&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nEnoZLiCg4Gg2hVuNNQ%2Bql91ZI1MvyAc2ghiHGM33nDJznopyFjpxLjkaDkK2JNkoEWjvEerTgY3qjOdXeXLt3167LkaNfgC2wY%2FXJvF5O0%2FHFzZrDJeLNlxLs0%2F5rncqa2Bpnkm87GS7PlekfSN5Ww92jIg6SZapXc2egkNCSgoLLwcFOD%2FH7eGKF2JtYq9qFyPzMPs5OyNLWFe9KC8wYpdvP25aihv53s9hqKs6h%2B%2BETEkc4iEiIYpex3FVtk7aZm4NG2D9Hjj5FRF3znU0NQoqjqCYhYS%2BGFdDzl2Af%2Fg%3D%3D",
    "posted_at": "2026-12-01T22:56:35+00:00"
   },
   {
@@ -921,7 +870,7 @@
    "title": "Thermalright Peerless Assassin 120 SE ventirad CPU 6 caloducs double",
    "price_raw": "73.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920206357254?_skw=ventirad&hash=itemd64092b306:g:kqIAAeSw-RZrDv~0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k6Sz3hzZADA%2B1H42b5VYL3Xztir1f8POaMq5U3YfzX3tzMYgHZVGZBY9UTJMKt6ZQPE%2BZzMIDmCzeIz3JwZrqIrInFyPmGLkrYY6BZzRrqAyK3HnNPAcu4y4JyybOfs7WSqab3ks8aUiqWa8pq7zfZIdIf5%2FUDx%2BkGAegVlKpBgGeWW8wgj6zdU%2BRZZXNxyzYv9RJfMdsBQ53L9tvSSXSN2Qrkbo97BL6eMCOMVugRUtKiazE%2BZyHXBIGMxWPV9uF6P4agrHupfIKR2Fxnn31nqi%2BD5V3Ogd%2FBVY8AWhWvrg%3D%3D",
+   "url": "https://www.ebay.fr/itm/920206357254?_skw=ventirad&hash=itemd64092b306:g:kqIAAeSw-RZrDv~0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k6Sz3hzZADA%2B1H42b5VYL3Xztir1f8POaMq5U3YfzX3tzMYgHZVGZBY9UTJMKt6ZQPE%2BZzMIDmCzeIz3JwZrqIrInFyPmGLkrYY6BZzRrqAyK3HnNPAcu4y4JyybOfs7UNL0vPlnnBJjropfrm%2BcC%2Fu%2Bk9GSkWQpL6efY3M3u8fpvsFbK8nfDWWYFBl5G%2FSbZ%2B18tW0U%2BNLd8fHlxQ9wSuf6NDL2N1Vb66EB8vexV6s0FIz5Zxzjww0Gzc%2ByFmYL0YZDLZ8gYjl7H9fv0rFMiOhw3gItJJ%2FtnQHqD1N5pcSg%3D%3D",
    "posted_at": "2026-12-01T17:12:31+00:00"
   },
   {
@@ -989,7 +938,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1672,
-  "models_with_reference": 77
+  "listings_seen": 1670,
+  "models_with_reference": 76
  }
 }
