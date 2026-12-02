@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-02T11:08:00Z",
+ "generated_at": "2026-12-02T11:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 347,
-   "last_ok": "2026-12-02T11:08:00.686499+00:00"
+   "last_ok": "2026-12-02T11:38:00.655894+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 387,
-   "last_ok": "2026-12-02T11:08:00.686499+00:00"
+   "items": 390,
+   "last_ok": "2026-12-02T11:38:00.655894+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 2,
-   "last_ok": "2026-12-02T11:08:00.686499+00:00"
+   "items": 76,
+   "last_ok": "2026-12-02T11:38:00.655894+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEGGHH%2F6fWiNqooAgZhaF6nGMNrnUmcL1eUg6ypzrQcKx5I12BoWrppD%2BZncPpjLc%2FQW%2FBYHWCUheEMtZna1V5BhfAj800Dc2OEWSre2k0lFo9Gw1NYL683Qj9fyqhwV3kGgH5%2BsLzc8bd0cyJ%2FB4jo4",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEGuKLjxA6EqEY7Ltt2cBdZNnXh5%2FOIehQTrKdKU7SBeRreyhmLUjGg3muhkrpPaTJ01UROC%2FdoiBEfWWHSslIzRWejRom1ykH7%2B4QdIskF%2BlXJUM%2BDSfHXo%2BKy3gXzpKHhCouKnu4285OyGGENIi5fN",
    "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
@@ -109,23 +109,6 @@
    "posted_at": "2026-11-29T15:51:31+00:00"
   },
   {
-   "title": "boitier alimentation PC  EDEN 500W",
-   "model": "PSU:500W",
-   "category": "PSU",
-   "condition": "used",
-   "price_eur": 10.79,
-   "shipping_eur": 6.9,
-   "effective_eur": 17.69,
-   "median_eur": 31.99,
-   "discount_pct": 44.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 002 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
-   "posted_at": "2026-09-26T13:49:06+00:00"
-  },
-  {
    "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -141,6 +124,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
    "posted_at": "2024-01-03T08:31:08+00:00"
+  },
+  {
+   "title": "boitier alimentation PC  EDEN 500W",
+   "model": "PSU:500W",
+   "category": "PSU",
+   "condition": "used",
+   "price_eur": 10.79,
+   "shipping_eur": 6.9,
+   "effective_eur": 17.69,
+   "median_eur": 30.98,
+   "discount_pct": 42.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanfan67370 (100,0 %, 1 002 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
+   "posted_at": "2026-09-26T13:49:06+00:00"
   },
   {
    "title": "Asus B150M-C Intel B150 Carte Mère LGA Socle 1151 DDR4 Matx Skylake Kaby Lake",
@@ -190,7 +190,7 @@
    "suspect": false,
    "merchant": "eBay · amilthon44 (100,0 %, 718 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B%2FZhwqz4%2Fybtm3WB7g72ZfICPzv2qZNu6y6bmlLHli2L%2BLUFRya%2BacgmJWGNIfzegvHFjrPgGWOl%2BppjRpgQUfuGA00Cl74atOURdQIxkzfjQXPeXeBdVXhxIlsy0nuarzOsbgHxFTBo6f%2FyaXdtCM9bX2HkIXc6pbjHzTVW%2FZIGw%3D%3D",
+   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B9AqwDFYsB9cWEYbUfp%2FSLSjeW8BF8Uiihm6V9SpJ7qQj6IfeeZHaH0ySDM88CThiaGUqlTW6zwUBb%2BINal10PxANhAWhg9sDKhyrczzCEGaflt8k8E1Lil69Uoa3976Y8UaaVNjY%2B5%2F8z69fMfrMTp6UZg9SgOybTr1e%2Fp54KHww%3D%3D",
    "posted_at": "2025-03-08T16:56:06+00:00"
   },
   {
@@ -228,21 +228,21 @@
    "posted_at": "2026-11-30T10:08:33+00:00"
   },
   {
-   "title": "disque dur SSD Interne,  2,5\" SATA III 6Gb/s SSD 128Go | 256Go | 512Go pour Pc",
-   "model": "SSD:SATA-128Go",
+   "title": "SSD 2.5\" Crucial BX500 1To - quasiment neuf",
+   "model": "SSD:NVMe-1To",
    "category": "SSD",
-   "condition": "new",
-   "price_eur": 25.9,
-   "shipping_eur": 0.0,
-   "effective_eur": 25.9,
-   "median_eur": 39.9,
-   "discount_pct": 35.1,
+   "condition": "used",
+   "price_eur": 78.7,
+   "shipping_eur": 3.0,
+   "effective_eur": 81.7,
+   "median_eur": 128.0,
+   "discount_pct": 36.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · bonoitec-france (pro)",
+   "merchant": "eBay · sof95 (100,0 %, 435 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/375566480269?_skw=ssd&hash=item577181b38d:g:yaQAAOSwt29m1KL1&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGYl5uewTlfcyDsnU05NMTiCWZY0R1LytosgoUO4z9Mkx458kCbpXnwWa0M67dil2KuKjH96a22ByfFsEt1O%2BHsCfPX5g3d%2FmjUOYQP5OpNbQFB%2FOIVXuVasPdISlL%2B7G9NMSWEmVRCfbqC8Wdp4H8lfm%2F48S5CW5i6Dx4kpqmmuPkfR6MDe3zNLuD86voFyRQjo4rAveRyktAY2eU%2FToMRR2EEU57Ib2DCQSSGYpz%2Fd3vgbHpL4FJWLy0%2FC770voveGG%2F25qciwgLA782Fbql",
-   "posted_at": "2024-08-01T00:18:40+00:00"
+   "url": "https://www.ebay.fr/itm/257881987996?_skw=ssd&hash=item3c0af6db9c:g:O6IAAeSw9~JrD~67",
+   "posted_at": "2026-12-02T11:22:58+00:00"
   },
   {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
@@ -294,6 +294,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/227641878398?_skw=ssd&hash=item350083677e:g:u-0AAeSwm4FrDy6K",
    "posted_at": "2026-12-01T20:36:56+00:00"
+  },
+  {
+   "title": "SSD interne Netac NV3000 - 1 To, M2 NVMe",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 111.02,
+   "shipping_eur": null,
+   "effective_eur": 111.02,
+   "median_eur": 149.99,
+   "discount_pct": 26.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "AliExpress",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ssd-1to-netac-nv3000-m2-nvme-3476995",
+   "posted_at": "2026-12-02T11:25:46+00:00"
   },
   {
    "title": "Alimentation PC Gigabyte GP-UD1000GM PG5 V2 - 1000W 80 PLUS Gold, ATX 3.1, PCIe 5.1, Cybenetics Platinum",
@@ -415,6 +432,23 @@
    "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
+   "title": "Alimentation PC 500W FSP Fortron HEXA+ 500 - Format ATX Standard",
+   "model": "PSU:500W",
+   "category": "PSU",
+   "condition": "used",
+   "price_eur": 20.0,
+   "shipping_eur": 5.0,
+   "effective_eur": 25.0,
+   "median_eur": 30.98,
+   "discount_pct": 19.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · techpremium-jd2s (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/147709281024?_skw=alimentation+pc&hash=item226428c300:g:ArcAAeSwF0JrD~ic",
+   "posted_at": "2026-12-02T11:05:44+00:00"
+  },
+  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -445,7 +479,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYiCLkKcxAmcXx78FQ1gPgEH1raviufkEh4weLjvrIhhNTsHKBYuW8bzQndy7JRiD7H7aNmC%2BrmKhx9lC8Z0vD9kPxb3dtZxWnEA4UZYNsIrHQeh2aHG2CpZgF%2BhO9cDtLSgX6EHFUjPHTdfhJt0VDzQ",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYhYUSz6kfyUMhidp8p%2F45pKlHv%2FLKbar8TvQSUk9qwWZ5JypRMLkmNwR2k0q9pSFIn40VVWK7uGtSVcvktCy%2BMPKhQPt7G0zJdMcV8Aczxzm7MNLUWr73Z%2F1FV%2BpCv5gsxhHINtG4MTdi1xqHe8xM8%2B",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -586,7 +620,7 @@
   },
   {
    "title": "Mémoire LENOVO SO-DIMM PC4-2666 de 8Gb",
-   "price_raw": "52.70 EUR",
+   "price_raw": "47.50 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147709208105?_skw=ddr4&hash=item226427a629:g:pCAAAeSwVmJrD--o",
    "posted_at": "2026-12-02T10:21:02+00:00"
@@ -614,7 +648,7 @@
   },
   {
    "title": "Liseuse électronique magnétique XTEINK X3 - Écran E-Ink Carta 1300 3,7”, Wi-Fi, Bluetooth, carte mémoire 16 Go, 58g",
-   "price_raw": "42,63€",
+   "price_raw": "45,63€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/xteink-x3-e-reader-en-poche-de-37-pouces-ultra-leger-58-g-16-go-e-ink-hd-259-ppi-wifi-bluetooth-50-compatible-epubtxt-3476900",
    "posted_at": "2026-12-02T09:21:25+00:00"
@@ -665,14 +699,14 @@
    "title": "Boîtier PC Desktop SilverStone SST-GD08B USB 3.0 Grandia Noir",
    "price_raw": "149.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307289394447?_skw=boitier+pc&hash=item478be00d0f:g:zJ8AAeSwIuxq~ZR5&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kb82SJxxi3OUN5MyRUmAHOi72yi9Ajat4kBGwfRKobGaL9xZcqFYc0aMI5uNHntqfJP5dOhPyCKIKctClAOX9w%2BSoa%2FlennA6fIwl9PPsatQ9s1LNqTZL1%2F7qqPBZSOsjjgJ8aPiIv5tue3rVU%2F9rZUADYKgkWC6zWIMnnJRtM%2FFIbceQJdHpRoexMysILXW0iX7YYGrwWqbddImTw5Pui9YlQAlUyJc9tqVQ78s8DEwYp%2BIY%2FpzvI9ZI8ds9ktrmJkOnmX%2FRWIBFn3L6rRwRle5WUr8r6fp606rPWBj4MXg%3D%3D",
+   "url": "https://www.ebay.fr/itm/307289394447?_skw=boitier+pc&hash=item478be00d0f:g:zJ8AAeSwIuxq~ZR5&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kb82SJxxi3OUN5MyRUmAHOi72yi9Ajat4kBGwfRKobGaL9xZcqFYc0aMI5uNHntqfJP5dOhPyCKIKctClAOX9w%2BSoa%2FlennA6fIwl9PPsatQ9s1LNqTZL1%2F7qqPBZSOsiugg0ABaAjgt7KbOZM8HJl4FaBC%2B4g9gp2%2FzkRKv29c6vD2rOOmdRi%2Bdv6el8TUoDepc%2FAKP9hBswX04%2B%2B8v5UJHitTIJf52PcWdgI7xOMhJrdEIcp9MEtsCalLvSbbidl%2BPq0mMW%2FapmZWWBanDKxK4MnGa1tFKqOvquqFc5sNw%3D%3D",
    "posted_at": "2026-11-18T20:45:03+00:00"
   },
   {
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257496954544?_skw=alimentation+pc&hash=item3bf403b6b0:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nuiUjVHEgrG2YzIej4EDHEEKuVjYwwhzHnoQc%2BeoLFLvRzt3ED7%2FmoA3YDySUpDrBxUOFx4w6dnZsyTzQrysjJxKq4UTZJz%2BovccVoeDNMZKmfto%2FWHT%2FlEr8yQcdYxXpd97EKeem0DPr5Atz%2Fvh18bYo6czYWTK%2B7fLYzPilI9172%2F2ZUAKay5DkiYz%2BWoSjWgtcKugmqOlfFU6bDUZUaMArczGQqTHFqmDNcG3oU1oBEqq2b6DsCnfUeFD6WumJEF3%2FxaNWJ95gaSb%2FbXqGJZ1r356i0sb1fDzidh72UNA%3D%3D",
+   "url": "https://www.ebay.fr/itm/257496954544?_skw=alimentation+pc&hash=item3bf403b6b0:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nuiUjVHEgrG2YzIej4EDHEEKuVjYwwhzHnoQc%2BeoLFLvRzt3ED7%2FmoA3YDySUpDrBxUOFx4w6dnZsyTzQrysjJxKq4UTZJz%2BovccVoeDNMZKmfto%2FWHT%2FlEr8yQcdYxXo6FGpgBVKel3acGfk5xbU8XdGTYHy12qngChSW6R%2Fso2z1RloyB74rPhLadRPllikpXwaXYD4PUSUoWfvS1jjyrdPRhW5s%2FLI4qv1pYEV%2BahGEJDJIHhZhknJR14mVBO4cMSXQMEp5yy%2BHM5rfsfTKjMDV2YZylfvRvC2VELU8dg%3D%3D",
    "posted_at": "2026-05-08T07:28:00+00:00"
   },
   {
@@ -693,7 +727,7 @@
    "title": "Carte graphique Sapphire ATI Radeon HD 3650 512 Mo GDDR3 PCI Express 2.0 neuve",
    "price_raw": "37.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/800990888143?_skw=carte+graphique&hash=itemba7ec700cf:g:xswAAeSwLNVrD0-i&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nEnoZLiCg4Gg2hVuNNQ%2Bql91ZI1MvyAc2ghiHGM33nDJznopyFjpxLjkaDkK2JNkoEWjvEerTgY3qjOdXeXLt3167LkaNfgC2wY%2FXJvF5O0%2FHFzZrDJeLNlxLs0%2F5rncr7QmV3MDu3BYdPtWhZbyzmvi7mO4avswq6wWAeYHNZihWmqZheZNCsA5JL0ntmKsZj2E4AD%2BMQeqiW9Iiqd73MrjrHYJX20MfPZwiXOqSXRd8hqgRBOvrlPl1H4AXi2UE1FxOlx2KXhAXrbmjPjsbn6jTp1QhlEODqZGoUrBKqQQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/800990888143?_skw=carte+graphique&hash=itemba7ec700cf:g:xswAAeSwLNVrD0-i&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nEnoZLiCg4Gg2hVuNNQ%2Bql91ZI1MvyAc2ghiHGM33nDJznopyFjpxLjkaDkK2JNkoEWjvEerTgY3qjOdXeXLt3167LkaNfgC2wY%2FXJvF5O0%2FHFzZrDJeLNlxLs0%2F5rncoYuoruicr9bMf6B%2FJ2XYrBQmyT%2Fv4eCIYtDQ%2FsEIml5JPnvsuXmvvcngkzSZXif4Ko3nsKdGRJ3EE293vyRfpxiVJfAbYwPwoIGrhWmYaKKV96sxx%2B4pia6SbL9VWgeH2KpqNp0%2FTj9t9uXEFsdbxTyUQqoHKNuF8EsdkO3fL%2BWA%3D%3D",
    "posted_at": "2026-12-01T22:56:35+00:00"
   },
   {
@@ -763,7 +797,7 @@
    "title": "Thermalright Peerless Assassin 120 SE ventirad CPU 6 caloducs double",
    "price_raw": "73.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920206357254?_skw=ventirad&hash=itemd64092b306:g:kqIAAeSw-RZrDv~0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k6Sz3hzZADA%2B1H42b5VYL3Xztir1f8POaMq5U3YfzX3tzMYgHZVGZBY9UTJMKt6ZQPE%2BZzMIDmCzeIz3JwZrqIrInFyPmGLkrYY6BZzRrqAyK3HnNPAcu4y4JyybOfs7VDcPTuz33DTlszCDe8VG9YQGOzJMlo9nE2XX5h%2BH1QJ3akv1rABNu3A467QVM6s9DWSaEf0DdRsjeSB7aql3aQqgCVRUww%2FI230l2tBgh8DYKoe01CoMDqbrMHsgWV%2FhmAJWM6UjLsDodBBJmS5RIjMJ8XtKMu3PrJw%2Bkug6g1Vw%3D%3D",
+   "url": "https://www.ebay.fr/itm/920206357254?_skw=ventirad&hash=itemd64092b306:g:kqIAAeSw-RZrDv~0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k6Sz3hzZADA%2B1H42b5VYL3Xztir1f8POaMq5U3YfzX3tzMYgHZVGZBY9UTJMKt6ZQPE%2BZzMIDmCzeIz3JwZrqIrInFyPmGLkrYY6BZzRrqAyK3HnNPAcu4y4JyybOfs7Ulvdx2UffOOptt6ewvOgLq2qi2IldZ%2F6JLfEoPsZPWxapLWT5tceg0M84YwbG4w4y3Shs%2BunHSYJlHP6sHMXyMkz1j3MGEhTpnIQW2N2msHQ1SNbbyRIfxDOXwmkkDlYdEnTvcyBOV9wrBZXJT3q4MOeEDWjxLaiAuXGVPESm9Sw%3D%3D",
    "posted_at": "2026-12-01T17:12:31+00:00"
   },
   {
@@ -887,7 +921,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1687,
-  "models_with_reference": 78
+  "listings_seen": 1691,
+  "models_with_reference": 77
  }
 }
