@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-02T06:08:00Z",
+ "generated_at": "2026-12-02T06:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 345,
-   "last_ok": "2026-12-02T06:08:00.680266+00:00"
+   "last_ok": "2026-12-02T06:38:00.690982+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 393,
-   "last_ok": "2026-12-02T06:08:00.680266+00:00"
+   "items": 389,
+   "last_ok": "2026-12-02T06:38:00.690982+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-02T06:08:00.680266+00:00"
+   "items": 80,
+   "last_ok": "2026-12-02T06:38:00.690982+00:00"
   }
  },
  "watchlist": [
@@ -58,23 +58,6 @@
    "posted_at": "2026-11-26T21:11:46+00:00"
   },
   {
-   "title": "Écran PC 27” Lenovo Legion 27Q-18 - QHD, IPS, 240 Hz, 1 ms, pied réglable",
-   "model": "MON:27-QHD-240Hz",
-   "category": "MON",
-   "condition": "new",
-   "price_eur": 129.0,
-   "shipping_eur": null,
-   "effective_eur": 129.0,
-   "median_eur": 299.99,
-   "discount_pct": 57.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Lenovo",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-pc-gamer-27-lenovo-legion-27q-18-qhd-ips-240-hz-1-ms-pied-reglable-129-eur-3468453",
-   "posted_at": "2026-11-25T06:36:15+00:00"
-  },
-  {
    "title": "SSD NVMe M.2 2280 PCIe 3.0 x4 128Go 256Go 512Go 1To 2To Disque Dur Interne Neuf",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -88,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEFpbi7S7eYN02oKK7PiofpHUCDAkDnLce3wOuXxtNB99nqRdyiUlyjI3kWoLrLCmtdx8%2FAb3SR4ptXs4%2FTPx5VUjgJsUVJp1TxiKQRIxDgMPUkF7PbKBZ1J1QHGagCZ5hICZ2tyAu%2BoIGAA0RvNzM7x",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEG3yhli4adOfUe6RZswX%2FyillEzGqwDb%2BoZbyuzy4NtYYqHjN%2F%2BkIl5OeaKKMBM1Te6%2FwkBBa1HBskVZyY89%2BYP0pbfJAAtJwUPZfOcSTgTnHL%2BETlovbg4ych0%2FO8ytp5tGXffeMQv3rZk2bGgryGk",
    "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
@@ -124,6 +107,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/aoc-27-qhd-260hz-fast-ips-03ms-q27g42ze-3474642",
    "posted_at": "2026-11-29T15:51:31+00:00"
+  },
+  {
+   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 83.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 83.99,
+   "median_eur": 149.99,
+   "discount_pct": 44.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
+   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "ASUS B150M-C Carte Mère Intel B150 LGA 1151 DDR4 mATX Skylake Kaby Lake",
@@ -173,7 +173,7 @@
    "suspect": false,
    "merchant": "eBay · amilthon44 (100,0 %, 718 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B96SWfJbHHYpVVXonVtmVQnWbPnR35i90QpIYnbhyDE310lru4NVrV3anp7p04qln0YQHpwSvbvWD%2B4Mp37S%2Bow4jP%2FLOkOaasF25NND6VYHH12cg4yBpxEVFNphvjW1ltgDBmWYgev6vuHvsRL5gvPttecnBNmZUnDF--qQlPgwg%3D%3D",
+   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B%2F9Em%2FkhWu%2BaffUXj5qrpEkDSiV8Anh3g%2B%2BvmL4%2Fz8w8%2B9wJjhML9L2Pk1wJoUMuqfSauZ0RfHAJi07YjTZaoWzMUKLwdOI94tYNA9HvrmZ4Bxd2rAiMK5DjEPhyqwINQ6PbeEEEa7YZJMZ44sira9%2BQeyXuUtwtMTWUb3rw85H9w%3D%3D",
    "posted_at": "2025-03-08T16:56:06+00:00"
   },
   {
@@ -209,23 +209,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-interne-pny-cs900-250-go-sata-iii-25-3475191",
    "posted_at": "2026-11-30T10:08:33+00:00"
-  },
-  {
-   "title": "disque dur SSD Interne,  2,5\" SATA III 6Gb/s SSD 128Go | 256Go | 512Go pour Pc",
-   "model": "SSD:SATA-128Go",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 25.9,
-   "shipping_eur": 0.0,
-   "effective_eur": 25.9,
-   "median_eur": 39.9,
-   "discount_pct": 35.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · bonoitec-france (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/375566480269?_skw=ssd&hash=item577181b38d:g:yaQAAOSwt29m1KL1&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGYl5uewTlfcyDsnU05NMTiCWZY0R1LytosgoUO4z9Mkx458kCbpXnwWa0M67dil2KuKjH96a22ByfFsEt1O%2BHsCfPX5g3d%2FmjUOYQP5OpNbQFB%2FOIVXuVasPdISlL%2B7GgEmNNnCBiDAePLq5K9ZOyUnBdTf2R9UVz%2B71mmNQHo6e%2B2%2FABywFiSoehoiGXolUG2XMOjzFqwMkZOvNH8oZqFOOD4FTSXUR2U%2Bf4cSFNvCdnW05R8HaRrWYd8D0o0BBhQxToPLbmdI9s3NYwecQB",
-   "posted_at": "2024-08-01T00:18:40+00:00"
   },
   {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
@@ -445,7 +428,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYi8wTdAkQeHIaS4lE%2FiEOj8Ps84r2gx8So%2FFymeABOSfOjyafSJvYfv%2BbxYmr4ITHrnSkRGtss1mdycD5bQQBdj2XLTR7WqFDQrWG66nxO57lLGxhhlMkp3C5QDpBLT%2BNrULhHifjsUW6kQO5IfHvaY",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYjuBYvH36HXg7OUUV5TM1yW0mwdyPkezp%2FpZB7HI0JWPDvBwIScRlr4xMGa3ijS79fH%2BEGppB50BB0o0zmK%2BfvUFuCEfE7kuGDDCnwceteiBK4pbRmP9ubNpblko74hAPPgGxjgknlPoRV3Luq9P5xk",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -522,14 +505,14 @@
    "title": "Boîtier PC Desktop SilverStone SST-GD08B USB 3.0 Grandia Noir",
    "price_raw": "149.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307289394447?_skw=boitier+pc&hash=item478be00d0f:g:zJ8AAeSwIuxq~ZR5&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kb82SJxxi3OUN5MyRUmAHOi72yi9Ajat4kBGwfRKobGaL9xZcqFYc0aMI5uNHntqfJP5dOhPyCKIKctClAOX9w%2BSoa%2FlennA6fIwl9PPsatQ9s1LNqTZL1%2F7qqPBZSOsgXtm%2F9vzh0OZdHciUaV11LdCrqplRMWzWX9i30UC8IsnT%2FdgCl0soC57927x4CiW%2F1koG275wxgEcQpozFquVTE9588CHbX3MGHdBzmyZCvqx1gEwaBisnKfqaSfn2gZrAFD5DWUi5yYZuUeT7MqNdj5HmuINMBIwVWHJgW8mo4A%3D%3D",
+   "url": "https://www.ebay.fr/itm/307289394447?_skw=boitier+pc&hash=item478be00d0f:g:zJ8AAeSwIuxq~ZR5&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kb82SJxxi3OUN5MyRUmAHOi72yi9Ajat4kBGwfRKobGaL9xZcqFYc0aMI5uNHntqfJP5dOhPyCKIKctClAOX9w%2BSoa%2FlennA6fIwl9PPsatQ9s1LNqTZL1%2F7qqPBZSOsg0N5VsZ4tvAQzgeCBfWNlcm6R4fFWjxrjxMiQ7QEAgx6HGJAxV1j%2FZCfChs94GULGg8TwUlV%2FJKztyRwnGzWu0w%2FSYUXEUc%2Fqr732OC7qOdKVug9iNXTE6Bw3Nh9j4kgD61ncnPxL1%2F33HWYvxpdFU%2B%2BHlLnYC390ysCV8drkv2g%3D%3D",
    "posted_at": "2026-11-18T20:45:03+00:00"
   },
   {
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257496954544?_skw=alimentation+pc&hash=item3bf403b6b0:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nuiUjVHEgrG2YzIej4EDHEEKuVjYwwhzHnoQc%2BeoLFLvRzt3ED7%2FmoA3YDySUpDrBxUOFx4w6dnZsyTzQrysjJxKq4UTZJz%2BovccVoeDNMZKmfto%2FWHT%2FlEr8yQcdYxXrSHjOeDlTLpwBsL2ICaw3dO3LVakrLHNCWoospR2NCWrxIu1A2%2Fv2nNI1Yy0B3XHOgtYe7shjdPpmUhtTVGerYYrHsbarZmHOpAqr0zj9%2FE0r9O1ix1Ab4PVr%2BW8LyuvNN687FvNPkDDx3V%2FC5L5egb4Y5bGrzoXUDOlL5tEdUaA%3D%3D",
+   "url": "https://www.ebay.fr/itm/257496954544?_skw=alimentation+pc&hash=item3bf403b6b0:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nuiUjVHEgrG2YzIej4EDHEEKuVjYwwhzHnoQc%2BeoLFLvRzt3ED7%2FmoA3YDySUpDrBxUOFx4w6dnZsyTzQrysjJxKq4UTZJz%2BovccVoeDNMZKmfto%2FWHT%2FlEr8yQcdYxXplVhL7pJh63E%2F99Oc1OqV6tXrXB9ZbPIpWIjbioOX6xNRQwVIKslX0jqinPfq3f92nJB4Cj9NdCQAf4SgcsYNht9AXeHCnOHam0g5c5C1cIr3eIOijLLVVdyr5jiRCxrJaLUE0hpItQjWza%2Ff%2F1JSOdwTHY7odCnpH9qHbJ1awGw%3D%3D",
    "posted_at": "2026-05-08T07:28:00+00:00"
   },
   {
@@ -620,7 +603,7 @@
    "title": "Thermalright Peerless Assassin 120 SE ventirad CPU 6 caloducs double",
    "price_raw": "73.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920206357254?_skw=ventirad&hash=itemd64092b306:g:kqIAAeSw-RZrDv~0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k6Sz3hzZADA%2B1H42b5VYL3Xztir1f8POaMq5U3YfzX3tzMYgHZVGZBY9UTJMKt6ZQPE%2BZzMIDmCzeIz3JwZrqIrInFyPmGLkrYY6BZzRrqAyK3HnNPAcu4y4JyybOfs7V0YTOph9RB1k%2BmM4TIWz2%2FrlEHVke3HUgT2WnB6IAu9jUi2sj5w6ac6FqjDWg5coLUbMsCYMKtavnjWHnN9h7U%2FJ9zwji4uMta6zflLtk8Rj7rUa%2B9zHlfZiyfmXj1czQu%2FR1Jg3D4kv%2BKEgZ2kXzb%2F9fbEokns7nv40lN5DWA1g%3D%3D",
+   "url": "https://www.ebay.fr/itm/920206357254?_skw=ventirad&hash=itemd64092b306:g:kqIAAeSw-RZrDv~0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k6Sz3hzZADA%2B1H42b5VYL3Xztir1f8POaMq5U3YfzX3tzMYgHZVGZBY9UTJMKt6ZQPE%2BZzMIDmCzeIz3JwZrqIrInFyPmGLkrYY6BZzRrqAyK3HnNPAcu4y4JyybOfs7XF2wzQOp2mtgu3%2Fsz%2FKbycwa7LELjY4gojiew4XLaQ2JQnS3XTf%2FKEGOprtXKox77ooRfpp3Z6W%2FQ9pgwq1zOj0Ist8Ge1Bm6UIIRyfucqzuHUilrL3XhmbADB0%2Fb14I%2BEu1kokOkHrJXuMCuBTWSbpg40qHdRlf7JGqv6l5gZjA%3D%3D",
    "posted_at": "2026-12-01T17:12:31+00:00"
   },
   {
@@ -870,7 +853,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1702,
+  "listings_seen": 1698,
   "models_with_reference": 77
  }
 }
