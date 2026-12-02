@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-02T23:08:00Z",
+ "generated_at": "2026-12-02T23:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 346,
-   "last_ok": "2026-12-02T23:08:00.677376+00:00"
+   "last_ok": "2026-12-02T23:38:00.670128+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 382,
-   "last_ok": "2026-12-02T23:08:00.677376+00:00"
+   "items": 377,
+   "last_ok": "2026-12-02T23:38:00.670128+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 69,
-   "last_ok": "2026-12-02T23:08:00.677376+00:00"
+   "items": 0,
+   "last_ok": "2026-12-02T23:38:00.670128+00:00"
   }
  },
  "watchlist": [
@@ -56,23 +56,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/lexar-sodimm-ddr4-ram-8-go-3200-mhz-memoire-pour-ordinateur-portable-sodimm-260-pin-so-dimm-memoire-ram-memoire-haute-performance-3470921",
    "posted_at": "2026-11-26T21:11:46+00:00"
-  },
-  {
-   "title": "SSD NVMe M.2 2280 PCIe 3.0 x4 128Go 256Go 512Go 1To 2To Disque Dur Interne Neuf",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 66.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 66.99,
-   "median_eur": 149.99,
-   "discount_pct": 55.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · mazkar55 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEEdoIDWhoqQH4IjgamVUYha1UpvA3e5e%2FpUog9o66wXEhOj%2BdcejrjVZyi6BXzmwebZ5HNtSbYidX%2FH%2BUyFiHXCRL1xosltyHy1UuvkmAiUp2Cvk9TyUKDcaIkElS2eYOxNXUn9KZ4Y9WXJDrGXCGOB",
-   "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
    "title": "Écran PC gaming 27\" AOC Q27G42ZE - QHD Fast IPS, 240 Hz (260 Hz OC), 0,3 ms",
@@ -124,23 +107,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-asrock-b760m-h2m2-ddr5-3477009",
    "posted_at": "2026-12-02T11:42:41+00:00"
-  },
-  {
-   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 83.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 83.99,
-   "median_eur": 149.99,
-   "discount_pct": 44.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
-   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Écran PC 27\" MAG 274QF X24 - QHD 240Hz Fast IPS 0.5ms FreeSync Premium",
@@ -313,6 +279,40 @@
    "posted_at": "2026-12-02T11:25:46+00:00"
   },
   {
+   "title": "Ecran PC 24\" Koorui - Dalle VA, FHD, 100Hz, Eye Care Moniteur",
+   "model": "MON:24-FHD-100Hz",
+   "category": "MON",
+   "condition": "new",
+   "price_eur": 69.99,
+   "shipping_eur": null,
+   "effective_eur": 69.99,
+   "median_eur": 96.56,
+   "discount_pct": 27.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Amazon",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/koorui-ecran-pc-24-pouces-va-fhd-100hz-eye-care-moniteur-3472996",
+   "posted_at": "2026-11-27T19:52:29+00:00"
+  },
+  {
+   "title": "SSD M.2 2To PCIe 4.0 NVMe 7200Mo/s PS5 Compatible 2TB 3D NAND Interne Disque Dur",
+   "model": "SSD:NVMe-2To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 215.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 215.99,
+   "median_eur": 292.67,
+   "discount_pct": 26.2,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · mazkar55 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137963202238?_skw=ssd&hash=item201f3f66be:g:RG8AAeSwhCZrB3ux&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7me3hm7kekzCoShSqUkcCLo0Ji7B2BfeDiWboosTA%2BYruCkWPEzJFeavFdKtkkPEiGD7oxhv0494S6KwB5V81W7eYc8EUu1XYB4rn6%2Foq4upsHspDBea1HHmgDRRB%2FpH2pMzsp%2Fi%2FHDEpRwOnlVWDaGIZyV1rcK8%2Bl11%2BfHSUA1bVM6XAb%2Fyd9xqS5%2B3PzGbiUCk5e9WzlNBsxRl%2BDY1%2FlBDVA0X2gjHb39ZBoIMHvH1Obl65aHufOGw2goBfSg03TWqx%2BlQiQUy5OOcPvMqL38",
+   "posted_at": "2026-11-26T00:22:05+00:00"
+  },
+  {
    "title": "Ecran PC 27\" Koorui G2741L - Dual Mode 4K UHD 3840x2160 at 160Hz et FHD at 320Hz, Fast IPS 1ms HDR 400, 2xHDMI 2.1 & DP 1.4",
    "model": "MON:27-UHD-160Hz",
    "category": "MON",
@@ -462,7 +462,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYjEtx9kaKbewHxN4Gm6ytF%2BWotaaIARv5IOPQE%2Fe8vMcpHzcxz9GM%2FcBAamm0bqkMRRc0aKcMHMA%2BkO7tCCjwAWDR86qCOfHP%2F48OCm33awQY0tUWxf0Txav8wLGdSEkkS4dm0TEEgYoobapvDvpyqa",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYhW%2B3A1urWwQPa2o4E%2B7HJBF8jZspahka0JmjAw2bnzxRHJoLp%2B1gmLusNT5BgjdSvMdmoExc%2BLfB2loOHk5MsGA7Qds9BKbjh0aP5tdmD34H1IK94YY3adC3iFRKXBO8%2Bcy8ibeJR5NRdhZbRsIsvU",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -498,23 +498,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/800968500536?_skw=ssd&hash=itemba7d716538:g:WkEAAeSwZ~drB--D",
    "posted_at": "2026-11-26T08:42:15+00:00"
-  },
-  {
-   "title": "Ecran PC 24\" Koorui - Dalle VA, FHD, 100Hz, Eye Care Moniteur",
-   "model": "MON:24-FHD-100Hz",
-   "category": "MON",
-   "condition": "new",
-   "price_eur": 69.99,
-   "shipping_eur": null,
-   "effective_eur": 69.99,
-   "median_eur": 83.28,
-   "discount_pct": 16.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/koorui-ecran-pc-24-pouces-va-fhd-100hz-eye-care-moniteur-3472996",
-   "posted_at": "2026-11-27T19:52:29+00:00"
   },
   {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
@@ -583,9 +566,47 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/327478846120?_skw=ssd&hash=item4c3f42a2a8:g:0MEAAeSw8-hrCHoy",
    "posted_at": "2026-11-26T18:35:46+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 29.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 29.99,
+   "median_eur": 103.89,
+   "discount_pct": 71.1,
+   "target_hit": false,
+   "suspect": true,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "Schwaiger Clavier Gaming USB RGB LED Ecran Rétroéclairé Smartphone GT108",
+   "price_raw": "23.52 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407406162702?_skw=clavier&hash=item5edb4cb30e:g:JaQAAeSwhRFrCe5L",
+   "posted_at": "2026-12-02T23:30:32+00:00"
+  },
+  {
+   "title": "Schwaiger GT108 Clavier Gaming USB RGB LED QWERTZ Noir Plug&Play",
+   "price_raw": "23.56 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407406162683?_skw=clavier&hash=item5edb4cb2fb:g:8pYAAeSwRzZrCe5F",
+   "posted_at": "2026-12-02T23:30:30+00:00"
+  },
+  {
+   "title": "Speedlink Parthica USB Jeux Clavier Qwerty LED Italie It Ita Keyboard-Layout",
+   "price_raw": "28.66 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377697545539?_skw=clavier&hash=item57f0872d43:g:D2oAAeSwZndrCamh",
+   "posted_at": "2026-12-02T23:30:43+00:00"
+  },
   {
    "title": "Samsung S49DG910SU écran plat de PC 124,5 cm (49\") 5120 x 1440 pixels Dual QHD",
    "price_raw": "842.89 EUR",
@@ -615,13 +636,6 @@
    "posted_at": "2026-12-02T22:34:04+00:00"
   },
   {
-   "title": "Apple A1314 sans Fil Clavier Bluetooth Aluminium Mac IMAC Macbook",
-   "price_raw": "35.24 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880172568477?_skw=clavier&hash=itemccee5f8f9d:g:wIAAAeSwAR1rEHLI",
-   "posted_at": "2026-12-02T22:34:06+00:00"
-  },
-  {
    "title": "Mini PC Soyo M4 Power - AMD Ryzen 3 3250C, 8Go DDR4, 256Go M.2 SSD, Windows 11 Pro",
    "price_raw": "127,30€",
    "source": "dealabs",
@@ -639,7 +653,7 @@
    "title": "Samsung RAM DDR4 8Go SO-DIMM PC4-2666V 260 broches M471A1K43DB1-CTD",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227643691962?_skw=ddr4&hash=item35009f13ba:g:3o4AAeSwootrEI8J&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lvwK2zSlGKKp%2B%2FxT7gtbSSfRU02ZD5GOQJImWbHmRr6vkKMXGZpzOKe7jhf7o%2BMiXA9nSRkixraInvGRdV7vZUAWhgdJPQJ7wCl8kCKylsxgruL56PqqH8gN7VnpVYoXJKzVejq6q0gMbzCdCHPLbsKvc7%2F5anSO3ALPgzzlCPiEXIbnszjSImkIhtpKYHT4UctANXnoHcVOOTT1DGf1g0%2BtNsRx1ZZW7NqeZ5NMT%2FbgD5LiO7NIEUcSpG%2FZ%2BKY8IDk4lXUUl4yWBcLWjOONTL",
+   "url": "https://www.ebay.fr/itm/227643691962?_skw=ddr4&hash=item35009f13ba:g:3o4AAeSwootrEI8J&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lvwK2zSlGKKp%2B%2FxT7gtbSSfRU02ZD5GOQJImWbHmRr6vkKMXGZpzOKe7jhf7o%2BMiXA9nSRkixraInvGRdV7vZUAWhgdJPQJ7wCl8kCKylsxgruL56PqqH8gN7VnpVYoXLU3uWmwqxs8iJoKZxaThnRvDEkQl3N%2FN9ao7rJWA76iFLUbDcIvssM%2FffcbsF%2FZbQK%2FyJ9NtxHeYvLsTDVDgBmDTQMAqCgPeXNnZ4I5KvGe%2BAzDv%2BhKSDmU035sNLZ2o--iOCaQfr35allvZ%2BwB8tq",
    "posted_at": "2026-12-02T21:36:36+00:00"
   },
   {
@@ -674,7 +688,7 @@
    "title": "SK hynix RAM DDR4 4Go SO-DIMM PC4-2133P 1Rx8 HMA451S6AFR8N-TF",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227643702475?_skw=ddr4&hash=item35009f3ccb:g:0IUAAeSwiedrEI-d&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l3RQCZG0UgYcX1yghXoNSercr%2BeXGPFciREz65TWy4MBRYQ2Ig%2BwGixUFgNu3QVIW3NRp%2BRn8FCmX2wBYol30%2BBmyv9R3HX8xVw1OhKVxdlvs8qzWu8Pvoz2TyDIV6FIDav9YhezsY3rv9SIMgontjbcuZ9w2V8XJMAi9GM8PV46LXP7gFnKYAM9RrU26DQu2g%2Fq9fjEn8czUYRpWTH%2FhTtD9GRDszeMqsJDAXAYkLX5xKMFmBBOWLdJuRPYIYYFztyQBZswsEmh0A4gKmlate",
+   "url": "https://www.ebay.fr/itm/227643702475?_skw=ddr4&hash=item35009f3ccb:g:0IUAAeSwiedrEI-d&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l3RQCZG0UgYcX1yghXoNSercr%2BeXGPFciREz65TWy4MBRYQ2Ig%2BwGixUFgNu3QVIW3NRp%2BRn8FCmX2wBYol30%2BBmyv9R3HX8xVw1OhKVxdlvs8qzWu8Pvoz2TyDIV6FICp9OQYuyLcgh8O7TuzpgFMoqGRbqM1NJOsEqfo6AltE15UyOmHMOfzRTVyUOgAJRSOpOGZ4Uy61wb27rfz3KbnuxERgeEbRzdP7zUz29x1IL7arMsuCc%2BLgNUemL5yzwpVRzqjeIkL6JZmI%2FhQxcZZ",
    "posted_at": "2026-12-02T21:39:13+00:00"
   },
   {
@@ -688,7 +702,7 @@
    "title": "Micron RAM DDR4 SDRAM 4Go SO-DIMM PC4-2133P MTA8ATF51264HZ-2G1A2",
    "price_raw": "17.22 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227643712235?_skw=ddr4&hash=item35009f62eb:g:6iAAAeSwX2trEJFJ&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kJYFfXt8GSjh920P%2FkiwyXuqJi07gf1dXE1Kfwz3rf3c87naWlRRCl5j9eDJI6UKZKACSN0a0KC9zdOEc7QMNhleH%2FeZdzdIIgQsxcx%2Bm%2B9OkWo8T8G%2BnKNxwBZbQt4%2BRxJJyzullTLjMtfw99DX4l09k6sMJKZGyyX9oNcr0tf3XtbmdseZmTJyAA%2BuwrTutt0SvX3qWz1xp9IreJAMgCgYA8bznX3qQgWJrYUBGvQw4Ns3Jw3wa2Oh1C5Nzm%2FsDQiW61%2BN7a3jcjR8170%2Fhz",
+   "url": "https://www.ebay.fr/itm/227643712235?_skw=ddr4&hash=item35009f62eb:g:6iAAAeSwX2trEJFJ&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kJYFfXt8GSjh920P%2FkiwyXuqJi07gf1dXE1Kfwz3rf3c87naWlRRCl5j9eDJI6UKZKACSN0a0KC9zdOEc7QMNhleH%2FeZdzdIIgQsxcx%2Bm%2B9OkWo8T8G%2BnKNxwBZbQt4%2BRh%2BMVuIynWeyg%2Ft%2FvAZ5a%2B%2F4WT7Y%2FPUt3GFSvdJ%2FiUHvMASm9EPNnvGYywxGHQrqXZYH2h40sggMN%2F0N4DQesGg0hLtOnNUHhM0fYIUz1%2BeqYTjihEOnLr1UbI09T4zlYTc%2B8CcP01fPD2ojGJ62Sy",
    "posted_at": "2026-12-02T21:46:32+00:00"
   },
   {
@@ -702,21 +716,21 @@
    "title": "SK hynix RAM DDR4 8Go SO-DIMM PC4-2666V 260 broches 1Rx8 HMA81GS6CJR8N-VK",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227643677118?_skw=ddr4&hash=item35009ed9be:g:xMcAAeSwBLVrEI4B&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7n27JjP7a1zTpkGnSaGXH0zQ0qycDfCS7hZ6QEnm2W1ZG1d2B8LIE%2BzdobGCrmkwBWqmNwb8THrbfc5ThQ7dz8%2FcCzuqz7DKF%2FPKG5pjlT1ZrfMqFr7k%2Bjg6wPvaGwwNRem0VLqpPN1mLmz840cESdSUxixAKy%2FxUBeqzTuuLeRbZl1Dvhai%2B6tED6lHj7Vaua%2BY3tVFk%2FF%2FOeU1YU%2BMEwWIFB1sqnHg8CY04vAjYu0SNfK5eZMk%2F9PSaQYOE21vqcRMtVlRogODfBy9%2FqzRD%2BU",
+   "url": "https://www.ebay.fr/itm/227643677118?_skw=ddr4&hash=item35009ed9be:g:xMcAAeSwBLVrEI4B&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7n27JjP7a1zTpkGnSaGXH0zQ0qycDfCS7hZ6QEnm2W1ZG1d2B8LIE%2BzdobGCrmkwBWqmNwb8THrbfc5ThQ7dz8%2FcCzuqz7DKF%2FPKG5pjlT1ZrfMqFr7k%2Bjg6wPvaGwwNReOPE6Aqrp0q1iUaH%2F0gB8fuhNYkwMT2cpHJtovAbQJSRtYjClfvj4LtALTFDvqj4brLu7P6bQr9B%2BX4tS2hcOjV7RIi%2FDa4FwxmqWwRUHvpNPJ%2FrbbER3YmTHy35wsVkm0gLBypXVLiTuYkfxvjdQj",
    "posted_at": "2026-12-02T21:31:58+00:00"
   },
   {
    "title": "Samsung RAM DDR4 8Go SO-DIMM PC4-2133P 260 broches M471A1G43DB0-CPB",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227643669915?_skw=ddr4&hash=item35009ebd9b:g:epEAAeSwQ9ZrEIy2&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kB1HwSRItgRfrlomyy%2B6nxrDM4XH7Aee9LK30uf7sNDT93MMnA2yC%2B5zsccJC4cyG6VoT%2FU4nSfnwuxMku%2B9elFImSTjkxbLVV6NZ30TldNDedMo8pUVJNN3rSONw4Jh50LPRiTOiH5S0hqntb3QidzP5KautoEvKrsS1c%2BYSAUyb6Q3rbxIWaha%2Fqvp%2Bxze0HwgWFyJ1eyNrpDJUBB0hh49bLYvvuT1tKQTAqY1ZG1avVTUmpHn8a6NgntYjcYtB%2FBnlumNRZTvi9Y%2BEpeK7r",
+   "url": "https://www.ebay.fr/itm/227643669915?_skw=ddr4&hash=item35009ebd9b:g:epEAAeSwQ9ZrEIy2&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kB1HwSRItgRfrlomyy%2B6nxrDM4XH7Aee9LK30uf7sNDT93MMnA2yC%2B5zsccJC4cyG6VoT%2FU4nSfnwuxMku%2B9elFImSTjkxbLVV6NZ30TldNDedMo8pUVJNN3rSONw4Jh6l7z1b04GTeibnvzYVOLrNznQmZ961lPOs%2BTfpPJV4TSHHJgQ1H%2FxmNFljLnidxGd8rprC72SKR%2Ff1sksiIaIbJvZWqqqQr%2FX2Fte0SGN3WVuR%2BSE7NkADNVwnhxiGWF1zWSPuhuxZ%2B5B4yP%2FnTr6t",
    "posted_at": "2026-12-02T21:27:32+00:00"
   },
   {
    "title": "Samsung RAM DDR4 8Go SO-DIMM PC4-2400T 260 broches M471A1K43CB1-CRC",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227643650231?_skw=ddr4&hash=item35009e70b7:g:tXsAAeSw~7hrEIvQ&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lp%2B5Dc1d0V%2BVfqR27FrZouFJ8%2BD0MA%2F280HlY870iw72T9JqWGRqFDyXaIqsR%2FKsxX4R0DoGCM0V6DUaNb9kL%2BTagtfwq6NL%2FXS4g0DKPGJte%2FyKpwTUaeJmVJEJwTIlbuwUR1%2F93V0ReRmjDNdswgc0k7CZL2iWngsieOHQ9EzaEkfEK5xqnIvOZanz289QFZ6zMpcLbVpRxCgm8tbZlEv57g--KVqQBVNHuBW1Brut6QjZzCDfhlx0Yffhw%2BFAbbPL9ch9P0J1%2Bn%2BAur72mZ",
+   "url": "https://www.ebay.fr/itm/227643650231?_skw=ddr4&hash=item35009e70b7:g:tXsAAeSw~7hrEIvQ&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lp%2B5Dc1d0V%2BVfqR27FrZouFJ8%2BD0MA%2F280HlY870iw72T9JqWGRqFDyXaIqsR%2FKsxX4R0DoGCM0V6DUaNb9kL%2BTagtfwq6NL%2FXS4g0DKPGJte%2FyKpwTUaeJmVJEJwTIlaktQb9oxzcZaVhlw8OeobwPLbMqKx7Ehwf1v3%2B5%2Bq1BT%2F2BLVZRIPYXzwl%2BmSqkHjNcpLlr0Bn%2F1vII%2B0Cgx3biQNaMzhnHcd4ebWOiyeVameyc4gW6n6YQgqEPuzU1bM1xH1u8nuP3%2BN1p7WdqiEh",
    "posted_at": "2026-12-02T21:22:38+00:00"
   },
   {
@@ -730,7 +744,7 @@
    "title": "Ramaxel RAM DDR4 4Go SO-DIMM PC4-2400T 260 broches RMSA3270MB86H9F-2400",
    "price_raw": "27.46 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227643627614?_skw=ddr4&hash=item35009e185e:g:p~YAAeSw~6FrEImC&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7njkHhv7SiHd3cR4dlqoxjZLwX5w%2FzhZgdvEI%2Ba9jzfEKryUFSyJC0%2BYV9EdS6ik1Rpi759N5hmOW98HfYCSDCq%2FbNWxUImhvUBsb3YdTO%2FdCPFh8qM2JD4prBU6CTmvEKViP0hLYsExpWBlvFTewdg50AmxEtl2Z0kIvqWCQXbT2d9HxGU8fJL8Sa51D0VAQE%2B2FxzBzBH%2BBlMLDkSrF7%2BaCDXZh1rjATyHlUWxY0SCNJ3hdKwv4WesYNvYiGyLualtevO%2BNWmhM%2BmgliBT2ib",
+   "url": "https://www.ebay.fr/itm/227643627614?_skw=ddr4&hash=item35009e185e:g:p~YAAeSw~6FrEImC&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7njkHhv7SiHd3cR4dlqoxjZLwX5w%2FzhZgdvEI%2Ba9jzfEKryUFSyJC0%2BYV9EdS6ik1Rpi759N5hmOW98HfYCSDCq%2FbNWxUImhvUBsb3YdTO%2FdCPFh8qM2JD4prBU6CTmvEI6Ljnn5Fl60v0PfyIMgyfB6%2FFHTMx8xD6bBRi%2BAsIKhu959a%2F10BcdAsbik3aK0s8L6fFzBFXnLYNUUCoPydSq2AcC%2F6uHtwER2eFHiK8NMBwkO0dF2sZBIE%2F8I%2FZVhooQabTAFQHQwzUe703MUitz",
    "posted_at": "2026-12-02T21:12:11+00:00"
   },
   {
@@ -758,7 +772,7 @@
    "title": "SK hynix 8Go DDR4 SO-DIMM PC4-3200AA 260 broches HMAA1GS6CJR6N-XN",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227643618734?_skw=ddr4&hash=item35009df5ae:g:kN0AAeSw0T1rEIdr&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nsr50RRzZ188MvbobcUCmz51QWb0a6Y8RvVC4rxPISF8caqQoD58xam3b1vkrs9tJJ9C0mvDdNge9FMm%2FeXyp%2Fv5mTt01BO3mF7WTLnFQ2AEOmUL5p27TWIbUpoGxqsZ8pbXKtGeN6nx0gd8cy%2F8b7hs6v6mcHsxfaozsYUk9ayImI3njHP2bLwHTMiDyH6wKFH4y6xsVxTP8dnZrWWAPPQOY3Pc7yn5R7yBTC5yKADf2pafU4hykkHsuCovCT7dA2wOHsh00Q3JwV7vnk%2Bafd",
+   "url": "https://www.ebay.fr/itm/227643618734?_skw=ddr4&hash=item35009df5ae:g:kN0AAeSw0T1rEIdr",
    "posted_at": "2026-12-02T21:04:10+00:00"
   },
   {
@@ -800,7 +814,7 @@
    "title": "Lot de 2 ventirads Noctua NH-U9DX (Socket LGA 771) + ventilateurs NF-B9",
    "price_raw": "45.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960265853667?_skw=ventirad&hash=itemdf944e1ae3:g:p-EAAeSw9~JrEHBk&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7njqf4ZbmehIfVWW%2BvL9gsJHJ0k3nRfezCBWuG2NZrbQQ%2Fx2z1oWyCPRAbylHfqAv732JotlQc5oPTi6hprytn75bT8uIBaD7tyx7y47IyVbjRgt%2FzFvRER8XoAStTu%2F9DLAbo%2FGU5z20Klu10kc0j6fVF9N0sOK7u6Dp7zUa7xCuIOITMMjTn%2Bvxz1u2OofZ0FOzi%2BkQfZgueQkqwhB9JCVLB7eq5QeNkfMpy1fEa%2FbpXl4BYO3FBg4i9i4BWy5QXupFxb7TLRWG0OmR4bYZjkOa4DUaBGP04eypOjoxGr8g%3D%3D",
+   "url": "https://www.ebay.fr/itm/960265853667?_skw=ventirad&hash=itemdf944e1ae3:g:p-EAAeSw9~JrEHBk&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7njqf4ZbmehIfVWW%2BvL9gsJHJ0k3nRfezCBWuG2NZrbQQ%2Fx2z1oWyCPRAbylHfqAv732JotlQc5oPTi6hprytn75bT8uIBaD7tyx7y47IyVbjRgt%2FzFvRER8XoAStTu%2F9DdAsXm30svx%2FZ7sHF5bx6M1GpUB8ot2ZvuVqe8EB1jhhJQAa9bO3TivdwLA3SWp--ZvFMdKeZIkASnULHHV7v6ANV0ggOS0h%2FCYQLYbaOoRXF2Kc0FZK%2FaciAiLGxUs5rD4eaEXPPkdIlmQSsIP%2B0GByWLu3%2BDjqIanLS3asSvHw%3D%3D",
    "posted_at": "2026-12-02T19:28:14+00:00"
   },
   {
@@ -823,13 +837,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147709855735?_skw=processeur&hash=item22643187f7:g:DbgAAeSwpctrEFkV",
    "posted_at": "2026-12-02T15:02:11+00:00"
-  },
-  {
-   "title": "Dell Alienware Aurora R6 Motherbaord IPKBL-SC REV A00- 07HV66 -Fully fonctionnal",
-   "price_raw": "83.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840178260455?_skw=carte+m%C3%A8re&hash=itemc39e86d9e7:g:KIcAAeSw7-tpwah8&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n%2FdWmgMLsbPaDJ9AlsTPRxFNH7HnDP7uMOjcXW%2BZaqE%2BCAGHmUCB7vGrXYZP5VZo0OOB4gEQ%2FgA0yAwSjSea0Z%2BQXWp64g%2Bx1MqYA3vo7sTGfwh1VMgBRvOJc03%2FB1V40S3H0sNdkeN6tmR1rE5R6o7Xo7tBm9qy4Jmt9%2FrtxEIF3eE8wBCwF7yAlCfPL9lAgPWv93%2FxaEnZgZu2LQHPeK2Kv9tsGk%2BJ1YNtdNaRulsH7iBPiilnVZeM%2BgPxZK478mEZ1zm33c%2F1g44eV1nFrU8NllSZNrgrVjmB3lCFm89g%3D%3D",
-   "posted_at": "2026-11-30T09:00:32+00:00"
   },
   {
    "title": "KONIX NEUF Clavier Drakkar NIFLHEIM Hybrid",
@@ -928,13 +935,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287771893221?_skw=ddr5&hash=item43008a9de5:g:nIYAAeSwV5NrDs1B",
    "posted_at": "2026-12-01T13:35:59+00:00"
-  },
-  {
-   "title": "SAMSUNG Ecran PC Gaming 32’’ Odyssey G5 G50F QHD 180Hz",
-   "price_raw": "208.88 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287773927156?_skw=%C3%A9cran+pc&hash=item4300a9a6f4:g:5B4AAeSw3B9rD~UU",
-   "posted_at": "2026-12-02T10:38:07+00:00"
   }
  ],
  "stats": {
