@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-02T13:38:00Z",
+ "generated_at": "2026-12-02T14:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 345,
-   "last_ok": "2026-12-02T13:38:00.683839+00:00"
+   "items": 346,
+   "last_ok": "2026-12-02T14:08:00.622582+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 383,
-   "last_ok": "2026-12-02T13:38:00.683839+00:00"
+   "items": 386,
+   "last_ok": "2026-12-02T14:08:00.622582+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-02T13:38:00.683839+00:00"
+   "items": 56,
+   "last_ok": "2026-12-02T14:08:00.622582+00:00"
   }
  },
  "watchlist": [
@@ -41,6 +41,23 @@
  ],
  "opportunities": [
   {
+   "title": "Barrette Memoire RAM 8 Go DDR4 2400 MHz PC4-19200U DIMM Micron PC Bureau OK",
+   "model": "RAM:DDR4-8Go-2400",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 12.0,
+   "shipping_eur": 1.99,
+   "effective_eur": 13.99,
+   "median_eur": 35.0,
+   "discount_pct": 60.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · aantle_swlarz (100,0 %, 156 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377696089506?_skw=ddr4&hash=item57f070f5a2:g:ooIAAeSw89drEBMc",
+   "posted_at": "2026-12-02T13:38:48+00:00"
+  },
+  {
    "title": "Mémoire Lexar SODIMM DDR4 RAM 8 Go 3200 MHz (Frontaliers Belgique)",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -58,23 +75,6 @@
    "posted_at": "2026-11-26T21:11:46+00:00"
   },
   {
-   "title": "SSD NVMe M.2 2280 PCIe 3.0 x4 128Go 256Go 512Go 1To 2To Disque Dur Interne Neuf",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 66.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 66.99,
-   "median_eur": 149.99,
-   "discount_pct": 55.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · mazkar55 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEHP3YRBZgDi7fYdlWpLq%2FYfoAqNwb55TvrOVDdSPSX5VwzeuPkm%2BG2KKeOfrXImlO1qW4co4Cj5Of0km8whPR9E70acR%2FeDHCQY1E5s2SwFNT7fqFUqTtDAeu9oSy7s6DNJut1y12b8NJ5pHd3zpd5g",
-   "posted_at": "2026-11-19T18:54:22+00:00"
-  },
-  {
    "title": "Écran PC gaming 27\" AOC Q27G42ZE - QHD Fast IPS, 240 Hz (260 Hz OC), 0,3 ms",
    "model": "MON:27-QHD-240Hz",
    "category": "MON",
@@ -90,6 +90,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-27-pouces-aoc-q27g42ze-qhd-fast-ips-240-hz-260-hz-oc-03-ms-3469743",
    "posted_at": "2026-11-26T07:39:01+00:00"
+  },
+  {
+   "title": "Barrette Memoire RAM 4 Go DDR4 2400/2666 MHz DIMM Kingston PC Bureau Testee OK",
+   "model": "RAM:DDR4-4Go-2400",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 6.0,
+   "shipping_eur": 1.99,
+   "effective_eur": 7.99,
+   "median_eur": 15.94,
+   "discount_pct": 49.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · aantle_swlarz (100,0 %, 156 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377696110294?_skw=ddr4&hash=item57f07146d6:g:W1MAAeSwgpdrECEx",
+   "posted_at": "2026-12-02T13:47:44+00:00"
   },
   {
    "title": "Écran PC gaming 27\" AOC Q27G42ZE - QHD Fast IPS, 240 Hz (260 Hz OC), 0,3 ms",
@@ -224,7 +241,7 @@
    "suspect": false,
    "merchant": "eBay · amilthon44 (100,0 %, 718 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B%2FEz17lWrm3wBdmTDaf2%2BlJJOIEDgkL9wRzz501DPrSb4hbksZ5JWl7mRuWspTCJNHa9UVAL99mSMErUM%2B%2F7bDx%2FLfz2J0HMuNQ14kRSsK76XYRO0Fi2mlXTWqSIZjLJ91DYdbHvJwgQZaaIh%2FikHgHE1%2BV8K%2BbRxCvaYwTqjm8eg%3D%3D",
+   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B%2By92B49SEu4YrvyIO9re%2F7T3VuryFTNFYo%2FzgtEVrCLz1hlFF9%2FC55f%2BAEmdMuUpvpRQcc%2FybvhG2OfuzWEoH%2FL10%2FZKn3mObquefF%2BRrtOY7U27%2FlOqQ0XHPhPxFi5ahDXvVJfxlbkI55RUPuSCkyp%2FcZJsYXaget9oKMIY5VyA%3D%3D",
    "posted_at": "2025-03-08T16:56:06+00:00"
   },
   {
@@ -262,23 +279,6 @@
    "posted_at": "2026-11-30T10:08:33+00:00"
   },
   {
-   "title": "SSD 2.5\" Crucial BX500 1To - quasiment neuf",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 78.7,
-   "shipping_eur": 3.0,
-   "effective_eur": 81.7,
-   "median_eur": 128.0,
-   "discount_pct": 36.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · sof95 (100,0 %, 435 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257881987996?_skw=ssd&hash=item3c0af6db9c:g:O6IAAeSw9~JrD~67",
-   "posted_at": "2026-12-02T11:22:58+00:00"
-  },
-  {
    "title": "disque dur SSD Interne,  2,5\" SATA III 6Gb/s SSD 128Go | 256Go | 512Go pour Pc",
    "model": "SSD:SATA-128Go",
    "category": "SSD",
@@ -292,7 +292,7 @@
    "suspect": false,
    "merchant": "eBay · bonoitec-france (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/375566480269?_skw=ssd&hash=item577181b38d:g:yaQAAOSwt29m1KL1&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGYl5uewTlfcyDsnU05NMTiCWZY0R1LytosgoUO4z9Mkx458kCbpXnwWa0M67dil2KuKjH96a22ByfFsEt1O%2BHsCfPX5g3d%2FmjUOYQP5OpNbQFB%2FOIVXuVasPdISlL%2B7E%2BVNnVAlpo3u%2BXl4o%2FqQp1TaLDgatEGwmZnmOSzLyF4%2B8b003AeO7CA1Yl1eDyZETU945T%2BteLaTBmiCZy%2FDmB%2BrY5yqrEKUh5ra70XnrG6ORu9ymnm9uZSpjIq6saW2f8d0jFQbKgeNG8VcxFn72b",
+   "url": "https://www.ebay.fr/itm/375566480269?_skw=ssd&hash=item577181b38d:g:yaQAAOSwt29m1KL1&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGYl5uewTlfcyDsnU05NMTiCWZY0R1LytosgoUO4z9Mkx458kCbpXnwWa0M67dil2KuKjH96a22ByfFsEt1O%2BHsCfPX5g3d%2FmjUOYQP5OpNbQFB%2FOIVXuVasPdISlL%2B7FgJlAnLt06KtrbtzTrCTH08Vzt8RYY29g%2FCU%2BuxylkqOeFuRIb7zEtbpogIgQf2gVRQrSu2t7IYVqR0fhdRKq8R0ATO1nbnQZeDWI9%2FPPiUpbUuZCq3U%2BVfMW%2FdMGzjNzQagJWKzyMkW%2BjR6hiUelt",
    "posted_at": "2024-08-01T00:18:40+00:00"
   },
   {
@@ -432,6 +432,23 @@
    "posted_at": "2026-11-21T20:54:35+00:00"
   },
   {
+   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 23.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 23.0,
+   "median_eur": 29.05,
+   "discount_pct": 20.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · rajasud22 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
+   "posted_at": "2026-09-12T22:24:41+00:00"
+  },
+  {
    "title": "Disque dur NVMe M.2 PCIe Gen4 DigiEra - 1TB, 5100MB/s (vendeur tiers)",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -447,23 +464,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/digiera-1tb-nvme-m2-pcie-gen4-3471234",
    "posted_at": "2026-11-27T04:24:07+00:00"
-  },
-  {
-   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 23.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 23.0,
-   "median_eur": 28.68,
-   "discount_pct": 19.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · rajasud22 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
-   "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
    "title": "Alimentation PC 500W FSP Fortron HEXA+ 500 - Format ATX Standard",
@@ -483,23 +483,6 @@
    "posted_at": "2026-12-02T11:05:44+00:00"
   },
   {
-   "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
-   "model": "RAM:DDR4-8Go-2400",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 26.7,
-   "shipping_eur": 2.78,
-   "effective_eur": 29.48,
-   "median_eur": 35.94,
-   "discount_pct": 18.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 129 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
-   "posted_at": "2026-10-03T18:54:25+00:00"
-  },
-  {
    "title": "SSD Crucial BX100 500 Go (CT500BX100SSD1) – 2,5\" SATA –Mémoire MLC – Santé 100 %",
    "model": "SSD:SATA-500Go",
    "category": "SSD",
@@ -513,7 +496,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYioNSmxMoZLefsrIQtBtRrrCYblRJJz7JVuAbpVnelTE6SNjwWJLmc1xFZn8kPQdDXR8oGOq5Zc3gP7gfkpA9myswafCZhMTq%2BFqoQzkOKxla0Ar0GTZ6Cvd14EfgnPqvIl4rAl3pudKwamnbSOjnMC",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYgNddM0CAplzNaRb01Dx43XDgd1h%2FTifs692kx3usY0Tux%2FjUGTfjtkJYWpD1BVJ2NMoxGY--uZv%2F6sNiWGReFOLgHy6KqaQNUyBQ1t%2FNbaI31OCKAxH6Q1IDV2OtBSgm5f6mNyJUeGvdjQFwGLJIR7",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -551,6 +534,23 @@
    "posted_at": "2026-11-27T19:52:29+00:00"
   },
   {
+   "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
+   "model": "RAM:DDR4-8Go-2400",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 26.7,
+   "shipping_eur": 2.78,
+   "effective_eur": 29.48,
+   "median_eur": 35.0,
+   "discount_pct": 15.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · letresup (100,0 %, 129 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
+   "posted_at": "2026-10-03T18:54:25+00:00"
+  },
+  {
    "title": "Gigabyte B360M AORUS PRO",
    "model": "MB:B360",
    "category": "MB",
@@ -586,6 +586,41 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Volant Logitech G G29 Driving Force pour PS5, PS4, PC et Mac",
+   "price_raw": "169,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/logitech-g-g29-driving-force-volant-ps5-ps4-pc-et-mac-3477107",
+   "posted_at": "2026-12-02T13:56:10+00:00"
+  },
+  {
+   "title": "Carte Graphique NVIDIA GeForce GTX 1660 Ti 6 Go GDDR6 PCIe HDMI DP DVI Testee OK",
+   "price_raw": "75.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377696140442?_skw=carte+graphique&hash=item57f071bc9a:g:CdgAAeSw7oNrECM7",
+   "posted_at": "2026-12-02T13:59:13+00:00"
+  },
+  {
+   "title": "Philips Écran PC 22\" écran plat noir, modèle 22EIL VGA D-Sub et DVI-D (moniteur)",
+   "price_raw": "41.77 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267861130220?_skw=%C3%A9cran+pc&hash=item3e5dc47bec:g:SPgAAeSwCclrEB3W",
+   "posted_at": "2026-12-02T13:36:32+00:00"
+  },
+  {
+   "title": "Hikvision Écran PC 21,5\" IPS LED Full HD 100 Hz HDMI 8 ms",
+   "price_raw": "89.66 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366854377937?_skw=%C3%A9cran+pc&hash=item556a3991d1:g:wJsAAeSw9fpp3P7F",
+   "posted_at": "2026-12-02T14:01:23+00:00"
+  },
+  {
+   "title": "Écran PC Hikvision 27\" IPS LED Full HD 14 ms HDMI VGA",
+   "price_raw": "117.81 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198840045438?_skw=%C3%A9cran+pc&hash=item2e4bca4f7e:g:fnsAAeSwkxNp3Po~",
+   "posted_at": "2026-12-02T14:01:24+00:00"
+  },
   {
    "title": "Batterie Enduro Gopro Hero 13",
    "price_raw": "12,69€",
@@ -716,21 +751,21 @@
    "title": "Boîtier PC Desktop SilverStone SST-GD08B USB 3.0 Grandia Noir",
    "price_raw": "149.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307289394447?_skw=boitier+pc&hash=item478be00d0f:g:zJ8AAeSwIuxq~ZR5&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kb82SJxxi3OUN5MyRUmAHOi72yi9Ajat4kBGwfRKobGaL9xZcqFYc0aMI5uNHntqfJP5dOhPyCKIKctClAOX9w%2BSoa%2FlennA6fIwl9PPsatQ9s1LNqTZL1%2F7qqPBZSOsgB%2BW1pcvQXPKrVaGARWf41uezv2VKW09WX47Zhz8uMrGvU4%2FA7LTKD3osMzXdpaXHQ3dSGAJ0WAEU5OINhSLSpCPu3bBemJHz%2FK5SACLY4yR3IPub01hFHtLtC7DU%2BvGRrfkrg08BZ%2BnYNmuECJcJlrXAUUKTUsL8GTCcGejLS7Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/307289394447?_skw=boitier+pc&hash=item478be00d0f:g:zJ8AAeSwIuxq~ZR5&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kb82SJxxi3OUN5MyRUmAHOi72yi9Ajat4kBGwfRKobGaL9xZcqFYc0aMI5uNHntqfJP5dOhPyCKIKctClAOX9w%2BSoa%2FlennA6fIwl9PPsatQ9s1LNqTZL1%2F7qqPBZSOsgW7bGKciM09ATs9%2FkCncklWfdkyeEUhg6EsbE3JPaBJ5BGJnu1IyswXOZZIXj5mV6kpNDIuMLeNsahyrscO5uNz2%2BU%2BYGCc0Lr7mpzS2yDB9J7Xm4wY4gflGQ3X8%2FSzPdTpqaS2aUu9yA7ge%2FVJ9D9WJ67Mguz%2B9yKjNoNaFxexw%3D%3D",
    "posted_at": "2026-11-18T20:45:03+00:00"
   },
   {
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257496954544?_skw=alimentation+pc&hash=item3bf403b6b0:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nuiUjVHEgrG2YzIej4EDHEEKuVjYwwhzHnoQc%2BeoLFLvRzt3ED7%2FmoA3YDySUpDrBxUOFx4w6dnZsyTzQrysjJxKq4UTZJz%2BovccVoeDNMZKmfto%2FWHT%2FlEr8yQcdYxXrqIlWlai0SkyuAzdQFKwHU%2BP2Y9DPiiCU3mQZlA2bIupgSMWHZs%2B4juFtYfobLT2VxWm8ZX%2Fs7usgCGCfInTdWPmHab7bYd1AJ%2Fb77elFNZcZo3e%2FXRWFtqqkvTn84KxYPmvZyfHSKal0aiibnMxydRrgZBrb2A7bz%2FQyz8ieUWw%3D%3D",
+   "url": "https://www.ebay.fr/itm/257496954544?_skw=alimentation+pc&hash=item3bf403b6b0:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nuiUjVHEgrG2YzIej4EDHEEKuVjYwwhzHnoQc%2BeoLFLvRzt3ED7%2FmoA3YDySUpDrBxUOFx4w6dnZsyTzQrysjJxKq4UTZJz%2BovccVoeDNMZKmfto%2FWHT%2FlEr8yQcdYxXqG6OSEjuUaOiVmJ2oYavtWCGHXBOlO0PJrfLcBgci30tdRu95CzhS8qYAQVEjFcqxyp2a9g6RpkiNmQT2S%2Fq92RZ4xJ5Byw7Qlk1pOdXKdqVFH9gstmpL8evbF0sgTrZL5w4wJFQHmsLncu%2FI%2FhNBDTqK8lX3x8pdf%2FFPtgMYlNQ%3D%3D",
    "posted_at": "2026-05-08T07:28:00+00:00"
   },
   {
    "title": "Carte graphique Sapphire ATI Radeon HD 3650 512 Mo GDDR3 PCI Express 2.0 neuve",
    "price_raw": "37.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/800990888143?_skw=carte+graphique&hash=itemba7ec700cf:g:xswAAeSwLNVrD0-i&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nEnoZLiCg4Gg2hVuNNQ%2Bql91ZI1MvyAc2ghiHGM33nDJznopyFjpxLjkaDkK2JNkoEWjvEerTgY3qjOdXeXLt3167LkaNfgC2wY%2FXJvF5O0%2FHFzZrDJeLNlxLs0%2F5rncqo%2Bodw%2FKkBfLfh4F0PNRQ8LBal51VpZ%2BT4KeKMkaLN9%2Fi22cfZBQz7N68kowxEencSessqD08EVlcKTpnXqx5bRJZ%2BZlbZFfLS9a2s61iPLxB5zKiIQeaoZZpdauJcYEddxYR7C2QwREOjOwJx5RcecBd%2Bbw1vdL3vaJcZZ6MXSg%3D%3D",
+   "url": "https://www.ebay.fr/itm/800990888143?_skw=carte+graphique&hash=itemba7ec700cf:g:xswAAeSwLNVrD0-i&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nEnoZLiCg4Gg2hVuNNQ%2Bql91ZI1MvyAc2ghiHGM33nDJznopyFjpxLjkaDkK2JNkoEWjvEerTgY3qjOdXeXLt3167LkaNfgC2wY%2FXJvF5O0%2FHFzZrDJeLNlxLs0%2F5rncqMZsqqneyJICG0Qq3Y4XW62bQhovvRIutwzJzP%2BbWFFxsg1onnRTjsRz%2FlEXaLdC3Y1Zw4Chs0YXNkmr7lna7MLA9hakJwDeStjaILKiBBy0hmLWnG36PMZZ46goSL%2FNWakXhGAigyn1RsdpkKRSkBqrdxTqhrRHOVB5ctIlPMFw%3D%3D",
    "posted_at": "2026-12-01T22:56:35+00:00"
   },
   {
@@ -793,7 +828,7 @@
    "title": "Thermalright Peerless Assassin 120 SE ventirad CPU 6 caloducs double",
    "price_raw": "73.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920206357254?_skw=ventirad&hash=itemd64092b306:g:kqIAAeSw-RZrDv~0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k6Sz3hzZADA%2B1H42b5VYL3Xztir1f8POaMq5U3YfzX3tzMYgHZVGZBY9UTJMKt6ZQPE%2BZzMIDmCzeIz3JwZrqIrInFyPmGLkrYY6BZzRrqAyK3HnNPAcu4y4JyybOfs7US6YyQQhKQzkqB3OFLdHZycWkpCj1vpPRyf5I7D94%2FXQgMsB7%2Byd0W1GxK4KOm0LeTFZskXTopxw%2Bt4LYgYwLqbYrRXzWz6Xf0wMersaFOUPmTpobytwXMOUxrBqx19HjeS5UHLvJV7T00FuTcSXL%2FtjCIE0S13wz5sL7a457sbg%3D%3D",
+   "url": "https://www.ebay.fr/itm/920206357254?_skw=ventirad&hash=itemd64092b306:g:kqIAAeSw-RZrDv~0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k6Sz3hzZADA%2B1H42b5VYL3Xztir1f8POaMq5U3YfzX3tzMYgHZVGZBY9UTJMKt6ZQPE%2BZzMIDmCzeIz3JwZrqIrInFyPmGLkrYY6BZzRrqAyK3HnNPAcu4y4JyybOfs7WnGwD8mmBNeyT65LEIIFo8sSqmFjwLYLVhjNRQGdpCwEUhuG%2FkkUJCAo9t%2Fu8w0BJt7FWaV7cIKGX7BUMfWCnomT8Vc08bJ2VFJfpCexZC1pfWJUYpx%2FsbsobDQ2nHDHvHQY4J4afKnXf4CFZXMjaU1NEz%2Fsrvvvul9VR97%2BuDFw%3D%3D",
    "posted_at": "2026-12-01T17:12:31+00:00"
   },
   {
@@ -860,13 +895,6 @@
    "posted_at": "2026-12-01T12:02:33+00:00"
   },
   {
-   "title": "Alimentation PC ATX Modulaire CORSAIR RM750e (2025) - Compatible ATX 3.1 et PCIe 5.1",
-   "price_raw": "65,36€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/alimentation-pc-atx-modulaire-corsair-rm750e-2025-compatible-atx-31-et-pcie-51-3476119",
-   "posted_at": "2026-12-01T11:36:07+00:00"
-  },
-  {
    "title": "Ecran PC Incurvé 40\" Samsung G7 LS40FG756EUXEN - VA 5K",
    "price_raw": "604,94€",
    "source": "dealabs",
@@ -907,38 +935,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/377692229988?_skw=ventirad&hash=item57f0361164:g:iaQAAeSwUJJrDos9",
    "posted_at": "2026-12-01T08:55:27+00:00"
-  },
-  {
-   "title": "Webcam Ugreen - 2K, 30 FPS, 2 Micros, Rotation 360°, Cache Intégré (Vendeur tiers)",
-   "price_raw": "22,74€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/webcam-ugreen-2k-30-fps-2-micros-rotation-360-cache-integre-vendeur-tiers-3475897",
-   "posted_at": "2026-12-01T07:49:35+00:00"
-  },
-  {
-   "title": "Souris sans fil Logitech M705 Marathon",
-   "price_raw": "22,19€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-logitech-m705-marathon-neuve-autonomie-3-ans-molette-debrayable-3475880",
-   "posted_at": "2026-12-01T06:51:47+00:00"
-  },
-  {
-   "title": "Switch HDMI KVM Ugreen - 2 Entrées, 2 sorties, 8K 60 Hz, double affichage, 4 ports USB 3A1C 5 Gbps (Vendeur tiers)",
-   "price_raw": "69,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/switch-hdmi-kvm-ugreen-2-entrees-2-sorties-8k-60-hz-double-affichage-4-ports-usb-3a1c-5-gbps-vendeur-tiers-3475806",
-   "posted_at": "2026-12-01T06:33:00+00:00"
-  },
-  {
-   "title": "Samsung 8Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
-   "price_raw": "34.92 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860191381158?_skw=ddr4&hash=itemc84766d6a6:g:BzoAAeSwyw1rDeO3",
-   "posted_at": "2026-11-30T20:59:45+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1671,
-  "models_with_reference": 74
+  "listings_seen": 1673,
+  "models_with_reference": 75
  }
 }
