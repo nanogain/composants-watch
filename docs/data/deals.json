@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-03T19:38:00Z",
+ "generated_at": "2026-12-03T20:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 345,
-   "last_ok": "2026-12-03T19:38:00.666644+00:00"
+   "last_ok": "2026-12-03T20:08:00.677633+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 368,
-   "last_ok": "2026-12-03T19:38:00.666644+00:00"
+   "items": 371,
+   "last_ok": "2026-12-03T20:08:00.677633+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-03T19:38:00.666644+00:00"
+   "items": 80,
+   "last_ok": "2026-12-03T20:08:00.677633+00:00"
   }
  },
  "watchlist": [
@@ -73,23 +73,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/lexar-sodimm-ddr4-ram-8-go-3200-mhz-memoire-pour-ordinateur-portable-sodimm-260-pin-so-dimm-memoire-ram-memoire-haute-performance-3470921",
    "posted_at": "2026-11-26T21:11:46+00:00"
-  },
-  {
-   "title": "SSD NVMe M.2 2280 PCIe 3.0 x4 128Go 256Go 512Go 1To 2To Disque Dur Interne Neuf",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 66.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 66.99,
-   "median_eur": 149.99,
-   "discount_pct": 55.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · mazkar55 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEEr9Ogu1kQ%2B%2FNc6GSg5YFtx2BXZadOVU0WUxSMObVm0JnPufOsP%2Fg9SLgL3ftGO7MPXt5p2IMkvoV6lnT94nC8juhyFWOdFjOD9%2BWB6wZKtbaznZjW8tgY2nqxJztTHmU8yrrgUD4Sy2Wbnh5o8upDr",
-   "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
    "title": "Carte mère Asrock B760M-H2/M.2 DDR5",
@@ -398,6 +381,23 @@
    "posted_at": "2026-12-01T15:59:53+00:00"
   },
   {
+   "title": "MSI B360M MORTAR",
+   "model": "MB:B360",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 89.0,
+   "shipping_eur": 8.99,
+   "effective_eur": 97.99,
+   "median_eur": 127.99,
+   "discount_pct": 23.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · celercards (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
+   "posted_at": "2026-11-23T23:43:58+00:00"
+  },
+  {
    "title": "Kingston NV2 1 To SSD M.2 2280 NVMe PCIe 4.0 SNV2S/1000G - Occasion testé",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -447,6 +447,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
    "posted_at": "2026-11-26T18:40:22+00:00"
+  },
+  {
+   "title": "Carte mère Gigabyte Z790 EAGLE AX DDR5 LGA1700 ATX WiFi 6E 12/13/14...",
+   "model": "MB:Z790",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 149.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 149.0,
+   "median_eur": 188.45,
+   "discount_pct": 20.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · estacomonuevo (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336926551719?_skw=carte+m%C3%A8re&hash=item4e72632ea7:g:9rYAAeSwz-lrEHqt",
+   "posted_at": "2026-12-02T20:08:06+00:00"
   },
   {
    "title": "Disque dur NVMe M.2 PCIe Gen4 DigiEra - 1TB, 5100MB/s (vendeur tiers)",
@@ -547,7 +564,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYjdqzyLR0ODMsVVz4Fq7rVGMFFI17xXIQ3NR9mSgI0IpSTAAgqrry6taDWxlfpBcnuoGcK9UDu8toVqlpnLM75wlSRp866JGWe4qB28fu3kS6FLrzAk3Qqtg%2FYvp2TTP4aZew3pqmmjo0kRAmPS%2F8Ga",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYgBVfclL8fqXuFW5ipQF0Z5hrBobPcaHzlRfyZ0ViUpU2ff%2FxnSI0X5OaQCFWWWNC5%2B3Wr91X08mGywkqdxIo49Vea27FMyfybyd0ze25jWK6KN5PAzH%2B4%2FTEY87fgZxWWTpkEoxLkR%2F1G5YmcSoobp",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -604,11 +621,18 @@
  ],
  "unclassified": [
   {
-   "title": "Joy-it rb-alucaseP4+08 Boîtier pour ordinateur monocarte Convient pour (kits de",
-   "price_raw": "18.92 EUR",
+   "title": "SK hynix 16Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
+   "price_raw": "58.84 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237225665020?_skw=boitier+pc&hash=item373bc061fc:g:XfEAAeSwiU9rEb7~",
-   "posted_at": "2026-12-03T19:11:53+00:00"
+   "url": "https://www.ebay.fr/itm/860201105266?_skw=ddr4&hash=itemc847fb3772:g:WXkAAeSwzadqlBXd",
+   "posted_at": "2026-12-03T19:50:28+00:00"
+  },
+  {
+   "title": "Alimentation Pc FSP300",
+   "price_raw": "42.30 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxqy1HQFTAFl2GCEoAIM6g9hGcgXZnhxUp%2FrKbgiJcOlcfFP2piL009ox3asVv6jfmFl0u24NbacLw%2FvJxDIYRSABnaTvZdyA5HJcRXGdWL3aHk3zKi3B0540PXb7MokdxOin%2BKfU%2B4g%2BywbyrzN6h2yDTDDlD7bPSatTAG1GpLUaQ%3D%3D",
+   "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
    "title": "Disque Dur Interne 3,5\" WD Red Plus 12 to NAS - version 2026, 7200 RPM (via coupon)",
@@ -730,13 +754,6 @@
    "posted_at": "2026-12-03T11:02:40+00:00"
   },
   {
-   "title": "Kingston Fury™ Beast DDR5 - 16 Go (1 x 16 Go) - 6000 MT/s C30 - AMD EXPO - Blanc",
-   "price_raw": "566.48 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336926960854?_skw=ddr5&hash=item4e72696cd6:g:hX8AAeSwbIxrEVzu",
-   "posted_at": "2026-12-03T01:44:06+00:00"
-  },
-  {
    "title": "Moniteur HannStar HU196 19 Pouces PC Écran Ordinateur #2",
    "price_raw": "32.06 EUR",
    "source": "ebay",
@@ -842,13 +859,6 @@
    "posted_at": "2026-12-03T04:43:48+00:00"
   },
   {
-   "title": "Kingston Fury™ Beast RGB DDR5 - 8 Go (1 x 8 Go) - 6000 MT/s C30 - AMD EXPO - Noi",
-   "price_raw": "371.31 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336926980367?_skw=ddr5&hash=item4e7269b90f:g:sMEAAeSwHA5rEVzi",
-   "posted_at": "2026-12-03T01:56:38+00:00"
-  },
-  {
    "title": "Corsair Vengeance RGB DDR5 - 16 Go (1 x 16 Go) - 6000 MT/s C36 - AMD EXPO & Inte",
    "price_raw": "379.75 EUR",
    "source": "ebay",
@@ -922,7 +932,7 @@
    "title": "Samsung RAM DDR4 8Go SO-DIMM PC4-2400T 260 broches M471A1K43CB1-CRC",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227643650231?_skw=ddr4&hash=item35009e70b7:g:tXsAAeSw~7hrEIvQ&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lp%2B5Dc1d0V%2BVfqR27FrZouFJ8%2BD0MA%2F280HlY870iw72T9JqWGRqFDyXaIqsR%2FKsxX4R0DoGCM0V6DUaNb9kL%2BTagtfwq6NL%2FXS4g0DKPGJte%2FyKpwTUaeJmVJEJwTIlbWlky8R09zY19ctJtwFcSNRwWHBCIYu2BLvrA7HFIPG%2FZrW4jrstTasCZKBKce1fH8yqMj954Y6d9hdcSxKuGfzqBSFGrSDCVNyC5BwPPsedUPY%2F6MWk6WQz9nszDYiIF06h7djuiWiX%2FsoCX2vg9v",
+   "url": "https://www.ebay.fr/itm/227643650231?_skw=ddr4&hash=item35009e70b7:g:tXsAAeSw~7hrEIvQ&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lp%2B5Dc1d0V%2BVfqR27FrZouFJ8%2BD0MA%2F280HlY870iw72T9JqWGRqFDyXaIqsR%2FKsxX4R0DoGCM0V6DUaNb9kL%2BTagtfwq6NL%2FXS4g0DKPGJte%2FyKpwTUaeJmVJEJwTIlbjh7ylMp5bZHwPncUdF0wCAK5MQZmE%2BwtcwpkNXiT%2FqmSBNRBKSxqkeb36kLivO0F7BMcrQPjhIX5eZ8zQf6%2BZ6Rfje%2F397dRmudZBU2nIJ3vzm4wTdFKzc7e16px4CJsvwI6WcUMsjqMJeuMdOVVj",
    "posted_at": "2026-12-02T21:22:38+00:00"
   },
   {
@@ -952,10 +962,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-32-6k-japannext-jn-ips326k-hspc9-ips-3477300",
    "posted_at": "2026-12-02T19:27:34+00:00"
+  },
+  {
+   "title": "PC Portable 13\" Apple MacBook Neo 2026 - 8 Go de Ram, SSD 512 Go",
+   "price_raw": "799€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/apple-macbook-neo-2026-memoire-unifiee-8-go-ssd-512-go-3477293",
+   "posted_at": "2026-12-02T19:13:23+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1670,
-  "models_with_reference": 74
+  "listings_seen": 1662,
+  "models_with_reference": 77
  }
 }
