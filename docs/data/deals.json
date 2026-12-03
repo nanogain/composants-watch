@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-03T09:38:00Z",
+ "generated_at": "2026-12-03T10:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 347,
-   "last_ok": "2026-12-03T09:38:00.624845+00:00"
+   "last_ok": "2026-12-03T10:08:00.672881+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 375,
-   "last_ok": "2026-12-03T09:38:00.624845+00:00"
+   "items": 376,
+   "last_ok": "2026-12-03T10:08:00.672881+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 70,
-   "last_ok": "2026-12-03T09:38:00.624845+00:00"
+   "items": 76,
+   "last_ok": "2026-12-03T10:08:00.672881+00:00"
   }
  },
  "watchlist": [
@@ -41,6 +41,23 @@
  ],
  "opportunities": [
   {
+   "title": "Carte mère Gigabyte B860M E - Micro-ATX, Socket LGA 1851, Intel Core Ultra Série 2, DDR5 8800 MHz (OC), 2× M.2 PCIe 4.0",
+   "model": "MB:B860",
+   "category": "MB",
+   "condition": "new",
+   "price_eur": 66.47,
+   "shipping_eur": null,
+   "effective_eur": 66.47,
+   "median_eur": 192.53,
+   "discount_pct": 65.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Amazon.es",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b860m-e-micro-atx-socket-lga-1851-intel-core-ultra-serie-2-ddr5-8800-mhz-oc-2-m2-pcie-40-3477640",
+   "posted_at": "2026-12-03T09:47:57+00:00"
+  },
+  {
    "title": "Mémoire Lexar SODIMM DDR4 RAM 8 Go 3200 MHz (Frontaliers Belgique)",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -56,23 +73,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/lexar-sodimm-ddr4-ram-8-go-3200-mhz-memoire-pour-ordinateur-portable-sodimm-260-pin-so-dimm-memoire-ram-memoire-haute-performance-3470921",
    "posted_at": "2026-11-26T21:11:46+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 43.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 43.99,
-   "median_eur": 104.49,
-   "discount_pct": 57.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "Carte mère Asrock B760M-H2/M.2 DDR5",
@@ -173,7 +173,7 @@
    "suspect": false,
    "merchant": "eBay · amilthon44 (100,0 %, 718 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B9NEdEEqUj2lpvL0W3BSL0jHiuD7foOuFT94CWaAXNpFh%2Fo5ZAHsLZEFjstruRzoA9OYkR8HyUGiNdj9NpbX1YIfVGzjRovMkwavv4Ojd2Qa4w3wVFGnvO9UWs96218H%2F33TeBwHVCjnkxaHo8iJ9KrgE7krAJFCm%2BUm0s7vasyAQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/256848787825?_skw=alimentation+pc&hash=item3bcd617971:g:bIMAAeSwyENnzHUm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kOWb%2FsMViw70DxEbaQ6xui1ILi0j6ZfgCKxbUGBftNz8GNwUlNsxyAkA9HujFdCc4VquhoGH9ZJgfysjCRx28cDw7ehr%2FaUv88YdcBlgb%2FSldQATRraWNkzZltn1WtK%2B8A7L5Jx9PkrxP%2B4CfrKGihBmjTS2cmVLIod9yqxelGR%2BCstlTMXBPKmNbay9hHwbKrAJNqItiJz4rZHJsS0slNp5B0rWxCzp2GHjNTVhWCne04z5czNI%2BW%2Fm73v92TQ7wQ%2BUWiqAkJtnTCyQCDh6K88viK%2FLcOKOrJ7GsY43is7w%3D%3D",
    "posted_at": "2025-03-08T16:56:06+00:00"
   },
   {
@@ -375,7 +375,7 @@
    "discount_pct": 21.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · loumii (98,9 %, 103 avis)",
+   "merchant": "eBay · loumii (98,9 %, 104 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407379980331?_skw=ssd&hash=item5ed9bd302b:g:KzwAAeSwqqFq50xE",
    "posted_at": "2026-11-21T20:54:35+00:00"
@@ -445,7 +445,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYh7EN9rhrFpBKUdGuHOgI7Tn7OgH9sIDnaOTc82PWADWYweu5yj1KDiP3rsAqz2V1HRGSRshSzp2yzjNL6ZlsPYjcEgWj1nA60V0JMvzhLH%2By9Y7P0bxVxzutLXlgZpShIagAfM6ipS4dAzkk9ei7PK",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYgOQZgg3z%2FowGRzxeMR3rcFTSQJlUjsRjD584o805282PSyw%2FTsNFgIs1MoL2C1bH%2F8aGmFGHxMTwtSNaA%2Fennywq%2FPiIl%2BMXotp1u2L4ra4aQoDixO3HQtc7JXljEn%2Fu76wTLhIrVkBiJhcXOLJIXK",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -515,9 +515,33 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/amd-ryzen-7-7800x3d-3474912",
    "posted_at": "2026-11-30T00:15:42+00:00"
+  },
+  {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 28.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 28.99,
+   "median_eur": 103.89,
+   "discount_pct": 72.1,
+   "target_hit": false,
+   "suspect": true,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "GeeekPi Boîtier Raspberry Pi 4 Model B Noir avec Ventilateur PWM et Dissipateurs",
+   "price_raw": "22.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820429873572?_skw=boitier+pc&hash=itembf056e61a4:g:eDoAAeSwVSFrETon",
+   "posted_at": "2026-12-03T09:45:50+00:00"
+  },
   {
    "title": "Etui Clavier Rétroéclairé Détachable Logitech Combo Touch Gris pour iPad 10e Génération et A16 (40€ via ODR Logitech)",
    "price_raw": "119,99€",
@@ -676,14 +700,14 @@
    "title": "SK hynix RAM DDR4 4Go SO-DIMM PC4-2133P 1Rx8 HMA451S6AFR8N-TF",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227643702475?_skw=ddr4&hash=item35009f3ccb:g:0IUAAeSwiedrEI-d&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l3RQCZG0UgYcX1yghXoNSercr%2BeXGPFciREz65TWy4MBRYQ2Ig%2BwGixUFgNu3QVIW3NRp%2BRn8FCmX2wBYol30%2BBmyv9R3HX8xVw1OhKVxdlvs8qzWu8Pvoz2TyDIV6FIBRIcOL8i3QVmDVqwIHnwSyyOTvMzkKlGcKObQLnge8%2FBEF2gN5B0--aKCMy86HcldHgc0tPGl4Ra11hUMWcIpuTMiHcpapdzX07CtDckHJ1GzKzjmAHUk4%2BAGavtsKSOlTyu2lwkky1ZFVZETLbaLf",
+   "url": "https://www.ebay.fr/itm/227643702475?_skw=ddr4&hash=item35009f3ccb:g:0IUAAeSwiedrEI-d&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l3RQCZG0UgYcX1yghXoNSercr%2BeXGPFciREz65TWy4MBRYQ2Ig%2BwGixUFgNu3QVIW3NRp%2BRn8FCmX2wBYol30%2BBmyv9R3HX8xVw1OhKVxdlvs8qzWu8Pvoz2TyDIV6FIBrO85U4Qqvsrgnzxdvtx5ZpOyoMoJSms2r7Ziif7IKSa%2B3K5qxbj58SDDvIKALTe8Kwvt7jEuI5g8vt8o30mZXKeRwCy63qV60ohm5sCvsla4hpaWbppSG9x2y5yaXXwqwaitnHicgvReXtIiAraga",
    "posted_at": "2026-12-02T21:39:13+00:00"
   },
   {
    "title": "Micron RAM DDR4 SDRAM 4Go SO-DIMM PC4-2133P MTA8ATF51264HZ-2G1A2",
    "price_raw": "17.22 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227643712235?_skw=ddr4&hash=item35009f62eb:g:6iAAAeSwX2trEJFJ&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kJYFfXt8GSjh920P%2FkiwyXuqJi07gf1dXE1Kfwz3rf3c87naWlRRCl5j9eDJI6UKZKACSN0a0KC9zdOEc7QMNhleH%2FeZdzdIIgQsxcx%2Bm%2B9OkWo8T8G%2BnKNxwBZbQt4%2BRp%2FfsIarXnbyEGX2F5Hsie%2B%2BfX85m9b8gdaBP4r6bwh%2BNjrKod81oSvp2vLOxZz5Llo%2FpOiJAEE3HHxUJyBMArJXGxdK%2FHZ%2FYP9zOi3RNVtPHM%2B0GuR613EO8sjLVSyR0FbkGzfOcdk0qnOSrV%2F7ng",
+   "url": "https://www.ebay.fr/itm/227643712235?_skw=ddr4&hash=item35009f62eb:g:6iAAAeSwX2trEJFJ&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kJYFfXt8GSjh920P%2FkiwyXuqJi07gf1dXE1Kfwz3rf3c87naWlRRCl5j9eDJI6UKZKACSN0a0KC9zdOEc7QMNhleH%2FeZdzdIIgQsxcx%2Bm%2B9OkWo8T8G%2BnKNxwBZbQt4%2BScOetuWNL9k%2FapOn5YCnXVlrEsVZjb3qKu81Zmqhy6KaX96LRSajsoK2PtaWleSgN4CXlT4oe8uIahAk9g9EkgFZmiomeL2MKt8p993m0F%2BKUgwnqfvZl89FMbEyHiLXO3MDKaRrYwDwQX2DVSZvBq",
    "posted_at": "2026-12-02T21:46:32+00:00"
   },
   {
@@ -732,7 +756,7 @@
    "title": "Lot de 2 ventirads Noctua NH-U9DX (Socket LGA 771) + ventilateurs NF-B9",
    "price_raw": "45.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960265853667?_skw=ventirad&hash=itemdf944e1ae3:g:p-EAAeSw9~JrEHBk&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7njqf4ZbmehIfVWW%2BvL9gsJHJ0k3nRfezCBWuG2NZrbQQ%2Fx2z1oWyCPRAbylHfqAv732JotlQc5oPTi6hprytn75bT8uIBaD7tyx7y47IyVbjRgt%2FzFvRER8XoAStTu%2F9DUMnWl8OZi38seuX5q1UeDY%2B%2B4BL9etBG230c9ZMkd%2FFKL%2FhlF3v5DiEsGcUSxIz3niwkT4hf1Bt4j28XqbeihAZIE6ttOW%2Bp%2BqcVz8SVqABZGnyd2T%2FEIjmx6XHKTbAW8cdUIIKcjkWhbqYNI4myYKbAv9IoS04soAqoOiYPhGQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/960265853667?_skw=ventirad&hash=itemdf944e1ae3:g:p-EAAeSw9~JrEHBk&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7njqf4ZbmehIfVWW%2BvL9gsJHJ0k3nRfezCBWuG2NZrbQQ%2Fx2z1oWyCPRAbylHfqAv732JotlQc5oPTi6hprytn75bT8uIBaD7tyx7y47IyVbjRgt%2FzFvRER8XoAStTu%2F9B0tNhGNea%2FqZEmy2Ivkttje4v7ZEkAorXammopva5tzly2bZVwtQgziOdvdUqCq2YNphmpHWV0T90o0PSVSe4DtxBVBs4xDaDrk294Pi29Q%2BLiJSG8kPDLFobg2X7tkgWZwdQPsgkcBJsO7UJ3M--cKuScpgsJhLNliJDTSPn9TA%3D%3D",
    "posted_at": "2026-12-02T19:28:14+00:00"
   },
   {
@@ -860,17 +884,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-razer-basilisk-v3-pro-35k-capteur-focus-pro-35k-chroma-rgb-blanc-3476937",
    "posted_at": "2026-12-02T10:02:49+00:00"
-  },
-  {
-   "title": "Clé Bluetooth 6.0 TP-Link UB600 USB Nano - Dongle Bluetooth pour PC, Ultra-Compact, Sécurité Améliorée, Windows 11/10/8.1/7",
-   "price_raw": "7,03€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/cle-bluetooth-60-tp-link-ub600-usb-nano-dongle-bluetooth-pour-pc-ultra-compact-securite-amelioree-windows-1110817-3476923",
-   "posted_at": "2026-12-02T09:53:23+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1713,
+  "listings_seen": 1708,
   "models_with_reference": 77
  }
 }
