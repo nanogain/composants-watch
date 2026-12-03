@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-03T21:38:00Z",
+ "generated_at": "2026-12-03T22:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 344,
-   "last_ok": "2026-12-03T21:38:00.677462+00:00"
+   "items": 345,
+   "last_ok": "2026-12-03T22:08:00.630211+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 374,
-   "last_ok": "2026-12-03T21:38:00.677462+00:00"
+   "items": 375,
+   "last_ok": "2026-12-03T22:08:00.630211+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 2,
-   "last_ok": "2026-12-03T21:38:00.677462+00:00"
+   "items": 66,
+   "last_ok": "2026-12-03T22:08:00.630211+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEGHS1TXHBqlHfPXs4q5gSNiqrlX4y4C7t0YRCylJ4eCdLfZzLlaU4VgMiZWgh21SLU9CVVxNRWo36Cz6XSxMEOpXe2AsmySyO7ZPfFNZzhkRdh8hrzfuqyzxyPIK4MKONTvNngTCsvFkHFxU9%2BtP2wC",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEHMLL28VnZAdL8R4sp02KGmxzgNUqaodyBsyYX3jo3wV6B7%2BtHpAQqM5rXd5cR0BQ%2FQFt%2BRbIhkVTSPa3PIDpuQRw391pDOHWxi0phT1GNHkTP2WHq9I88g0GiDXxrUVg9zefcr0Do%2FwHzo%2FsubYfyn",
    "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
@@ -547,7 +547,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYjfAW93aODyiWX3Mtdjoh%2BxZ68kAi%2FM0%2BGJIVXzThPLoJITuCk5ijUVJb%2FWR4sn0asVMUNrHRDE9kTed1%2BHSlXfmnupVJyoLEw3JzpBh4CCQViBposZl8DtjvLMl1L0Ab7j0%2FcZ7T3g0OLlI2a3cmZr",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYgT33g2fylK5GtRLQazhwRxJGVzqc98DIiJVdQowHtotuhPb%2BIywJ4juau1lq99dmkZakFGN9azXFBp6cdfI18HXxdT1WGDl5plVEycLCJMYa1YGxiWWsSwTzbTwSO5ANbYIZ%2FCJ8wJZwMTYxCh3es2",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -604,10 +604,17 @@
  ],
  "unclassified": [
   {
+   "title": "PC Portable 16\" MSI Raider 16 HX - Intel Core Ultra 9 275HX, GeForce RTX 5080, 32 Go DDR5, SSD 1 To",
+   "price_raw": "2 899,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/msi-raider-16-hx-16-led-qhd-240-hz-intel-core-ultra-9-275hx-geforce-rtx-5080-32-go-ddr5-ssd-1-to-windows-11-3478139",
+   "posted_at": "2026-12-03T21:46:43+00:00"
+  },
+  {
    "title": "Carte Mère Xiaomi Redmi Note 10 5G (M2103K19G) 128G - Origine Démontée",
    "price_raw": "69.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860174141212?_skw=carte+m%C3%A8re&hash=itemc8465fc71c:g:oxsAAeSwxydrBbGZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nXARgZIq%2Bi9KG5yrWTnrsrxP4I%2BnswDMxTdgv7RXaEo8sfH5FhdFszyIvdpu5Tyc32eBnvXts4kworAm%2FDIk5aQmemFZJ1H1Pbo7cIKOHfTz1b9ZwJoa6nlrB%2FkUTpK5v5Th51DkFUFCk0iozF%2FBqWFQHbYupd3MNzUx9MStCLXXWr5l52v2uxV%2BIG%2B3yKKVca30dlyGl2yBHp4HKbTN8KN%2FdwSqRbLbwbXoFXGJOU8JJUrt67gc351vXWERSi2A8j5ipAUK85ux3AdH8iepidzWN0DxoHkuCto8GySyC0Kg%3D%3D",
+   "url": "https://www.ebay.fr/itm/860174141212?_skw=carte+m%C3%A8re&hash=itemc8465fc71c:g:oxsAAeSwxydrBbGZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nXARgZIq%2Bi9KG5yrWTnrsrxP4I%2BnswDMxTdgv7RXaEo8sfH5FhdFszyIvdpu5Tyc32eBnvXts4kworAm%2FDIk5aQmemFZJ1H1Pbo7cIKOHfTz1b9ZwJoa6nlrB%2FkUTpK5vbDoSlwz6xfOXSMvgeFPuitI3pJ5qpQ3%2FNdYUjdJZZdtw0lBKOamg7wwq6n1IRPCdPMsrvwfUQ2i0T0KeFeWd4lbCBRlzHOGFDPMqpcLgDUirLK37drbGuJ8AwR9G2TyPhRYKUzIuPf%2FBtNRT%2B%2BYal2tRYtDmD5VIOWcz41jbIqA%3D%3D",
    "posted_at": "2026-11-24T18:40:15+00:00"
   },
   {
@@ -621,7 +628,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxpISFcl%2FQsV4KWjeXtBo6gUW3%2BliPK%2BufEmgN7JIfogWrJ9ob%2BQgtKVhMpjaPekaYeVIU49DsZ8vTTOR%2BWy9WR5gh%2FV0BzzxtGn0dUmBaebqARshv8x%2F3ONHYeFdWERADo1QUggi7N6LUvNtTcayssEHR95qwYIY2GThtdWIWxGhA%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxqgvdt8T3Fs%2BG8AL3S8n1JWE7eGjqtnZ02u7Q%2BW%2FFyHhC6vwSOk7LgWvfOY%2BDPjFiK0peOLVjmHS3OBgDU4g9BqvKDXN1sU%2FoIW4JemJAwLyErjYSAlhZzroENyp0YudBZY4KxO5bibX2AH38wjb%2BWOkVn7ih4u8zPLP%2B%2BidNuqLA%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -915,7 +922,7 @@
    "title": "Samsung RAM DDR4 8Go SO-DIMM PC4-2400T 260 broches M471A1K43CB1-CRC",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227643650231?_skw=ddr4&hash=item35009e70b7:g:tXsAAeSw~7hrEIvQ&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lp%2B5Dc1d0V%2BVfqR27FrZouFJ8%2BD0MA%2F280HlY870iw72T9JqWGRqFDyXaIqsR%2FKsxX4R0DoGCM0V6DUaNb9kL%2BTagtfwq6NL%2FXS4g0DKPGJte%2FyKpwTUaeJmVJEJwTIlatkCgCQDz%2BpfQEiI6eh3dtCvHZJRPn4Z9bIlSt5%2B3UbASd0ybCKDzWgkEUHfilQyUgo0OgUnUxG%2Bmi0%2F67ppc%2FJXzneW16%2Fbhl2VxsbmmhSRJopMy8%2F6QREz5liImQij6Y4XLduNK8PYyq3erk01U0",
+   "url": "https://www.ebay.fr/itm/227643650231?_skw=ddr4&hash=item35009e70b7:g:tXsAAeSw~7hrEIvQ&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lp%2B5Dc1d0V%2BVfqR27FrZouFJ8%2BD0MA%2F280HlY870iw72T9JqWGRqFDyXaIqsR%2FKsxX4R0DoGCM0V6DUaNb9kL%2BTagtfwq6NL%2FXS4g0DKPGJte%2FyKpwTUaeJmVJEJwTIlbkspiQNvMfDz69AibFmcEwwUywl8rfES1h%2FAhUC2xVQt8nI0kvD3GCVA8xjVLJSc3eUZaUnOshH50wC%2BW%2Bv6R18SppKxYPYpuN0DOLBRttFCos4BNB0j0dUfhou1ACveyBh%2Bl9j4VOPLeQ9oOejryU",
    "posted_at": "2026-12-02T21:22:38+00:00"
   },
   {
@@ -945,13 +952,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/389349250506?_skw=ddr4&hash=item5aa70615ca:g:YrUAAeSwbc5pNzAw",
    "posted_at": "2025-12-08T20:09:17+00:00"
-  },
-  {
-   "title": "Écran PC 32\" 6K Japannext - JN-IPS326K-HSPC9 IPS",
-   "price_raw": "809,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-pc-32-6k-japannext-jn-ips326k-hspc9-ips-3477300",
-   "posted_at": "2026-12-02T19:27:34+00:00"
   }
  ],
  "stats": {
