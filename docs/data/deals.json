@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-03T15:08:00Z",
+ "generated_at": "2026-12-03T15:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 349,
-   "last_ok": "2026-12-03T15:08:00.679556+00:00"
+   "items": 350,
+   "last_ok": "2026-12-03T15:38:00.673023+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 375,
-   "last_ok": "2026-12-03T15:08:00.679556+00:00"
+   "items": 377,
+   "last_ok": "2026-12-03T15:38:00.673023+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 5,
-   "last_ok": "2026-12-03T15:08:00.679556+00:00"
+   "items": 70,
+   "last_ok": "2026-12-03T15:38:00.673023+00:00"
   }
  },
  "watchlist": [
@@ -88,7 +88,7 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEGz6pFI7jTqJ%2FfBoaVeLqoGo2%2FoPNxBHu31oIC%2BTUsPGlV0nSKNObs%2FQ69jX0XSE8BPOH8wSP4XFa6bmDbKr8GHH1Uouan0mTdsZkbWNMy%2BReFgq1r4aq3ECzRATqiBDAjFSNn5oXwROKmocmVsz5oe",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEFIHYcm%2FqzzzB%2FaARfV3QB1NdPOXdcSV5OWopzdpxEvGEGuOZ2pDVDjrX6SrEIMQ6Vzu8clMKDq0VqgVZ05ZF8nBK5YUwWbDEkzs1xy3WxkGn9aIRFOvBDBmCdTpQmFBVFdt27gEEjjHDja3CPwINQ3",
    "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
@@ -245,6 +245,23 @@
    "posted_at": "2026-12-02T15:25:11+00:00"
   },
   {
+   "title": "SK hynix SC311 512 Go SSD 2,5\" SATA III 7mm - Occasion testé",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 33.98,
+   "shipping_eur": 3.0,
+   "effective_eur": 36.98,
+   "median_eur": 56.17,
+   "discount_pct": 34.2,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · loumii (98,9 %, 104 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407408229449?_skw=ssd&hash=item5edb6c3c49:g:~MMAAeSwQX1q50wL",
+   "posted_at": "2026-12-03T15:18:34+00:00"
+  },
+  {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
    "model": "PSU:550W",
    "category": "PSU",
@@ -296,6 +313,23 @@
    "posted_at": "2026-12-02T11:25:46+00:00"
   },
   {
+   "title": "SSD Crucial BX500 480 Go 2,5\" SATA III 6Gb/s CT480BX500SSD1 – Testé",
+   "model": "SSD:SATA-480Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 37.1,
+   "shipping_eur": 3.0,
+   "effective_eur": 40.1,
+   "median_eur": 55.39,
+   "discount_pct": 27.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · loumii (98,9 %, 104 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407408228339?_skw=ssd&hash=item5edb6c37f3:g:5xgAAeSwpF9q9cDF",
+   "posted_at": "2026-12-03T15:17:42+00:00"
+  },
+  {
    "title": "SSD M.2 2To PCIe 4.0 NVMe 7200Mo/s PS5 Compatible 2TB 3D NAND Interne Disque Dur",
    "model": "SSD:NVMe-2To",
    "category": "SSD",
@@ -309,7 +343,7 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137963202238?_skw=ssd&hash=item201f3f66be:g:RG8AAeSwhCZrB3ux&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7me3hm7kekzCoShSqUkcCLo0Ji7B2BfeDiWboosTA%2BYruCkWPEzJFeavFdKtkkPEiGD7oxhv0494S6KwB5V81W7eYc8EUu1XYB4rn6%2Foq4upsHspDBea1HHmgDRRB%2FpH2q05aCA4FtXqQGhR%2F2jajd3yEtmo9rz1D8YQMvDbzfkoa5tUTyr6pRRhayn29xGXOHAx9yCcnuHeJI2QXsw92vIB0BIFmdVuF1bCWddhaJhmdpjQJGJ0f2mxTfJ7QosgjS0iN15cULbgRJ9bllnX%2FLz",
+   "url": "https://www.ebay.fr/itm/137963202238?_skw=ssd&hash=item201f3f66be:g:RG8AAeSwhCZrB3ux&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7me3hm7kekzCoShSqUkcCLo0Ji7B2BfeDiWboosTA%2BYruCkWPEzJFeavFdKtkkPEiGD7oxhv0494S6KwB5V81W7eYc8EUu1XYB4rn6%2Foq4upsHspDBea1HHmgDRRB%2FpH2rA%2BTvsqQx2ZHDwXnT8gbwFXHn%2B59OTzSkILRTx6ctBLKR3czXURleIYvjDyd96jiOfxRDntfPstx8BJde57SZdzYXsbS3zsukv43cyiY8hb8NVjwQy3Xdq9Uvqfpo1sLY6Y%2FOwpIRxovY%2F3kHUTHml",
    "posted_at": "2026-11-26T00:22:05+00:00"
   },
   {
@@ -328,23 +362,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-27-koorui-g2741l-dual-mode-4k-uhd-3840x2160-at-160hz-et-fhd-at-320hz-fast-ips-1ms-hdr-400-2xhdmi-21-dp-14-3475644",
    "posted_at": "2026-11-30T19:35:07+00:00"
-  },
-  {
-   "title": "SSD 512gb SK hynix 2.5\" sata 3",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 44.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 44.0,
-   "median_eur": 57.59,
-   "discount_pct": 23.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · go35700 (100,0 %, 88 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
-   "posted_at": "2026-11-26T18:40:22+00:00"
   },
   {
    "title": "Carte graphique Gigabyte GeForce RTX 5060 Ti Eagle OC 8G (8 Go GDDR7)",
@@ -381,21 +398,21 @@
    "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
-   "title": "SK hynix SC401 512 Go SSD 2,5\" SATA III 7mm - Occasion testé",
+   "title": "SSD 512gb SK hynix 2.5\" sata 3",
    "model": "SSD:SATA-512Go",
    "category": "SSD",
    "condition": "used",
-   "price_eur": 42.3,
-   "shipping_eur": 3.0,
-   "effective_eur": 45.3,
-   "median_eur": 57.59,
-   "discount_pct": 21.3,
+   "price_eur": 44.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 44.0,
+   "median_eur": 56.17,
+   "discount_pct": 21.7,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · loumii (98,9 %, 104 avis)",
+   "merchant": "eBay · go35700 (100,0 %, 88 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407379980331?_skw=ssd&hash=item5ed9bd302b:g:KzwAAeSwqqFq50xE",
-   "posted_at": "2026-11-21T20:54:35+00:00"
+   "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
+   "posted_at": "2026-11-26T18:40:22+00:00"
   },
   {
    "title": "Disque dur NVMe M.2 PCIe Gen4 DigiEra - 1TB, 5100MB/s (vendeur tiers)",
@@ -413,6 +430,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/digiera-1tb-nvme-m2-pcie-gen4-3471234",
    "posted_at": "2026-11-27T04:24:07+00:00"
+  },
+  {
+   "title": "SK hynix SC401 512 Go SSD 2,5\" SATA III 7mm - Occasion testé",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 42.3,
+   "shipping_eur": 3.0,
+   "effective_eur": 45.3,
+   "median_eur": 56.17,
+   "discount_pct": 19.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · loumii (98,9 %, 104 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407379980331?_skw=ssd&hash=item5ed9bd302b:g:KzwAAeSwqqFq50xE",
+   "posted_at": "2026-11-21T20:54:35+00:00"
   },
   {
    "title": "Alimentation PC 500W FSP Fortron HEXA+ 500 - Format ATX Standard",
@@ -479,7 +513,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYgz1vpUytfERA2TemqPe1WKs9sdDW%2F0iBpWK0%2Fz4NcvXOKqstByEyC5Mwdc3Yp4o1Aij69l1NGXaatSXMWZsHQ8YCeiF%2Bc39QMj8NEKrsTM1BlBD08j7CceV03%2B5fkjhKw%2Fx8JAoQWYCXeXkJq6Cvqk",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYhPL1LemlZiztb3XXgGIYIw%2B9jRx6C31i%2BUdNo%2Fe3FA8KFnD4EWTuQuq4X0iGSdjg4oETWHzydstNxHi1d5sbcGrdgWJf%2FqqGIQW1UbJCMRKFwiMpv5d4ozpRdfI7MxA1LKAHbX2nRaCBduSwNZpT64",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -535,6 +569,27 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Reconditionné : PC portable 14\" DELL Latitude 3420 - FHD, i5-1145G7 @ 4,4 GHz, 16 Go RAM, 250 Go SSD, Windows 11 Pro (État Correct)",
+   "price_raw": "299€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/reconditionne-pc-portable-14-dell-latitude-3420-fhd-i5-1145g7-at-44-ghz-16-go-ram-250-go-ssd-windows-11-pro-etat-correct-3477904",
+   "posted_at": "2026-12-03T15:35:08+00:00"
+  },
+  {
+   "title": "PC Portable 17\" HP Omen 17-db1034nf - QHD, RTX 5070, 32 Go de RAM DDR5, 1 To de SSD",
+   "price_raw": "1 685€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/hp-omen-17-db1034nf-17-qhd-rtx-5070-32-go-de-ram-ddr5-1-to-de-ssd-3477893",
+   "posted_at": "2026-12-03T15:18:15+00:00"
+  },
+  {
+   "title": "Processeur Intel Xeon E3-1220 v2 SR0PH 3,10 GHz Turbo 3,50 GHz LGA1155 4 cœurs",
+   "price_raw": "16.64 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287776941663?_skw=processeur&hash=item4300d7a65f:g:cTsAAeSwgpdrEYrP",
+   "posted_at": "2026-12-03T15:29:24+00:00"
+  },
   {
    "title": "Carte graphique XFX Swift 9070 XT, blanche",
    "price_raw": "914,74€",
@@ -683,25 +738,11 @@
    "posted_at": "2026-12-03T10:30:03+00:00"
   },
   {
-   "title": "GeeekPi Boîtier Raspberry Pi 4 Model B Noir avec Ventilateur PWM et Dissipateurs",
-   "price_raw": "22.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820429873572?_skw=boitier+pc&hash=itembf056e61a4:g:eDoAAeSwVSFrETon",
-   "posted_at": "2026-12-03T09:45:50+00:00"
-  },
-  {
    "title": "Etui Clavier Rétroéclairé Détachable Logitech Combo Touch Gris pour iPad 10e Génération et A16 (40€ via ODR Logitech)",
    "price_raw": "119,99€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/etui-clavier-retroeclaire-detachable-logitech-combo-touch-gris-pour-ipad-10e-generation-et-a16-40eur-via-odr-logitech-3477630",
    "posted_at": "2026-12-03T09:30:21+00:00"
-  },
-  {
-   "title": "Imprimante 3D FDM multicolore Anycubic Kobra 4 Combo - 260×260×260 mm, 600 mm/s, séchage 65 °C",
-   "price_raw": "238,98€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-3d-fdm-multicolore-anycubic-kobra-4-combo-260260260-mm-600-mms-sechage-65-c-3477612",
-   "posted_at": "2026-12-03T09:07:37+00:00"
   },
   {
    "title": "PC Portable 14,2\" Apple MacBook Pro - Puce M5 Pro, RAM 24 Go, SSD 1 To, Écran ProLED XDR, MJ2G4FN/A (hellorse.fr)",
@@ -851,13 +892,6 @@
    "posted_at": "2026-12-02T20:16:02+00:00"
   },
   {
-   "title": "CARTE GRAPHIQUE ASUS NVIDIA PH-GTX1060-3G",
-   "price_raw": "55.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206742420377?_skw=carte+graphique&hash=item3022cefb99:g:6JEAAeSw9AFrEHeZ",
-   "posted_at": "2026-12-02T19:59:36+00:00"
-  },
-  {
    "title": "16 GB DELL DDR4-3200 Desktop Memory  16GB RAM DIMM SNPDK8NXC/16G 3200MT",
    "price_raw": "83.90 EUR",
    "source": "ebay",
@@ -882,12 +916,12 @@
    "title": "Lot de 2 ventirads Noctua NH-U9DX (Socket LGA 771) + ventilateurs NF-B9",
    "price_raw": "45.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960265853667?_skw=ventirad&hash=itemdf944e1ae3:g:p-EAAeSw9~JrEHBk&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7njqf4ZbmehIfVWW%2BvL9gsJHJ0k3nRfezCBWuG2NZrbQQ%2Fx2z1oWyCPRAbylHfqAv732JotlQc5oPTi6hprytn75bT8uIBaD7tyx7y47IyVbjRgt%2FzFvRER8XoAStTu%2F9Cw7Ug%2FNZafzc7lN4SaER8LeD2LymIFGxDDK%2FtUB4ztEvGd9eKnZ0Q0bkvORXeIB9nEwPImkxOG1DvyFmPZFZSTxKf34G4t6h%2FhYjo3xXnr7ETKEDYdcse%2FyaUf5gXsR3V9%2BYONjqn4aStj8yI5gWxRczmXK7k5SPxYdTrVgdpeZQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/960265853667?_skw=ventirad&hash=itemdf944e1ae3:g:p-EAAeSw9~JrEHBk&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7njqf4ZbmehIfVWW%2BvL9gsJHJ0k3nRfezCBWuG2NZrbQQ%2Fx2z1oWyCPRAbylHfqAv732JotlQc5oPTi6hprytn75bT8uIBaD7tyx7y47IyVbjRgt%2FzFvRER8XoAStTu%2F9D2p8UxAnYDcrI05SzvsJPk%2BrrXK3QHJXNkPyB%2Bd3nk6FnCAi56kz194ex54ecw40b%2BnoAuraDt9PzTIA9WnnLa8yEgn1WlUR0YUUCzt5dqtVgsdKbcLQEMuItept%2F8PtqKGN%2FegbExFz04yq76cbcLP5fxvj08RFJXncW%2BIlVd9w%3D%3D",
    "posted_at": "2026-12-02T19:28:14+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1702,
-  "models_with_reference": 71
+  "listings_seen": 1687,
+  "models_with_reference": 72
  }
 }
