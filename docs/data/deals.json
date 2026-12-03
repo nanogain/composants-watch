@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-03T16:08:00Z",
+ "generated_at": "2026-12-03T16:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 349,
-   "last_ok": "2026-12-03T16:08:00.618640+00:00"
+   "last_ok": "2026-12-03T16:38:00.679396+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 375,
-   "last_ok": "2026-12-03T16:08:00.618640+00:00"
+   "items": 376,
+   "last_ok": "2026-12-03T16:38:00.679396+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 2,
-   "last_ok": "2026-12-03T16:08:00.618640+00:00"
+   "items": 65,
+   "last_ok": "2026-12-03T16:38:00.679396+00:00"
   }
  },
  "watchlist": [
@@ -75,23 +75,6 @@
    "posted_at": "2026-11-26T21:11:46+00:00"
   },
   {
-   "title": "SSD NVMe M.2 2280 PCIe 3.0 x4 128Go 256Go 512Go 1To 2To Disque Dur Interne Neuf",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 66.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 66.99,
-   "median_eur": 149.99,
-   "discount_pct": 55.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · mazkar55 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEGlZuZnFyn7rjUh3hmGLs%2Bf4HkqG8wKf4uJTBkeL4e99KQfBfWR2jmbRQkQYkEmkvYfVb%2Fw2azOZi52F0WmeOvbnTah5%2Fk1BfVSAOx%2FbluuB0rGYP3OgoTsZkr%2B%2BfZ09%2FqHm4bnVERdPdAzhnqidOh9",
-   "posted_at": "2026-11-19T18:54:22+00:00"
-  },
-  {
    "title": "Carte mère Asrock B760M-H2/M.2 DDR5",
    "model": "MB:B760",
    "category": "MB",
@@ -107,6 +90,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-asrock-b760m-h2m2-ddr5-3477009",
    "posted_at": "2026-12-02T11:42:41+00:00"
+  },
+  {
+   "title": "Samsung 32 Go DDR5 5600 ECC UDIMM 2Rx8 PC5-44800 M324R4GA3PB0-CWM - Testée",
+   "model": "RAM:DDR5-32Go-5600",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 207.66,
+   "shipping_eur": 3.0,
+   "effective_eur": 210.66,
+   "median_eur": 397.08,
+   "discount_pct": 46.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · loumii (98,9 %, 104 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407408341679?_skw=ddr5&hash=item5edb6df2af:g:7-AAAeSwQ8NrEZVI",
+   "posted_at": "2026-12-03T16:18:49+00:00"
   },
   {
    "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
@@ -371,8 +371,8 @@
    "price_eur": 23.0,
    "shipping_eur": 0.0,
    "effective_eur": 23.0,
-   "median_eur": 29.45,
-   "discount_pct": 21.9,
+   "median_eur": 29.48,
+   "discount_pct": 22.0,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · rajasud22 (pro)",
@@ -496,7 +496,7 @@
    "suspect": false,
    "merchant": "eBay · machodam95 (100,0 %, 689 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYh2Jkhzv2VCFKRmh5dBg9ukDGUYptXhYGl7EohBgCQohspo5sqUGaA1IOXQL3mNgnNPCtYsALjaTPNBvStP%2BxDZOUF3v5xBWbJQEcuXWjIC1sEB2dhCPiUV5Tp6isJzCdoF2dAVKP9I8P5GOoI2cZuq",
+   "url": "https://www.ebay.fr/itm/960249906722?_skw=ssd&hash=itemdf935ac622:g:YhcAAeSwsHJrCuQR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nGGfkboMjVJmp7%2FBPzQlqo2EHRdrBjaoWTmLKfChcGGoHvIqDk1SIeOe426RGiY9H5fYct8RFzQ9TGlgmD3kwuqceQLdAy8%2FvlP%2BNSPDZmCS2BkwtHXxp2q6DIk6jZFYiCb2zZabp7BNU2gagFN1dEKu0uiz6F9p4L%2FlvJ4VVJXKMdW%2BTSc%2BhQPgeVLgCEdW2cUo%2B0yADl3udRdk4bb%2BAFljnMIjKX7Kj5zW2Ga7ilI8749ZA91QnfFIr68Ds8nM5Y8YfqVboXXqcS8rLnajS9",
    "posted_at": "2026-11-28T14:34:50+00:00"
   },
   {
@@ -515,6 +515,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/143598474550?_skw=processeur&hash=item216f22d536:g:c4sAAeSw63VrEVVg",
    "posted_at": "2020-05-07T15:58:10+00:00"
+  },
+  {
+   "title": "Intenso Top 1 To SSD interne 2,5\" SATA III 550/500 Mo/s 6 Gbps SMART TRIM",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 83.9,
+   "shipping_eur": 2.78,
+   "effective_eur": 86.68,
+   "median_eur": 103.29,
+   "discount_pct": 16.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · sophie56550 (100,0 %, 52 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/920214369842?_skw=ssd&hash=itemd6410cf632:g:9yIAAeSwyDxrEZTa",
+   "posted_at": "2026-12-03T16:13:29+00:00"
   },
   {
    "title": "Gigabyte B360M AORUS PRO",
@@ -552,6 +569,20 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "mini-tour Jonsbo C6 Handle Black Boîtier, Boîtier gaming, Boîtier PC noir",
+   "price_raw": "68.98 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267862411846?_skw=boitier+pc&hash=item3e5dd80a46:g:pPwAAeSwDH5rEZN1",
+   "posted_at": "2026-12-03T16:06:05+00:00"
+  },
+  {
+   "title": "Tour midi BeQuiet PURE BASE 501 Airflow Window White Boîtier PC blanc",
+   "price_raw": "126.98 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/237225385235?_skw=boitier+pc&hash=item373bbc1d13:g:lycAAeSw6b5rEZNq",
+   "posted_at": "2026-12-03T16:05:56+00:00"
+  },
   {
    "title": "Corsair Dominator Titanium DDR5 Light Enhancement Kit 2 modules DIMM",
    "price_raw": "260.70 EUR",
@@ -621,13 +652,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/940142133141?_skw=%C3%A9cran+pc&hash=itemdae4d67f95:g:S-YAAeSwX2RrEXC4",
    "posted_at": "2026-12-03T13:37:56+00:00"
-  },
-  {
-   "title": "The G-Lab Keyz Caesium TKL Clavier gaming TKL AZERTY",
-   "price_raw": "28.67 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840188616521?_skw=clavier&hash=itemc39f24df49:g:iyIAAeSwbuZrBrSO",
-   "posted_at": "2026-12-03T13:46:15+00:00"
   },
   {
    "title": "Tablette 11,2\" Xiaomi Pad 8 - RAM 8 Go, 128 Go (Via 70€ d'ODR)",
@@ -840,13 +864,6 @@
    "posted_at": "2026-12-03T01:36:51+00:00"
   },
   {
-   "title": "✅Carte Graphique Msi GTX 1050 2GT OCV1 /HDMI/DVI",
-   "price_raw": "63.10 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267861840235?_skw=carte+graphique&hash=item3e5dcf516b:g:8cYAAeSwQ9ZrEMXD",
-   "posted_at": "2026-12-03T01:32:38+00:00"
-  },
-  {
    "title": "PC Portable 16” Asus ROG Strix G16 G614FR-TS292W – Ryzen 9 9955HX, RTX 5070 Ti 140W, 16 Go DDR5, SSD 1 To, QHD+ 300 Hz, Win 11",
    "price_raw": "2 299€",
    "source": "dealabs",
@@ -904,7 +921,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1683,
-  "models_with_reference": 72
+  "listings_seen": 1680,
+  "models_with_reference": 73
  }
 }
