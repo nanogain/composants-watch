@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T20:08:00Z",
+ "generated_at": "2026-12-04T20:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 344,
-   "last_ok": "2026-12-04T20:08:00.630065+00:00"
+   "last_ok": "2026-12-04T20:38:00.681801+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 372,
-   "last_ok": "2026-12-04T20:08:00.630065+00:00"
+   "items": 375,
+   "last_ok": "2026-12-04T20:38:00.681801+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-04T20:08:00.630065+00:00"
+   "items": 80,
+   "last_ok": "2026-12-04T20:38:00.681801+00:00"
   }
  },
  "watchlist": [
@@ -56,23 +56,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b860m-e-micro-atx-socket-lga-1851-intel-core-ultra-serie-2-ddr5-8800-mhz-oc-2-m2-pcie-40-3477640",
    "posted_at": "2026-12-03T09:47:57+00:00"
-  },
-  {
-   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 83.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 83.99,
-   "median_eur": 149.99,
-   "discount_pct": 44.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
-   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Écran PC 27\" MAG 274QF X24 - QHD 240Hz Fast IPS 0.5ms FreeSync Premium",
@@ -192,6 +175,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
+  },
+  {
+   "title": "SK hynix SC311 512 Go SSD 2,5\" SATA III 7mm - Occasion testé",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 33.98,
+   "shipping_eur": 3.0,
+   "effective_eur": 36.98,
+   "median_eur": 55.48,
+   "discount_pct": 33.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · loumii (98,9 %, 109 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407408229449?_skw=ssd&hash=item5edb6c3c49:g:~MMAAeSwQX1q50wL",
+   "posted_at": "2026-12-03T15:18:34+00:00"
   },
   {
    "title": "SSD Crucial BX500 480 Go 2,5\" SATA III 6Gb/s CT480BX500SSD1 – Testé",
@@ -330,6 +330,23 @@
    "posted_at": "2026-11-26T18:40:22+00:00"
   },
   {
+   "title": "Mémoire RAM DDR5 ADATA 8GB 5600MHz AD5U56008G-S",
+   "model": "RAM:DDR5-8Go-5600",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 167.44,
+   "shipping_eur": 0.0,
+   "effective_eur": 167.44,
+   "median_eur": 210.38,
+   "discount_pct": 20.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · pcxeon (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960273483300?_skw=ddr5&hash=itemdf94c28624:g:EqsAAeSwniBrEsp5",
+   "posted_at": "2026-12-04T16:46:07+00:00"
+  },
+  {
    "title": "Alimentation PC 500W FSP Fortron HEXA+ 500 - Format ATX Standard",
    "model": "PSU:500W",
    "category": "PSU",
@@ -398,6 +415,23 @@
    "posted_at": "2026-11-20T13:57:09+00:00"
   },
   {
+   "title": "Western Digital PC SN730 SSD interne 256 Go M.2 NVMe PCIe SDPNY-256G-1012",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 2.78,
+   "effective_eur": 24.28,
+   "median_eur": 29.45,
+   "discount_pct": 17.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · lamaletale (100,0 %, 535 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/117556321894?_skw=ssd&hash=item1b5ee71e66:g:Uj0AAeSwV1ZrElcm",
+   "posted_at": "2026-12-04T06:05:19+00:00"
+  },
+  {
    "title": "Processeur CPU Intel Core I3-4160 3.6Ghz 3Mo 5GT/s LGA1150 Dual Core SR1PK",
    "model": "CPU:Core i3-4160",
    "category": "CPU",
@@ -432,23 +466,6 @@
    "posted_at": "2026-12-03T23:48:27+00:00"
   },
   {
-   "title": "Crucial 8 Go (2x4 Go) DDR4-2400 UDIMM 1.2V CL17 CT4G4DFS824A.C8FHP",
-   "model": "RAM:DDR4-8Go-2400",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 26.7,
-   "shipping_eur": 2.78,
-   "effective_eur": 29.48,
-   "median_eur": 35.0,
-   "discount_pct": 15.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · pokefan21000 (100,0 %, 81 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900145381262?_skw=ddr4&hash=itemd194d87f8e:g:MQgAAeSw~9lrErMB",
-   "posted_at": "2026-12-04T12:33:40+00:00"
-  },
-  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -481,23 +498,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960236047485?_skw=carte+m%C3%A8re&hash=itemdf92874c7d:g:e~sAAeSwKMZrBK~6",
    "posted_at": "2026-11-23T22:10:33+00:00"
-  },
-  {
-   "title": "SSD SATA 512Gb Intel M.2 2280 Disque Dur ",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 46.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 46.99,
-   "median_eur": 55.48,
-   "discount_pct": 15.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · ppiteso_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860202669334?_skw=ssd&hash=itemc848131516:g:GWMAAeSw9AFrEnav",
-   "posted_at": "2026-12-04T08:17:39+00:00"
   },
   {
    "title": "BARRETTE MEMOIRE RAM PC BUREAU 8GO 8GB DDR4-3200 PC4-25600 DIMM UDIMM CRUCIAL",
@@ -557,6 +557,13 @@
    "posted_at": "2026-12-04T19:16:31+00:00"
   },
   {
+   "title": "Mémoire SO-DIMM PC4-2666 de 8Gb Samsung",
+   "price_raw": "37.10 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/147714172322?_skw=ddr4&hash=item22647365a2:g:sQUAAeSwSrFrEwa1",
+   "posted_at": "2026-12-04T18:32:31+00:00"
+  },
+  {
    "title": "Imprimante Thermique A4 D80 - Portable sans Encre, Gris (Remise Au Panier - Vendeur Tiers)",
    "price_raw": "37,78€",
    "source": "dealabs",
@@ -569,13 +576,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267863491994?_skw=ddr4&hash=item3e5de8859a:g:9GIAAeSwYzJq-fBH",
    "posted_at": "2026-12-04T17:04:35+00:00"
-  },
-  {
-   "title": "Pc Portable HP Omen 17,3\" - Ryzen AI 7 350, QHD, 240hz, RTX 5070, 32Go DDR5, 1To SSD, W11",
-   "price_raw": "1 685€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-hp-omen-173-ryzen-ai-7-350-qhd-240hz-rtx-5070-32go-ddr5-1to-w11-3478680",
-   "posted_at": "2026-12-04T16:56:41+00:00"
   },
   {
    "title": "Console de jeu Acer Atlas 8 - Arc G3, 16Go, SSD 512Go",
@@ -746,13 +746,6 @@
    "posted_at": "2026-12-04T06:36:34+00:00"
   },
   {
-   "title": "Apple Magic Keyboard clavier sans fil AZERTY FR portable BLEU",
-   "price_raw": "63.10 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900144715782?_skw=clavier&hash=itemd194ce5806:g:oy8AAeSwkr9rEl40",
-   "posted_at": "2026-12-04T06:34:27+00:00"
-  },
-  {
    "title": "Tablette 11\" Apple iPad A16 2025 - RAM 6 Go, 128 Go, Argent ou Bleu (Via 80€ sur la Carte de Fidélité & 83,18€ en BA - En Magasin)",
    "price_raw": "335,82€",
    "source": "dealabs",
@@ -812,7 +805,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxqBsRNczGUdw7YVQcsL%2FTJlcwmn5BuaQ6U9KGe1jx6zO%2BNftllvdW778z5DCOVniR2B%2B2PqgsqVq2y65riLrH%2BpK3T5PdY0YCkClcNY7E5XY1Opm9KPYWALc8LAsQBXBVLY37r%2FyIuWs%2Fqev2QlPNy1%2F9yCbqH7c0GSyxjRw0FK4A%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxqxfMxGY2ltQ2qOkg9bWKm%2BKZXO6NJUlCQv2g9Lsypp1osKYXdUvs16rb6cpUihp4VKs4asOd7UlzraKYpZL%2BmGmjOf3VKoPbjqWZdbLlFvZlaXf5x6OsIMR256oH%2FpSFKBUO6fZYfXMJLeuJWewiU3PnN6msUvJh5Jx63jyx7fKw%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -884,10 +877,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tapo-capteur-de-fuite-deau-t300-tp-link-3477727",
    "posted_at": "2026-12-03T11:16:10+00:00"
+  },
+  {
+   "title": "RAM Samsung 4 Go DDR4 PC4 2400T UDIMM (non-ECC) M378A5244CB0",
+   "price_raw": "10.80 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327434350790?_skw=ddr4&hash=item4c3c9bb0c6:g:CskAAeSwrBhq57XZ",
+   "posted_at": "2026-11-01T21:59:07+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1630,
+  "listings_seen": 1621,
   "models_with_reference": 76
  }
 }
