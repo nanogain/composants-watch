@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T14:08:00Z",
+ "generated_at": "2026-12-04T14:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 349,
-   "last_ok": "2026-12-04T14:08:00.671895+00:00"
+   "items": 348,
+   "last_ok": "2026-12-04T14:38:00.629569+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 369,
-   "last_ok": "2026-12-04T14:08:00.671895+00:00"
+   "items": 372,
+   "last_ok": "2026-12-04T14:38:00.629569+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 2,
-   "last_ok": "2026-12-04T14:08:00.671895+00:00"
+   "items": 54,
+   "last_ok": "2026-12-04T14:38:00.629569+00:00"
   }
  },
  "watchlist": [
@@ -71,25 +71,8 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEHqFyRkqNH8Gd5qtRVZbOnXk9yDvLiFsx3dGxVsbGMd9cTG3Q7DxlYsSnVwcYnX9yYaGf5HHZ%2BxR3CvCzzf171eXdk5pDAJ8WXVG7KFRb4hEeiDofvDIepBg9shAMAno21w97ZZKm0wGXeRhMo3pj%2F6",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEFF8HCuDdQpSDkGGpQOSRcU75RBSnU%2FUyjvLX0PWYZX5oCunQnSjQcYspz3elQa10dNnyBNOiG8zCzjP6Bj2RQTPJfkI8r5fhsW4cyzfVm8zE%2FyKMMbITdBUBaO0Dgtf3bLZZEyF99VggpRRndr8bjV",
    "posted_at": "2026-11-19T18:54:22+00:00"
-  },
-  {
-   "title": "Samsung 32 Go DDR5 5600 ECC UDIMM 2Rx8 PC5-44800 M324R4GA3PB0-CWM - Testée",
-   "model": "RAM:DDR5-32Go-5600",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 187.9,
-   "shipping_eur": 3.0,
-   "effective_eur": 190.9,
-   "median_eur": 397.08,
-   "discount_pct": 51.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · loumii (98,9 %, 108 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407408341679?_skw=ddr5&hash=item5edb6df2af:g:7-AAAeSwQ8NrEZVI",
-   "posted_at": "2026-12-03T16:18:49+00:00"
   },
   {
    "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
@@ -228,6 +211,40 @@
    "posted_at": "2026-12-01T16:50:29+00:00"
   },
   {
+   "title": "SK hynix SC311 512 Go SSD 2,5\" SATA III 7mm - Occasion testé",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 33.98,
+   "shipping_eur": 3.0,
+   "effective_eur": 36.98,
+   "median_eur": 55.48,
+   "discount_pct": 33.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · loumii (98,9 %, 108 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407408229449?_skw=ssd&hash=item5edb6c3c49:g:~MMAAeSwQX1q50wL",
+   "posted_at": "2026-12-03T15:18:34+00:00"
+  },
+  {
+   "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
+   "model": "MB:B550",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 65.0,
+   "shipping_eur": 6.5,
+   "effective_eur": 71.5,
+   "median_eur": 102.0,
+   "discount_pct": 29.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 631 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
+   "posted_at": "2026-11-20T13:57:09+00:00"
+  },
+  {
    "title": "Ecran PC 24\" Koorui - Dalle VA, FHD, 100Hz, Eye Care Moniteur",
    "model": "MON:24-FHD-100Hz",
    "category": "MON",
@@ -364,21 +381,21 @@
    "posted_at": "2026-12-02T11:05:44+00:00"
   },
   {
-   "title": "SSD SATA 128Gb SanDisk X600 M.2 2280 100%✅",
-   "model": "SSD:SATA-128Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 13.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 13.99,
-   "median_eur": 17.25,
-   "discount_pct": 18.9,
+   "title": "Ecran PC 27\" HKC - 320Hz, Fast IPS, QHD, 1440p, VESA (Vendeur Tiers)",
+   "model": "MON:27-QHD-320Hz",
+   "category": "MON",
+   "condition": "new",
+   "price_eur": 169.99,
+   "shipping_eur": null,
+   "effective_eur": 169.99,
+   "median_eur": 209.9,
+   "discount_pct": 19.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · ppiteso_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860202676731?_skw=ssd&hash=itemc8481331fb:g:AwkAAeSww0VrEnfd",
-   "posted_at": "2026-12-04T08:22:43+00:00"
+   "merchant": "Amazon",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/hkc-ecran-pc-gamer-27-pouces-320hz-fast-ips-qhd-1440p-vesa-gaming-moniteur-3475522",
+   "posted_at": "2026-11-30T16:03:44+00:00"
   },
   {
    "title": "SK hynix SC401 512 Go SSD 2,5\" SATA III 7mm - Occasion testé",
@@ -396,23 +413,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407379980331?_skw=ssd&hash=item5ed9bd302b:g:KzwAAeSwqqFq50xE",
    "posted_at": "2026-11-21T20:54:35+00:00"
-  },
-  {
-   "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
-   "model": "MB:B550",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 65.0,
-   "shipping_eur": 6.5,
-   "effective_eur": 71.5,
-   "median_eur": 86.94,
-   "discount_pct": 17.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 631 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
-   "posted_at": "2026-11-20T13:57:09+00:00"
   },
   {
    "title": "Processeur CPU Intel Core I3-4160 3.6Ghz 3Mo 5GT/s LGA1150 Dual Core SR1PK",
@@ -536,6 +536,20 @@
  ],
  "unclassified": [
   {
+   "title": "[Via Scalapay] Mini PC CHUWI LarkBox X - Intel Core i3-1220P, 8 Go RAM, SSD 256 Go, WiFi 6, Bluetooth 5.2, Windows 11",
+   "price_raw": "185,47€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/via-scalapay-mini-pc-chuwi-larkbox-x-intel-core-i3-1220p-8-go-ram-ssd-256-go-wifi-6-bluetooth-52-windows-11-3478561",
+   "posted_at": "2026-12-04T14:07:22+00:00"
+  },
+  {
+   "title": "PC Portable 14\" Apple MacBook Pro - Puce M5, 24 Go RAM, 1 To SSD (Via 429,8€ en Bon d'Achat) - Estancarbon (31)",
+   "price_raw": "1 719,20€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-14-apple-macbook-pro-puce-m5-24-go-ram-1-to-ssd-via-4298eur-en-bon-dachat-estancarbon-31-3478557",
+   "posted_at": "2026-12-04T14:01:47+00:00"
+  },
+  {
    "title": "Nano-PC Raspberry Pi 5 - Wi-Fi 5, Bluetooth 5.0 (Vendeur Tiers)",
    "price_raw": "64,50€",
    "source": "dealabs",
@@ -583,13 +597,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-16-hp-omnibook-3-16-by0068nfx-windows-11-wuxga-ips-ryzen-5-7520u-ram-8go-stockage-512go-ssd-azerty-3478484",
    "posted_at": "2026-12-04T12:20:37+00:00"
-  },
-  {
-   "title": "Carte Graphique NVIDIA GeForce GT730 - 2 Go - 802315-001 HP Standafd Profile",
-   "price_raw": "21.49 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227198271542?_skw=carte+graphique&hash=item34e6128036:g:ppwAAeSwjoxpf5RV",
-   "posted_at": "2026-02-01T18:12:03+00:00"
   },
   {
    "title": "Carte mère ASUS ROG Crosshair VII Hero (Wi-Fi)",
@@ -672,7 +679,7 @@
    "title": "SK hynix RAM DDR4 SDRAM 8Go SO-DIMM PC4-2666V 260 broches 1Rx8 HMA81GS6CJR8N-VK",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227645997883?_skw=ddr4&hash=item3500c2433b:g:L3YAAeSwOuRrEm9e&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kA7dhR1JMtvl9dyXe%2Fy07pPkd98ff1NAbCbID0B8sbqclUIZLLWyt0R39ft4gz2crb82QB7HqBSkYcNqHIvzaMlOi6yPYQYfGZdf%2BxJgx1duyB%2FeBtpk6b56%2Bqr%2B5khKRIXUOvVZW1QXuNCsvay0FJq50VxXeUKTEmIE5PNh2R7xuarCRd7HHP4lNSjOJpGzSWcHmjBrDK6cxmfWLkpb%2BzSHJQ7fg%2FirVEcqbBVPyuecMSjM6sigioxfMKuZFKcn3VoI4LKXWC1QZqevXR0Kb%2F",
+   "url": "https://www.ebay.fr/itm/227645997883?_skw=ddr4&hash=item3500c2433b:g:L3YAAeSwOuRrEm9e&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kA7dhR1JMtvl9dyXe%2Fy07pPkd98ff1NAbCbID0B8sbqclUIZLLWyt0R39ft4gz2crb82QB7HqBSkYcNqHIvzaMlOi6yPYQYfGZdf%2BxJgx1duyB%2FeBtpk6b56%2Bqr%2B5khKQHC3sY%2BseLwzSRBMz%2FwWlkxiODBKet7qNu6r4FMoNIOgAJv7ZuVc5gKVP8DjNJip9uy0fcbp%2FBtipyiyunrZJaWAcFnxJWrdWrRlHy0WDYvopuEU7M6YnqYCO1%2FO%2BSSv1tR2qZAVsi9MwR7USFHuN2",
    "posted_at": "2026-12-04T07:45:07+00:00"
   },
   {
@@ -763,7 +770,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxrC%2BvD%2BDtP2WD6ddxWsEnTXfMyd6F6ejXiBqTvvrA45%2B7Aw786usXSSBBvCliwOBw6biprrWSowkNCeZ%2BHrO0eTucyaW0rgUFpA3umokRjOe0KvHxDVBXHs03oXRZ1I980MKsfmEiM%2FSTUaQlUX24Tiim2DpEaFTr9%2BHHC8tGWrYg%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxqtxkCf1A5xj3Six6z09mP3pfL6WgZifNtesS%2F9HbOAEzPtpOgM0Da2Vp2%2BkAymfLlldQZXkUfKVU6zKX73LxOGnFawkb7NcOKSQ3VPm1PZXLpDxD3ExOkvbqbJmTtH5MamEy9hdYO%2BYVoo5QS0f1W46ZruKlBMEBpk6nTMlQHucQ%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -877,17 +884,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/apple-macbook-pro-avec-ecran-proled-xdr-de-142-pouces-puce-m5-pro-3477583",
    "posted_at": "2026-12-03T08:27:28+00:00"
-  },
-  {
-   "title": "PC Portable 16\" MSI Hybride Prestige Flip - Nvidia RTX Spark N1X, RAM 32 Go DDR5, SSD 1 To, Tactile, OLED, Windows 11",
-   "price_raw": "3 399,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-ia-locale-msi-hybride-prestige-flip-16-tactile-oled-nvidia-rtx-spark-n1x-cpu-20c-gpu-6144c-32-go-ddr5-ssd-1-to-3477550",
-   "posted_at": "2026-12-03T08:03:06+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1613,
-  "models_with_reference": 77
+  "listings_seen": 1611,
+  "models_with_reference": 79
  }
 }
