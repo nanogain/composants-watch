@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T17:38:00Z",
+ "generated_at": "2026-12-04T18:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 344,
-   "last_ok": "2026-12-04T17:38:00.670261+00:00"
+   "last_ok": "2026-12-04T18:08:00.675450+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 372,
-   "last_ok": "2026-12-04T17:38:00.670261+00:00"
+   "last_ok": "2026-12-04T18:08:00.675450+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 52,
-   "last_ok": "2026-12-04T17:38:00.670261+00:00"
+   "items": 0,
+   "last_ok": "2026-12-04T18:08:00.675450+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEHNSktKyW%2B32Uw9PgsuANxlkI%2BqtkBQg5ophbF03PNKmVn852ywG9QdeqgNjN3r%2BQPZwX%2FaelKlEev0pY7Nd3Lp9jBkHaVxRBBTUnvGq4uXVY%2BHBWPzYEmiaiL0FM8g0l894TEjgsLjt4DhhL0lwSqA",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEGlgl17bNs1GGk%2F81PQsWhNWh2gjo7KroNORaog%2FZkgHlQJRtg7GqYnhbyglnW3xqaR3RbiM2%2B3HJXkhbTVXYzH89YXjv48%2BhgdKXkOO2f9SmduxN7cNiUIwE%2BZp%2F0SAWt1TYxl8FEMUSL2o7h52NRb",
    "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
@@ -211,6 +211,23 @@
    "posted_at": "2026-12-01T16:50:29+00:00"
   },
   {
+   "title": "SK hynix SC311 512 Go SSD 2,5\" SATA III 7mm - Occasion testé",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 33.98,
+   "shipping_eur": 3.0,
+   "effective_eur": 36.98,
+   "median_eur": 55.48,
+   "discount_pct": 33.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · loumii (98,9 %, 109 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407408229449?_skw=ssd&hash=item5edb6c3c49:g:~MMAAeSwQX1q50wL",
+   "posted_at": "2026-12-03T15:18:34+00:00"
+  },
+  {
    "title": "SSD Crucial BX500 480 Go 2,5\" SATA III 6Gb/s CT480BX500SSD1 – Testé",
    "model": "SSD:SATA-480Go",
    "category": "SSD",
@@ -260,23 +277,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-27-koorui-g2741l-dual-mode-4k-uhd-3840x2160-at-160hz-et-fhd-at-320hz-fast-ips-1ms-hdr-400-2xhdmi-21-dp-14-3475644",
    "posted_at": "2026-11-30T19:35:07+00:00"
-  },
-  {
-   "title": "MSI B360M MORTAR",
-   "model": "MB:B360",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 89.0,
-   "shipping_eur": 8.99,
-   "effective_eur": 97.99,
-   "median_eur": 127.99,
-   "discount_pct": 23.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · celercards (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
-   "posted_at": "2026-11-23T23:43:58+00:00"
   },
   {
    "title": "Kingston NV2 1 To SSD M.2 2280 NVMe PCIe 4.0 SNV2S/1000G - Occasion testé",
@@ -535,6 +535,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Thermalright Peerless Assassin 120 SE ventirad CPU 6 caloducs double 120mm PWM",
+   "price_raw": "72.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287779817385?_skw=ventirad&hash=item43010387a9:g:6SQAAeSwul1rEv3W&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l%2Fu0dIKWZUSJ28eIe4e9F4rXQ6WYN421PRHy11zdpYilFR5dYR7IjRmXr2tEI%2BFK85y4qTgqGx5c%2FHk4y0rzOXmehcqs%2F4AuloJruXyuuY%2FKecpDL9Y%2BHiSUzSBLkvsgwEzQ0qHtsbbMQuTKOBghW%2B0GZOdeBHReLZO8LPJWIdlQnGy8I86y6mUvAX%2BP7DU%2F0gKkt19TyC%2BfJ60NCX8cqELKUFJe4T%2FraqjaxG8hSkZlacQpCWE4EnRbvJsGE0tuzGXDUk8wGl3NV3nxJBmDYge1eG9Z4hEwjVTgegS%2BQtyQ%3D%3D",
+   "posted_at": "2026-12-04T17:52:32+00:00"
+  },
   {
    "title": "Imprimante Thermique A4 D80 - Portable sans Encre, Gris (Remise Au Panier - Vendeur Tiers)",
    "price_raw": "37,78€",
@@ -805,7 +812,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxrqHnwgvy0UoFrMUEleC2zNxdRHW7HM8%2Fts0227DvE9Gncc6ygRvjRYWUmJAquSrKN%2BqBA4AlBuF3jBSOltfw%2FkQ30XGX6dXutVdErRooZeSyfYMC1ezdWMeuFD%2FjnE1po%2FgivJkRv%2FVX9gZ5vcG2sIXHy93QTr74sJROwOYUZEkg%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxqB9cvrE%2F0iJvS%2F5u3BgECgc29twwtbxvdGfeL%2FLVFn2Nj5dW3sZQHOn3%2BjlNkwlEwhQykbiCKLBtV6sthKU3F5hR0MKxUpH1GTnfoF5GAMDAjgwJdrBOCoqGG5SXAg8bwIHaGt7mclforzlkbMqit6QQXwCrLt01%2Fw%2BqButgIxuw%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -858,6 +865,13 @@
    "posted_at": "2026-12-03T13:10:37+00:00"
   },
   {
+   "title": "Moniteur HannStar HU196 19 Pouces PC Écran Ordinateur #2",
+   "price_raw": "32.06 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267778824606?_skw=%C3%A9cran+pc&hash=item3e58dc999e:g:dXMAAOSwo4NjR8Tn",
+   "posted_at": "2026-09-07T17:32:56+00:00"
+  },
+  {
    "title": "Mini PC Geekom A9 Max 2026 Edition - AMD Ryzen AI 9 HX 470, 32 Go de RAM, 2 To de SSD, windows 11",
    "price_raw": "1 359,20€",
    "source": "dealabs",
@@ -870,24 +884,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-gaming-aoc-ag326uzd2-3477748",
    "posted_at": "2026-12-03T11:51:21+00:00"
-  },
-  {
-   "title": "Capteur de fuite d'eau Tapo T300 tp-link",
-   "price_raw": "16,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tapo-capteur-de-fuite-deau-t300-tp-link-3477727",
-   "posted_at": "2026-12-03T11:16:10+00:00"
-  },
-  {
-   "title": "RAM Samsung 4 Go DDR4 PC4 2400T UDIMM (non-ECC) M378A5244CB0",
-   "price_raw": "10.80 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327434350790?_skw=ddr4&hash=item4c3c9bb0c6:g:CskAAeSwrBhq57XZ",
-   "posted_at": "2026-11-01T21:59:07+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1624,
+  "listings_seen": 1615,
   "models_with_reference": 80
  }
 }
