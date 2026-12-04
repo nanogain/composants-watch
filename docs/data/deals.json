@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T09:38:00Z",
+ "generated_at": "2026-12-04T10:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 347,
-   "last_ok": "2026-12-04T09:38:00.623049+00:00"
+   "last_ok": "2026-12-04T10:08:00.674101+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 372,
-   "last_ok": "2026-12-04T09:38:00.623049+00:00"
+   "items": 369,
+   "last_ok": "2026-12-04T10:08:00.674101+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-04T09:38:00.623049+00:00"
+   "items": 79,
+   "last_ok": "2026-12-04T10:08:00.674101+00:00"
   }
  },
  "watchlist": [
@@ -69,27 +69,10 @@
    "discount_pct": 51.9,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · loumii (98,9 %, 105 avis)",
+   "merchant": "eBay · loumii (98,9 %, 106 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407408341679?_skw=ddr5&hash=item5edb6df2af:g:7-AAAeSwQ8NrEZVI",
    "posted_at": "2026-12-03T16:18:49+00:00"
-  },
-  {
-   "title": "Carte mère Asrock B760M-H2/M.2 DDR5",
-   "model": "MB:B760",
-   "category": "MB",
-   "condition": "new",
-   "price_eur": 55.54,
-   "shipping_eur": null,
-   "effective_eur": 55.54,
-   "median_eur": 109.49,
-   "discount_pct": 49.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "PcComponentes",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/carte-mere-asrock-b760m-h2m2-ddr5-3477009",
-   "posted_at": "2026-12-02T11:42:41+00:00"
   },
   {
    "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
@@ -211,23 +194,6 @@
    "posted_at": "2026-11-30T10:08:33+00:00"
   },
   {
-   "title": "SSD Interne M.2 NVMe CUSU CV3500Q - 1 To",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 94.69,
-   "shipping_eur": null,
-   "effective_eur": 94.69,
-   "median_eur": 149.99,
-   "discount_pct": 36.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "AliExpress",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ssd-interne-m2-nvme-cusu-cv3500q-1-to-3477172",
-   "posted_at": "2026-12-02T15:25:11+00:00"
-  },
-  {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
    "model": "PSU:550W",
    "category": "PSU",
@@ -256,7 +222,7 @@
    "discount_pct": 33.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · loumii (98,9 %, 105 avis)",
+   "merchant": "eBay · loumii (98,9 %, 106 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407408229449?_skw=ssd&hash=item5edb6c3c49:g:~MMAAeSwQX1q50wL",
    "posted_at": "2026-12-03T15:18:34+00:00"
@@ -279,23 +245,6 @@
    "posted_at": "2026-11-27T19:52:29+00:00"
   },
   {
-   "title": "SSD interne Netac NV3000 - 1 To, M2 NVMe",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 107.25,
-   "shipping_eur": null,
-   "effective_eur": 107.25,
-   "median_eur": 149.99,
-   "discount_pct": 28.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "AliExpress",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ssd-1to-netac-nv3000-m2-nvme-3476995",
-   "posted_at": "2026-12-02T11:25:46+00:00"
-  },
-  {
    "title": "SSD Crucial BX500 480 Go 2,5\" SATA III 6Gb/s CT480BX500SSD1 – Testé",
    "model": "SSD:SATA-480Go",
    "category": "SSD",
@@ -307,44 +256,10 @@
    "discount_pct": 27.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · loumii (98,9 %, 105 avis)",
+   "merchant": "eBay · loumii (98,9 %, 106 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407408228339?_skw=ssd&hash=item5edb6c37f3:g:5xgAAeSwpF9q9cDF",
    "posted_at": "2026-12-03T15:17:42+00:00"
-  },
-  {
-   "title": "SSD SATA 128Gb LITE-ON M.2 2280 Disque Dur 100%✅",
-   "model": "SSD:SATA-128Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 13.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 13.99,
-   "median_eur": 18.74,
-   "discount_pct": 25.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · ppiteso_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860202778629?_skw=ssd&hash=itemc84814c005:g:vO0AAeSw841rEoOe",
-   "posted_at": "2026-12-04T09:17:06+00:00"
-  },
-  {
-   "title": "SSD SATA 128Gb SanDisk X600 M.2 2280 100%✅",
-   "model": "SSD:SATA-128Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 13.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 13.99,
-   "median_eur": 18.74,
-   "discount_pct": 25.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · ppiteso_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860202676731?_skw=ssd&hash=itemc8481331fb:g:AwkAAeSww0VrEnfd",
-   "posted_at": "2026-12-04T08:22:43+00:00"
   },
   {
    "title": "Ecran PC 27\" Koorui G2741L - Dual Mode 4K UHD 3840x2160 at 160Hz et FHD at 320Hz, Fast IPS 1ms HDR 400, 2xHDMI 2.1 & DP 1.4",
@@ -375,7 +290,7 @@
    "discount_pct": 22.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · loumii (98,9 %, 105 avis)",
+   "merchant": "eBay · loumii (98,9 %, 106 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407408383425?_skw=ssd&hash=item5edb6e95c1:g:-JYAAeSwj~JrEZs0",
    "posted_at": "2026-12-03T16:39:55+00:00"
@@ -460,7 +375,7 @@
    "discount_pct": 18.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · loumii (98,9 %, 105 avis)",
+   "merchant": "eBay · loumii (98,9 %, 106 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407379980331?_skw=ssd&hash=item5ed9bd302b:g:KzwAAeSwqqFq50xE",
    "posted_at": "2026-11-21T20:54:35+00:00"
@@ -583,6 +498,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/820434534683?_skw=ddr4&hash=itembf05b5811b:g:F-wAAeSwladrEne5",
    "posted_at": "2026-12-04T08:23:12+00:00"
+  },
+  {
+   "title": "Transcend 112S 512 Go SSD M.2 3D NAND NVMe PCIe 3.0",
+   "model": "SSD:NVMe-512Go",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 65.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 65.0,
+   "median_eur": 464.08,
+   "discount_pct": 86.0,
+   "target_hit": false,
+   "suspect": true,
+   "merchant": "eBay · jeanphif1 (100,0 %, 236 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327478846120?_skw=ssd&hash=item4c3f42a2a8:g:0MEAAeSw8-hrCHoy",
+   "posted_at": "2026-11-26T18:35:46+00:00"
   }
  ],
  "unclassified": [
@@ -611,15 +543,8 @@
    "title": "SK hynix RAM DDR4 SDRAM 8Go SO-DIMM PC4-2666V 260 broches 1Rx8 HMA81GS6CJR8N-VK",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227645997883?_skw=ddr4&hash=item3500c2433b:g:L3YAAeSwOuRrEm9e&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kA7dhR1JMtvl9dyXe%2Fy07pPkd98ff1NAbCbID0B8sbqclUIZLLWyt0R39ft4gz2crb82QB7HqBSkYcNqHIvzaMlOi6yPYQYfGZdf%2BxJgx1duyB%2FeBtpk6b56%2Bqr%2B5khKRpAz5gWb15DG1rwMngd3XZhVUtkhALasI6bajDtzsE7cKVEKXKOnxWh1oyUDH4Fqz4%2FIb8Prc7dZ--JwyG1KBRBbj2R9A%2FRAokOd%2Fv4NrVqBX39Z3QbdXMtyMO2I118bnZN17RSvAlNsFIs7ngOOnN",
+   "url": "https://www.ebay.fr/itm/227645997883?_skw=ddr4&hash=item3500c2433b:g:L3YAAeSwOuRrEm9e&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kA7dhR1JMtvl9dyXe%2Fy07pPkd98ff1NAbCbID0B8sbqclUIZLLWyt0R39ft4gz2crb82QB7HqBSkYcNqHIvzaMlOi6yPYQYfGZdf%2BxJgx1duyB%2FeBtpk6b56%2Bqr%2B5khKSt2wjI%2Bjl9%2F1TigjQyhB%2B%2FUn5kpl8MKzuEpCLQp3w2I0BAeWsdYBGA7YVkFyIfReFkZD8F%2BpboSl%2FKmw0bqmQPttXPpqNq%2F3NElFEBYezQR%2BQsx36vZ%2BiAdvsoZivI9sgmBfJcYt7ej7EZ9r8%2B2oQt",
    "posted_at": "2026-12-04T07:45:07+00:00"
-  },
-  {
-   "title": "KIOXIA KBG40ZNS512G 512 Go SSD interne NVMe M.2 S.M.A.R.T. PC/Portable",
-   "price_raw": "52.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/117556385523?_skw=ssd&hash=item1b5ee816f3:g:y1sAAeSww0VrEnGx",
-   "posted_at": "2026-12-04T07:55:29+00:00"
   },
   {
    "title": "PC portable 16\" Lenovo Legion Pro 7 16AFR10H - WQXGA, OLED, 240 Hz, AMD Ryzen AI 9, 32 Go RAM, 1 To SSD, RTX 5080, Noir éclipse",
@@ -709,7 +634,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxp09ufh%2FQUCsjKaaFvf%2FORpJuNiA8pk8GtLsI3yezLH4TCNe40QsQKuEVn%2BqRa%2BPf%2BjYFe1vduXbwGvGB4jPiyHJYhQF23uV49BqwVd%2FKEOWqTCFm2v2ov9eko5qmy4Yh%2B2bjmFKyLariHKp82Cd1P1NE0UcT8%2BKYOKjdrWuEN3Kg%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxo69ReJeZx24wAyc98B0Hmsy5keeKMVECBg%2FdVG%2FXXSeMHWXsWgrUlDCSnwhUzlqfFeOLlIehmy5QEoDofrKBVOHjNjwQRpo7jRfDp%2F9wvGrUljdi9sj7nOwC16cD2iRyO22s3WiwqeMiTvMgK%2FsIy06vP16%2FVt7BZf2mm2vup60g%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -790,13 +715,6 @@
    "posted_at": "2026-12-03T11:16:10+00:00"
   },
   {
-   "title": "Disque dur SSD CUSU 1TB 512GB 240GB 480GB SATA 2,5'' SATA3 1TO pour Ordinateur Portable",
-   "price_raw": "79,39€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/disque-dur-ssd-cusu-1tb-512gb-240gb-480gb-sata-25-sata3-1to-pour-ordinateur-portable-3477654",
-   "posted_at": "2026-12-03T10:00:59+00:00"
-  },
-  {
    "title": "RAM Samsung 4 Go DDR4 PC4 2400T UDIMM (non-ECC) M378A5244CB0",
    "price_raw": "10.80 EUR",
    "source": "ebay",
@@ -809,13 +727,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/257883654976?_skw=ventirad&hash=item3c0b104b40:g:OMIAAeSwkjZrEU~x",
    "posted_at": "2026-12-03T11:20:50+00:00"
-  },
-  {
-   "title": "4Kg de filament PLA Anycubic pour imprimante 3d",
-   "price_raw": "46,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/anycubic-4kg-de-filament-pla-pour-imprimante-3d-3477710",
-   "posted_at": "2026-12-03T10:57:07+00:00"
   },
   {
    "title": "Kit de développement IoT Arduino Nesso N1 - Wi-Fi 6, Bluetooth 5.0, Thread et LoRaWAN (Vendeur Tiers Arduino)",
@@ -844,13 +755,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-ia-locale-msi-hybride-prestige-flip-16-tactile-oled-nvidia-rtx-spark-n1x-cpu-20c-gpu-6144c-32-go-ddr5-ssd-1-to-3477550",
    "posted_at": "2026-12-03T08:03:06+00:00"
-  },
-  {
-   "title": "Micron MTC4C10163S1SC56BD1 Mémoire Laptop DDR5 8GB 5600MHz PC5-5600B SO-DIMM",
-   "price_raw": "120.22 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880173482287?_skw=ddr5&hash=itemccee6d812f:g:BLwAAeSwFMFrAEoj",
-   "posted_at": "2026-12-03T04:43:48+00:00"
   },
   {
    "title": "Corsair Vengeance RGB DDR5 - 8 Go (1 x 8 Go) - 5200 MT/s C40 - Intel XMP 3.0 - N",
@@ -902,13 +806,6 @@
    "posted_at": "2026-12-02T21:22:38+00:00"
   },
   {
-   "title": "SK hynix RAM DDR4 8Go SO-DIMM PC4-2400T 260 broches HMA81GS6AFR8N-UH",
-   "price_raw": "21.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227643642985?_skw=ddr4&hash=item35009e5469:g:ZSwAAeSw-z9rEItr",
-   "posted_at": "2026-12-02T21:20:43+00:00"
-  },
-  {
    "title": "Boîtier pc Cooler Master HAF X",
    "price_raw": "42.30 EUR",
    "source": "ebay",
@@ -935,10 +832,45 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/apple-macbook-neo-2026-memoire-unifiee-8-go-ssd-512-go-3477293",
    "posted_at": "2026-12-02T19:13:23+00:00"
+  },
+  {
+   "title": "Lot de 2 ventirads Noctua NH-U9DX (Socket LGA 771) + ventilateurs NF-B9",
+   "price_raw": "45.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960265853667?_skw=ventirad&hash=itemdf944e1ae3:g:p-EAAeSw9~JrEHBk&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7njqf4ZbmehIfVWW%2BvL9gsJHJ0k3nRfezCBWuG2NZrbQQ%2Fx2z1oWyCPRAbylHfqAv732JotlQc5oPTi6hprytn75bT8uIBaD7tyx7y47IyVbjRgt%2FzFvRER8XoAStTu%2F9DndlI5R5WxyOaS37z0q%2FW5qFCkUkbm5faGghkHDRDBjL2b42MGa8ambTUDOoAGSsRgvNgM8%2Fii52a6JUcOEOxEv5anSvYqxmwkZ78tfa7YgwubFih5lVhyj%2BuJVqGcDgHfSoHCMG1NCMXPlgseuFulKU6DscsB0oeb7u0KJsohSQ%3D%3D",
+   "posted_at": "2026-12-02T19:28:14+00:00"
+  },
+  {
+   "title": "PC Portable Apple Macbook Air 13,6\" - Puce M5, 24 Go ram, 1To ssd (via remise au panier)",
+   "price_raw": "1 649€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/macbook-air-24-go-ram-1to-ssd-3477284",
+   "posted_at": "2026-12-02T18:51:57+00:00"
+  },
+  {
+   "title": "KONIX NEUF Clavier Drakkar NIFLHEIM Hybrid",
+   "price_raw": "29.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287774670818?_skw=clavier&hash=item4300b4ffe2:g:4ekAAOSwK2Nijd0w",
+   "posted_at": "2026-12-02T16:14:34+00:00"
+  },
+  {
+   "title": "Ordinateur portable Lenovo ThinkPad E14 Gen 2 Intel Core i5-1135G7, 16 Go RAM, SSD 256 Go 14\" - noir (Reconditionné) - ecodair.com",
+   "price_raw": "370€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ordinateur-portable-lenovo-thinkpad-e14-gen-2-intel-core-i5-1135g7-16-go-ram-ssd-256-go-14-noir-3477173",
+   "posted_at": "2026-12-02T15:19:50+00:00"
+  },
+  {
+   "title": "Imprimante 3D Anycubic Kobra 4 Combo",
+   "price_raw": "238,98€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/imprimante-3d-anycubic-kobra-4-combo-3477162",
+   "posted_at": "2026-12-02T15:03:39+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1630,
+  "listings_seen": 1620,
   "models_with_reference": 73
  }
 }
