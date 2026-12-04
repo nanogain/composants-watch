@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T13:38:00Z",
+ "generated_at": "2026-12-04T14:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 349,
-   "last_ok": "2026-12-04T13:38:00.653454+00:00"
+   "last_ok": "2026-12-04T14:08:00.671895+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 370,
-   "last_ok": "2026-12-04T13:38:00.653454+00:00"
+   "items": 369,
+   "last_ok": "2026-12-04T14:08:00.671895+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 76,
-   "last_ok": "2026-12-04T13:38:00.653454+00:00"
+   "items": 2,
+   "last_ok": "2026-12-04T14:08:00.671895+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEFIejigWPMgLyIY5elIERwMXXL0ZeNreuWpcuT8EMD9Y7Zhhvc5mLmNk75nlWTR4Bd3EFQ5pbC%2BrSUSSB8A%2BcJvwDbsn53rlrNQkL%2FjSQVLOIqfTAApKXCMor6GTxJjT3QGbXk8oR6Hed%2BvaW9wFkOF",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEHqFyRkqNH8Gd5qtRVZbOnXk9yDvLiFsx3dGxVsbGMd9cTG3Q7DxlYsSnVwcYnX9yYaGf5HHZ%2BxR3CvCzzf171eXdk5pDAJ8WXVG7KFRb4hEeiDofvDIepBg9shAMAno21w97ZZKm0wGXeRhMo3pj%2F6",
    "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
@@ -313,23 +313,6 @@
    "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
-   "title": "SSD SATA 128Gb SanDisk X600 M.2 2280 100%✅",
-   "model": "SSD:SATA-128Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 13.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 13.99,
-   "median_eur": 17.86,
-   "discount_pct": 21.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · ppiteso_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860202676731?_skw=ssd&hash=itemc8481331fb:g:AwkAAeSww0VrEnfd",
-   "posted_at": "2026-12-04T08:22:43+00:00"
-  },
-  {
    "title": "Carte mère Gigabyte Z790 EAGLE AX DDR5 LGA1700 ATX WiFi 6E 12/13/14...",
    "model": "MB:Z790",
    "category": "MB",
@@ -379,6 +362,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147709281024?_skw=alimentation+pc&hash=item226428c300:g:ArcAAeSwF0JrD~ic",
    "posted_at": "2026-12-02T11:05:44+00:00"
+  },
+  {
+   "title": "SSD SATA 128Gb SanDisk X600 M.2 2280 100%✅",
+   "model": "SSD:SATA-128Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 13.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 13.99,
+   "median_eur": 17.25,
+   "discount_pct": 18.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · ppiteso_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860202676731?_skw=ssd&hash=itemc8481331fb:g:AwkAAeSww0VrEnfd",
+   "posted_at": "2026-12-04T08:22:43+00:00"
   },
   {
    "title": "SK hynix SC401 512 Go SSD 2,5\" SATA III 7mm - Occasion testé",
@@ -447,23 +447,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-interne-1-to-pny-cs1030-m2-nvme-pcie-gen3-3478184",
    "posted_at": "2026-12-03T23:48:27+00:00"
-  },
-  {
-   "title": "SSD SATA 128Gb SanDisk Z400s M.2 2280 100%✅",
-   "model": "SSD:SATA-128Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 14.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 14.99,
-   "median_eur": 17.86,
-   "discount_pct": 16.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · ppiteso_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860202657251?_skw=ssd&hash=itemc84812e5e3:g:5m0AAeSwSndrEnSk",
-   "posted_at": "2026-12-04T08:11:23+00:00"
   },
   {
    "title": "Crucial 8 Go (2x4 Go) DDR4-2400 UDIMM 1.2V CL17 CT4G4DFS824A.C8FHP",
@@ -553,6 +536,13 @@
  ],
  "unclassified": [
   {
+   "title": "Nano-PC Raspberry Pi 5 - Wi-Fi 5, Bluetooth 5.0 (Vendeur Tiers)",
+   "price_raw": "64,50€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/raspberry-pi-5-3478552",
+   "posted_at": "2026-12-04T13:50:13+00:00"
+  },
+  {
    "title": "[Via Scalapay] Mini PC SOYO M5 - Ryzen 4300U, 16 Go LPDDR4, SSD 512 Go, triple écran 4K, Wi-Fi 5, Windows 11 Pro",
    "price_raw": "154,68€",
    "source": "dealabs",
@@ -593,6 +583,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-16-hp-omnibook-3-16-by0068nfx-windows-11-wuxga-ips-ryzen-5-7520u-ram-8go-stockage-512go-ssd-azerty-3478484",
    "posted_at": "2026-12-04T12:20:37+00:00"
+  },
+  {
+   "title": "Carte Graphique NVIDIA GeForce GT730 - 2 Go - 802315-001 HP Standafd Profile",
+   "price_raw": "21.49 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227198271542?_skw=carte+graphique&hash=item34e6128036:g:ppwAAeSwjoxpf5RV",
+   "posted_at": "2026-02-01T18:12:03+00:00"
   },
   {
    "title": "Carte mère ASUS ROG Crosshair VII Hero (Wi-Fi)",
@@ -675,7 +672,7 @@
    "title": "SK hynix RAM DDR4 SDRAM 8Go SO-DIMM PC4-2666V 260 broches 1Rx8 HMA81GS6CJR8N-VK",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227645997883?_skw=ddr4&hash=item3500c2433b:g:L3YAAeSwOuRrEm9e&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kA7dhR1JMtvl9dyXe%2Fy07pPkd98ff1NAbCbID0B8sbqclUIZLLWyt0R39ft4gz2crb82QB7HqBSkYcNqHIvzaMlOi6yPYQYfGZdf%2BxJgx1duyB%2FeBtpk6b56%2Bqr%2B5khKTR3tiJF6otwkBZ6KQqkA079%2FrLjNLSsGCVoBr9yDKutyqM0h%2F5N0z%2BOPKN1xkE73XXowngG8szcY1V2a6j7zVf%2FOV3SqJbtHkZWMYa%2FUBxImopZ0ZBbCUNt%2F7QINRJ%2Fh8cNK%2BInI9lU2isVBKs46vo",
+   "url": "https://www.ebay.fr/itm/227645997883?_skw=ddr4&hash=item3500c2433b:g:L3YAAeSwOuRrEm9e&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kA7dhR1JMtvl9dyXe%2Fy07pPkd98ff1NAbCbID0B8sbqclUIZLLWyt0R39ft4gz2crb82QB7HqBSkYcNqHIvzaMlOi6yPYQYfGZdf%2BxJgx1duyB%2FeBtpk6b56%2Bqr%2B5khKRIXUOvVZW1QXuNCsvay0FJq50VxXeUKTEmIE5PNh2R7xuarCRd7HHP4lNSjOJpGzSWcHmjBrDK6cxmfWLkpb%2BzSHJQ7fg%2FirVEcqbBVPyuecMSjM6sigioxfMKuZFKcn3VoI4LKXWC1QZqevXR0Kb%2F",
    "posted_at": "2026-12-04T07:45:07+00:00"
   },
   {
@@ -766,7 +763,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxqm%2BQKpjLnBw6LA7qaJrIZx6ANYlTEtDfNEL2d0rhwxtbCwuJPb0mvtTx9vSklYna5c4KMt%2BRZ9PvN0LhR%2FkhUk1DK8ucpC8HeP7eBf4RYiJHgwPei9cB4xJ8Lq1qwM19vJZyPqAkKkl0pCuf1Kg7lWyQ%2F71DlwZFCRisQA2LM%2BbA%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxrC%2BvD%2BDtP2WD6ddxWsEnTXfMyd6F6ejXiBqTvvrA45%2B7Aw786usXSSBBvCliwOBw6biprrWSowkNCeZ%2BHrO0eTucyaW0rgUFpA3umokRjOe0KvHxDVBXHs03oXRZ1I980MKsfmEiM%2FSTUaQlUX24Tiim2DpEaFTr9%2BHHC8tGWrYg%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -817,13 +814,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/nouveaux-clients-boitier-externe-raid-2-baies-usb-c-pour-hddssd-sata-25-et-35-pouces-3477797",
    "posted_at": "2026-12-03T13:10:37+00:00"
-  },
-  {
-   "title": "Moniteur HannStar HU196 19 Pouces PC Écran Ordinateur #2",
-   "price_raw": "32.06 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267778824606?_skw=%C3%A9cran+pc&hash=item3e58dc999e:g:dXMAAOSwo4NjR8Tn",
-   "posted_at": "2026-09-07T17:32:56+00:00"
   },
   {
    "title": "Mini PC Geekom A9 Max 2026 Edition - AMD Ryzen AI 9 HX 470, 32 Go de RAM, 2 To de SSD, windows 11",
@@ -894,17 +884,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-ia-locale-msi-hybride-prestige-flip-16-tactile-oled-nvidia-rtx-spark-n1x-cpu-20c-gpu-6144c-32-go-ddr5-ssd-1-to-3477550",
    "posted_at": "2026-12-03T08:03:06+00:00"
-  },
-  {
-   "title": "Micron MTC4C10163S1SC56BD1 Mémoire Laptop DDR5 8GB 5600MHz PC5-5600B SO-DIMM",
-   "price_raw": "120.22 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880173482287?_skw=ddr5&hash=itemccee6d812f:g:BLwAAeSwFMFrAEoj",
-   "posted_at": "2026-12-03T04:43:48+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1612,
+  "listings_seen": 1613,
   "models_with_reference": 77
  }
 }
