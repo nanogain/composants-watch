@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T19:38:00Z",
+ "generated_at": "2026-12-04T20:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 344,
-   "last_ok": "2026-12-04T19:38:00.678034+00:00"
+   "last_ok": "2026-12-04T20:08:00.630065+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 377,
-   "last_ok": "2026-12-04T19:38:00.678034+00:00"
+   "items": 372,
+   "last_ok": "2026-12-04T20:08:00.630065+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 5,
-   "last_ok": "2026-12-04T19:38:00.678034+00:00"
+   "items": 0,
+   "last_ok": "2026-12-04T20:08:00.630065+00:00"
   }
  },
  "watchlist": [
@@ -194,23 +194,6 @@
    "posted_at": "2026-12-01T16:50:29+00:00"
   },
   {
-   "title": "SK hynix SC311 512 Go SSD 2,5\" SATA III 7mm - Occasion testé",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 33.98,
-   "shipping_eur": 3.0,
-   "effective_eur": 36.98,
-   "median_eur": 55.48,
-   "discount_pct": 33.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · loumii (98,9 %, 109 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407408229449?_skw=ssd&hash=item5edb6c3c49:g:~MMAAeSwQX1q50wL",
-   "posted_at": "2026-12-03T15:18:34+00:00"
-  },
-  {
    "title": "SSD Crucial BX500 480 Go 2,5\" SATA III 6Gb/s CT480BX500SSD1 – Testé",
    "model": "SSD:SATA-480Go",
    "category": "SSD",
@@ -228,21 +211,21 @@
    "posted_at": "2026-12-03T15:17:42+00:00"
   },
   {
-   "title": "Ecran PC 24\" Koorui - Dalle VA, FHD, 100Hz, Eye Care Moniteur",
-   "model": "MON:24-FHD-100Hz",
-   "category": "MON",
-   "condition": "new",
-   "price_eur": 69.99,
-   "shipping_eur": null,
-   "effective_eur": 69.99,
-   "median_eur": 96.56,
-   "discount_pct": 27.5,
+   "title": "SK hynix BC901 1 To SSD M.2 2280 NVMe PCIe 4.0 + dissipateur - Occasion testé",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 89.1,
+   "shipping_eur": 3.0,
+   "effective_eur": 92.1,
+   "median_eur": 125.49,
+   "discount_pct": 26.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "Amazon",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/koorui-ecran-pc-24-pouces-va-fhd-100hz-eye-care-moniteur-3472996",
-   "posted_at": "2026-11-27T19:52:29+00:00"
+   "merchant": "eBay · loumii (98,9 %, 109 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407409961693?_skw=ssd&hash=item5edb86aadd:g:j7YAAeSwhsdrEmlZ",
+   "posted_at": "2026-12-04T07:19:16+00:00"
   },
   {
    "title": "Ecran PC 27\" Koorui G2741L - Dual Mode 4K UHD 3840x2160 at 160Hz et FHD at 320Hz, Fast IPS 1ms HDR 400, 2xHDMI 2.1 & DP 1.4",
@@ -500,6 +483,23 @@
    "posted_at": "2026-11-23T22:10:33+00:00"
   },
   {
+   "title": "SSD SATA 512Gb Intel M.2 2280 Disque Dur ",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 46.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 46.99,
+   "median_eur": 55.48,
+   "discount_pct": 15.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · ppiteso_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860202669334?_skw=ssd&hash=itemc848131516:g:GWMAAeSw9AFrEnav",
+   "posted_at": "2026-12-04T08:17:39+00:00"
+  },
+  {
    "title": "BARRETTE MEMOIRE RAM PC BUREAU 8GO 8GB DDR4-3200 PC4-25600 DIMM UDIMM CRUCIAL",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -511,7 +511,7 @@
    "discount_pct": 15.1,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fraresc78 (98,8 %, 973 avis)",
+   "merchant": "eBay · fraresc78 (98,8 %, 974 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/820434534683?_skw=ddr4&hash=itembf05b5811b:g:F-wAAeSwladrEne5",
    "posted_at": "2026-12-04T08:23:12+00:00"
@@ -524,8 +524,8 @@
    "price_eur": 65.0,
    "shipping_eur": 0.0,
    "effective_eur": 65.0,
-   "median_eur": 549.99,
-   "discount_pct": 88.2,
+   "median_eur": 465.19,
+   "discount_pct": 86.0,
    "target_hit": false,
    "suspect": true,
    "merchant": "eBay · jeanphif1 (100,0 %, 236 avis)",
@@ -555,13 +555,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/880178426493?_skw=%C3%A9cran+pc&hash=itemcceeb8f27d:g:IVYAAeSwKGBrEHNG",
    "posted_at": "2026-12-04T19:16:31+00:00"
-  },
-  {
-   "title": "Thermalright Peerless Assassin 120 SE ventirad CPU 6 caloducs double 120mm PWM",
-   "price_raw": "72.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287779817385?_skw=ventirad&hash=item43010387a9:g:6SQAAeSwul1rEv3W",
-   "posted_at": "2026-12-04T17:52:32+00:00"
   },
   {
    "title": "Imprimante Thermique A4 D80 - Portable sans Encre, Gris (Remise Au Panier - Vendeur Tiers)",
@@ -660,6 +653,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-16-hp-omnibook-3-16-by0068nfx-windows-11-wuxga-ips-ryzen-5-7520u-ram-8go-stockage-512go-ssd-azerty-3478484",
    "posted_at": "2026-12-04T12:20:37+00:00"
+  },
+  {
+   "title": "Carte Graphique NVIDIA GeForce GT730 - 2 Go - 802315-001 HP Standafd Profile",
+   "price_raw": "21.49 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227198271542?_skw=carte+graphique&hash=item34e6128036:g:ppwAAeSwjoxpf5RV",
+   "posted_at": "2026-02-01T18:12:03+00:00"
   },
   {
    "title": "Carte mère ASUS ROG Crosshair VII Hero (Wi-Fi)",
@@ -788,13 +788,6 @@
    "posted_at": "2026-12-03T22:43:15+00:00"
   },
   {
-   "title": "Kit Lga1151 m-ATX Cm Asus H110M-K  + I3-6100 + Ventirad + IOShield + câbles Sata",
-   "price_raw": "45.42 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237225959850?_skw=carte+m%C3%A8re&hash=item373bc4e1aa:g:CIgAAeSwgG9rEfIy",
-   "posted_at": "2026-12-03T22:55:36+00:00"
-  },
-  {
    "title": "iiyama G-MASTER G2471HS-B1 écran plat de PC 60,5 cm (23.8\") 1920 x 1080 pixels",
    "price_raw": "126.16 EUR",
    "source": "ebay",
@@ -819,7 +812,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxoooxYpYokercnkwmZ3isXWZCyetr93mLJKuBiz7rAq%2Bjwu6tkh%2BryKiLMl%2BBZBgYqT9rEw7iuSLPFb3ciB7g13svygYpTt7uggz5dQD8SGp4qONmk9NRgisiFL56qVIi4ZHErqRuryxW078S9n8Cl6XXp5Ad1xGhSbcnTSl3PoyQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxqBsRNczGUdw7YVQcsL%2FTJlcwmn5BuaQ6U9KGe1jx6zO%2BNftllvdW778z5DCOVniR2B%2B2PqgsqVq2y65riLrH%2BpK3T5PdY0YCkClcNY7E5XY1Opm9KPYWALc8LAsQBXBVLY37r%2FyIuWs%2Fqev2QlPNy1%2F9yCbqH7c0GSyxjRw0FK4A%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -884,10 +877,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-gaming-aoc-ag326uzd2-3477748",
    "posted_at": "2026-12-03T11:51:21+00:00"
+  },
+  {
+   "title": "Capteur de fuite d'eau Tapo T300 tp-link",
+   "price_raw": "16,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tapo-capteur-de-fuite-deau-t300-tp-link-3477727",
+   "posted_at": "2026-12-03T11:16:10+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1631,
+  "listings_seen": 1630,
   "models_with_reference": 76
  }
 }
