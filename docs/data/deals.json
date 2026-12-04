@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T15:38:00Z",
+ "generated_at": "2026-12-04T16:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 346,
-   "last_ok": "2026-12-04T15:38:00.681083+00:00"
+   "last_ok": "2026-12-04T16:08:00.627244+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 371,
-   "last_ok": "2026-12-04T15:38:00.681083+00:00"
+   "last_ok": "2026-12-04T16:08:00.627244+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 52,
-   "last_ok": "2026-12-04T15:38:00.681083+00:00"
+   "items": 1,
+   "last_ok": "2026-12-04T16:08:00.627244+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEGAaji%2FzohwXRpbr%2B6YhwuizgRz3v9mSRC7ZXwfkt7L%2FZ9CSk6uT9N7heWMNcGmzvdoPwDruXqzQGZVxG2iyV4YxUf0FGJqg789ejqADyPYtiw18%2FqDXKKRjwDEz55yz8F3hpqUBvNpXGx2FPoL7pDi",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEEmGKfpurtnX7FwFo25bkdXjTT970yIrG%2F4BGN2sBgEtAfylfbPStC3%2BQ%2Fs4%2F%2B0Qk6FSHz2e04gfLRi%2FbDozt9p2qEo9D8O3zkiiBAG8jOZetGQugFVQI8y95uZoVROuXeLz5t8C91N%2BG5T9dKJCpqd",
    "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
@@ -211,21 +211,21 @@
    "posted_at": "2026-12-01T16:50:29+00:00"
   },
   {
-   "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
-   "model": "MB:B550",
-   "category": "MB",
+   "title": "SSD Crucial BX500 480 Go 2,5\" SATA III 6Gb/s CT480BX500SSD1 – Testé",
+   "model": "SSD:SATA-480Go",
+   "category": "SSD",
    "condition": "used",
-   "price_eur": 65.0,
-   "shipping_eur": 6.5,
-   "effective_eur": 71.5,
-   "median_eur": 102.0,
-   "discount_pct": 29.9,
+   "price_eur": 37.1,
+   "shipping_eur": 3.0,
+   "effective_eur": 40.1,
+   "median_eur": 58.0,
+   "discount_pct": 30.9,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 631 avis)",
+   "merchant": "eBay · loumii (98,9 %, 108 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
-   "posted_at": "2026-11-20T13:57:09+00:00"
+   "url": "https://www.ebay.fr/itm/407408228339?_skw=ssd&hash=item5edb6c37f3:g:O3EAAeSww4NrEpgK",
+   "posted_at": "2026-12-03T15:17:42+00:00"
   },
   {
    "title": "Ecran PC 24\" Koorui - Dalle VA, FHD, 100Hz, Eye Care Moniteur",
@@ -243,23 +243,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/koorui-ecran-pc-24-pouces-va-fhd-100hz-eye-care-moniteur-3472996",
    "posted_at": "2026-11-27T19:52:29+00:00"
-  },
-  {
-   "title": "SSD Crucial BX500 480 Go 2,5\" SATA III 6Gb/s CT480BX500SSD1 – Testé",
-   "model": "SSD:SATA-480Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 37.1,
-   "shipping_eur": 3.0,
-   "effective_eur": 40.1,
-   "median_eur": 55.39,
-   "discount_pct": 27.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · loumii (98,9 %, 108 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407408228339?_skw=ssd&hash=item5edb6c37f3:g:O3EAAeSww4NrEpgK",
-   "posted_at": "2026-12-03T15:17:42+00:00"
   },
   {
    "title": "Ecran PC 27\" Koorui G2741L - Dual Mode 4K UHD 3840x2160 at 160Hz et FHD at 320Hz, Fast IPS 1ms HDR 400, 2xHDMI 2.1 & DP 1.4",
@@ -398,6 +381,23 @@
    "posted_at": "2026-11-21T20:54:35+00:00"
   },
   {
+   "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
+   "model": "MB:B550",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 65.0,
+   "shipping_eur": 6.5,
+   "effective_eur": 71.5,
+   "median_eur": 86.94,
+   "discount_pct": 17.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 631 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
+   "posted_at": "2026-11-20T13:57:09+00:00"
+  },
+  {
    "title": "Processeur CPU Intel Core I3-4160 3.6Ghz 3Mo 5GT/s LGA1150 Dual Core SR1PK",
    "model": "CPU:Core i3-4160",
    "category": "CPU",
@@ -483,23 +483,6 @@
    "posted_at": "2026-11-23T22:10:33+00:00"
   },
   {
-   "title": "SSD SATA 512Gb Intel M.2 2280 Disque Dur ",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 46.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 46.99,
-   "median_eur": 55.48,
-   "discount_pct": 15.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · ppiteso_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860202669334?_skw=ssd&hash=itemc848131516:g:GWMAAeSw9AFrEnav",
-   "posted_at": "2026-12-04T08:17:39+00:00"
-  },
-  {
    "title": "Transcend 112S 512 Go SSD M.2 3D NAND NVMe PCIe 3.0",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -518,6 +501,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Carte graphique Zotac Nvidia GeForce GTX 285 / Vintage / Iconique / Bon état",
+   "price_raw": "29.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267676598611?_skw=carte+graphique&hash=item3e52c4c153:g:JVsAAeSw7LZqDxk0",
+   "posted_at": "2026-05-21T14:52:47+00:00"
+  },
   {
    "title": "PC Portable 13,6\" Apple MacBook Air M5 (2026) - RAM 16Go, Stockage 512Go",
    "price_raw": "1 224€",
@@ -673,13 +663,6 @@
    "posted_at": "2026-12-04T08:07:22+00:00"
   },
   {
-   "title": "SK hynix RAM DDR4 SDRAM 8Go SO-DIMM PC4-2666V 260 broches 1Rx8 HMA81GS6CJR8N-VK",
-   "price_raw": "21.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227645997883?_skw=ddr4&hash=item3500c2433b:g:L3YAAeSwOuRrEm9e&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kA7dhR1JMtvl9dyXe%2Fy07pPkd98ff1NAbCbID0B8sbqclUIZLLWyt0R39ft4gz2crb82QB7HqBSkYcNqHIvzaMlOi6yPYQYfGZdf%2BxJgx1duyB%2FeBtpk6b56%2Bqr%2B5khKSV9Jdsjb3RWR22Mmg0clYilS2M0euJvsI3V05M92bxfL9%2FTiVilmyKZM04Y3UjMDMhgn19g8Nwco7zlhbds8jPvGof6x2E14jaslX9aZ%2FUT0ZeRkaJ0SzdzdXQUXO58Sf9aaRyZfN9Woiou%2B%2Bi7Q1M",
-   "posted_at": "2026-12-04T07:45:07+00:00"
-  },
-  {
    "title": "PC portable 16\" Lenovo Legion Pro 7 16AFR10H - WQXGA, OLED, 240 Hz, AMD Ryzen AI 9, 32 Go RAM, 1 To SSD, RTX 5080, Noir éclipse",
    "price_raw": "3 499,99€",
    "source": "dealabs",
@@ -767,7 +750,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxpJf%2Btbkis0O%2B%2Bw7sT%2F3TLGkdESE%2BfEPr6LG3mLfQKFzdkSKJ1aF9VlcCpviYBolfSUYZ2PBRNO809vaGcquxGzehMgz0kzEjjP4aRPDCVsdu%2FPwf%2Fnctn0YAlfnQ8VJsWEyomwleVwhwNDJcA3SzeaLrao3w8i10IR2izlyaFT4w%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxr64TDPKupvdE2nWn2d8BasIk%2Fi04kxpOiAOH8ITT0qjHI6Q1l%2F1q1Z56KSRHUgAuNC%2B1SjropTmk%2Fm0FlUcuSlDE7XeftCcSLCHIFkGeP7VXQ%2BrVulEFKtgxI5GboWRRzmgSle3iUPMbtDg6ks6RF2lDynNIH%2B1y0wbOmzLzSwyQ%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -820,6 +803,13 @@
    "posted_at": "2026-12-03T13:10:37+00:00"
   },
   {
+   "title": "Moniteur HannStar HU196 19 Pouces PC Écran Ordinateur #2",
+   "price_raw": "32.06 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267778824606?_skw=%C3%A9cran+pc&hash=item3e58dc999e:g:dXMAAOSwo4NjR8Tn",
+   "posted_at": "2026-09-07T17:32:56+00:00"
+  },
+  {
    "title": "Mini PC Geekom A9 Max 2026 Edition - AMD Ryzen AI 9 HX 470, 32 Go de RAM, 2 To de SSD, windows 11",
    "price_raw": "1 359,20€",
    "source": "dealabs",
@@ -860,17 +850,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/kit-de-developpement-iot-arduino-nesso-n1-wi-fi-6-bluetooth-50-thread-et-lorawan-vendeur-arduino-3477681",
    "posted_at": "2026-12-03T10:30:03+00:00"
-  },
-  {
-   "title": "Etui Clavier Rétroéclairé Détachable Logitech Combo Touch Gris pour iPad 10e Génération et A16 (40€ via ODR Logitech)",
-   "price_raw": "119,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/etui-clavier-retroeclaire-detachable-logitech-combo-touch-gris-pour-ipad-10e-generation-et-a16-40eur-via-odr-logitech-3477630",
-   "posted_at": "2026-12-03T09:30:21+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1613,
-  "models_with_reference": 81
+  "listings_seen": 1615,
+  "models_with_reference": 79
  }
 }
