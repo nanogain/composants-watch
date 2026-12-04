@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T18:08:00Z",
+ "generated_at": "2026-12-04T18:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 344,
-   "last_ok": "2026-12-04T18:08:00.675450+00:00"
+   "items": 343,
+   "last_ok": "2026-12-04T18:38:00.681909+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 372,
-   "last_ok": "2026-12-04T18:08:00.675450+00:00"
+   "last_ok": "2026-12-04T18:38:00.681909+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-04T18:08:00.675450+00:00"
+   "items": 54,
+   "last_ok": "2026-12-04T18:38:00.681909+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEGlgl17bNs1GGk%2F81PQsWhNWh2gjo7KroNORaog%2FZkgHlQJRtg7GqYnhbyglnW3xqaR3RbiM2%2B3HJXkhbTVXYzH89YXjv48%2BhgdKXkOO2f9SmduxN7cNiUIwE%2BZp%2F0SAWt1TYxl8FEMUSL2o7h52NRb",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEHZi%2FGIn1iaFzxMbPmJ7U9i6AVzcDnqsgTPO3IwMwp4vcl5GdjCS0vbaQ8E8uVcefpUt7wr4Cy2U0f7YTxYIk0P7M9bvCYB9fzm8mQVtDD7Q5vQeopy9DnwHHlmSx62v2pl%2FLnXQkscYhHtV6M0ExJR",
    "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
@@ -209,23 +209,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
-  },
-  {
-   "title": "SK hynix SC311 512 Go SSD 2,5\" SATA III 7mm - Occasion testé",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 33.98,
-   "shipping_eur": 3.0,
-   "effective_eur": 36.98,
-   "median_eur": 55.48,
-   "discount_pct": 33.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · loumii (98,9 %, 109 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407408229449?_skw=ssd&hash=item5edb6c3c49:g:~MMAAeSwQX1q50wL",
-   "posted_at": "2026-12-03T15:18:34+00:00"
   },
   {
    "title": "SSD Crucial BX500 480 Go 2,5\" SATA III 6Gb/s CT480BX500SSD1 – Testé",
@@ -536,10 +519,17 @@
  ],
  "unclassified": [
   {
+   "title": "Mémoire SO-DIMM PC4-2666 de 8Gb Samsung",
+   "price_raw": "37.10 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/147714172322?_skw=ddr4&hash=item22647365a2:g:sQUAAeSwSrFrEwa1",
+   "posted_at": "2026-12-04T18:32:31+00:00"
+  },
+  {
    "title": "Thermalright Peerless Assassin 120 SE ventirad CPU 6 caloducs double 120mm PWM",
    "price_raw": "72.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287779817385?_skw=ventirad&hash=item43010387a9:g:6SQAAeSwul1rEv3W&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l%2Fu0dIKWZUSJ28eIe4e9F4rXQ6WYN421PRHy11zdpYilFR5dYR7IjRmXr2tEI%2BFK85y4qTgqGx5c%2FHk4y0rzOXmehcqs%2F4AuloJruXyuuY%2FKecpDL9Y%2BHiSUzSBLkvsgwEzQ0qHtsbbMQuTKOBghW%2B0GZOdeBHReLZO8LPJWIdlQnGy8I86y6mUvAX%2BP7DU%2F0gKkt19TyC%2BfJ60NCX8cqELKUFJe4T%2FraqjaxG8hSkZlacQpCWE4EnRbvJsGE0tuzGXDUk8wGl3NV3nxJBmDYge1eG9Z4hEwjVTgegS%2BQtyQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287779817385?_skw=ventirad&hash=item43010387a9:g:6SQAAeSwul1rEv3W",
    "posted_at": "2026-12-04T17:52:32+00:00"
   },
   {
@@ -548,13 +538,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/imprimante-thermique-a4-d80-portable-sans-encre-gris-remise-au-panier-3478694",
    "posted_at": "2026-12-04T17:21:09+00:00"
-  },
-  {
-   "title": "SAPPHIRE Vapor-X HD 7970 Edition 3GB GDDR5 carte graphique",
-   "price_raw": "47.40 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307318667679?_skw=carte+graphique&hash=item478d9eb99f:g:i9sAAeSw0XhrEvXz",
-   "posted_at": "2026-12-04T17:20:43+00:00"
   },
   {
    "title": "Samsung 32 Go (2x16 Go) DDR4 PC4-2400T M378A2K43CB1-CRC",
@@ -632,13 +615,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/137985713967?_skw=ddr5&hash=item202096e72f:g:DJ4AAeSwU2VrEr~Q",
    "posted_at": "2026-12-04T13:27:55+00:00"
-  },
-  {
-   "title": "Disque SSD mSATA  16 Go SDSA5DK-016G-1004",
-   "price_raw": "6.52 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/326990412616?_skw=ssd&hash=item4c2225bb48:g:cf0AAeSwx1tph0a4",
-   "posted_at": "2026-02-07T14:10:18+00:00"
   },
   {
    "title": "PC Portable 16\" Gaming Gigabyte Aero X16 3VHL3FRC94DH WQXGA",
@@ -812,7 +788,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxqB9cvrE%2F0iJvS%2F5u3BgECgc29twwtbxvdGfeL%2FLVFn2Nj5dW3sZQHOn3%2BjlNkwlEwhQykbiCKLBtV6sthKU3F5hR0MKxUpH1GTnfoF5GAMDAjgwJdrBOCoqGG5SXAg8bwIHaGt7mclforzlkbMqit6QQXwCrLt01%2Fw%2BqButgIxuw%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxrYLD40%2BREIzTXSQr6FSwb44Nak22uamsChzGtnEqu0EblgLk9wRwGW5A7G3RIirMKc3shWRG9TLM5fY1g%2BRgvLC5xqfP5ghyRd5GO%2BxfUTqsOdK3Eu9IDLnH%2Bqx67VhRBzkQeBxZYdYRp1Uu%2BS1Y0hN%2Bf1kd1C%2BM8z137wqNcQbg%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -884,10 +860,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-gaming-aoc-ag326uzd2-3477748",
    "posted_at": "2026-12-03T11:51:21+00:00"
+  },
+  {
+   "title": "Capteur de fuite d'eau Tapo T300 tp-link",
+   "price_raw": "16,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tapo-capteur-de-fuite-deau-t300-tp-link-3477727",
+   "posted_at": "2026-12-03T11:16:10+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1615,
-  "models_with_reference": 80
+  "listings_seen": 1617,
+  "models_with_reference": 79
  }
 }
