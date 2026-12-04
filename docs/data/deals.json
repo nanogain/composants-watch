@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T21:08:00Z",
+ "generated_at": "2026-12-04T21:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 342,
-   "last_ok": "2026-12-04T21:08:00.618861+00:00"
+   "items": 341,
+   "last_ok": "2026-12-04T21:38:00.657150+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 375,
-   "last_ok": "2026-12-04T21:08:00.618861+00:00"
+   "items": 377,
+   "last_ok": "2026-12-04T21:38:00.657150+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 50,
-   "last_ok": "2026-12-04T21:08:00.618861+00:00"
+   "items": 1,
+   "last_ok": "2026-12-04T21:38:00.657150+00:00"
   }
  },
  "watchlist": [
@@ -56,23 +56,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b860m-e-micro-atx-socket-lga-1851-intel-core-ultra-serie-2-ddr5-8800-mhz-oc-2-m2-pcie-40-3477640",
    "posted_at": "2026-12-03T09:47:57+00:00"
-  },
-  {
-   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 83.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 83.99,
-   "median_eur": 149.99,
-   "discount_pct": 44.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
-   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Écran PC 27\" MAG 274QF X24 - QHD 240Hz Fast IPS 0.5ms FreeSync Premium",
@@ -228,23 +211,6 @@
    "posted_at": "2026-12-03T15:17:42+00:00"
   },
   {
-   "title": "Kingston RAM DDR4 8Go 2400 Mhz SO-DIMM PC4-19200 260 broches KCP424SS8/8",
-   "model": "RAM:DDR4-8Go-2400",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 21.5,
-   "shipping_eur": 2.78,
-   "effective_eur": 24.28,
-   "median_eur": 33.92,
-   "discount_pct": 28.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · irevanta (100,0 %, 54 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227647249496?_skw=ddr4&hash=item3500d55c58:g:TDsAAeSwXNNrEyVU",
-   "posted_at": "2026-12-04T20:40:18+00:00"
-  },
-  {
    "title": "SK hynix BC901 1 To SSD M.2 2280 NVMe PCIe 4.0 + dissipateur - Occasion testé",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -260,6 +226,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407409961693?_skw=ssd&hash=item5edb86aadd:g:j7YAAeSwhsdrEmlZ",
    "posted_at": "2026-12-04T07:19:16+00:00"
+  },
+  {
+   "title": "Kingston RAM DDR4 8Go 2400 Mhz SO-DIMM PC4-19200 260 broches KCP424SS8/8",
+   "model": "RAM:DDR4-8Go-2400",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 3.47,
+   "effective_eur": 24.97,
+   "median_eur": 33.92,
+   "discount_pct": 26.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · irevanta (100,0 %, 54 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227647249496?_skw=ddr4&hash=item3500d55c58:g:TDsAAeSwXNNrEyVU",
+   "posted_at": "2026-12-04T20:40:18+00:00"
   },
   {
    "title": "Ecran PC 27\" Koorui G2741L - Dual Mode 4K UHD 3840x2160 at 160Hz et FHD at 320Hz, Fast IPS 1ms HDR 400, 2xHDMI 2.1 & DP 1.4",
@@ -536,6 +519,13 @@
  ],
  "unclassified": [
   {
+   "title": "SK hynix RAM DDR4 SDRAM ECC 8Go DIMM PC4-2133P 288 broches HMA41GU7AFR8N-TF",
+   "price_raw": "21.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227647289299?_skw=ddr4&hash=item3500d5f7d3:g:npUAAeSwauFrEy3W",
+   "posted_at": "2026-12-04T21:18:12+00:00"
+  },
+  {
    "title": "[Adhérents] PC portable 16\" Acer Predator Helios Neo 16 AI PHN16 I71-950V - WQXGA, 32 Go RAM, 1 To SSD, GeForce RTX 5070 Ti",
    "price_raw": "2 699,99€",
    "source": "dealabs",
@@ -732,6 +722,13 @@
    "posted_at": "2026-12-04T08:07:22+00:00"
   },
   {
+   "title": "SK hynix RAM DDR4 SDRAM 8Go SO-DIMM PC4-2666V 260 broches 1Rx8 HMA81GS6CJR8N-VK",
+   "price_raw": "21.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227645997883?_skw=ddr4&hash=item3500c2433b:g:L3YAAeSwOuRrEm9e",
+   "posted_at": "2026-12-04T07:45:07+00:00"
+  },
+  {
    "title": "PC portable 16\" Lenovo Legion Pro 7 16AFR10H - WQXGA, OLED, 240 Hz, AMD Ryzen AI 9, 32 Go RAM, 1 To SSD, RTX 5080, Noir éclipse",
    "price_raw": "3 499,99€",
    "source": "dealabs",
@@ -805,7 +802,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxoIZoTvxLxbf4GIA%2FbmTmJpBK6ug0c5DmvQHfUPD89EB8kXI75QxO11GjowJPmwlqan4wi8jQU8HYwLPkNfEZkmaIXXzBh5R2Yy5gLGcpLmQqm8x76JaxpO3Okju7kFeQxyfmSsiM8uCAA%2BRyKkHy8ze5eBL4QrDZ0IlUAN7pmi0Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxpzzIpyNEJEmOFlGYihza%2BkEXg%2FAjrwBRBlLfo61mj8KGIpzhKDVBDKWwKJYoWVBHnZ%2BZ6ZifXRjbomyLzS9OwZfJaHDmRkq9VgcGl8l%2FQ5RocnbCSKEftj2NqZStIpDWXS9u7%2BWEVPNzuQy%2Ff6Tz3737bBooBdQeYtCZqHiH%2B03g%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -870,24 +867,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/mini-pc-geekom-a9-max-amd-ryzen-ai-9-hx-470-32-go-ram-ddr5-ssd-nvme-2-to-radeon-890m-wi-fi-7-windows-11-pro-3477749",
    "posted_at": "2026-12-03T11:52:00+00:00"
-  },
-  {
-   "title": "Ecran PC 32\" AOC AG326UZD2 - QD-OLED, 240 Hz (frontaliers Suisse)",
-   "price_raw": "533,32€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-gaming-aoc-ag326uzd2-3477748",
-   "posted_at": "2026-12-03T11:51:21+00:00"
-  },
-  {
-   "title": "Capteur de fuite d'eau Tapo T300 tp-link",
-   "price_raw": "16,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tapo-capteur-de-fuite-deau-t300-tp-link-3477727",
-   "posted_at": "2026-12-03T11:16:10+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1633,
+  "listings_seen": 1634,
   "models_with_reference": 79
  }
 }
