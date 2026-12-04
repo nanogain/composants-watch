@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T07:38:00Z",
+ "generated_at": "2026-12-04T08:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 345,
-   "last_ok": "2026-12-04T07:38:00.688112+00:00"
+   "last_ok": "2026-12-04T08:08:00.674997+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 375,
-   "last_ok": "2026-12-04T07:38:00.688112+00:00"
+   "last_ok": "2026-12-04T08:08:00.674997+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 53,
-   "last_ok": "2026-12-04T07:38:00.688112+00:00"
+   "items": 2,
+   "last_ok": "2026-12-04T08:08:00.674997+00:00"
   }
  },
  "watchlist": [
@@ -269,7 +269,7 @@
    "price_eur": 37.1,
    "shipping_eur": 3.0,
    "effective_eur": 40.1,
-   "median_eur": 57.8,
+   "median_eur": 57.78,
    "discount_pct": 30.6,
    "target_hit": false,
    "suspect": false,
@@ -388,8 +388,8 @@
    "price_eur": 23.0,
    "shipping_eur": 0.0,
    "effective_eur": 23.0,
-   "median_eur": 29.45,
-   "discount_pct": 21.9,
+   "median_eur": 29.48,
+   "discount_pct": 22.0,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · rajasud22 (pro)",
@@ -477,7 +477,7 @@
    "discount_pct": 18.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 130 avis)",
+   "merchant": "eBay · letresup (100,0 %, 131 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
@@ -507,7 +507,7 @@
    "price_eur": 21.5,
    "shipping_eur": 2.78,
    "effective_eur": 24.28,
-   "median_eur": 29.45,
+   "median_eur": 29.48,
    "discount_pct": 17.6,
    "target_hit": false,
    "suspect": false,
@@ -569,6 +569,27 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "EPSON Imprimante multifonctions jet d'encre XP-3200",
+   "price_raw": "49,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/epson-imprimante-multifonctions-jet-dencre-xp-3200-3478302",
+   "posted_at": "2026-12-04T08:07:22+00:00"
+  },
+  {
+   "title": "SK hynix RAM DDR4 SDRAM 8Go SO-DIMM PC4-2666V 260 broches 1Rx8 HMA81GS6CJR8N-VK",
+   "price_raw": "21.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227645997883?_skw=ddr4&hash=item3500c2433b:g:L3YAAeSwOuRrEm9e",
+   "posted_at": "2026-12-04T07:45:07+00:00"
+  },
+  {
+   "title": "KIOXIA KBG40ZNS512G 512 Go SSD interne NVMe M.2 S.M.A.R.T. PC/Portable",
+   "price_raw": "52.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/117556385523?_skw=ssd&hash=item1b5ee816f3:g:y1sAAeSww0VrEnGx",
+   "posted_at": "2026-12-04T07:55:29+00:00"
+  },
   {
    "title": "PC portable 16\" Lenovo Legion Pro 7 16AFR10H - WQXGA, OLED, 240 Hz, AMD Ryzen AI 9, 32 Go RAM, 1 To SSD, RTX 5080, Noir éclipse",
    "price_raw": "3 499,99€",
@@ -664,7 +685,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxq8mYZGiemG4SXj%2ByiVc4gpeUBeTlqA7PDN4tXuFJxfSGRlhENUubFJfSXSKDYHpaZG3OJqjppw9eBx4Yae3o%2B904zbxeip%2FCR3ikcQ4rB8K8E8NMpRcWOIOpn51l0EyQiKJMgVa5WtaoJG1xINXGw8CWX1to40xE4Xwy0%2Fs3vWHA%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxr%2FuND7RQatjqc6%2BXno2Fv%2FPAx4RfgK8D5Yg872%2BBjhdTbVtTd4a4c0m2iuuMa8GEVDKYT215m4JZ7ByZt1we%2BCfHzgkPyE7w0Mjqxy58NZB640JNqrGrIg0td8w8N6d5Y4llIyMj9GDi7mBS0W7exoDI1qUAZ1dGuZIZAG3lqiTA%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -857,13 +878,6 @@
    "posted_at": "2026-12-03T00:24:47+00:00"
   },
   {
-   "title": "Samsung RAM DDR4 8Go SO-DIMM PC4-2666V 260 broches M471A1K43DB1-CTD",
-   "price_raw": "21.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227643691962?_skw=ddr4&hash=item35009f13ba:g:3o4AAeSwootrEI8J",
-   "posted_at": "2026-12-02T21:36:36+00:00"
-  },
-  {
    "title": "Ramaxel RAM DDR4 8Go SO-DIMM PC4-2666V 260 broches RMSA3260ME78HAF-2666",
    "price_raw": "21.50 EUR",
    "source": "ebay",
@@ -904,24 +918,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/389349250506?_skw=ddr4&hash=item5aa70615ca:g:YrUAAeSwbc5pNzAw",
    "posted_at": "2025-12-08T20:09:17+00:00"
-  },
-  {
-   "title": "Écran PC 32\" 6K Japannext - JN-IPS326K-HSPC9 IPS",
-   "price_raw": "809,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-pc-32-6k-japannext-jn-ips326k-hspc9-ips-3477300",
-   "posted_at": "2026-12-02T19:27:34+00:00"
-  },
-  {
-   "title": "PC Portable 13\" Apple MacBook Neo 2026 - 8 Go de Ram, SSD 512 Go",
-   "price_raw": "799€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/apple-macbook-neo-2026-memoire-unifiee-8-go-ssd-512-go-3477293",
-   "posted_at": "2026-12-02T19:13:23+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1630,
+  "listings_seen": 1635,
   "models_with_reference": 73
  }
 }
