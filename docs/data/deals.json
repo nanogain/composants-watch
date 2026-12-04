@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T16:38:00Z",
+ "generated_at": "2026-12-04T17:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 344,
-   "last_ok": "2026-12-04T16:38:00.632812+00:00"
+   "last_ok": "2026-12-04T17:08:00.668960+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 369,
-   "last_ok": "2026-12-04T16:38:00.632812+00:00"
+   "items": 368,
+   "last_ok": "2026-12-04T17:08:00.668960+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 5,
-   "last_ok": "2026-12-04T16:38:00.632812+00:00"
+   "items": 76,
+   "last_ok": "2026-12-04T17:08:00.668960+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEEv6Hzmg8sdRO6ikIhUh4icEUZDB4rBBKCfONQAH3wwj0dUboNPjRhZyWOf%2BWJoBUdqVZG0DzlqeGHmp7CLNpy6o1l4wrvPoqMwHS5lexwk3Jr1M6swCOOIyav9B8CszqFS1kgSB3kM3iDxq%2F0wkF83",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEGzgBHN2PgmBKwSDyKI5fUaYx6xLGm7SywzDMNKyYHfcqbjBjwfPC38AoTnG87r1UFm51AcLtZVaLhydvrhnHN%2B%2F5IysT0rNScpbDSrCaqs2TiY2NUzwJp91py9dHytARqJ%2BZGOaGtFmAOpsTkqgDPv",
    "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
@@ -262,6 +262,23 @@
    "posted_at": "2026-11-30T19:35:07+00:00"
   },
   {
+   "title": "MSI B360M MORTAR",
+   "model": "MB:B360",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 89.0,
+   "shipping_eur": 8.99,
+   "effective_eur": 97.99,
+   "median_eur": 127.99,
+   "discount_pct": 23.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · celercards (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
+   "posted_at": "2026-11-23T23:43:58+00:00"
+  },
+  {
    "title": "Kingston NV2 1 To SSD M.2 2280 NVMe PCIe 4.0 SNV2S/1000G - Occasion testé",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -328,6 +345,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
    "posted_at": "2026-11-26T18:40:22+00:00"
+  },
+  {
+   "title": "Mémoire RAM DDR5 ADATA 8GB 5600MHz AD5U56008G-S",
+   "model": "RAM:DDR5-8Go-5600",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 167.44,
+   "shipping_eur": 0.0,
+   "effective_eur": 167.44,
+   "median_eur": 210.38,
+   "discount_pct": 20.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · pcxeon (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960273483300?_skw=ddr5&hash=itemdf94c28624:g:EqsAAeSwniBrEsp5",
+   "posted_at": "2026-12-04T16:46:07+00:00"
   },
   {
    "title": "Alimentation PC 500W FSP Fortron HEXA+ 500 - Format ATX Standard",
@@ -502,25 +536,18 @@
  ],
  "unclassified": [
   {
+   "title": "Pc Portable HP Omen 17,3\" - Ryzen AI 7 350, QHD, 240hz, RTX 5070, 32Go DDR5, 1To SSD, W11",
+   "price_raw": "1 685€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-hp-omen-173-ryzen-ai-7-350-qhd-240hz-rtx-5070-32go-ddr5-1to-w11-3478680",
+   "posted_at": "2026-12-04T16:56:41+00:00"
+  },
+  {
    "title": "Console de jeu Acer Atlas 8 - Arc G3, 16Go, SSD 512Go",
    "price_raw": "999€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/acer-atlas-8-arc-g3-16go-ssd-512go-3478660",
    "posted_at": "2026-12-04T16:16:09+00:00"
-  },
-  {
-   "title": "4260052191132 Water Cooling Light Loop 360mm AIO ARGB BE QUIET!",
-   "price_raw": "182.55 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/397995002422?_skw=watercooling&hash=item5caa59ca36:g:CEwAAeSwnUZqFrHq",
-   "posted_at": "2026-05-27T08:57:25+00:00"
-  },
-  {
-   "title": "Écran PC vintage Acer AL2016W s 20,1\" LCD 1680×1050 VGA Windows XP",
-   "price_raw": "45.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287779669575?_skw=%C3%A9cran+pc&hash=item4301014647:g:h9QAAeSwdHFrEuY0",
-   "posted_at": "2026-12-04T16:13:13+00:00"
   },
   {
    "title": "Carte graphique Zotac Nvidia GeForce GTX 285 / Vintage / Iconique / Bon état",
@@ -577,13 +604,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/via-scalapay-mini-pc-soyo-m5-ryzen-4300u-16-go-lpddr4-ssd-512-go-triple-ecran-4k-wi-fi-5-windows-11-pro-3478533",
    "posted_at": "2026-12-04T13:23:10+00:00"
-  },
-  {
-   "title": "CRUCIAL Mémoire RAM DDR4 - KIT 64GO (2 x 32GO)",
-   "price_raw": "312.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137985687953?_skw=ddr4&hash=item2020968191:g:qZkAAeSwz-1rCumk",
-   "posted_at": "2026-12-04T13:18:38+00:00"
   },
   {
    "title": "ThinkSystem - DDR5 - Module - 32 Go - DIMM 288-PIN",
@@ -771,7 +791,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxoexrV%2B1FsZgJiwCKcGlczWodSgdOM32LqNVq6237z6470j82ZxqiExLMedHg8dq1ka9h%2FEhIB9aUt7wyfwH16C9wAxim3e%2FUApRcQe1Fu2N2Mk05fU7A6jhXsR5mr2XRfh0iN0VIJFZOvAmu5akcALHtT8rbdKP5PovileSwsiHw%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxrKC%2FkhGGQiW%2FBoStaRqlzgfHf%2FC%2ByAT4bG7%2FvjGMzLF%2FK2Ds1XzhDd%2Byn2HZ7JYzHgvCT3R8LEwyQI%2FSd7Lvld5Veit%2FWz2PfqgVq0GaB6IFxuXzarDXfmSwAnh15EiFec20tDGv6vgHc6CZoKRoHr15%2Fc16xBG%2BL14j7%2FtgX5mw%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -850,10 +870,24 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/327434350790?_skw=ddr4&hash=item4c3c9bb0c6:g:CskAAeSwrBhq57XZ",
    "posted_at": "2026-11-01T21:59:07+00:00"
+  },
+  {
+   "title": "Lot 4 Ventirads Noctua Cooler Master Hyper 212 Thermalright Arctic + 3 Plaques",
+   "price_raw": "51.66 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/257883654976?_skw=ventirad&hash=item3c0b104b40:g:OMIAAeSwkjZrEU~x",
+   "posted_at": "2026-12-03T11:20:50+00:00"
+  },
+  {
+   "title": "Kit de développement IoT Arduino Nesso N1 - Wi-Fi 6, Bluetooth 5.0, Thread et LoRaWAN (Vendeur Tiers Arduino)",
+   "price_raw": "35,69€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/kit-de-developpement-iot-arduino-nesso-n1-wi-fi-6-bluetooth-50-thread-et-lorawan-vendeur-arduino-3477681",
+   "posted_at": "2026-12-03T10:30:03+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1618,
-  "models_with_reference": 79
+  "listings_seen": 1622,
+  "models_with_reference": 81
  }
 }
