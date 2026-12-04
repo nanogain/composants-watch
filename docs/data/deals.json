@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T14:38:00Z",
+ "generated_at": "2026-12-04T15:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 348,
-   "last_ok": "2026-12-04T14:38:00.629569+00:00"
+   "items": 346,
+   "last_ok": "2026-12-04T15:08:00.679050+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 372,
-   "last_ok": "2026-12-04T14:38:00.629569+00:00"
+   "items": 370,
+   "last_ok": "2026-12-04T15:08:00.679050+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 54,
-   "last_ok": "2026-12-04T14:38:00.629569+00:00"
+   "items": 6,
+   "last_ok": "2026-12-04T15:08:00.679050+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEFF8HCuDdQpSDkGGpQOSRcU75RBSnU%2FUyjvLX0PWYZX5oCunQnSjQcYspz3elQa10dNnyBNOiG8zCzjP6Bj2RQTPJfkI8r5fhsW4cyzfVm8zE%2FyKMMbITdBUBaO0Dgtf3bLZZEyF99VggpRRndr8bjV",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEE6TdUou5SNUzyTXD9hclBhxwd4Q457q8ePNJd6siueZ3K617z8sMGEUgAM7xHmXU0leM3cBwe2qhtjozB2Wd4dYfsqpYYB2ZH4asFeOur%2FPuJUGIs%2B50j6Mypv6DRlMl0GISsNOesvIzRJnlrNF0Sv",
    "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
@@ -500,23 +500,6 @@
    "posted_at": "2026-11-23T22:10:33+00:00"
   },
   {
-   "title": "SSD SATA 512Gb Intel M.2 2280 Disque Dur ",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 46.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 46.99,
-   "median_eur": 55.48,
-   "discount_pct": 15.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · ppiteso_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860202669334?_skw=ssd&hash=itemc848131516:g:GWMAAeSw9AFrEnav",
-   "posted_at": "2026-12-04T08:17:39+00:00"
-  },
-  {
    "title": "Transcend 112S 512 Go SSD M.2 3D NAND NVMe PCIe 3.0",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -535,6 +518,20 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "[Via Scalapay] Mini PC FIREBAT R3 - Ryzen 5 7430U (6C/12T), 16 Go LPDDR4, SSD 512 Go, WiFi 6, triple affichage 4K, Windows 11",
+   "price_raw": "217,68€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/via-scalapay-mini-pc-firebat-r3-ryzen-5-7430u-6c12t-16-go-lpddr4-ssd-512-go-wifi-6-triple-affichage-4k-windows-11-3478594",
+   "posted_at": "2026-12-04T15:05:25+00:00"
+  },
+  {
+   "title": "Moniteur de fréquence Cardiaque Garmin HRM 200 - Taille M–XL",
+   "price_raw": "64,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/garmin-hrm-200-moniteur-de-frequence-cardiaque-taille-m-xl-3478593",
+   "posted_at": "2026-12-04T15:04:11+00:00"
+  },
   {
    "title": "[Via Scalapay] Mini PC CHUWI LarkBox X - Intel Core i3-1220P, 8 Go RAM, SSD 256 Go, WiFi 6, Bluetooth 5.2, Windows 11",
    "price_raw": "185,47€",
@@ -627,13 +624,6 @@
    "posted_at": "2026-12-04T11:22:08+00:00"
   },
   {
-   "title": "Souris sans fil RGB Logitech G 502 X Plus - noire",
-   "price_raw": "66,69€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/logitech-g-502-x-plus-sans-fil-rgb-noire-3478451",
-   "posted_at": "2026-12-04T11:21:42+00:00"
-  },
-  {
    "title": "Reconditionné : boitier PC lian li SUP-01 - ATX, noir",
    "price_raw": "25,41€",
    "source": "dealabs",
@@ -679,7 +669,7 @@
    "title": "SK hynix RAM DDR4 SDRAM 8Go SO-DIMM PC4-2666V 260 broches 1Rx8 HMA81GS6CJR8N-VK",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227645997883?_skw=ddr4&hash=item3500c2433b:g:L3YAAeSwOuRrEm9e&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kA7dhR1JMtvl9dyXe%2Fy07pPkd98ff1NAbCbID0B8sbqclUIZLLWyt0R39ft4gz2crb82QB7HqBSkYcNqHIvzaMlOi6yPYQYfGZdf%2BxJgx1duyB%2FeBtpk6b56%2Bqr%2B5khKQHC3sY%2BseLwzSRBMz%2FwWlkxiODBKet7qNu6r4FMoNIOgAJv7ZuVc5gKVP8DjNJip9uy0fcbp%2FBtipyiyunrZJaWAcFnxJWrdWrRlHy0WDYvopuEU7M6YnqYCO1%2FO%2BSSv1tR2qZAVsi9MwR7USFHuN2",
+   "url": "https://www.ebay.fr/itm/227645997883?_skw=ddr4&hash=item3500c2433b:g:L3YAAeSwOuRrEm9e&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kA7dhR1JMtvl9dyXe%2Fy07pPkd98ff1NAbCbID0B8sbqclUIZLLWyt0R39ft4gz2crb82QB7HqBSkYcNqHIvzaMlOi6yPYQYfGZdf%2BxJgx1duyB%2FeBtpk6b56%2Bqr%2B5khKRWPla65%2BGAfcGRXJs6QWCwjx1VM3IIIgXEEw5oHKOgjZr%2Bbmi1BvwJPDENtITrtuQmzOomTYl38x%2B0P79FLP3%2Fx5IoTAJ7e9RMCwnPDpodYs5YGRsrEvg1wAD8MJ%2F7WTLWFdhN3%2BnEqwzvpWPWu4cK",
    "posted_at": "2026-12-04T07:45:07+00:00"
   },
   {
@@ -770,7 +760,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxqtxkCf1A5xj3Six6z09mP3pfL6WgZifNtesS%2F9HbOAEzPtpOgM0Da2Vp2%2BkAymfLlldQZXkUfKVU6zKX73LxOGnFawkb7NcOKSQ3VPm1PZXLpDxD3ExOkvbqbJmTtH5MamEy9hdYO%2BYVoo5QS0f1W46ZruKlBMEBpk6nTMlQHucQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxqdp2xpigoQjz5F7UckTue%2BTWUSZVz5rOHL%2BfqdcaHSaXI4rrRqOcnMzxG0fCelXouiitdUeSKG%2B%2FrEium0maQ%2BartXC3bgWtznKo3FFmxfl%2BGhsFO%2BJIdxzMowlRwga8nJot2sAK3ZYcazA4DaZ62iBvZfPp3bTq%2Bg0lVj5lGTCw%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -823,6 +813,13 @@
    "posted_at": "2026-12-03T13:10:37+00:00"
   },
   {
+   "title": "Moniteur HannStar HU196 19 Pouces PC Écran Ordinateur #2",
+   "price_raw": "32.06 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267778824606?_skw=%C3%A9cran+pc&hash=item3e58dc999e:g:dXMAAOSwo4NjR8Tn",
+   "posted_at": "2026-09-07T17:32:56+00:00"
+  },
+  {
    "title": "Mini PC Geekom A9 Max 2026 Edition - AMD Ryzen AI 9 HX 470, 32 Go de RAM, 2 To de SSD, windows 11",
    "price_raw": "1 359,20€",
    "source": "dealabs",
@@ -870,24 +867,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/etui-clavier-retroeclaire-detachable-logitech-combo-touch-gris-pour-ipad-10e-generation-et-a16-40eur-via-odr-logitech-3477630",
    "posted_at": "2026-12-03T09:30:21+00:00"
-  },
-  {
-   "title": "Samsung 32Go DDR5 SDRAM SO-DIMM PC5-5600B 1 Module M425R4GA3EB0-CWMLS",
-   "price_raw": "290.86 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267862011366?_skw=ddr5&hash=item3e5dd1ede6:g:~rMAAeSwwHhqzMil",
-   "posted_at": "2026-12-03T06:41:32+00:00"
-  },
-  {
-   "title": "PC Portable 14,2\" Apple MacBook Pro - Puce M5 Pro, RAM 24 Go, SSD 1 To, Écran ProLED XDR, MJ2G4FN/A (hellorse.fr)",
-   "price_raw": "3 044,28€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/apple-macbook-pro-avec-ecran-proled-xdr-de-142-pouces-puce-m5-pro-3477583",
-   "posted_at": "2026-12-03T08:27:28+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1611,
-  "models_with_reference": 79
+  "listings_seen": 1614,
+  "models_with_reference": 80
  }
 }
