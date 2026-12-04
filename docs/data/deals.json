@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T08:38:00Z",
+ "generated_at": "2026-12-04T09:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 345,
-   "last_ok": "2026-12-04T08:38:00.681925+00:00"
+   "items": 347,
+   "last_ok": "2026-12-04T09:08:00.665162+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 375,
-   "last_ok": "2026-12-04T08:38:00.681925+00:00"
+   "items": 374,
+   "last_ok": "2026-12-04T09:08:00.665162+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 9,
-   "last_ok": "2026-12-04T08:38:00.681925+00:00"
+   "items": 57,
+   "last_ok": "2026-12-04T09:08:00.665162+00:00"
   }
  },
  "watchlist": [
@@ -228,23 +228,6 @@
    "posted_at": "2026-12-02T15:25:11+00:00"
   },
   {
-   "title": "SK hynix SC311 512 Go SSD 2,5\" SATA III 7mm - Occasion testé",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 33.98,
-   "shipping_eur": 3.0,
-   "effective_eur": 36.98,
-   "median_eur": 55.83,
-   "discount_pct": 33.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · loumii (98,9 %, 105 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407408229449?_skw=ssd&hash=item5edb6c3c49:g:~MMAAeSwQX1q50wL",
-   "posted_at": "2026-12-03T15:18:34+00:00"
-  },
-  {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
    "model": "PSU:550W",
    "category": "PSU",
@@ -260,6 +243,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
+  },
+  {
+   "title": "SK hynix SC311 512 Go SSD 2,5\" SATA III 7mm - Occasion testé",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 33.98,
+   "shipping_eur": 3.0,
+   "effective_eur": 36.98,
+   "median_eur": 55.48,
+   "discount_pct": 33.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · loumii (98,9 %, 105 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407408229449?_skw=ssd&hash=item5edb6c3c49:g:~MMAAeSwQX1q50wL",
+   "posted_at": "2026-12-03T15:18:34+00:00"
   },
   {
    "title": "Ecran PC 24\" Koorui - Dalle VA, FHD, 100Hz, Eye Care Moniteur",
@@ -381,23 +381,6 @@
    "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
-   "title": "SSD 512gb SK hynix 2.5\" sata 3",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 44.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 44.0,
-   "median_eur": 55.83,
-   "discount_pct": 21.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · go35700 (100,0 %, 89 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
-   "posted_at": "2026-11-26T18:40:22+00:00"
-  },
-  {
    "title": "Carte mère Gigabyte Z790 EAGLE AX DDR5 LGA1700 ATX WiFi 6E 12/13/14...",
    "model": "MB:Z790",
    "category": "MB",
@@ -415,21 +398,21 @@
    "posted_at": "2026-12-02T20:08:06+00:00"
   },
   {
-   "title": "SSD SATA 128Gb SanDisk Z400s M.2 2280 100%✅",
-   "model": "SSD:SATA-128Go",
+   "title": "SSD 512gb SK hynix 2.5\" sata 3",
+   "model": "SSD:SATA-512Go",
    "category": "SSD",
    "condition": "used",
-   "price_eur": 14.99,
+   "price_eur": 44.0,
    "shipping_eur": 0.0,
-   "effective_eur": 14.99,
-   "median_eur": 18.8,
-   "discount_pct": 20.3,
+   "effective_eur": 44.0,
+   "median_eur": 55.48,
+   "discount_pct": 20.7,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · ppiteso_0 (pro)",
+   "merchant": "eBay · go35700 (100,0 %, 89 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860202657251?_skw=ssd&hash=itemc84812e5e3:g:5m0AAeSwSndrEnSk",
-   "posted_at": "2026-12-04T08:11:23+00:00"
+   "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
+   "posted_at": "2026-11-26T18:40:22+00:00"
   },
   {
    "title": "Alimentation PC 500W FSP Fortron HEXA+ 500 - Format ATX Standard",
@@ -456,8 +439,8 @@
    "price_eur": 42.3,
    "shipping_eur": 3.0,
    "effective_eur": 45.3,
-   "median_eur": 55.83,
-   "discount_pct": 18.9,
+   "median_eur": 55.48,
+   "discount_pct": 18.3,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · loumii (98,9 %, 105 avis)",
@@ -517,6 +500,23 @@
    "posted_at": "2026-12-04T06:05:19+00:00"
   },
   {
+   "title": "SSD SATA 512Gb Micron M.2 2280 ",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 45.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 45.99,
+   "median_eur": 55.48,
+   "discount_pct": 17.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · ppiteso_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860202711447?_skw=ssd&hash=itemc84813b997:g:SeMAAeSwiydrEny5",
+   "posted_at": "2026-12-04T08:41:48+00:00"
+  },
+  {
    "title": "Processeur CPU Intel Core I3-4160 3.6Ghz 3Mo 5GT/s LGA1150 Dual Core SR1PK",
    "model": "CPU:Core i3-4160",
    "category": "CPU",
@@ -551,23 +551,6 @@
    "posted_at": "2026-12-03T23:48:27+00:00"
   },
   {
-   "title": "SSD SATA 512Gb Intel M.2 2280 Disque Dur ",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 46.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 46.99,
-   "median_eur": 55.83,
-   "discount_pct": 15.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · ppiteso_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860202669334?_skw=ssd&hash=itemc848131516:g:GWMAAeSw9AFrEnav",
-   "posted_at": "2026-12-04T08:17:39+00:00"
-  },
-  {
    "title": "Gigabyte B360M AORUS PRO",
    "model": "MB:B360",
    "category": "MB",
@@ -600,9 +583,33 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/820434534683?_skw=ddr4&hash=itembf05b5811b:g:F-wAAeSwladrEne5",
    "posted_at": "2026-12-04T08:23:12+00:00"
+  },
+  {
+   "title": "SSD SATA 512Gb Intel M.2 2280 Disque Dur ",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 46.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 46.99,
+   "median_eur": 55.48,
+   "discount_pct": 15.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · ppiteso_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860202669334?_skw=ssd&hash=itemc848131516:g:GWMAAeSw9AFrEnav",
+   "posted_at": "2026-12-04T08:17:39+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "Sélection d'appareils reconditionnés en promotion - Ex : PC Portable Dell 14'' Latitude 3410 i5-10 16Go RAM 256 Go SSD (Reconditionné)",
+   "price_raw": "349,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/selection-dappareils-reconditionnes-en-promotion-ex-pc-portable-dell-14-latitude-3410-i5-10-16go-ram-256-go-ssd-reconditionne-3478346",
+   "posted_at": "2026-12-04T09:02:23+00:00"
+  },
   {
    "title": "Souris sans fil Logitech G Pro X3 Superstrike Lightspeed - Capteur Hero 2, 48000 DPI, 61g, 8000 Hz (Via 40€ d'ODR)",
    "price_raw": "119,99€",
@@ -621,7 +628,7 @@
    "title": "SK hynix RAM DDR4 SDRAM 8Go SO-DIMM PC4-2666V 260 broches 1Rx8 HMA81GS6CJR8N-VK",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227645997883?_skw=ddr4&hash=item3500c2433b:g:L3YAAeSwOuRrEm9e",
+   "url": "https://www.ebay.fr/itm/227645997883?_skw=ddr4&hash=item3500c2433b:g:L3YAAeSwOuRrEm9e&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kA7dhR1JMtvl9dyXe%2Fy07pPkd98ff1NAbCbID0B8sbqclUIZLLWyt0R39ft4gz2crb82QB7HqBSkYcNqHIvzaMlOi6yPYQYfGZdf%2BxJgx1duyB%2FeBtpk6b56%2Bqr%2B5khKRD2jThk45fzWL5Tq3uQuU7clHh0kS706nVrixAoNI9uNxauezx%2B21yyOCDOaFHBst9KQOEo75l8w9vrWxw3H%2FJSFGx%2FsFpXmNmEuyU2w9ol%2F0CmWGqItz%2F15hwE0uBpdsl8yKDFxTtWzn4w2%2BbHgCy",
    "posted_at": "2026-12-04T07:45:07+00:00"
   },
   {
@@ -719,7 +726,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxrcGLWXnuNj%2BK3I2JTLPHSqypDOGhTjZoIe38kPvbwP5R5tNTsohdHt%2FvXZwuKlMJTAWaYKLY23LIwZvpBp86UvkU6QaLphu1Hiqkg%2BaH%2FlUWTwRGZc9yu8%2BmqBh4FgpmW%2ByUWkx7v0dbt3AAN0HpeYICHcWF%2FX94x7nVBNSEBh4Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxq7iybN5Ok136DEwcpjkhdXYX6OLtJOQohRvgTUPMukiSSJRoQS8TL1j98QzXFQmT%2BNKJ9ZScN%2BlpTRrgoJLGYbU9iZzQWnv4SL12ULx2Jk4nyRJvo6a4TKXbaFbnJJH%2FLdunrYHXe5UQEdSDFbLjZ2OSVmiBGoW1AdiaXhhsPhJg%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -777,13 +784,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/nouveaux-clients-boitier-externe-raid-2-baies-usb-c-pour-hddssd-sata-25-et-35-pouces-3477797",
    "posted_at": "2026-12-03T13:10:37+00:00"
-  },
-  {
-   "title": "Station d'alimentation portable Fossibot F1800 + panneaux solaires 200Wc",
-   "price_raw": "526,91€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/fossibot-f1800-panneaux-solaires-200wc-3477716",
-   "posted_at": "2026-12-03T11:02:40+00:00"
   },
   {
    "title": "Mini PC Geekom A9 Max 2026 Edition - AMD Ryzen AI 9 HX 470, 32 Go de RAM, 2 To de SSD, windows 11",
@@ -863,13 +863,6 @@
    "posted_at": "2026-12-03T08:03:06+00:00"
   },
   {
-   "title": "Tablette de Diagnostic Automobile Kingbolen K8 Pro",
-   "price_raw": "323,54€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-kingbolen-k8-pro-3477529",
-   "posted_at": "2026-12-03T06:59:03+00:00"
-  },
-  {
    "title": "Micron MTC4C10163S1SC56BD1 Mémoire Laptop DDR5 8GB 5600MHz PC5-5600B SO-DIMM",
    "price_raw": "120.22 EUR",
    "source": "ebay",
@@ -940,22 +933,29 @@
    "posted_at": "2026-12-02T21:26:08+00:00"
   },
   {
-   "title": "Mini PC SOYO M5 - AMD Ryzen 3 4300U, 16 Go LPDDR4, SSD 512 Go, Windows 11 Pro",
-   "price_raw": "169,88€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/mini-pc-soyo-m5-amd-ryzen-3-4300u-16-go-lpddr4-ssd-512-go-windows-11-pro-3477338",
-   "posted_at": "2026-12-02T20:16:02+00:00"
-  },
-  {
    "title": "16 GB DELL DDR4-3200 Desktop Memory  16GB RAM DIMM SNPDK8NXC/16G 3200MT",
    "price_raw": "83.90 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/389349250506?_skw=ddr4&hash=item5aa70615ca:g:YrUAAeSwbc5pNzAw",
    "posted_at": "2025-12-08T20:09:17+00:00"
+  },
+  {
+   "title": "Écran PC 32\" 6K Japannext - JN-IPS326K-HSPC9 IPS",
+   "price_raw": "809,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ecran-pc-32-6k-japannext-jn-ips326k-hspc9-ips-3477300",
+   "posted_at": "2026-12-02T19:27:34+00:00"
+  },
+  {
+   "title": "PC Portable 13\" Apple MacBook Neo 2026 - 8 Go de Ram, SSD 512 Go",
+   "price_raw": "799€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/apple-macbook-neo-2026-memoire-unifiee-8-go-ssd-512-go-3477293",
+   "posted_at": "2026-12-02T19:13:23+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1636,
-  "models_with_reference": 74
+  "listings_seen": 1631,
+  "models_with_reference": 73
  }
 }
