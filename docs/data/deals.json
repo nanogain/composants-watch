@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T01:08:00Z",
+ "generated_at": "2026-12-04T01:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 344,
-   "last_ok": "2026-12-04T01:08:00.684990+00:00"
+   "last_ok": "2026-12-04T01:38:00.676865+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 390,
-   "last_ok": "2026-12-04T01:08:00.684990+00:00"
+   "items": 392,
+   "last_ok": "2026-12-04T01:38:00.676865+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 62,
-   "last_ok": "2026-12-04T01:08:00.684990+00:00"
+   "items": 0,
+   "last_ok": "2026-12-04T01:38:00.676865+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEGJGn8piM4N5UnkILuEevWQXGmQoE%2FPwYhHUyobFnWecN0EdQ3GBBjpAOO3BiPPzP4UJcPdGBBTxsX4LRFHLtfuN%2B0R%2FJ4lPMRM341te99vbKGHXiTWbSLWcw7EFfSkmDdXKYEl8jJpI%2BP9kuyqnkDa",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEFPpXkAslNbjSdTBJ2HR8mefa8xP2IlTdSLpW6nq5cdaT3uFO8Y--qFlyAK7iGIKvtPVIjstTbOUvloQzHWgpCMl49YaaJj%2FhZlwjei6RUcx4D7xo5Ep3VIu9sxK4eM3Oqyokm7MRtzNjLwrOhwy8dQ",
    "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
@@ -330,23 +330,6 @@
    "posted_at": "2026-11-30T19:35:07+00:00"
   },
   {
-   "title": "MSI B360M MORTAR",
-   "model": "MB:B360",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 89.0,
-   "shipping_eur": 8.99,
-   "effective_eur": 97.99,
-   "median_eur": 127.99,
-   "discount_pct": 23.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · celercards (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
-   "posted_at": "2026-11-23T23:43:58+00:00"
-  },
-  {
    "title": "Kingston NV2 1 To SSD M.2 2280 NVMe PCIe 4.0 SNV2S/1000G - Occasion testé",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -464,6 +447,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147709281024?_skw=alimentation+pc&hash=item226428c300:g:ArcAAeSwF0JrD~ic",
    "posted_at": "2026-12-02T11:05:44+00:00"
+  },
+  {
+   "title": "64 Go (4 x 16 Go) de mémoire vive Samsung DDR4-3200 PC4-25600 ECC RDIMM...",
+   "model": "RAM:DDR4-64Go-3200",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 601.62,
+   "shipping_eur": 15.0,
+   "effective_eur": 616.62,
+   "median_eur": 761.54,
+   "discount_pct": 19.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · itmarktbe (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880176138003?_skw=ddr4&hash=itemccee960713:g:oLMAAeSw8KRrEhJn",
+   "posted_at": "2026-12-04T01:07:46+00:00"
   },
   {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
@@ -588,13 +588,6 @@
    "posted_at": "2026-12-03T23:47:43+00:00"
   },
   {
-   "title": "Carte graphique Dell NVIDIA A40 48 Go GDDR6 W6GX6 900-2G133-0100-130...",
-   "price_raw": "5925.12 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880175975344?_skw=carte+graphique&hash=itemccee938bb0:g:iMgAAeSwr7ZrEf63",
-   "posted_at": "2026-12-03T23:43:42+00:00"
-  },
-  {
    "title": "Bitspower Touchaqua CPU Waterblock Summit MS (Intel) - Digital RGB, Watercooling",
    "price_raw": "120.30 EUR",
    "source": "ebay",
@@ -654,7 +647,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxpia60CRJiLGkWTC7U1yRueJplx1yAXMshl%2F5tur5HAxbRn24KIEhvRO0ce8AuJFcFn5%2BIEZx3bV5v8OjB%2FgbKQ66Qz4UM9bGjoatXwz1O0xVSELtA2JRPWbY7LZgI16NVp8BB7An0hNnveQVvS7eusKEhWwX8o8q4olI9INdpV3g%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxqsp8RpBIJLCe%2BBavgJX%2B%2FwuPVRuMR0gTFeRZu%2F6M6J8kSZJDwnoumFvyAVy0S%2BI5VTrQWggM%2BwhqX5mlGYesMBLtF%2FGiKNKJucaJQBqLSRgvDAlW7tkiJR5%2FXk9lPWP6LgY1Iba3Ds9NP4mK0W6aidf%2FMZ4AddolqpcEISJcvGsA%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -747,6 +740,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/fossibot-f1800-panneaux-solaires-200wc-3477716",
    "posted_at": "2026-12-03T11:02:40+00:00"
+  },
+  {
+   "title": "Moniteur HannStar HU196 19 Pouces PC Écran Ordinateur #2",
+   "price_raw": "32.06 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267778824606?_skw=%C3%A9cran+pc&hash=item3e58dc999e:g:dXMAAOSwo4NjR8Tn",
+   "posted_at": "2026-09-07T17:32:56+00:00"
   },
   {
    "title": "Mini PC Geekom A9 Max 2026 Edition - AMD Ryzen AI 9 HX 470, 32 Go de RAM, 2 To de SSD, windows 11",
