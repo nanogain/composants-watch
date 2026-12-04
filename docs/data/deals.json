@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T22:38:00Z",
+ "generated_at": "2026-12-04T23:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 341,
-   "last_ok": "2026-12-04T22:38:00.665566+00:00"
+   "items": 340,
+   "last_ok": "2026-12-04T23:08:00.677989+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 377,
-   "last_ok": "2026-12-04T22:38:00.665566+00:00"
+   "last_ok": "2026-12-04T23:08:00.677989+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 3,
-   "last_ok": "2026-12-04T22:38:00.665566+00:00"
+   "items": 9,
+   "last_ok": "2026-12-04T23:08:00.677989+00:00"
   }
  },
  "watchlist": [
@@ -228,6 +228,23 @@
    "posted_at": "2026-12-03T15:17:42+00:00"
   },
   {
+   "title": "Kingston RAM DDR4 8Go 2400 Mhz SO-DIMM PC4-19200 260 broches KCP424SS8/8",
+   "model": "RAM:DDR4-8Go-2400",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 3.47,
+   "effective_eur": 24.97,
+   "median_eur": 35.0,
+   "discount_pct": 28.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · irevanta (100,0 %, 55 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227647249496?_skw=ddr4&hash=item3500d55c58:g:TDsAAeSwXNNrEyVU",
+   "posted_at": "2026-12-04T20:40:18+00:00"
+  },
+  {
    "title": "SK hynix BC901 1 To SSD M.2 2280 NVMe PCIe 4.0 + dissipateur - Occasion testé",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -245,23 +262,6 @@
    "posted_at": "2026-12-04T07:19:16+00:00"
   },
   {
-   "title": "Kingston RAM DDR4 8Go 2400 Mhz SO-DIMM PC4-19200 260 broches KCP424SS8/8",
-   "model": "RAM:DDR4-8Go-2400",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 21.5,
-   "shipping_eur": 3.47,
-   "effective_eur": 24.97,
-   "median_eur": 33.92,
-   "discount_pct": 26.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · irevanta (100,0 %, 54 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227647249496?_skw=ddr4&hash=item3500d55c58:g:TDsAAeSwXNNrEyVU",
-   "posted_at": "2026-12-04T20:40:18+00:00"
-  },
-  {
    "title": "Ecran PC 27\" Koorui G2741L - Dual Mode 4K UHD 3840x2160 at 160Hz et FHD at 320Hz, Fast IPS 1ms HDR 400, 2xHDMI 2.1 & DP 1.4",
    "model": "MON:27-UHD-160Hz",
    "category": "MON",
@@ -277,23 +277,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-27-koorui-g2741l-dual-mode-4k-uhd-3840x2160-at-160hz-et-fhd-at-320hz-fast-ips-1ms-hdr-400-2xhdmi-21-dp-14-3475644",
    "posted_at": "2026-11-30T19:35:07+00:00"
-  },
-  {
-   "title": "MSI B360M MORTAR",
-   "model": "MB:B360",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 89.0,
-   "shipping_eur": 8.99,
-   "effective_eur": 97.99,
-   "median_eur": 127.99,
-   "discount_pct": 23.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · celercards (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
-   "posted_at": "2026-11-23T23:43:58+00:00"
   },
   {
    "title": "Kingston NV2 1 To SSD M.2 2280 NVMe PCIe 4.0 SNV2S/1000G - Occasion testé",
@@ -415,6 +398,23 @@
    "posted_at": "2026-11-21T20:54:35+00:00"
   },
   {
+   "title": "Écran PC 23.8\" AOC - FHD, 180Hz, IPS, 0,5 ms, HDR10 Adaptive Sync",
+   "model": "MON:24-FHD-180Hz",
+   "category": "MON",
+   "condition": "new",
+   "price_eur": 69.99,
+   "shipping_eur": null,
+   "effective_eur": 69.99,
+   "median_eur": 85.49,
+   "discount_pct": 18.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Cdiscount",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ecran-pc-gamer-aoc-238-fhd-180hz-ips-05-ms-hdr10-adaptive-sync-3478854",
+   "posted_at": "2026-12-04T22:51:57+00:00"
+  },
+  {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
    "model": "MB:B550",
    "category": "MB",
@@ -500,6 +500,23 @@
    "posted_at": "2026-12-04T16:46:07+00:00"
   },
   {
+   "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
+   "model": "RAM:DDR4-8Go-2400",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 26.7,
+   "shipping_eur": 2.78,
+   "effective_eur": 29.48,
+   "median_eur": 35.0,
+   "discount_pct": 15.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · letresup (100,0 %, 131 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
+   "posted_at": "2026-10-03T18:54:25+00:00"
+  },
+  {
    "title": "Gigabyte B360M AORUS PRO",
    "model": "MB:B360",
    "category": "MB",
@@ -553,6 +570,20 @@
  ],
  "unclassified": [
   {
+   "title": "PC Portable 13\" Apple Macbook Neo A18 Pro - Liquid Retina",
+   "price_raw": "849€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/apple-macbook-neo-13-liquid-retina-a18-pro-multiple-couleur-et-version-3478852",
+   "posted_at": "2026-12-04T22:37:34+00:00"
+  },
+  {
+   "title": "iiyama ProLite XU2491H-B1 écran plat de PC 60,5 cm (23.8) 1920 x 1080 pixels Ful",
+   "price_raw": "89.81 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820437289307?_skw=%C3%A9cran+pc&hash=itembf05df895b:g:bFkAAeSwkARrE0Xs",
+   "posted_at": "2026-12-04T22:59:53+00:00"
+  },
+  {
    "title": "PC Portable 17.3\" MSI Cyborg 17 - Intel Core i5 210H, GeForce RTX 5060, 16 Go, 512 Go SSD",
    "price_raw": "1 166€",
    "source": "dealabs",
@@ -567,24 +598,10 @@
    "posted_at": "2026-12-04T22:29:32+00:00"
   },
   {
-   "title": "AOC G2 24G2ZE/BK écran plat de PC 60,5 cm (23.8) 1920 x 1080 pixels Full HD LED",
-   "price_raw": "150.29 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820437164044?_skw=%C3%A9cran+pc&hash=itembf05dda00c:g:sAAAAeSwIXZrEztV",
-   "posted_at": "2026-12-04T22:14:40+00:00"
-  },
-  {
-   "title": "TUF Gaming VG249QM1A - Ecran PC Gamer Esport 23,8 FHD - Dalle IPS - 270Hz - 1ms",
-   "price_raw": "168.46 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820437192307?_skw=%C3%A9cran+pc&hash=itembf05de0e73:g:xp4AAeSwrplrEz7r",
-   "posted_at": "2026-12-04T22:29:59+00:00"
-  },
-  {
    "title": "SK hynix RAM DDR4 SDRAM ECC 8Go DIMM PC4-2133P 288 broches HMA41GU7AFR8N-TF",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227647289299?_skw=ddr4&hash=item3500d5f7d3:g:npUAAeSwauFrEy3W",
+   "url": "https://www.ebay.fr/itm/227647289299?_skw=ddr4&hash=item3500d5f7d3:g:npUAAeSwauFrEy3W&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l9MuWhrLBwX0mRxYUHpBLCdFBIyd16oVWyKF7E4oYpH%2Fw2gD2Q6Pv2%2FicKmAtRyZpP330KxoJPa84gPAjLdV5sR%2FaRNuFPOe7eE3e1f7Tr3N2CJ%2BJm%2BT6FOGl23v%2F0zCgZSjim9%2FNf7RMa8xI22T%2FLjwXrjUIo%2FzScW%2FtzasQ%2B6OWe8fc%2BlK8ds8pecQ%2Bw5gMVipknU5V7XbkSyh9E52zcHcdtWNgYQDz9BRVcat9tDBGhTc3nFJB1gka%2BVSo%2BzoBIBi%2Ff%2FGFRAJtObXAw6l20",
    "posted_at": "2026-12-04T21:18:12+00:00"
   },
   {
@@ -605,7 +622,7 @@
    "title": "SK hynix RAM DDR4 2Go SO-DIMM PC4-2400T 260 broches HMA425S6AFR6N-UH",
    "price_raw": "6.52 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227647270945?_skw=ddr4&hash=item3500d5b021:g:gScAAeSwzXNrEynz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDb1L0m%2BPXrHhsRui5E2oUHQWya2d%2BtUVTmTaEtOF1i0ArVkUPaTXQZZpZqh9GlVcrXtcqWfRE9C4%2FKap%2Fh5GZg2fCmK%2BQqRIyc9gWNq4ZJAPNAqDUwChxEZcldDYtwLRB0FSA5LxO6K9qAmaIydmnEbSxxZWxJIElXB%2BIETbirUwG4gEQMXoLrH0LqPCrXGdEQ0jaom6Cy7%2BuECEWFUYn4JD9XszCnVmyTXocd2TvNx4NMh98iXhePZ%2BaHjuGLqwDHW6T5j%2BWuGZ57eAIeTP%2B",
+   "url": "https://www.ebay.fr/itm/227647270945?_skw=ddr4&hash=item3500d5b021:g:gScAAeSwzXNrEynz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDb1L0m%2BPXrHhsRui5E2oUHQWya2d%2BtUVTmTaEtOF1i0ArVkUPaTXQZZpZqh9GlVcrXtcqWfRE9C4%2FKap%2Fh5GZg2fCmK%2BQqRIyc9gWNq4ZJAPNAqDUwChxEZcldDYtwLT3JDfYLcq9cwY947qdTl4uIFrgA%2FenlgKxZLskwLMUB%2BXycTATSgtUIA%2Fnhbc7aYw5kZUmzfJFFFJxP1vKdnH4vAdW%2B2%2BeWWuGHUf%2B4YgawNrl2zqllpCNQDaV5uLZMGVZVb4zwuVwpMVrt0XdyLq1",
    "posted_at": "2026-12-04T21:01:47+00:00"
   },
   {
@@ -826,13 +843,6 @@
    "posted_at": "2026-12-03T22:43:15+00:00"
   },
   {
-   "title": "iiyama G-MASTER G2471HS-B1 écran plat de PC 60,5 cm (23.8\") 1920 x 1080 pixels",
-   "price_raw": "126.16 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307317198823?_skw=%C3%A9cran+pc&hash=item478d884fe7:g:aXAAAeSwhsdrEfKZ",
-   "posted_at": "2026-12-03T22:52:03+00:00"
-  },
-  {
    "title": "PC Portable 16\" MSI Raider 16 HX - Intel Core Ultra 9 275HX, GeForce RTX 5080, 32 Go DDR5, SSD 1 To",
    "price_raw": "2 899,99€",
    "source": "dealabs",
@@ -850,7 +860,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxqDmG%2BkVXHQT%2FkS7%2F2WJb5g2S4qWToILkM2gxIis7ysosvFgvqDmP4UL6rCMUas1g4o09eCOvxPpycFF%2FF0OKGUFBJ7JuQImmadsxHwjRr0JWhmhEz1%2BQF7rP0oOne8hX0w0ImOVN3JATDY8Wp1EiL7J3Swa2sLzdun60fxrz4MVQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxqdKsxYjEtfWxipNG%2B2p8bb9Cm1dQ8hs0jJdEdFhQOURgGnDcVteUmN4DneB1x9zCcS4O2fHC4Xlk5hyzHnQ54EST42NIrVHpx8amlnDwMvCmV5czzS7bTbZ4SKcDle55tCKKl1gYCfCrNJnSVaTq0RJFL3zO98ZShVHVlvIUMzsg%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -901,10 +911,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/nouveaux-clients-boitier-externe-raid-2-baies-usb-c-pour-hddssd-sata-25-et-35-pouces-3477797",
    "posted_at": "2026-12-03T13:10:37+00:00"
+  },
+  {
+   "title": "Moniteur HannStar HU196 19 Pouces PC Écran Ordinateur #2",
+   "price_raw": "32.06 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267778824606?_skw=%C3%A9cran+pc&hash=item3e58dc999e:g:dXMAAOSwo4NjR8Tn",
+   "posted_at": "2026-09-07T17:32:56+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1635,
-  "models_with_reference": 79
+  "listings_seen": 1636,
+  "models_with_reference": 80
  }
 }
