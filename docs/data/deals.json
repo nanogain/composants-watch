@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T02:08:00Z",
+ "generated_at": "2026-12-04T02:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 345,
-   "last_ok": "2026-12-04T02:08:00.676737+00:00"
+   "items": 344,
+   "last_ok": "2026-12-04T02:38:00.628771+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 396,
-   "last_ok": "2026-12-04T02:08:00.676737+00:00"
+   "last_ok": "2026-12-04T02:38:00.628771+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 8,
-   "last_ok": "2026-12-04T02:08:00.676737+00:00"
+   "items": 69,
+   "last_ok": "2026-12-04T02:38:00.628771+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEFHYcWLAi6ZqAste7Qy7T2IMaBBr47Epo7msp5%2Bz7udwnvzL2bRROj4P7fYPLG%2FeOWeKWbQffpiDAzUKjKqooC0oFgtKUQA%2BD3fnT25vQN9FzXDRqKuOWu%2BVupV%2BKgLGGcSxGcNiMQ5mBbFrzRA%2BoHm",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEGmxPLQRjpzTCx%2BEXybX7GyahJi5%2FIve%2Fo5AhYKN45Cqc6LsPzSmdVe81Kz0vped8kLpLhWiQnIcSQUElw5KQHsz3QWqGH5GEnWokC4ZFos6QNKy7vXh21vKMd1tyY2dkGk2IxQnKwHK2XSGgbVZi9x",
    "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
@@ -347,6 +347,23 @@
    "posted_at": "2026-11-30T19:35:07+00:00"
   },
   {
+   "title": "MSI B360M MORTAR",
+   "model": "MB:B360",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 89.0,
+   "shipping_eur": 8.99,
+   "effective_eur": 97.99,
+   "median_eur": 127.99,
+   "discount_pct": 23.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · celercards (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
+   "posted_at": "2026-11-23T23:43:58+00:00"
+  },
+  {
    "title": "Kingston NV2 1 To SSD M.2 2280 NVMe PCIe 4.0 SNV2S/1000G - Occasion testé",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -466,23 +483,6 @@
    "posted_at": "2026-12-02T11:05:44+00:00"
   },
   {
-   "title": "64 Go (4 x 16 Go) de mémoire vive Samsung DDR4-3200 PC4-25600 ECC RDIMM...",
-   "model": "RAM:DDR4-64Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 601.62,
-   "shipping_eur": 15.0,
-   "effective_eur": 616.62,
-   "median_eur": 761.54,
-   "discount_pct": 19.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · itmarktbe (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880176138003?_skw=ddr4&hash=itemccee960713:g:oLMAAeSw8KRrEhJn",
-   "posted_at": "2026-12-04T01:07:46+00:00"
-  },
-  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -570,6 +570,13 @@
  ],
  "unclassified": [
   {
+   "title": "Écouteurs sans fil Sennheiser Momentum True Wireless 3 - Graphite",
+   "price_raw": "69€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-sennheiser-momentum-true-wireless-3-graphite-3478219",
+   "posted_at": "2026-12-04T02:12:54+00:00"
+  },
+  {
    "title": "Souris Gaming sans fil Logitech G G502 X Plus Lightspeed - Noir",
    "price_raw": "66,69€",
    "source": "dealabs",
@@ -580,7 +587,7 @@
    "title": "SSD CUSU 1To SATA III 2,5\" 6Gb/s Disque Dur Interne PC Portable",
    "price_raw": "156.71 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407234494395?_skw=ssd&hash=item5ed1113fbb:g:o7YAAeSwDZhqsUV2&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mjyYSvI8MdU%2FyUocxGiaYmE%2BJA5UbHLzWF4Q7302PQIdVNmjw%2BZXcg5SEZEepS%2BFI%2FRkj%2FiyPho3k6Bg6jX5PxJkqQP6%2FuTqiwkKMyadTDanDtd8Otnq2wl8wxR82TbvimQHuWyW3--EC%2BA7Tczrqp4RXu7qyjrebtUJ0ZGAyuwGmg%2Fn0eGTDysrsC0YIs4We6UBR%2FELCtc2aRmkF8JefamdwgAFal0dtm6LxLqHCUgvwT1BjgkXb97k4aWAU4GjVxf1EGX6gztGQpJgqgrRMq",
+   "url": "https://www.ebay.fr/itm/407234494395?_skw=ssd&hash=item5ed1113fbb:g:o7YAAeSwDZhqsUV2&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mjyYSvI8MdU%2FyUocxGiaYmE%2BJA5UbHLzWF4Q7302PQIdVNmjw%2BZXcg5SEZEepS%2BFI%2FRkj%2FiyPho3k6Bg6jX5PxJkqQP6%2FuTqiwkKMyadTDanDtd8Otnq2wl8wxR82TbvjvD6CkfsFZs8F%2B8HZ7Nyn7061ZYaAPHq07obRfJnALX%2BQhn385Dm8zlW6EkgYrXInwTQ0mKiYCUDSQmpIz%2B3xUNcMCuEz%2FLTGCRsIP0fhXY7KlbMOWUyftT1U%2B0%2BiceLh2L0vYs5RRXI3x30nWwkLE",
    "posted_at": "2026-09-21T15:06:30+00:00"
   },
   {
@@ -664,7 +671,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxpD8RUGwYSAaKkvGJ8tV9E2GP5AI2%2Bhsxw7S%2BHoiRA3G0LWJpEAXGKyoy5VwXfbyJmlzLgXEcSrfEgx%2Bhao2lT%2BZ6MgifnLGdt22MUQ4E3Jercx0RSs6O4h6UHs0s94F5Vh%2BVxMYwik0wtkOxkr2aa5HvdtuwlMgaTmkquyQ%2BnLSQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxq%2BesnMfSiA6ePgvZjkfFZjiZSZRc8PyvK4kgWrR7CEwwO7LTcVihRuqtnTujbKgBTK6MBmbxr02PVUL8alYnJcKD4PxBsddYY7aoE0Zsnl2oRO8dq9BAk4Uy5mcui5LWETlW1qOtztOjI956aNTaetdLCBc2vJIJXnD%2BXXXZEEUA%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -911,17 +918,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336926979374?_skw=ddr5&hash=item4e7269b52e:g:qmgAAeSwbSNrEVzx",
    "posted_at": "2026-12-03T01:56:18+00:00"
-  },
-  {
-   "title": "Corsair Vengeance RGB DDR5 - 16 Go (2 x 8 Go) - 6000 MT/s C36 - AMD EXPO & Intel",
-   "price_raw": "481.03 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336926978934?_skw=ddr5&hash=item4e7269b376:g:yZUAAeSwrSFrEVz1",
-   "posted_at": "2026-12-03T01:55:34+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1662,
-  "models_with_reference": 76
+  "listings_seen": 1663,
+  "models_with_reference": 75
  }
 }
