@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T00:38:00Z",
+ "generated_at": "2026-12-04T01:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 343,
-   "last_ok": "2026-12-04T00:38:00.662130+00:00"
+   "items": 344,
+   "last_ok": "2026-12-04T01:08:00.684990+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 384,
-   "last_ok": "2026-12-04T00:38:00.662130+00:00"
+   "items": 390,
+   "last_ok": "2026-12-04T01:08:00.684990+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 24,
-   "last_ok": "2026-12-04T00:38:00.662130+00:00"
+   "items": 62,
+   "last_ok": "2026-12-04T01:08:00.684990+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEEKwfAPdfcFKs1yxFaTNgeFLXGHHtK5rLRTfT32g4jep55NrKW3vQpQhzcDyjxW7GvGMwmtuvPFgcoC6qP1vHcBqNjveOrrBkdblxR%2BdqgByoMbokanUchGm6wdh3yp64PYR7q1uUD7BUOxxuZgn%2FGr",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEGJGn8piM4N5UnkILuEevWQXGmQoE%2FPwYhHUyobFnWecN0EdQ3GBBjpAOO3BiPPzP4UJcPdGBBTxsX4LRFHLtfuN%2B0R%2FJ4lPMRM341te99vbKGHXiTWbSLWcw7EFfSkmDdXKYEl8jJpI%2BP9kuyqnkDa",
    "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
@@ -549,26 +549,16 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960236047485?_skw=carte+m%C3%A8re&hash=itemdf92874c7d:g:e~sAAeSwKMZrBK~6",
    "posted_at": "2026-11-23T22:10:33+00:00"
-  },
-  {
-   "title": "Processeur AMD Ryzen 7 7800X3D (via Paiement Paypal)",
-   "model": "CPU:Ryzen 7 7800X3D",
-   "category": "CPU",
-   "condition": "new",
-   "price_eur": 203.04,
-   "shipping_eur": null,
-   "effective_eur": 203.04,
-   "median_eur": 239.5,
-   "discount_pct": 15.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "AliExpress",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/amd-ryzen-7-7800x3d-3474912",
-   "posted_at": "2026-11-30T00:15:42+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "Tablette 11\" Xiaomi Redmi Pad 2 - 8 Go Ram, 256 Go, Écran 2.5K ultra-clair Écran 90Hz 9000mAh",
+   "price_raw": "189,80€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/xiaomi-redmi-pad-2-version-globale-wifi-11-pouces-ecran-25k-ultra-clair-ecran-90hz-9000mah-entrepot-fr-8gb-ram-256gb-memoire-3478205",
+   "posted_at": "2026-12-04T00:39:12+00:00"
+  },
   {
    "title": "Carte Graphique NVIDIA Zotac GeForce GTX 770 3GB - 384Bit Testée W10/64",
    "price_raw": "37.10 EUR",
@@ -647,6 +637,13 @@
    "posted_at": "2026-12-03T22:37:06+00:00"
   },
   {
+   "title": "Processeurs Intel nombreuses références disponibles",
+   "price_raw": "25.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/277315036703?_skw=processeur&hash=item409143a61f:g:Ut4AAeSwpTFolcj1",
+   "posted_at": "2025-08-08T15:07:34+00:00"
+  },
+  {
    "title": "PC Portable 16\" MSI Raider 16 HX - Intel Core Ultra 9 275HX, GeForce RTX 5080, 32 Go DDR5, SSD 1 To",
    "price_raw": "2 899,99€",
    "source": "dealabs",
@@ -654,17 +651,10 @@
    "posted_at": "2026-12-03T21:46:43+00:00"
   },
   {
-   "title": "Carte Mère Xiaomi Redmi Note 10 5G (M2103K19G) 128G - Origine Démontée",
-   "price_raw": "69.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860174141212?_skw=carte+m%C3%A8re&hash=itemc8465fc71c:g:oxsAAeSwxydrBbGZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nXARgZIq%2Bi9KG5yrWTnrsr71%2FxghIl3S5exp1j64InJ9DH2QuIQDV3d8R5bdr1tNwPUVVFTUJkTMv6xzU0WkLWLOR3ki0DW%2FdMHUxCj9jvWCmn4iYpN7vzEnJIzXnLij%2B9o4%2F0nABt551gc%2BIEPjy97qUlp5addrrvhqPYpJw9%2BpGnAolAFVim%2BDDRoXXYfvxptc96meBM6khfviuvsGNDgXR%2BAseuWba%2FkTgmMLkzNUhOBeEi2Uhrt%2FwWTEzpPs%2Fc28YsDlz39qr8Wj8V9AB5HUiQzIXrvjIyblGpnKDPXw%3D%3D",
-   "posted_at": "2026-11-24T18:40:15+00:00"
-  },
-  {
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxpUj5jlKFQruEx5220QbgEyDNBk%2F338%2BJTxYcRoqTS78h93SVLlppSXqbNhgRKa%2F5jW8Bx%2Bo%2FqUlpsPKDqPjDELDEJCAihOVykyLLND9UkNszqunqjB%2FPFRSvt5uz8PovIZNIojmbMcNF1U9TnKfA%2FytBGP1C3SYkO9Cto%2FqKHiyQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxpia60CRJiLGkWTC7U1yRueJplx1yAXMshl%2F5tur5HAxbRn24KIEhvRO0ce8AuJFcFn5%2BIEZx3bV5v8OjB%2FgbKQ66Qz4UM9bGjoatXwz1O0xVSELtA2JRPWbY7LZgI16NVp8BB7An0hNnveQVvS7eusKEhWwX8o8q4olI9INdpV3g%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -759,13 +749,6 @@
    "posted_at": "2026-12-03T11:02:40+00:00"
   },
   {
-   "title": "Moniteur HannStar HU196 19 Pouces PC Écran Ordinateur #2",
-   "price_raw": "32.06 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267778824606?_skw=%C3%A9cran+pc&hash=item3e58dc999e:g:dXMAAOSwo4NjR8Tn",
-   "posted_at": "2026-09-07T17:32:56+00:00"
-  },
-  {
    "title": "Mini PC Geekom A9 Max 2026 Edition - AMD Ryzen AI 9 HX 470, 32 Go de RAM, 2 To de SSD, windows 11",
    "price_raw": "1 359,20€",
    "source": "dealabs",
@@ -829,6 +812,13 @@
    "posted_at": "2026-12-03T09:30:21+00:00"
   },
   {
+   "title": "Samsung 32Go DDR5 SDRAM SO-DIMM PC5-5600B 1 Module M425R4GA3EB0-CWMLS",
+   "price_raw": "290.86 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267862011366?_skw=ddr5&hash=item3e5dd1ede6:g:~rMAAeSwwHhqzMil",
+   "posted_at": "2026-12-03T06:41:32+00:00"
+  },
+  {
    "title": "PC Portable 14,2\" Apple MacBook Pro - Puce M5 Pro, RAM 24 Go, SSD 1 To, Écran ProLED XDR, MJ2G4FN/A (hellorse.fr)",
    "price_raw": "3 044,28€",
    "source": "dealabs",
@@ -871,11 +861,32 @@
    "posted_at": "2026-12-03T01:55:51+00:00"
   },
   {
+   "title": "Kingston Fury™ Beast RGB DDR5 - 8 Go (1 x 8 Go) - 6000 MT/s C30 - AMD EXPO - Noi",
+   "price_raw": "371.31 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336926980367?_skw=ddr5&hash=item4e7269b90f:g:sMEAAeSwHA5rEVzi",
+   "posted_at": "2026-12-03T01:56:38+00:00"
+  },
+  {
    "title": "Corsair Vengeance RGB DDR5 - 16 Go (1 x 16 Go) - 6000 MT/s C36 - AMD EXPO & Inte",
    "price_raw": "379.75 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336926979373?_skw=ddr5&hash=item4e7269b52d:g:ViMAAeSwId1rEVzc",
    "posted_at": "2026-12-03T01:56:18+00:00"
+  },
+  {
+   "title": "Corsair Vengeance RGB DDR5 - 16 Go (2 x 8 Go) - 5600 MT/s C40 - AMD EXPO & Intel",
+   "price_raw": "394.52 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336926979383?_skw=ddr5&hash=item4e7269b537:g:siQAAeSw31hrEVzl",
+   "posted_at": "2026-12-03T01:56:19+00:00"
+  },
+  {
+   "title": "Corsair Vengeance RGB DDR5 - 16 Go (1 x 16 Go) - 6000 MT/s C38 - AMD EXPO & Inte",
+   "price_raw": "374.47 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336926979440?_skw=ddr5&hash=item4e7269b570:g:uRMAAeSwCBZrEVzj",
+   "posted_at": "2026-12-03T01:56:22+00:00"
   },
   {
    "title": "Corsair Vengeance RGB DDR5 - 16 Go (2 x 8 Go) - 5200 MT/s C40 - AMD EXPO & Intel",
@@ -885,43 +896,15 @@
    "posted_at": "2026-12-03T01:56:18+00:00"
   },
   {
-   "title": "Kingston Fury™ Beast DDR5 - 16 Go (1 x 16 Go) - 6000 MT/s C30 - AMD EXPO - Noir",
-   "price_raw": "470.48 EUR",
+   "title": "Corsair Vengeance RGB DDR5 - 16 Go (2 x 8 Go) - 6000 MT/s C36 - AMD EXPO & Intel",
+   "price_raw": "481.03 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336926961352?_skw=ddr5&hash=item4e72696ec8:g:nCcAAeSwnfBrEVz6",
-   "posted_at": "2026-12-03T01:44:28+00:00"
-  },
-  {
-   "title": "Kingston Fury™ Beast RGB DDR5 - 16 Go (1 x 16 Go) - 5600 MT/s C40 - Intel XMP 3.",
-   "price_raw": "492.63 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336926979967?_skw=ddr5&hash=item4e7269b77f:g:wTgAAeSwqNtrEVzA",
-   "posted_at": "2026-12-03T01:56:31+00:00"
-  },
-  {
-   "title": "G.Skill Trident Z5 Neo RGB DDR5 - 16 Go (1 x 16 Go) - 6000 MT/s - C30 - Black",
-   "price_raw": "454.65 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336926979470?_skw=ddr5&hash=item4e7269b58e:g:uqMAAeSwjDxrEVz0",
-   "posted_at": "2026-12-03T01:56:23+00:00"
-  },
-  {
-   "title": "Kingston Fury™ Beast DDR5 - 16 Go (2 x 8 Go) - 6000 MT/s C30 - AMD EXPO - Noir",
-   "price_raw": "494.74 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336926961326?_skw=ddr5&hash=item4e72696eae:g:iDoAAeSwxp9rEVz4",
-   "posted_at": "2026-12-03T01:44:24+00:00"
-  },
-  {
-   "title": "Système de Lavage Nasal Medcodes - à Double Alimentation (Vendeur Tiers)",
-   "price_raw": "36,09€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/systeme-de-lavage-nasal-ameliore-a-double-alimentation-vendeur-tiers-3477451",
-   "posted_at": "2026-12-03T01:36:51+00:00"
+   "url": "https://www.ebay.fr/itm/336926978934?_skw=ddr5&hash=item4e7269b376:g:yZUAAeSwrSFrEVz1",
+   "posted_at": "2026-12-03T01:55:34+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1669,
+  "listings_seen": 1661,
   "models_with_reference": 74
  }
 }
