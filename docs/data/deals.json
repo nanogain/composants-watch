@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T19:08:00Z",
+ "generated_at": "2026-12-04T19:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 343,
-   "last_ok": "2026-12-04T19:08:00.675558+00:00"
+   "items": 344,
+   "last_ok": "2026-12-04T19:38:00.678034+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 372,
-   "last_ok": "2026-12-04T19:08:00.675558+00:00"
+   "items": 377,
+   "last_ok": "2026-12-04T19:38:00.678034+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 2,
-   "last_ok": "2026-12-04T19:08:00.675558+00:00"
+   "items": 5,
+   "last_ok": "2026-12-04T19:38:00.678034+00:00"
   }
  },
  "watchlist": [
@@ -56,23 +56,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b860m-e-micro-atx-socket-lga-1851-intel-core-ultra-serie-2-ddr5-8800-mhz-oc-2-m2-pcie-40-3477640",
    "posted_at": "2026-12-03T09:47:57+00:00"
-  },
-  {
-   "title": "SSD NVMe M.2 2280 PCIe 3.0 x4 128Go 256Go 512Go 1To 2To Disque Dur Interne Neuf",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 66.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 66.99,
-   "median_eur": 149.99,
-   "discount_pct": 55.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · mazkar55 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7meY7eA%2F8I6Pl1gbReO%2BBPBDXR3LjvzWCJWja68svm89w%2BYKG7fmJBI5gVpog3Fa2O4%2BlSF%2BqqjVsoNoSzWR5kLX8c2ovbdtoB0fyMQT8hlV%2BmKSe15%2FL20vYW8T8JOoEHfQmY3SLVl4EPNMfUJ4gbux5qq2BHmcHRXf4VbzbGiZuUctXJ1ECaZuTr67aqfP4WHSkKqr4XQFPt%2BhQ3VRaeZkxBdJbeeqd%2B73%2FzBGgrKQkq2zK0zUnkEJTRbia5su04%2BpoeXg1FJbLIwYxtmOZfa",
-   "posted_at": "2026-11-19T18:54:22+00:00"
   },
   {
    "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
@@ -211,6 +194,23 @@
    "posted_at": "2026-12-01T16:50:29+00:00"
   },
   {
+   "title": "SK hynix SC311 512 Go SSD 2,5\" SATA III 7mm - Occasion testé",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 33.98,
+   "shipping_eur": 3.0,
+   "effective_eur": 36.98,
+   "median_eur": 55.48,
+   "discount_pct": 33.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · loumii (98,9 %, 109 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407408229449?_skw=ssd&hash=item5edb6c3c49:g:~MMAAeSwQX1q50wL",
+   "posted_at": "2026-12-03T15:18:34+00:00"
+  },
+  {
    "title": "SSD Crucial BX500 480 Go 2,5\" SATA III 6Gb/s CT480BX500SSD1 – Testé",
    "model": "SSD:SATA-480Go",
    "category": "SSD",
@@ -235,8 +235,8 @@
    "price_eur": 69.99,
    "shipping_eur": null,
    "effective_eur": 69.99,
-   "median_eur": 98.28,
-   "discount_pct": 28.8,
+   "median_eur": 96.56,
+   "discount_pct": 27.5,
    "target_hit": false,
    "suspect": false,
    "merchant": "Amazon",
@@ -345,23 +345,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
    "posted_at": "2026-11-26T18:40:22+00:00"
-  },
-  {
-   "title": "Mémoire RAM DDR5 ADATA 8GB 5600MHz AD5U56008G-S",
-   "model": "RAM:DDR5-8Go-5600",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 167.44,
-   "shipping_eur": 0.0,
-   "effective_eur": 167.44,
-   "median_eur": 210.38,
-   "discount_pct": 20.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · pcxeon (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960273483300?_skw=ddr5&hash=itemdf94c28624:g:EqsAAeSwniBrEsp5",
-   "posted_at": "2026-12-04T16:46:07+00:00"
   },
   {
    "title": "Alimentation PC 500W FSP Fortron HEXA+ 500 - Format ATX Standard",
@@ -517,6 +500,23 @@
    "posted_at": "2026-11-23T22:10:33+00:00"
   },
   {
+   "title": "BARRETTE MEMOIRE RAM PC BUREAU 8GO 8GB DDR4-3200 PC4-25600 DIMM UDIMM CRUCIAL",
+   "model": "RAM:DDR4-8Go-3200",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 33.98,
+   "shipping_eur": 0.0,
+   "effective_eur": 33.98,
+   "median_eur": 40.0,
+   "discount_pct": 15.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fraresc78 (98,8 %, 973 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820434534683?_skw=ddr4&hash=itembf05b5811b:g:F-wAAeSwladrEne5",
+   "posted_at": "2026-12-04T08:23:12+00:00"
+  },
+  {
    "title": "Transcend 112S 512 Go SSD M.2 3D NAND NVMe PCIe 3.0",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -536,11 +536,25 @@
  ],
  "unclassified": [
   {
-   "title": "Mémoire SO-DIMM PC4-2666 de 8Gb Samsung",
-   "price_raw": "37.10 EUR",
+   "title": "Samsung M425R1GB4PB0-CWMOL Mémoire Laptop RAM DDR5 SO-DIMM 8GB 5600MHz PC5-44800",
+   "price_raw": "134.07 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147714172322?_skw=ddr4&hash=item22647365a2:g:sQUAAeSwSrFrEwa1",
-   "posted_at": "2026-12-04T18:32:31+00:00"
+   "url": "https://www.ebay.fr/itm/880178426347?_skw=ddr5&hash=itemcceeb8f1eb:g:BmUAAeSwritrAEoh",
+   "posted_at": "2026-12-04T19:16:27+00:00"
+  },
+  {
+   "title": "Samsung Écran PC 27\" S27R650FDU IPS LED FHD 1920x1080 75Hz LS27R650FDUXEN",
+   "price_raw": "60.45 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880178426492?_skw=%C3%A9cran+pc&hash=itemcceeb8f27c:g:weEAAeSweXtrEHNE",
+   "posted_at": "2026-12-04T19:16:31+00:00"
+  },
+  {
+   "title": "Samsung S24R650FDU Écran PC 24\" IPS LED FHD 75Hz HDMI DP VGA",
+   "price_raw": "105.83 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880178426493?_skw=%C3%A9cran+pc&hash=itemcceeb8f27d:g:IVYAAeSwKGBrEHNG",
+   "posted_at": "2026-12-04T19:16:31+00:00"
   },
   {
    "title": "Thermalright Peerless Assassin 120 SE ventirad CPU 6 caloducs double 120mm PWM",
@@ -805,7 +819,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxqkOT8qpzvtCTrV0a7DKgyJoW3GPS%2FkdjuGp23ASYUUFwPlcuGgz5CTN62nG6avYHwjkztsHFKQDKGkZmrp4gn%2Fu9mfXqBi3Je34ps1fA1nqmcGhuRdSzYXSBykP4lURpR6MIMNNLqh8pZ3tX9tGl8x5CuFpb0z3dySHleBSpB6jw%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxoooxYpYokercnkwmZ3isXWZCyetr93mLJKuBiz7rAq%2Bjwu6tkh%2BryKiLMl%2BBZBgYqT9rEw7iuSLPFb3ciB7g13svygYpTt7uggz5dQD8SGp4qONmk9NRgisiFL56qVIi4ZHErqRuryxW078S9n8Cl6XXp5Ad1xGhSbcnTSl3PoyQ%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -870,24 +884,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-gaming-aoc-ag326uzd2-3477748",
    "posted_at": "2026-12-03T11:51:21+00:00"
-  },
-  {
-   "title": "Capteur de fuite d'eau Tapo T300 tp-link",
-   "price_raw": "16,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tapo-capteur-de-fuite-deau-t300-tp-link-3477727",
-   "posted_at": "2026-12-03T11:16:10+00:00"
-  },
-  {
-   "title": "RAM Samsung 4 Go DDR4 PC4 2400T UDIMM (non-ECC) M378A5244CB0",
-   "price_raw": "10.80 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327434350790?_skw=ddr4&hash=item4c3c9bb0c6:g:CskAAeSwrBhq57XZ",
-   "posted_at": "2026-11-01T21:59:07+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1625,
-  "models_with_reference": 79
+  "listings_seen": 1631,
+  "models_with_reference": 76
  }
 }
