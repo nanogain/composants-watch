@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T22:08:00Z",
+ "generated_at": "2026-12-04T22:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 340,
-   "last_ok": "2026-12-04T22:08:00.673893+00:00"
+   "items": 341,
+   "last_ok": "2026-12-04T22:38:00.665566+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 378,
-   "last_ok": "2026-12-04T22:08:00.673893+00:00"
+   "items": 377,
+   "last_ok": "2026-12-04T22:38:00.665566+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 52,
-   "last_ok": "2026-12-04T22:08:00.673893+00:00"
+   "items": 3,
+   "last_ok": "2026-12-04T22:38:00.665566+00:00"
   }
  },
  "watchlist": [
@@ -56,6 +56,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b860m-e-micro-atx-socket-lga-1851-intel-core-ultra-serie-2-ddr5-8800-mhz-oc-2-m2-pcie-40-3477640",
    "posted_at": "2026-12-03T09:47:57+00:00"
+  },
+  {
+   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 83.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 83.99,
+   "median_eur": 149.99,
+   "discount_pct": 44.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
+   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Écran PC 27\" MAG 274QF X24 - QHD 240Hz Fast IPS 0.5ms FreeSync Premium",
@@ -260,6 +277,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-27-koorui-g2741l-dual-mode-4k-uhd-3840x2160-at-160hz-et-fhd-at-320hz-fast-ips-1ms-hdr-400-2xhdmi-21-dp-14-3475644",
    "posted_at": "2026-11-30T19:35:07+00:00"
+  },
+  {
+   "title": "MSI B360M MORTAR",
+   "model": "MB:B360",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 89.0,
+   "shipping_eur": 8.99,
+   "effective_eur": 97.99,
+   "median_eur": 127.99,
+   "discount_pct": 23.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · celercards (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
+   "posted_at": "2026-11-23T23:43:58+00:00"
   },
   {
    "title": "Kingston NV2 1 To SSD M.2 2280 NVMe PCIe 4.0 SNV2S/1000G - Occasion testé",
@@ -519,6 +553,34 @@
  ],
  "unclassified": [
   {
+   "title": "PC Portable 17.3\" MSI Cyborg 17 - Intel Core i5 210H, GeForce RTX 5060, 16 Go, 512 Go SSD",
+   "price_raw": "1 166€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/msi-cyborg-17-ordinateur-portable-gaming-173-full-hd-intel-core-i5-210h-geforce-rtx-5060-16-gb-512-gb-ssd-windows-3478843",
+   "posted_at": "2026-12-04T22:25:52+00:00"
+  },
+  {
+   "title": "be quiet! Silent Base 802 Blanc | Boîtier PC ARGB Mini ITX / Micro ATX / ATX / E",
+   "price_raw": "128.95 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820437190955?_skw=boitier+pc&hash=itembf05de092b:g:1U8AAeSwaVBrEz7P",
+   "posted_at": "2026-12-04T22:29:32+00:00"
+  },
+  {
+   "title": "AOC G2 24G2ZE/BK écran plat de PC 60,5 cm (23.8) 1920 x 1080 pixels Full HD LED",
+   "price_raw": "150.29 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820437164044?_skw=%C3%A9cran+pc&hash=itembf05dda00c:g:sAAAAeSwIXZrEztV",
+   "posted_at": "2026-12-04T22:14:40+00:00"
+  },
+  {
+   "title": "TUF Gaming VG249QM1A - Ecran PC Gamer Esport 23,8 FHD - Dalle IPS - 270Hz - 1ms",
+   "price_raw": "168.46 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820437192307?_skw=%C3%A9cran+pc&hash=itembf05de0e73:g:xp4AAeSwrplrEz7r",
+   "posted_at": "2026-12-04T22:29:59+00:00"
+  },
+  {
    "title": "SK hynix RAM DDR4 SDRAM ECC 8Go DIMM PC4-2133P 288 broches HMA41GU7AFR8N-TF",
    "price_raw": "21.50 EUR",
    "source": "ebay",
@@ -543,7 +605,7 @@
    "title": "SK hynix RAM DDR4 2Go SO-DIMM PC4-2400T 260 broches HMA425S6AFR6N-UH",
    "price_raw": "6.52 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227647270945?_skw=ddr4&hash=item3500d5b021:g:gScAAeSwzXNrEynz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDb1L0m%2BPXrHhsRui5E2oUHQWya2d%2BtUVTmTaEtOF1i0ArVkUPaTXQZZpZqh9GlVcrXtcqWfRE9C4%2FKap%2Fh5GZg2fCmK%2BQqRIyc9gWNq4ZJAPNAqDUwChxEZcldDYtwLReqD6dZBGKaJF67iPrsZO6qX8tUk66pNzinbX%2FAMrG2s4tgczu%2FkZdm66ke3NHDHeV5jNN38EKgxUgwoQbRHlbMPnIvy89RraABAE3FxIF%2BBSWl%2FrKPSIvdLT5GT3lfRz9Mzem6QHyXoe7HqnRW0lt",
+   "url": "https://www.ebay.fr/itm/227647270945?_skw=ddr4&hash=item3500d5b021:g:gScAAeSwzXNrEynz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDb1L0m%2BPXrHhsRui5E2oUHQWya2d%2BtUVTmTaEtOF1i0ArVkUPaTXQZZpZqh9GlVcrXtcqWfRE9C4%2FKap%2Fh5GZg2fCmK%2BQqRIyc9gWNq4ZJAPNAqDUwChxEZcldDYtwLRB0FSA5LxO6K9qAmaIydmnEbSxxZWxJIElXB%2BIETbirUwG4gEQMXoLrH0LqPCrXGdEQ0jaom6Cy7%2BuECEWFUYn4JD9XszCnVmyTXocd2TvNx4NMh98iXhePZ%2BaHjuGLqwDHW6T5j%2BWuGZ57eAIeTP%2B",
    "posted_at": "2026-12-04T21:01:47+00:00"
   },
   {
@@ -566,13 +628,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/880178426493?_skw=%C3%A9cran+pc&hash=itemcceeb8f27d:g:IVYAAeSwKGBrEHNG",
    "posted_at": "2026-12-04T19:16:31+00:00"
-  },
-  {
-   "title": "Thermalright Peerless Assassin 120 SE ventirad CPU 6 caloducs double 120mm PWM",
-   "price_raw": "72.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287779817385?_skw=ventirad&hash=item43010387a9:g:6SQAAeSwul1rEv3W&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l%2Fu0dIKWZUSJ28eIe4e9F4rXQ6WYN421PRHy11zdpYilFR5dYR7IjRmXr2tEI%2BFK85y4qTgqGx5c%2FHk4y0rzOXmehcqs%2F4AuloJruXyuuY%2FKecpDL9Y%2BHiSUzSBLkvsgxpOkz8YGscUSv373oIFTgzq94jbJkEhbBxW1t7fJ1UypK%2BFtG9%2BJOhZd1SlHQQbkxzXFGGoaAn3DHd3BZgXEAnKjZmOYK9p5EVorPA9BHVobt2ipP5Qelw7hVNxn95bCo47hSkAbPpAfgTko8laS0RXhE%2FFjwgy0kYzcjh%2BpG8nQ%3D%3D",
-   "posted_at": "2026-12-04T17:52:32+00:00"
   },
   {
    "title": "Imprimante Thermique A4 D80 - Portable sans Encre, Gris (Remise Au Panier - Vendeur Tiers)",
@@ -636,13 +691,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/via-scalapay-mini-pc-soyo-m5-ryzen-4300u-16-go-lpddr4-ssd-512-go-triple-ecran-4k-wi-fi-5-windows-11-pro-3478533",
    "posted_at": "2026-12-04T13:23:10+00:00"
-  },
-  {
-   "title": "ThinkSystem - DDR5 - Module - 32 Go - DIMM 288-PIN",
-   "price_raw": "1016.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137985713967?_skw=ddr5&hash=item202096e72f:g:DJ4AAeSwU2VrEr~Q",
-   "posted_at": "2026-12-04T13:27:55+00:00"
   },
   {
    "title": "PC Portable 16\" Gaming Gigabyte Aero X16 3VHL3FRC94DH WQXGA",
@@ -802,7 +850,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxrQ%2BxTBsjmJbaWJ60ocKn0ayBah2anJK28u%2BkVxs41dAUraJgHhP32vgh0IjbfwcPnwJSHiX8%2FIMTXr01eYkZM5e%2Fbp9MjigVzm%2FG4uH1L7%2FdsIzWOz3FARb0qIvE%2BF83cIHgZdws0SbneZaxor9XmzZC%2BmeOX8RuIbJ2o4Oy2k9g%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxqDmG%2BkVXHQT%2FkS7%2F2WJb5g2S4qWToILkM2gxIis7ysosvFgvqDmP4UL6rCMUas1g4o09eCOvxPpycFF%2FF0OKGUFBJ7JuQImmadsxHwjRr0JWhmhEz1%2BQF7rP0oOne8hX0w0ImOVN3JATDY8Wp1EiL7J3Swa2sLzdun60fxrz4MVQ%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -853,24 +901,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/nouveaux-clients-boitier-externe-raid-2-baies-usb-c-pour-hddssd-sata-25-et-35-pouces-3477797",
    "posted_at": "2026-12-03T13:10:37+00:00"
-  },
-  {
-   "title": "Moniteur HannStar HU196 19 Pouces PC Écran Ordinateur #2",
-   "price_raw": "32.06 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267778824606?_skw=%C3%A9cran+pc&hash=item3e58dc999e:g:dXMAAOSwo4NjR8Tn",
-   "posted_at": "2026-09-07T17:32:56+00:00"
-  },
-  {
-   "title": "Mini PC Geekom A9 Max 2026 Edition - AMD Ryzen AI 9 HX 470, 32 Go de RAM, 2 To de SSD, windows 11",
-   "price_raw": "1 359,20€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/mini-pc-geekom-a9-max-amd-ryzen-ai-9-hx-470-32-go-ram-ddr5-ssd-nvme-2-to-radeon-890m-wi-fi-7-windows-11-pro-3477749",
-   "posted_at": "2026-12-03T11:52:00+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1633,
-  "models_with_reference": 80
+  "listings_seen": 1635,
+  "models_with_reference": 79
  }
 }
