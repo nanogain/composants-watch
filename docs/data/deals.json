@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T08:38:00Z",
+ "generated_at": "2026-12-05T09:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 340,
-   "last_ok": "2026-12-05T08:38:00.663787+00:00"
+   "items": 341,
+   "last_ok": "2026-12-05T09:08:00.673705+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 385,
-   "last_ok": "2026-12-05T08:38:00.663787+00:00"
+   "items": 389,
+   "last_ok": "2026-12-05T09:08:00.673705+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
    "items": 1,
-   "last_ok": "2026-12-05T08:38:00.663787+00:00"
+   "last_ok": "2026-12-05T09:08:00.673705+00:00"
   }
  },
  "watchlist": [
@@ -56,6 +56,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b860m-e-micro-atx-socket-lga-1851-intel-core-ultra-serie-2-ddr5-8800-mhz-oc-2-m2-pcie-40-3477640",
    "posted_at": "2026-12-03T09:47:57+00:00"
+  },
+  {
+   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 83.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 83.99,
+   "median_eur": 149.99,
+   "discount_pct": 44.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
+   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Écran PC 27\" MAG 274QF X24 - QHD 240Hz Fast IPS 0.5ms FreeSync Premium",
@@ -243,23 +260,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407409961693?_skw=ssd&hash=item5edb86aadd:g:j7YAAeSwhsdrEmlZ",
    "posted_at": "2026-12-04T07:19:16+00:00"
-  },
-  {
-   "title": "SSD M.2 2To PCIe 4.0 NVMe 7200Mo/s PS5 Compatible 2TB 3D NAND Interne Disque Dur",
-   "model": "SSD:NVMe-2To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 215.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 215.99,
-   "median_eur": 289.99,
-   "discount_pct": 25.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · mazkar55 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137963202238?_skw=ssd&hash=item201f3f66be:g:RG8AAeSwhCZrB3ux&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7n7gDSb9aYl1%2FdKQC3kvczKnj%2FoLT169r63UXZDrVcpL0NElByj1yvrRXlRUngoCYWdYE5utzjYT3dZqZGIPxy8C7vl5P2uKu3wkZC2cZ2poVrgs5Gte2t%2FWoru9wMfalqNzvYKFxns9L%2B484TSyO7dCxmQhwcSsTl1dAhkPxlsJ877RMg5ONlpy%2FBccHXkJNHavjL4per044%2FzE5zuiQwMsd13VV5DgtdwavDehM7ZcphNDeGL61r8Mo5rF%2FFPiMl7Uvd5Xt6c6HXyJN7JTBvo",
-   "posted_at": "2026-11-26T00:22:05+00:00"
   },
   {
    "title": "Ecran PC 27\" Koorui G2741L - Dual Mode 4K UHD 3840x2160 at 160Hz et FHD at 320Hz, Fast IPS 1ms HDR 400, 2xHDMI 2.1 & DP 1.4",
@@ -570,6 +570,13 @@
  ],
  "unclassified": [
   {
+   "title": "Mini PC Apple Mac Mini M5 Pro 2026 - 1 To, 48 Go, 16 cœurs",
+   "price_raw": "2 558,50€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/mini-pc-apple-mac-mini-m5-pro-2026-1-to-48-go-16-coeurs-3478995",
+   "posted_at": "2026-12-05T08:57:00+00:00"
+  },
+  {
    "title": "Lot 9 claviers ordinateur qwerty très bon état ",
    "price_raw": "47.50 EUR",
    "source": "ebay",
@@ -580,14 +587,14 @@
    "title": "Disque SSD Samsung PM851 mSATA 256G",
    "price_raw": "41.26 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/127866570634?_skw=ssd&hash=item1dc571078a:g:93QAAeSw3HxqBynR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l%2F2yfUIsCLBnyjAhcMNRf7I7WqoK1zhdYnZpT8NgrNJHmBfVuhAP%2FiLkhXvmi%2Bsu%2BWELrhOsR%2BDyeWdWcWYcAYOxN8tEuVyFxZBlfthIa8BR869GrNQLXkoIHPE4W568tbFIYfCavjW59q4ygFTZ%2FqaoDTSfkBOpvRRcCBZAaSICq5Wa9BrbeTlS5N9xCl3BNo6QEGwFWb9Z7HQnW%2BB%2Fj4qFxo7nZNhtvR4lD7OthpTONYMQ461W%2FRuyopqnaXNw5QjvDqeX%2BywUNp1paPgrde",
+   "url": "https://www.ebay.fr/itm/127866570634?_skw=ssd&hash=item1dc571078a:g:93QAAeSw3HxqBynR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l%2F2yfUIsCLBnyjAhcMNRf7I7WqoK1zhdYnZpT8NgrNJHmBfVuhAP%2FiLkhXvmi%2Bsu%2BWELrhOsR%2BDyeWdWcWYcAYOxN8tEuVyFxZBlfthIa8BR869GrNQLXkoIHPE4W568v56oJg3NLXULLyDV5DDXRJqHAoOQA8goCEq1eiA7bgFFAnw206qZaIa9n0SFiL8Vn%2Busq0rDXLnnwZBKOZuIXinQICRAZqAEk0nCLS1q5mLYlp792eMvsqypF01jBWgUxf3q2zUgg1k2YJMCcpx3ub",
    "posted_at": "2026-05-15T14:14:42+00:00"
   },
   {
    "title": "Barrette RAM Kingston 32 Go DDR4 3200 MHz SO-DIMM PC Portable",
    "price_raw": "173.34 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287780558637?_skw=ddr4&hash=item43010ed72d:g:jsgAAeSwOrdrE3pI",
+   "url": "https://www.ebay.fr/itm/287780558637?_skw=ddr4&hash=item43010ed72d:g:jsgAAeSwOrdrE3pI&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lT4LwE5ZrGy5zmnwoAinii6V%2BhAmGPlhKF%2BnXEsfBqNCNwkvhlnYNx5ehLU8aDTX%2BhNOzAzaNSlCx5h6FHvXpY9O8flE6f1f0pAH2oRT%2FMd6WuYqmDm%2FPlWl3z6CS5uf6kvSoPXTDsey8V%2FkMZGcnum0%2FvKRGPUSl3uVUZ5QtqRxP1xXZJs1bxuKb18WLzlKlWhdyBJMUQsSH0BAIdPQ1NUk%2FS2tCXc%2FjaYuB%2Fwb39wV5Zc%2FBKiMH%2B2LfYieUO%2FMnyCIcRIfef4vIztIbgun6j",
    "posted_at": "2026-12-05T02:45:11+00:00"
   },
   {
@@ -801,6 +808,13 @@
    "posted_at": "2026-12-04T06:36:34+00:00"
   },
   {
+   "title": "Carte mère HP ProDesk 600 G1 TWR 696549-003 Merlin LGA1150 Q85 DDR3 testée",
+   "price_raw": "43.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287743372406?_skw=carte+m%C3%A8re&hash=item42fed76c76:g:wfUAAeSwZF9rAA18&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lS0lElyAKvheN%2BijGmtzbrRYNNkkG3xpWUqZvpnclcWLpfjk25kGYx14bW90LGOo%2BRrX%2Fx%2FVaQyKNGbuvoPadJqCclMKH1Hde1EZolGTFPgFG580bLOQFoqk%2Bx1E%2FMs21TTNZZUOF1Mxu%2FiR8p0uZu69KWQGeptiN0qL7PgtOIc2%2Bui3SrwSPc5VpggnX51AxSkG8ZlPZuIjAWm%2BkVGoB7MSZsByJlgE9SlHDbfFCFEGeaRDP7yZDL%2BDzu7H2OJYnxZj6L6T5ExDNgpxuDa%2BTaMaz62KV3dPSGkANZD73S2A%3D%3D",
+   "posted_at": "2026-11-20T09:33:01+00:00"
+  },
+  {
    "title": "Tablette 11\" Apple iPad A16 2025 - RAM 6 Go, 128 Go, Argent ou Bleu (Via 80€ sur la Carte de Fidélité & 83,18€ en BA - En Magasin)",
    "price_raw": "335,82€",
    "source": "dealabs",
@@ -853,7 +867,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxrVYmA3mT4FsMvfwcrffmpqtCj1NMa6kF2L%2B9s2zQo5udEymBGN3vwLtllEqYXeCIoJl2%2FypPsz8hm4MVwb94g%2FYt%2F5fvE2ymYttUETEM%2FpB%2B8p3%2F3U7IoUioPERL4yK4wbngMziCN1417mYgE8yDGp89YwukojouLcxhCyGPVPiw%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxroWFGoHo9ZNq%2F9HtPaMnVJZ5ow%2BCCaPxHmokz8ZppD0k9fkzdNVdiXU72%2F7F3P7aVor66h%2FXdlLaWRTolhswBTtu%2FT2bdPpVTXPc%2B9Yi5huDeWyKcY2gwYafezYP4%2FMg53duFMVGCPoF3mfCjOKjWo6pRCBE2u5HgsFdfh43Zm2g%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -904,24 +918,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tablette-tactile-xiaomi-pad-8-112-128-go-3477812",
    "posted_at": "2026-12-03T13:30:06+00:00"
-  },
-  {
-   "title": "[Nouveaux clients] Boîtier Externe RAID 2 Baies USB-C - Pour HDD/SSD SATA 2,5 et 3,5 Pouces",
-   "price_raw": "35,11€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/nouveaux-clients-boitier-externe-raid-2-baies-usb-c-pour-hddssd-sata-25-et-35-pouces-3477797",
-   "posted_at": "2026-12-03T13:10:37+00:00"
-  },
-  {
-   "title": "Moniteur HannStar HU196 19 Pouces PC Écran Ordinateur #2",
-   "price_raw": "32.06 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267778824606?_skw=%C3%A9cran+pc&hash=item3e58dc999e:g:dXMAAOSwo4NjR8Tn",
-   "posted_at": "2026-09-07T17:32:56+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1621,
-  "models_with_reference": 80
+  "listings_seen": 1620,
+  "models_with_reference": 79
  }
 }
