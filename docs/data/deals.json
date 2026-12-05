@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T15:38:00Z",
+ "generated_at": "2026-12-05T16:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 339,
-   "last_ok": "2026-12-05T15:38:00.676142+00:00"
+   "last_ok": "2026-12-05T16:08:00.689269+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 373,
-   "last_ok": "2026-12-05T15:38:00.676142+00:00"
+   "items": 372,
+   "last_ok": "2026-12-05T16:08:00.689269+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 12,
-   "last_ok": "2026-12-05T15:38:00.676142+00:00"
+   "items": 0,
+   "last_ok": "2026-12-05T16:08:00.689269+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · fanxiang-brand-store (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lD5dcBLg3dry%2F%2BDhv8rXPwac5xFL3G%2Br2bK5dAGId1%2BKrHOXdpLAuAiKoyrGcOoKTMPqvhHr1ZTn6xJf6436Sfdr2syiAbbJs8XfrMO4N66CLdV9vZblPoEa3chuS8xbNdy7b1zwi5xlYX%2BvyzFp30sukkKhIhDRK2keMDm0O1otGIYQKwGPyqbBfvZ35yMlFPpZDP%2BLybjjmL73qwjFZ5S0UKP22mBK2KkCL8yiuERGp%2BsrEEWn2FQ5Bzc%2B9KlKSJ6JF0dvVmjURuILIlwSBd",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lD5dcBLg3dry%2F%2BDhv8rXPwac5xFL3G%2Br2bK5dAGId1%2BKrHOXdpLAuAiKoyrGcOoKTMPqvhHr1ZTn6xJf6436Sfdr2syiAbbJs8XfrMO4N66CLdV9vZblPoEa3chuS8xbO3AKHT01Tt8I4Hp5%2BXpvL7cB8%2BFAvpbkzHqPFGevfSSckdGdxfnbDwkHC53LIy6Fl4A3dFAdbgewHOUf5dnkrXaJi09rCJBAELvBdbuovZL1XHm12Tfh9XM9v3J5Qg5caWVOeih0OkZqdWBEL9KOJ0",
    "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
@@ -194,6 +194,23 @@
    "posted_at": "2026-12-01T16:50:29+00:00"
   },
   {
+   "title": "Western Digital PC SN730 SSD interne 512 Go M.2 NVMe OPAL SD8QNTY-512G-1001",
+   "model": "SSD:NVMe-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 36.01,
+   "shipping_eur": 3.47,
+   "effective_eur": 39.48,
+   "median_eur": 57.73,
+   "discount_pct": 31.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · irevanta (100,0 %, 55 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227648245443?_skw=ssd&hash=item3500e48ec3:g:p2IAAeSwUUdrFDEz",
+   "posted_at": "2026-12-05T15:44:33+00:00"
+  },
+  {
    "title": "SSD Crucial BX500 480 Go 2,5\" SATA III 6Gb/s CT480BX500SSD1 – Testé",
    "model": "SSD:SATA-480Go",
    "category": "SSD",
@@ -294,23 +311,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
    "posted_at": "2026-09-12T22:24:41+00:00"
-  },
-  {
-   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
-   "model": "RAM:DDR5-32Go-6000",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 389.99,
-   "shipping_eur": 1.99,
-   "effective_eur": 391.98,
-   "median_eur": 502.05,
-   "discount_pct": 21.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · dr.click_34 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
-   "posted_at": "2026-10-14T12:03:59+00:00"
   },
   {
    "title": "Carte mère Gigabyte Z790 EAGLE AX DDR5 LGA1700 ATX WiFi 6E 12/13/14...",
@@ -537,13 +537,6 @@
    "posted_at": "2024-02-20T12:28:31+00:00"
   },
   {
-   "title": "Miuzei Boîtier Aluminium Raspberry Pi 4 avec Alimentation 5V 3A et Dissipateurs",
-   "price_raw": "28.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377705692477?_skw=boitier+pc&hash=item57f1037d3d:g:wVAAAeSwQY5rE~CB",
-   "posted_at": "2026-12-05T11:07:55+00:00"
-  },
-  {
    "title": "PC Portable 17\" Msi Gaming Crosshair 17 HX AI",
    "price_raw": "1 899,99€",
    "source": "dealabs",
@@ -747,13 +740,6 @@
    "posted_at": "2026-12-04T06:36:34+00:00"
   },
   {
-   "title": "Lexar EQ790 SSD NVMe PCIe Gen4 M.2 2280 avec dissipateur PS5",
-   "price_raw": "179.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860182108155?_skw=ssd&hash=itemc846d957fb:g:OeQAAeSwMKJrCXdX&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lrFzvPITKiuSojXkYmzKwz29asq1HGI21CYDnmxPBQN7YRoAr07aZ0zv1blptYm%2B4IAFRKh44CKRqEctyhF%2BoQSF%2FoHZ3Po9NAtF0XzvWm%2FmR0j0TWNZdjvJaXdowxfdmB8I%2FV30qSIFavT%2FGm6HyH7kieMXkM4MSfmVKGU1R0fNqrAj7x5oYKl15HY6r9h3fwJd4UQjcTgH8gCo0iNH%2FxvwW16XhtrwDZUcRnfZpG%2B8n8yoXGMs9ZVfmMfCKghilPwn9gw3PTLNz2woTxQNtZ",
-   "posted_at": "2026-11-27T12:29:00+00:00"
-  },
-  {
    "title": "Tablette 11\" Apple iPad A16 2025 - RAM 6 Go, 128 Go, Argent ou Bleu (Via 80€ sur la Carte de Fidélité & 83,18€ en BA - En Magasin)",
    "price_raw": "335,82€",
    "source": "dealabs",
@@ -792,7 +778,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxpoGNVt5NJkDTZ0sWToraOrSEfBR0mlpsMbrwkeLXgLy%2BGKXVfW3ktmmRbMZ4ap1he5%2Fo%2BTMXHuwiZIQ5DFy0lLSh7trwQ8DT654TjZgL%2BxfNTMIESvnUdzynenWaR0SBfI0R2b%2BfRaBiWkmt4ViguBqi2bPPOXnyfpNbEewdV2Lg%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxrwwx%2FYnmej6hUd9dj%2FJ23cPww16nQuAwVclrZKSV0MZ48jc0xSCiRU7MIRHV83sA38afNu%2Bxxf7loZjXN3Z%2F2XQIJR6PX7aP7wnLHPMQeJxZ5tCT7FAr71Zho0lC155Af7lk4UfiM9C50mY9naNKKK04uHo25Y%2F9ZCNGDycbY5YQ%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -850,10 +836,24 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267778824606?_skw=%C3%A9cran+pc&hash=item3e58dc999e:g:dXMAAOSwo4NjR8Tn",
    "posted_at": "2026-09-07T17:32:56+00:00"
+  },
+  {
+   "title": "Mini PC Geekom A9 Max 2026 Edition - AMD Ryzen AI 9 HX 470, 32 Go de RAM, 2 To de SSD, windows 11",
+   "price_raw": "1 359,20€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/mini-pc-geekom-a9-max-amd-ryzen-ai-9-hx-470-32-go-ram-ddr5-ssd-nvme-2-to-radeon-890m-wi-fi-7-windows-11-pro-3477749",
+   "posted_at": "2026-12-03T11:52:00+00:00"
+  },
+  {
+   "title": "Ecran PC 32\" AOC AG326UZD2 - QD-OLED, 240 Hz (frontaliers Suisse)",
+   "price_raw": "533,32€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ecran-gaming-aoc-ag326uzd2-3477748",
+   "posted_at": "2026-12-03T11:51:21+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1612,
-  "models_with_reference": 77
+  "listings_seen": 1611,
+  "models_with_reference": 76
  }
 }
