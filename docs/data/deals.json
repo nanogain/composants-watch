@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T22:38:00Z",
+ "generated_at": "2026-12-05T23:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 341,
-   "last_ok": "2026-12-05T22:38:00.671169+00:00"
+   "last_ok": "2026-12-05T23:08:00.626631+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 362,
-   "last_ok": "2026-12-05T22:38:00.671169+00:00"
+   "items": 369,
+   "last_ok": "2026-12-05T23:08:00.626631+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 15,
-   "last_ok": "2026-12-05T22:38:00.671169+00:00"
+   "items": 0,
+   "last_ok": "2026-12-05T23:08:00.626631+00:00"
   }
  },
  "watchlist": [
@@ -71,25 +71,8 @@
    "suspect": false,
    "merchant": "eBay · mazkar55 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lZL0wet4J5EeBe1T%2Bu%2BhtbNzuU3uzuG5omyPQw%2FaLewK6QaM4wD%2FMtEh5jmXsRyYEc29t27G6wTBDJMJgOrpqQQAa3L7fCqCdAeo9mSQOGbjlKNcNXv15qtpb3stouhc1fLv1OH5jmIxavG4zJjYS7DGuB0cxIEp2URmV3m8iS%2FnwP7u2BVOv1SBmX6F5SPGVjYic7SFycTy85BldU29j%2FwLmoxd%2F6ihajKm2Ukr%2Ff49ecVQcILQI41wwJENCd7sq%2BRxC80QEc5Nl2T4O2B1aq",
+   "url": "https://www.ebay.fr/itm/137944961751?_skw=ssd&hash=item201e2912d7:g:pBMAAeSwmnJq~0Xh&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lZL0wet4J5EeBe1T%2Bu%2BhtbNzuU3uzuG5omyPQw%2FaLewK6QaM4wD%2FMtEh5jmXsRyYEc29t27G6wTBDJMJgOrpqQQAa3L7fCqCdAeo9mSQOGbjlKNcNXv15qtpb3stouhc2aHed05Q2OqtxweQEX6K45e9vbSDnoguDVjHv6gd%2FLizQA5jjbuC%2B18wkt%2BVTsxm3qfxe2MxKAuRS4bmrSCSpiEKITevd09Pm0mNGFKhAfA45yC36uduqWD%2Fbpgx%2BvdfuxKNFR9dawgr%2Fmh2wJ2l33",
    "posted_at": "2026-11-19T18:54:22+00:00"
-  },
-  {
-   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 83.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 83.99,
-   "median_eur": 149.99,
-   "discount_pct": 44.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
-   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Écran PC 27\" MAG 274QF X24 - QHD 240Hz Fast IPS 0.5ms FreeSync Premium",
@@ -519,6 +502,20 @@
  ],
  "unclassified": [
   {
+   "title": "Fujitsu Lifebook E734 Carte Mère Intel i5-4310M CPU WLAN Kit Radiateur",
+   "price_raw": "64.33 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/147715910022?_skw=carte+m%C3%A8re&hash=item22648de986:g:hlkAAeSwSk9qv2VP",
+   "posted_at": "2026-12-05T22:46:42+00:00"
+  },
+  {
+   "title": "Microsoft Remote Keyboard Windows XP Media Center Edition – NEUF – Boîte d’origi",
+   "price_raw": "52.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198847688622?_skw=clavier&hash=item2e4c3eefae:g:IbEAAeSw0TtrFJLW",
+   "posted_at": "2026-12-05T23:00:34+00:00"
+  },
+  {
    "title": "PC Portable Gamer 16\" ASUS TUF Gaming A16 - WUXGA IPS, 144Hz, Ryzen 7 253, RTX 5070 8Go (115W), 16Go RAM, 512Go SSD, Sans OS",
    "price_raw": "1 489€",
    "source": "dealabs",
@@ -571,7 +568,7 @@
    "title": "Processeurs CPU AMD - Socket 939 à AM3+",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mMqvTbzbbvBiyTMGUeHEdyjGQUJnqqRi7KQ%2FzCg3%2BKS3cuH5FzDxB4R%2BCABVQSmHXj0fTpxLB9SBv7xTThO5g5%2BcBwNoN%2FvprPbQjocph%2B220pPeriJDaQcQpQe3cH45ZWRXzbdDv9%2FAphqKZRKdZHbUffcBPIC1r3ZXuVdxs3Ju%2BWkmIpKetBmA3%2BAee3sVr9kRg%2FXVN%2BjuU2ikWIWfYtpR%2F%2BbsscSwfjUJgjhrUqb5g883ygA9BknOLlAX4EczcVuOqdO4Ty8Hsl8JCH93Pn",
+   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mMqvTbzbbvBiyTMGUeHEdyjGQUJnqqRi7KQ%2FzCg3%2BKS3cuH5FzDxB4R%2BCABVQSmHXj0fTpxLB9SBv7xTThO5g5%2BcBwNoN%2FvprPbQjocph%2B220pPeriJDaQcQpQe3cH45aCP4uOeTqwK5Cp32m0E2o7IwhVlRLCaSmzA28wgxSmwpZ0Cf00ACXJ8lZ6BQMEiMMMDewWYRGRncOlVqYQThdgStcBfQUAleNkAnWCOK1SkCD%2FGejb5UqQUDhjrNpdQU2qt%2BcgFM8lXd5%2BhrKCf%2By8",
    "posted_at": "2026-07-12T11:52:14+00:00"
   },
   {
@@ -585,14 +582,14 @@
    "title": "BARETTE MEMOIRE G.SKILL SNIPER 2 x 8Go DDR3 2400  F3-2400C11D-16GSR",
    "price_raw": "65.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168907352553?_skw=ddr4&hash=item2753a9a9e9:g:T1gAAeSwxxhrFEYF&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mDJ6mfq351rG%2F2V5pNzgsyzR8jIR8j5tW%2F7JLX88W7rS4eyq7ia6Xvaxbzkk072Nv1fc5jTbVXLXx6TflW0kp%2FSlMSuix6NQAbGEPrBR9GfbNbhBUGpZbsrU5XqyPbf4GOB%2BUaPqSMVm%2FWK5CFfopODOZoeih4NASY41k1QO%2BJYaxzZzLSMKsNVw9uTl%2BqEkW4HR3s24FgB%2Fw41KUvd4MBdeOqvHoGBZjMezXepDJdORmNXNoYs%2BpZDX1jIUK3s0lvznRsWSADRFARfBrvOulF",
+   "url": "https://www.ebay.fr/itm/168907352553?_skw=ddr4&hash=item2753a9a9e9:g:T1gAAeSwxxhrFEYF&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mDJ6mfq351rG%2F2V5pNzgsyzR8jIR8j5tW%2F7JLX88W7rS4eyq7ia6Xvaxbzkk072Nv1fc5jTbVXLXx6TflW0kp%2FSlMSuix6NQAbGEPrBR9GfbNbhBUGpZbsrU5XqyPbf4GqQEHCQNGir0h%2Bgem1HSdr7USQuw25SjHXafbH5%2FN0%2BBUXC2PQVjxDDMAMcjMM3U2Ym5FvWIYGCuNtAhM5nmt0Wusv8pvXrK2PxgVoBXs399ADrC8hXS6kGJ%2Bsat18IjfHjs66kjjmNeMcwp3n3Ai%2F",
    "posted_at": "2026-12-05T17:19:12+00:00"
   },
   {
    "title": "BARETTE MEMOIRE G.SKILL SNIPER 2 x 4Go DDR3 1600  PC3-12800 F3-12800CL9D-8GSR",
    "price_raw": "35.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168907335455?_skw=ddr4&hash=item2753a9671f:g:mBAAAeSwrMhrFEQB&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nuWFGowQ4QqTAHabyoD2TP%2BbvtzFqZOE9nTXO84vOwfaOIZlIeLMlpK%2FQqF0Nb%2B7rw%2FZCUi2urfjhCB74iymqv7xdFDDS66j2LfrNRAJC%2FsmO7%2FJUPvhBamNH%2BZ1X0juoyznpwj7nTEp%2Fl3WB4cmQ241PmhSrkwHw1xxZWPcSEBzMDMH1%2F0LEfu1msuKRy12w4rGaN8D4apZ%2Feu5Kf86vScIzqvaddYjbjXmaq9uWbf4%2FMIDIVrmI35qU6X%2FY5Mr%2BLNUmawejubXcVW1D2HkY5",
+   "url": "https://www.ebay.fr/itm/168907335455?_skw=ddr4&hash=item2753a9671f:g:mBAAAeSwrMhrFEQB&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nuWFGowQ4QqTAHabyoD2TP%2BbvtzFqZOE9nTXO84vOwfaOIZlIeLMlpK%2FQqF0Nb%2B7rw%2FZCUi2urfjhCB74iymqv7xdFDDS66j2LfrNRAJC%2FsmO7%2FJUPvhBamNH%2BZ1X0juodxqDTSDleZPL%2FJmhSqp3xIR7rjaZDMomNXTKB0%2Bm3xFc7u4%2B8ivVLjunpnbwgoWotn%2BbyU1K%2BfRNW6Ecm%2BwXyKfQWjb8QTwW2%2FJulrxo3Fn63upc3OOI03yOihnUd5Im9VUzru1k2MskYNJwjo%2Fha",
    "posted_at": "2026-12-05T17:06:24+00:00"
   },
   {
@@ -853,24 +850,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-lenovo-legion-pro-7-16afr10h-16-wqxga-oled-240-hz-amd-ryzen-ai-9-32-go-ram-1-to-ssd-rtx-5080-noir-eclipse-3478246",
    "posted_at": "2026-12-04T06:44:15+00:00"
-  },
-  {
-   "title": "Refroidissement PC MSI MAG Coreliquid A15 360 - Noir",
-   "price_raw": "71,13€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/msi-mag-coreliquid-a15-360-3478243",
-   "posted_at": "2026-12-04T06:36:34+00:00"
-  },
-  {
-   "title": "Tablette 11\" Apple iPad A16 2025 - RAM 6 Go, 128 Go, Argent ou Bleu (Via 80€ sur la Carte de Fidélité & 83,18€ en BA - En Magasin)",
-   "price_raw": "335,82€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-apple-ipad-a16-2025-128-go-argent-ou-bleu-via-80eur-fidelite-8318eur-en-ba-en-magasin-3478229",
-   "posted_at": "2026-12-04T04:56:17+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1618,
+  "listings_seen": 1619,
   "models_with_reference": 77
  }
 }
