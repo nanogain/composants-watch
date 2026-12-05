@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T16:38:00Z",
+ "generated_at": "2026-12-05T17:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 340,
-   "last_ok": "2026-12-05T16:38:00.633554+00:00"
+   "items": 341,
+   "last_ok": "2026-12-05T17:08:00.620696+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 372,
-   "last_ok": "2026-12-05T16:38:00.633554+00:00"
+   "items": 373,
+   "last_ok": "2026-12-05T17:08:00.620696+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 4,
-   "last_ok": "2026-12-05T16:38:00.633554+00:00"
+   "items": 2,
+   "last_ok": "2026-12-05T17:08:00.620696+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · fanxiang-brand-store (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lD5dcBLg3dry%2F%2BDhv8rXPwac5xFL3G%2Br2bK5dAGId1%2BKrHOXdpLAuAiKoyrGcOoKTMPqvhHr1ZTn6xJf6436Sfdr2syiAbbJs8XfrMO4N66CLdV9vZblPoEa3chuS8xbMdTllWv0%2BMdbqXGcMOKgNfp2rbF4QvsKC0RqOdshwyHlkbPo3Ai%2FlsATPCnlQ%2B3dupQ6EnWnWBY0vojFhDYsXE5MAYHeN89tD16mg7HJ72qzDUgV9NiELIltib125NwAf5TuFL32%2FU36Lx8tMhxXlB",
    "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
@@ -205,7 +205,7 @@
    "discount_pct": 31.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · irevanta (100,0 %, 54 avis)",
+   "merchant": "eBay · irevanta (100,0 %, 55 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/227648245443?_skw=ssd&hash=item3500e48ec3:g:p2IAAeSwUUdrFDEz",
    "posted_at": "2026-12-05T15:44:33+00:00"
@@ -313,23 +313,6 @@
    "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
-   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
-   "model": "RAM:DDR5-32Go-6000",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 389.99,
-   "shipping_eur": 1.99,
-   "effective_eur": 391.98,
-   "median_eur": 502.05,
-   "discount_pct": 21.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · dr.click_34 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
-   "posted_at": "2026-10-14T12:03:59+00:00"
-  },
-  {
    "title": "Carte mère Gigabyte Z790 EAGLE AX DDR5 LGA1700 ATX WiFi 6E 12/13/14 génératio...",
    "model": "MB:Z790",
    "category": "MB",
@@ -345,6 +328,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336926551719?_skw=carte+m%C3%A8re&hash=item4e72632ea7:g:1ZoAAeSwCzhq7K6b",
    "posted_at": "2026-12-02T20:08:06+00:00"
+  },
+  {
+   "title": "Mémoire PC Adata XPG 16 Go 3200MHz DDR4 (2x8Go)",
+   "model": "RAM:DDR4-16Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 117.46,
+   "shipping_eur": null,
+   "effective_eur": 117.46,
+   "median_eur": 146.12,
+   "discount_pct": 19.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Rue du Commerce",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/adata-xpg-16go-3200mhz-ddr4-3475230",
+   "posted_at": "2026-11-30T10:33:32+00:00"
   },
   {
    "title": "Ecran PC 27\" HKC - 320Hz, Fast IPS, QHD, 1440p, VESA (Vendeur Tiers)",
@@ -519,6 +519,41 @@
  ],
  "unclassified": [
   {
+   "title": "Routeur TP-Link Archer AXE75 WiFi6E Tri-Bande AXE5400Mbps",
+   "price_raw": "93,95€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tp-link-archer-axe75-routeur-wifi6e-tri-bande-axe5400mbps-3479219",
+   "posted_at": "2026-12-05T16:44:52+00:00"
+  },
+  {
+   "title": "Samsung 32 Go (2x16 Go) DDR4 PC4-2400T M378A2K43CB1-CRC",
+   "price_raw": "104.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267864352182?_skw=ddr4&hash=item3e5df5a5b6:g:9GIAAeSwYzJq-fBH",
+   "posted_at": "2026-12-05T16:46:12+00:00"
+  },
+  {
+   "title": "Barrette mémoire PC portable DDR4 3200 - 8Go RAM RAMAXEL RMSA3310MB96HAF-3200",
+   "price_raw": "38.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168907309860?_skw=ddr4&hash=item2753a90324:g:MHgAAeSweQFrFD9C&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mI4q2ZQTCLaNiAWqzhq0ccNxE1tMLiw4qUJOEcoyJhXR%2Fbq5NJu%2BhG%2B6GG%2FU5J4G90XsJIpylggqfX0FggxD63E%2FG8Hp1ukwznVKn%2FFggusvVardlyn2HoL1xguRamGvy0kTaQbS%2FacftlVoHVvX4wUpvXpeQfFbBr6wn0qaJvfteJcuQ4MEMq8k8TFSMDtvZ4zsoKH55khoqSi1N1bDpNgy%2FwydqgtYBI2os3AG1BNedqvidKgfHZszESiLx3FQD3rqYa6CeTiBS%2BRWRVZFkV",
+   "posted_at": "2026-12-05T16:44:12+00:00"
+  },
+  {
+   "title": "Barrette mémoire PC portable DDR4 4Go RAM RAMAXEL RMSA3270ME86H9F-2666",
+   "price_raw": "14.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168907302339?_skw=ddr4&hash=item2753a8e5c3:g:FCUAAeSwEFZrFD3b&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kVpEMFND7iiTqcpl4zpi30lqRXZvAeJZ6L2gOrUSs4ea%2FkvXqGhA72vhBXLe4Id1ynzima1jcpqw5gpWvTMr7XCsJRF65eZeAkaZ59B38%2Fr3OsPNbu8vHnEac21zGpdESj7adxamY0ObvNvLZVv%2FU%2FDFJdTftbulmr2VARQ72rgt6J9PdBG6Sz1tFtX%2BLzbnSe0uUUDi00UkjUPFA%2BTPR%2BAvIsgee2T8JaZAOqnh4Qn6K2VxlvZVBgedS1UONAawUbcJs%2B72o6tkLnxL3%2F%2BicU",
+   "posted_at": "2026-12-05T16:37:59+00:00"
+  },
+  {
+   "title": "Barrette mémoire PC portable DDR4 8Go RAM RAMAXEL RMSA3260ME78H9F-2666",
+   "price_raw": "29.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168907305918?_skw=ddr4&hash=item2753a8f3be:g:F-sAAeSwEFZrFD5-",
+   "posted_at": "2026-12-05T16:41:16+00:00"
+  },
+  {
    "title": "Tapis de souris Steelseries - 320x270mm",
    "price_raw": "12,89€",
    "source": "dealabs",
@@ -529,14 +564,14 @@
    "title": "Barrette mémoire PC portable DDR4 8Go RAM SKhynix DDR4-3200AA HMA81GS6DJR8N",
    "price_raw": "38.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168907286224?_skw=ddr4&hash=item2753a8a6d0:g:ZvkAAeSwKZJrFDuu",
+   "url": "https://www.ebay.fr/itm/168907286224?_skw=ddr4&hash=item2753a8a6d0:g:ZvkAAeSwKZJrFDuu&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7n%2BI3yGzFfmKn898z%2Bj5tAWhmpmyqN9ZtoL6DizvhSkrmybrnOWk3qd3%2BfeGYmhRhNUQUpfNM39rNZnttxZ5zl2xzyK3EF67FcR%2FW%2FDXfRivL3NL2%2BxTYarUQ3buO7b%2FwknjjC1CT%2BgeF5MfmKxMAdBGDG%2BH4o4TM6xr%2FE82%2FVWtFKwcjYSlC2t%2BknMXXH01Irn5D1z3yeYVV0PDEQ0aBPVWuVqcXq%2F3x%2FbPxjj9FN3PWWjNaW8CJMMRL4J2IZ5Yl42ntNq19m%2BXVZYo4b3VB1c",
    "posted_at": "2026-12-05T16:28:52+00:00"
   },
   {
    "title": "Barrette mémoire PC portable DDR4 8Go RAM Samsung DDR4-3200 M471A1k43DB1-CWE",
    "price_raw": "38.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168907264645?_skw=ddr4&hash=item2753a85285:g:2ZcAAeSwSkhrFDd2&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lIL5CR2uEGEZ0LPzE7r%2F6JBku4uEyIW%2FKxDk5m94oMHXov9AdRUBr%2Bdk9M4nwrOOtdS%2Bh4xaox2phAU7837PmWSsLJxnSmNhIDoLuUigpNwpxpjDMS3HjJF9N0K0DIKyIxPsWXpavB%2B8TuKunx%2FYeAsO6bbv1dV%2BsaqGboYkvXoE7Y37TRwQNlvSwTx789Gg8W2PbFfEyhPODeguu6Jcl%2Fon33L%2FxnWwwsmnh42qpZk8v9l4wHq%2BTCHCPx5fUOx9J5jeLzKAIt%2F8uq67D10GN8",
+   "url": "https://www.ebay.fr/itm/168907264645?_skw=ddr4&hash=item2753a85285:g:2ZcAAeSwSkhrFDd2&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lIL5CR2uEGEZ0LPzE7r%2F6JBku4uEyIW%2FKxDk5m94oMHXov9AdRUBr%2Bdk9M4nwrOOtdS%2Bh4xaox2phAU7837PmWSsLJxnSmNhIDoLuUigpNwpxpjDMS3HjJF9N0K0DIKyLca2nyQ7VW4VeYvK74wadY8nRbnA6gL4j9k9%2BLcDWrUxih5RYLE6n14y6Ws1%2BaovxrntFgWqrtLpDhbFArodp5XxTONZuV0NmYuDCNsoRdwzmcz4e1qxgTRG5TZJ9lmYgqR%2FeLp8ptaKOTni4V2YY%2F",
    "posted_at": "2026-12-05T16:12:22+00:00"
   },
   {
@@ -557,7 +592,7 @@
    "title": "Barrette mémoire PC portable DDR4 4Go RAM Samsung DDR4-2400T M471A5244CB0-CRC",
    "price_raw": "14.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168907293708?_skw=ddr4&hash=item2753a8c40c:g:I5AAAeSwv1FrFDyr&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k%2Fp9HwEYntlak8YNSfFW3MGULyquIKB8isNMp%2BPyMIUKEW6k7eT9NuH1V6ZbFrzJNZW0J1xU2MN4EAOYhrjKaLDdlIOMSvhwVRsUDAbO%2FRkTnxYjyAf2F8T5CZIOu6GbjAJ3NluG3WPQwekhgofIj1GoTLa5xhJ1YvzwjcIkmQQv61hyhSwm40zOHXUmCJ96LjyVNd8IPk%2FY%2FVJPRXpgusQEa8e0Vqq%2FIK18xjp8ovUNWH%2BhY0GU%2FAKXOI4bQ%2BMMmrNVYJRGb7wowGbsHw8B83",
+   "url": "https://www.ebay.fr/itm/168907293708?_skw=ddr4&hash=item2753a8c40c:g:I5AAAeSwv1FrFDyr&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k%2Fp9HwEYntlak8YNSfFW3MGULyquIKB8isNMp%2BPyMIUKEW6k7eT9NuH1V6ZbFrzJNZW0J1xU2MN4EAOYhrjKaLDdlIOMSvhwVRsUDAbO%2FRkTnxYjyAf2F8T5CZIOu6GbgnS13M%2FyivykmWipBZnzvoqOe934AAWL2yW1fAE6HmkkuI4Bdt8NEVCnbY6UPdS9%2BcT9GNwEWkQwwYWztg3fzVRBiIJfngVWoSysuzEk4u7%2Fx3m%2FjmoARpu%2FfwsFR8Y8oqOn32KpLcyXYH1LNE5cGQ",
    "posted_at": "2026-12-05T16:33:22+00:00"
   },
   {
@@ -832,45 +867,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/237225945457?_skw=carte+graphique&hash=item373bc4a971:g:BI8AAeSwjzRrEe~X",
    "posted_at": "2026-12-03T22:43:15+00:00"
-  },
-  {
-   "title": "PC Portable 16\" MSI Raider 16 HX - Intel Core Ultra 9 275HX, GeForce RTX 5080, 32 Go DDR5, SSD 1 To",
-   "price_raw": "2 899,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/msi-raider-16-hx-16-led-qhd-240-hz-intel-core-ultra-9-275hx-geforce-rtx-5080-32-go-ddr5-ssd-1-to-windows-11-3478139",
-   "posted_at": "2026-12-03T21:46:43+00:00"
-  },
-  {
-   "title": "Alimentation Pc FSP300",
-   "price_raw": "42.30 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxoue7LPB1my%2Fs32%2F6Et2gwhwPbo9vgHywxY6JNFiZtVbE3iWQAfzBjGKpS1sP2L6kFqGA%2Fo4G%2F9o9Mo2yu%2B1vmwSG%2B2SXQnwJJDqmDJ%2Fj30zlxxA3yEzDcbM81caB9F63CHG%2FOUQLzNpbG299bIoVlunHZhPyUnAvP91x6oAA5vkg%3D%3D",
-   "posted_at": "2026-10-31T17:04:28+00:00"
-  },
-  {
-   "title": "Disque Dur Interne 3,5\" WD Red Plus 12 to NAS - version 2026, 7200 RPM (via coupon)",
-   "price_raw": "474,29€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/wd-red-plus-12-to-nas-disque-dur-interne-35-version-2026-7200-rpm-3478029",
-   "posted_at": "2026-12-03T18:40:42+00:00"
-  },
-  {
-   "title": "Ecran PC 40\" Samsung Odyssey G7 G75F - incurvé, 180 Hz, 1 ms, WUHD",
-   "price_raw": "649,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-pc-samsung-odyssey-g7-g75f-40-3478027",
-   "posted_at": "2026-12-03T18:39:23+00:00"
-  },
-  {
-   "title": "Corsair Dominator Titanium DDR5 Light Enhancement Kit 2 modules DIMM",
-   "price_raw": "260.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920214305457?_skw=ddr5&hash=itemd6410bfab1:g:kx8AAeSwtPFrEY~S",
-   "posted_at": "2026-12-03T15:52:55+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1616,
+  "listings_seen": 1622,
   "models_with_reference": 77
  }
 }
