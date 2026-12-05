@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T04:08:00Z",
+ "generated_at": "2026-12-05T04:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-05T04:08:00.675050+00:00"
+   "last_ok": "2026-12-05T04:38:00.671563+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 381,
-   "last_ok": "2026-12-05T04:08:00.675050+00:00"
+   "items": 378,
+   "last_ok": "2026-12-05T04:38:00.671563+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 43,
-   "last_ok": "2026-12-05T04:08:00.675050+00:00"
+   "items": 0,
+   "last_ok": "2026-12-05T04:38:00.671563+00:00"
   }
  },
  "watchlist": [
@@ -277,23 +277,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-27-koorui-g2741l-dual-mode-4k-uhd-3840x2160-at-160hz-et-fhd-at-320hz-fast-ips-1ms-hdr-400-2xhdmi-21-dp-14-3475644",
    "posted_at": "2026-11-30T19:35:07+00:00"
-  },
-  {
-   "title": "MSI B360M MORTAR",
-   "model": "MB:B360",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 89.0,
-   "shipping_eur": 8.99,
-   "effective_eur": 97.99,
-   "median_eur": 127.99,
-   "discount_pct": 23.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · celercards (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
-   "posted_at": "2026-11-23T23:43:58+00:00"
   },
   {
    "title": "Kingston NV2 1 To SSD M.2 2280 NVMe PCIe 4.0 SNV2S/1000G - Occasion testé",
@@ -568,6 +551,23 @@
    "posted_at": "2026-11-23T22:10:33+00:00"
   },
   {
+   "title": "SSD SATA 512Gb Intel M.2 2280 Disque Dur ",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 46.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 46.99,
+   "median_eur": 55.48,
+   "discount_pct": 15.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · ppiteso_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860202669334?_skw=ssd&hash=itemc848131516:g:GWMAAeSw9AFrEnav",
+   "posted_at": "2026-12-04T08:17:39+00:00"
+  },
+  {
    "title": "Transcend 112S 512 Go SSD M.2 3D NAND NVMe PCIe 3.0",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -608,13 +608,6 @@
    "posted_at": "2026-12-04T23:26:31+00:00"
   },
   {
-   "title": "Processeur Dual-Core Intel Pentium Gold G5400 2x 3,70GHz Socket 1151",
-   "price_raw": "12.96 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237228236216?_skw=processeur&hash=item373be79db8:g:14IAAOSwDoNlw1MR",
-   "posted_at": "2026-12-04T23:26:35+00:00"
-  },
-  {
    "title": "PC Portable 13\" Apple Macbook Neo A18 Pro - Liquid Retina",
    "price_raw": "849€",
    "source": "dealabs",
@@ -629,11 +622,11 @@
    "posted_at": "2026-12-04T22:25:52+00:00"
   },
   {
-   "title": "be quiet! Silent Base 802 Blanc | Boîtier PC ARGB Mini ITX / Micro ATX / ATX / E",
-   "price_raw": "128.95 EUR",
+   "title": "SK hynix RAM DDR4 SDRAM ECC 8Go DIMM PC4-2133P 288 broches HMA41GU7AFR8N-TF",
+   "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820437190955?_skw=boitier+pc&hash=itembf05de092b:g:1U8AAeSwaVBrEz7P",
-   "posted_at": "2026-12-04T22:29:32+00:00"
+   "url": "https://www.ebay.fr/itm/227647289299?_skw=ddr4&hash=item3500d5f7d3:g:npUAAeSwauFrEy3W&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l9MuWhrLBwX0mRxYUHpBLCdFBIyd16oVWyKF7E4oYpH%2Fw2gD2Q6Pv2%2FicKmAtRyZpP330KxoJPa84gPAjLdV5sR%2FaRNuFPOe7eE3e1f7Tr3N2CJ%2BJm%2BT6FOGl23v%2F0zChi2qQPkjzyg0feGdkMH7xFP3vsJyS1H986Wl4CAkIIKY6KNc%2B35oXxE449ERHhhB6qPm1oD6nOr2ySrsBz%2F2ngJ2%2FMIJRzTLVj8MvYo5BQqGSAoqafnaB8sQY70ocxty8gB0KoZtr6Ogx0tAnJUDgb",
+   "posted_at": "2026-12-04T21:18:12+00:00"
   },
   {
    "title": "[Adhérents] PC portable 16\" Acer Predator Helios Neo 16 AI PHN16 I71-950V - WQXGA, 32 Go RAM, 1 To SSD, GeForce RTX 5070 Ti",
@@ -643,17 +636,10 @@
    "posted_at": "2026-12-04T21:02:50+00:00"
   },
   {
-   "title": "Carte Graphique Nvidia Quadro K2200 4 GB GDDR5 PCI Express 2.0 x16",
-   "price_raw": "47.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/326906538630?_skw=carte+graphique&hash=item4c1d25ea86:g:6MEAAOSwjdhn8RHb",
-   "posted_at": "2025-12-09T19:09:25+00:00"
-  },
-  {
    "title": "SK hynix RAM DDR4 2Go SO-DIMM PC4-2400T 260 broches HMA425S6AFR6N-UH",
    "price_raw": "6.52 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227647270945?_skw=ddr4&hash=item3500d5b021:g:gScAAeSwzXNrEynz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDb1L0m%2BPXrHhsRui5E2oUHQWya2d%2BtUVTmTaEtOF1i0ArVkUPaTXQZZpZqh9GlVcrXtcqWfRE9C4%2FKap%2Fh5GZg2fCmK%2BQqRIyc9gWNq4ZJAPNAqDUwChxEZcldDYtwLQFGTcdZndjN4rnJTpug0tKlzP0m2lWmTmRYNmqi8ilfFh2MGBu312dLe6Z4UDCaXtGmVdx2TBitWSwlloIeWwaizeSm1nCuGIS4YP7eTW83TVwEn7crS%2FgH0IeUG7im1DojFKc5HMt%2BOy0YCo3bwl5",
+   "url": "https://www.ebay.fr/itm/227647270945?_skw=ddr4&hash=item3500d5b021:g:gScAAeSwzXNrEynz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDb1L0m%2BPXrHhsRui5E2oUHQWya2d%2BtUVTmTaEtOF1i0ArVkUPaTXQZZpZqh9GlVcrXtcqWfRE9C4%2FKap%2Fh5GZg2fCmK%2BQqRIyc9gWNq4ZJAPNAqDUwChxEZcldDYtwLSdDdB2p9JhNh19rnZTF4BAcmj%2FNMjOeRePmfq1Tou%2FfICGdp6mptpa%2F3dkTWvTa%2B%2FgWXOcN2Xba1KOp6j2BJ9Jfycw%2FuzJzvVZABngzAiGSrAuSlOJFcTwj97%2FRURdfpsI7%2B8OI8UB9CyzA3jtgNxM",
    "posted_at": "2026-12-04T21:01:47+00:00"
   },
   {
@@ -683,6 +669,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/imprimante-thermique-a4-d80-portable-sans-encre-gris-remise-au-panier-3478694",
    "posted_at": "2026-12-04T17:21:09+00:00"
+  },
+  {
+   "title": "SAPPHIRE Vapor-X HD 7970 Edition 3GB GDDR5 carte graphique",
+   "price_raw": "47.40 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307318667679?_skw=carte+graphique&hash=item478d9eb99f:g:i9sAAeSw0XhrEvXz",
+   "posted_at": "2026-12-04T17:20:43+00:00"
   },
   {
    "title": "Console de jeu Acer Atlas 8 - Arc G3, 16Go, SSD 512Go",
@@ -741,13 +734,6 @@
    "posted_at": "2026-12-04T13:23:10+00:00"
   },
   {
-   "title": "ThinkSystem - DDR5 - Module - 32 Go - DIMM 288-PIN",
-   "price_raw": "1016.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137985713967?_skw=ddr5&hash=item202096e72f:g:DJ4AAeSwU2VrEr~Q",
-   "posted_at": "2026-12-04T13:27:55+00:00"
-  },
-  {
    "title": "PC Portable 16\" Gaming Gigabyte Aero X16 3VHL3FRC94DH WQXGA",
    "price_raw": "1 349€",
    "source": "dealabs",
@@ -762,11 +748,11 @@
    "posted_at": "2026-12-04T12:20:37+00:00"
   },
   {
-   "title": "Carte Graphique NVIDIA GeForce GT730 - 2 Go - 802315-001 HP Standafd Profile",
-   "price_raw": "21.49 EUR",
+   "title": "Carte mère ASUS ROG Crosshair VII Hero (Wi-Fi)",
+   "price_raw": "208.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227198271542?_skw=carte+graphique&hash=item34e6128036:g:ppwAAeSwjoxpf5RV",
-   "posted_at": "2026-02-01T18:12:03+00:00"
+   "url": "https://www.ebay.fr/itm/128233014801?_skw=carte+m%C3%A8re&hash=item1ddb488611:g:xP8AAeSwE0BrEqcN",
+   "posted_at": "2026-12-04T12:06:02+00:00"
   },
   {
    "title": "Souris filaire Logitech G502 - Hero, Noir (Via 22,50€ sur la carte)",
@@ -884,7 +870,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxropVZl2Cxvranb%2FlVXS506QRseqJ84ka%2FPJbTm97yYBxC495%2BIG7sEfhlYQlfIu7sh41M6LdhwZ%2FbfsHchYMOeOZkepzNFDhsgGYKtcth5THQXFfYAXwvcoaEVUgbcSjK951xn5KP1f5jzV9SQ6HizOKyL04GfX92t1RLZsHh3nA%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxqwAjfzqyChEzqK1y4J96O7yyLi9ZMl8%2BYV6Ga9fTo7hRXyeByOWfWhvVp6eeFICLb%2FBcZphO4jPnxGqKX0htSfnEZUv%2FBz1Llcq0PFPa8AElAvuKfK24hYXgxkexFKHNRfCkrzXmCda%2BMzqxdJ6SvQ%2BSmSNuMEPjDkyE3t1U7qKQ%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -935,10 +921,24 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/nouveaux-clients-boitier-externe-raid-2-baies-usb-c-pour-hddssd-sata-25-et-35-pouces-3477797",
    "posted_at": "2026-12-03T13:10:37+00:00"
+  },
+  {
+   "title": "Moniteur HannStar HU196 19 Pouces PC Écran Ordinateur #2",
+   "price_raw": "32.06 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267778824606?_skw=%C3%A9cran+pc&hash=item3e58dc999e:g:dXMAAOSwo4NjR8Tn",
+   "posted_at": "2026-09-07T17:32:56+00:00"
+  },
+  {
+   "title": "Mini PC Geekom A9 Max 2026 Edition - AMD Ryzen AI 9 HX 470, 32 Go de RAM, 2 To de SSD, windows 11",
+   "price_raw": "1 359,20€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/mini-pc-geekom-a9-max-amd-ryzen-ai-9-hx-470-32-go-ram-ddr5-ssd-nvme-2-to-radeon-890m-wi-fi-7-windows-11-pro-3477749",
+   "posted_at": "2026-12-03T11:52:00+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1620,
-  "models_with_reference": 79
+  "listings_seen": 1625,
+  "models_with_reference": 80
  }
 }
