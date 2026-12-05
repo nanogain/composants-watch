@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T16:08:00Z",
+ "generated_at": "2026-12-05T16:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 339,
-   "last_ok": "2026-12-05T16:08:00.689269+00:00"
+   "items": 340,
+   "last_ok": "2026-12-05T16:38:00.633554+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 372,
-   "last_ok": "2026-12-05T16:08:00.689269+00:00"
+   "last_ok": "2026-12-05T16:38:00.633554+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-05T16:08:00.689269+00:00"
+   "items": 4,
+   "last_ok": "2026-12-05T16:38:00.633554+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · fanxiang-brand-store (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lD5dcBLg3dry%2F%2BDhv8rXPwac5xFL3G%2Br2bK5dAGId1%2BKrHOXdpLAuAiKoyrGcOoKTMPqvhHr1ZTn6xJf6436Sfdr2syiAbbJs8XfrMO4N66CLdV9vZblPoEa3chuS8xbO3AKHT01Tt8I4Hp5%2BXpvL7cB8%2BFAvpbkzHqPFGevfSSckdGdxfnbDwkHC53LIy6Fl4A3dFAdbgewHOUf5dnkrXaJi09rCJBAELvBdbuovZL1XHm12Tfh9XM9v3J5Qg5caWVOeih0OkZqdWBEL9KOJ0",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
    "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
@@ -205,7 +205,7 @@
    "discount_pct": 31.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · irevanta (100,0 %, 55 avis)",
+   "merchant": "eBay · irevanta (100,0 %, 54 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/227648245443?_skw=ssd&hash=item3500e48ec3:g:p2IAAeSwUUdrFDEz",
    "posted_at": "2026-12-05T15:44:33+00:00"
@@ -313,7 +313,24 @@
    "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
-   "title": "Carte mère Gigabyte Z790 EAGLE AX DDR5 LGA1700 ATX WiFi 6E 12/13/14...",
+   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
+   "model": "RAM:DDR5-32Go-6000",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 389.99,
+   "shipping_eur": 1.99,
+   "effective_eur": 391.98,
+   "median_eur": 502.05,
+   "discount_pct": 21.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · dr.click_34 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
+   "posted_at": "2026-10-14T12:03:59+00:00"
+  },
+  {
+   "title": "Carte mère Gigabyte Z790 EAGLE AX DDR5 LGA1700 ATX WiFi 6E 12/13/14 génératio...",
    "model": "MB:Z790",
    "category": "MB",
    "condition": "used",
@@ -326,7 +343,7 @@
    "suspect": false,
    "merchant": "eBay · estacomonuevo (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336926551719?_skw=carte+m%C3%A8re&hash=item4e72632ea7:g:9rYAAeSwz-lrEHqt",
+   "url": "https://www.ebay.fr/itm/336926551719?_skw=carte+m%C3%A8re&hash=item4e72632ea7:g:1ZoAAeSwCzhq7K6b",
    "posted_at": "2026-12-02T20:08:06+00:00"
   },
   {
@@ -502,6 +519,48 @@
  ],
  "unclassified": [
   {
+   "title": "Tapis de souris Steelseries - 320x270mm",
+   "price_raw": "12,89€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tapis-de-souris-steelseries-320x270mm-3479212",
+   "posted_at": "2026-12-05T16:12:47+00:00"
+  },
+  {
+   "title": "Barrette mémoire PC portable DDR4 8Go RAM SKhynix DDR4-3200AA HMA81GS6DJR8N",
+   "price_raw": "38.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168907286224?_skw=ddr4&hash=item2753a8a6d0:g:ZvkAAeSwKZJrFDuu",
+   "posted_at": "2026-12-05T16:28:52+00:00"
+  },
+  {
+   "title": "Barrette mémoire PC portable DDR4 8Go RAM Samsung DDR4-3200 M471A1k43DB1-CWE",
+   "price_raw": "38.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168907264645?_skw=ddr4&hash=item2753a85285:g:2ZcAAeSwSkhrFDd2&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lIL5CR2uEGEZ0LPzE7r%2F6JBku4uEyIW%2FKxDk5m94oMHXov9AdRUBr%2Bdk9M4nwrOOtdS%2Bh4xaox2phAU7837PmWSsLJxnSmNhIDoLuUigpNwpxpjDMS3HjJF9N0K0DIKyIxPsWXpavB%2B8TuKunx%2FYeAsO6bbv1dV%2BsaqGboYkvXoE7Y37TRwQNlvSwTx789Gg8W2PbFfEyhPODeguu6Jcl%2Fon33L%2FxnWwwsmnh42qpZk8v9l4wHq%2BTCHCPx5fUOx9J5jeLzKAIt%2F8uq67D10GN8",
+   "posted_at": "2026-12-05T16:12:22+00:00"
+  },
+  {
+   "title": "Barrette mémoire PC portable DDR4 4Go RAM SKhynix DDR4-2400T HMA851S6AFR6N",
+   "price_raw": "14.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168907280718?_skw=ddr4&hash=item2753a8914e:g:chwAAeSwYDVrFDrG",
+   "posted_at": "2026-12-05T16:24:47+00:00"
+  },
+  {
+   "title": "Barrette mémoire PC portable DDR4 8Go RAM SKhynix DDR4-2400T HMA81GS6MFR8N",
+   "price_raw": "28.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168907276929?_skw=ddr4&hash=item2753a88281:g:~tIAAeSwhR5rFDk6",
+   "posted_at": "2026-12-05T16:21:25+00:00"
+  },
+  {
+   "title": "Barrette mémoire PC portable DDR4 4Go RAM Samsung DDR4-2400T M471A5244CB0-CRC",
+   "price_raw": "14.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168907293708?_skw=ddr4&hash=item2753a8c40c:g:I5AAAeSwv1FrFDyr&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k%2Fp9HwEYntlak8YNSfFW3MGULyquIKB8isNMp%2BPyMIUKEW6k7eT9NuH1V6ZbFrzJNZW0J1xU2MN4EAOYhrjKaLDdlIOMSvhwVRsUDAbO%2FRkTnxYjyAf2F8T5CZIOu6GbjAJ3NluG3WPQwekhgofIj1GoTLa5xhJ1YvzwjcIkmQQv61hyhSwm40zOHXUmCJ96LjyVNd8IPk%2FY%2FVJPRXpgusQEa8e0Vqq%2FIK18xjp8ovUNWH%2BhY0GU%2FAKXOI4bQ%2BMMmrNVYJRGb7wowGbsHw8B83",
+   "posted_at": "2026-12-05T16:33:22+00:00"
+  },
+  {
    "title": "Carte graphique KFA2 GeForce GTX 1060 OC 3 Go (Complète en boite)",
    "price_raw": "54.78 EUR",
    "source": "ebay",
@@ -605,6 +664,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/imprimante-thermique-a4-d80-portable-sans-encre-gris-remise-au-panier-3478694",
    "posted_at": "2026-12-04T17:21:09+00:00"
+  },
+  {
+   "title": "SAPPHIRE Vapor-X HD 7970 Edition 3GB GDDR5 carte graphique",
+   "price_raw": "47.40 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307318667679?_skw=carte+graphique&hash=item478d9eb99f:g:i9sAAeSw0XhrEvXz",
+   "posted_at": "2026-12-04T17:20:43+00:00"
   },
   {
    "title": "Console de Jeu Acer Atlas 8 - Arc G3, 16Go, SSD 512Go, Sans Chargeur",
@@ -778,7 +844,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxrwwx%2FYnmej6hUd9dj%2FJ23cPww16nQuAwVclrZKSV0MZ48jc0xSCiRU7MIRHV83sA38afNu%2Bxxf7loZjXN3Z%2F2XQIJR6PX7aP7wnLHPMQeJxZ5tCT7FAr71Zho0lC155Af7lk4UfiM9C50mY9naNKKK04uHo25Y%2F9ZCNGDycbY5YQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxoue7LPB1my%2Fs32%2F6Et2gwhwPbo9vgHywxY6JNFiZtVbE3iWQAfzBjGKpS1sP2L6kFqGA%2Fo4G%2F9o9Mo2yu%2B1vmwSG%2B2SXQnwJJDqmDJ%2Fj30zlxxA3yEzDcbM81caB9F63CHG%2FOUQLzNpbG299bIoVlunHZhPyUnAvP91x6oAA5vkg%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -801,59 +867,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/920214305457?_skw=ddr5&hash=itemd6410bfab1:g:kx8AAeSwtPFrEY~S",
    "posted_at": "2026-12-03T15:52:55+00:00"
-  },
-  {
-   "title": "Reconditionné : PC portable 14\" DELL Latitude 3420 - FHD, i5-1145G7 @ 4,4 GHz, 16 Go RAM, 250 Go SSD, Windows 11 Pro (État Correct)",
-   "price_raw": "299€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/reconditionne-pc-portable-14-dell-latitude-3420-fhd-i5-1145g7-at-44-ghz-16-go-ram-250-go-ssd-windows-11-pro-etat-correct-3477904",
-   "posted_at": "2026-12-03T15:35:08+00:00"
-  },
-  {
-   "title": "Pack clavier et souris filaire PHILIPS (SPT6237B/19) - AZERTY, Noir",
-   "price_raw": "7,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pack-clavier-et-souris-filaire-philips-spt6237b19-azerty-noir-3477873",
-   "posted_at": "2026-12-03T14:45:59+00:00"
-  },
-  {
-   "title": "Tablette 11,2\" Xiaomi Pad 8 - RAM 8 Go, 128 Go (Via 70€ d'ODR)",
-   "price_raw": "329,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-tactile-xiaomi-pad-8-112-128-go-3477812",
-   "posted_at": "2026-12-03T13:30:06+00:00"
-  },
-  {
-   "title": "[Nouveaux clients] Boîtier Externe RAID 2 Baies USB-C - Pour HDD/SSD SATA 2,5 et 3,5 Pouces",
-   "price_raw": "35,11€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/nouveaux-clients-boitier-externe-raid-2-baies-usb-c-pour-hddssd-sata-25-et-35-pouces-3477797",
-   "posted_at": "2026-12-03T13:10:37+00:00"
-  },
-  {
-   "title": "Moniteur HannStar HU196 19 Pouces PC Écran Ordinateur #2",
-   "price_raw": "32.06 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267778824606?_skw=%C3%A9cran+pc&hash=item3e58dc999e:g:dXMAAOSwo4NjR8Tn",
-   "posted_at": "2026-09-07T17:32:56+00:00"
-  },
-  {
-   "title": "Mini PC Geekom A9 Max 2026 Edition - AMD Ryzen AI 9 HX 470, 32 Go de RAM, 2 To de SSD, windows 11",
-   "price_raw": "1 359,20€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/mini-pc-geekom-a9-max-amd-ryzen-ai-9-hx-470-32-go-ram-ddr5-ssd-nvme-2-to-radeon-890m-wi-fi-7-windows-11-pro-3477749",
-   "posted_at": "2026-12-03T11:52:00+00:00"
-  },
-  {
-   "title": "Ecran PC 32\" AOC AG326UZD2 - QD-OLED, 240 Hz (frontaliers Suisse)",
-   "price_raw": "533,32€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-gaming-aoc-ag326uzd2-3477748",
-   "posted_at": "2026-12-03T11:51:21+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1611,
-  "models_with_reference": 76
+  "listings_seen": 1616,
+  "models_with_reference": 77
  }
 }
