@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T20:08:00Z",
+ "generated_at": "2026-12-05T20:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-05T20:08:00.674005+00:00"
+   "last_ok": "2026-12-05T20:38:00.656297+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 365,
-   "last_ok": "2026-12-05T20:08:00.674005+00:00"
+   "items": 362,
+   "last_ok": "2026-12-05T20:38:00.656297+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 6,
-   "last_ok": "2026-12-05T20:08:00.674005+00:00"
+   "items": 0,
+   "last_ok": "2026-12-05T20:38:00.656297+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · fanxiang-brand-store (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lD5dcBLg3dry%2F%2BDhv8rXPwac5xFL3G%2Br2bK5dAGId1%2BKrHOXdpLAuAiKoyrGcOoKTMPqvhHr1ZTn6xJf6436Sfdr2syiAbbJs8XfrMO4N66CLdV9vZblPoEa3chuS8xbPPWPjTkf89TTv6h6hXRrNQ%2FV7gC8rYhKYyV4RstYc2wW9MFbuC8OTNCoC%2F8pzh0NKy4JYqnojlXBw3JrdiNGh72Y9Q0Ry34YpPUM91Tc%2B8wKQF7xAp0mTg%2FCs%2F29%2FRyj62ad2cYekVZ%2FHuQhuZ4HwQ",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
    "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
@@ -192,23 +192,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
-  },
-  {
-   "title": "Western Digital PC SN730 SSD interne 512 Go M.2 NVMe OPAL SD8QNTY-512G-1001",
-   "model": "SSD:NVMe-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 36.01,
-   "shipping_eur": 3.47,
-   "effective_eur": 39.48,
-   "median_eur": 57.73,
-   "discount_pct": 31.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · irevanta (100,0 %, 55 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227648245443?_skw=ssd&hash=item3500e48ec3:g:p2IAAeSwUUdrFDEz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kpPTDLfDHmA%2FIB8kvTgpE2bAU86MFxggz86h8AuBOTlj5FCmSHcbcrcclF%2Fwl7yk%2FAl6TWO%2BPsrrV69Q95Kv6g6sYiwoY01gcz9%2Bxr27BEVt0gHYnvcFBS%2FtI1OrCIsNNyZHSm45aR%2FcqudX%2Bu8Vj07hsfXkRnXwqMozahFIXOYb7%2BjYuALMk5Av5Dso%2BKSQM4KGcMCQQjlfTPU2v%2FyG681QTe3n97tqzVVhNjzV5Hmal644fG%2FM5EZ84VbCRD2P82DtB805XkiZ6rZ40K4CkC",
-   "posted_at": "2026-12-05T15:44:33+00:00"
   },
   {
    "title": "SSD Crucial BX500 480 Go 2,5\" SATA III 6Gb/s CT480BX500SSD1 – Testé",
@@ -502,6 +485,27 @@
  ],
  "unclassified": [
   {
+   "title": "RAM SK hynix 8 Go DDR4 PC4-2666V DIMM 288 broches - HMA81GU6JJR8N-VK",
+   "price_raw": "42.30 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407196781781?_skw=ddr4&hash=item5eced1ccd5:g:y4gAAeSwmElqnUM7",
+   "posted_at": "2026-09-06T10:42:50+00:00"
+  },
+  {
+   "title": "be quiet! Dark Rock Pro 5 | Ventirad double tour, socket Intel et AMD",
+   "price_raw": "104.32 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307219970566?_skw=ventirad&hash=item4787bcba06:g:TVsAAeSwyLNrE0Rj",
+   "posted_at": "2026-10-07T21:51:02+00:00"
+  },
+  {
+   "title": "Écran PC ordinateur LG FLATRON W2240T-PN - LCD 21.5\" 16:9 - VGA DVI-D - Test OK",
+   "price_raw": "20.32 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198526385356?_skw=%C3%A9cran+pc&hash=item2e39183ccc:g:oOAAAeSwROhqZora",
+   "posted_at": "2026-07-26T22:35:25+00:00"
+  },
+  {
    "title": "PC Portable 16\" OLED HP OmniBook 3 NG AI PC 16-bz0049nfx - Snapdragon X, 8 Go RAM LPDDR5x, 256 Go SSD",
    "price_raw": "529,99€",
    "source": "dealabs",
@@ -540,14 +544,14 @@
    "title": "BARETTE MEMOIRE G.SKILL SNIPER 2 x 8Go DDR3 2400  F3-2400C11D-16GSR",
    "price_raw": "65.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168907352553?_skw=ddr4&hash=item2753a9a9e9:g:T1gAAeSwxxhrFEYF&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mDJ6mfq351rG%2F2V5pNzgsyzR8jIR8j5tW%2F7JLX88W7rS4eyq7ia6Xvaxbzkk072Nv1fc5jTbVXLXx6TflW0kp%2FSlMSuix6NQAbGEPrBR9GfbNbhBUGpZbsrU5XqyPbf4EtrVmn09B0sWpS0KhjoxrovXspGl%2F8NVpCJcYqdqZmSzA3AVJagr8BV0DzK1s6Xa95tpf%2FxFzp6J%2BrJqfOJRdmRA%2FVniczFX0Tb6KkMq9WV%2FPUZHSxo60jfXNUiQ4qT6ccPLJRlrqmTdsDasqUgnBq",
+   "url": "https://www.ebay.fr/itm/168907352553?_skw=ddr4&hash=item2753a9a9e9:g:T1gAAeSwxxhrFEYF&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mDJ6mfq351rG%2F2V5pNzgsyzR8jIR8j5tW%2F7JLX88W7rS4eyq7ia6Xvaxbzkk072Nv1fc5jTbVXLXx6TflW0kp%2FSlMSuix6NQAbGEPrBR9GfbNbhBUGpZbsrU5XqyPbf4Fle46nzpU7ywSXIIMVwsd7PTS9xCJo3sjV4KQc9pbZZEhxzgwlGV0HOXZFZnonirq9gd%2FzeW0KoIfOsxR86gxCYYZeEZrairTupEnd9JKHruMzcedOAgO5IrZ1Xxzd%2ByzargiX%2FUsas3s8M%2B2N%2FsK8",
    "posted_at": "2026-12-05T17:19:12+00:00"
   },
   {
    "title": "BARETTE MEMOIRE G.SKILL SNIPER 2 x 4Go DDR3 1600  PC3-12800 F3-12800CL9D-8GSR",
    "price_raw": "35.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168907335455?_skw=ddr4&hash=item2753a9671f:g:mBAAAeSwrMhrFEQB&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nuWFGowQ4QqTAHabyoD2TP%2BbvtzFqZOE9nTXO84vOwfaOIZlIeLMlpK%2FQqF0Nb%2B7rw%2FZCUi2urfjhCB74iymqv7xdFDDS66j2LfrNRAJC%2FsmO7%2FJUPvhBamNH%2BZ1X0jupciYlRVAHHIUObsxF1MhxVEt0%2B7gwFulEZcuQ5hHrscmSxHhmrfn0siS8vEdQ7KWYzOB04TxuGnunjsyEY7a3oViuUJWfuOdqaZnGRBEFyUf9OWXOaZuSp%2BiYRluj9rw6HZiRwpkZ7YtOYOm6ZsCLU",
+   "url": "https://www.ebay.fr/itm/168907335455?_skw=ddr4&hash=item2753a9671f:g:mBAAAeSwrMhrFEQB&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nuWFGowQ4QqTAHabyoD2TP%2BbvtzFqZOE9nTXO84vOwfaOIZlIeLMlpK%2FQqF0Nb%2B7rw%2FZCUi2urfjhCB74iymqv7xdFDDS66j2LfrNRAJC%2FsmO7%2FJUPvhBamNH%2BZ1X0juopNydSCUK4P7MGeXO9PyChMNV55nEI7sVRlw8nJnhnzaGHnydPsJq3wS%2FGVANCiimEYHK4WJCGKejJY9Nj6DdSpH6195CGwABb%2Fu8YbEN3NwoJXkDOF5Ffzh1Bob6VnMpBcuNUBOJfSBuBBmNozaI5",
    "posted_at": "2026-12-05T17:06:24+00:00"
   },
   {
@@ -820,40 +824,19 @@
    "title": "Lexar EQ790 SSD NVMe PCIe Gen4 M.2 2280 avec dissipateur PS5",
    "price_raw": "179.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860182108155?_skw=ssd&hash=itemc846d957fb:g:OeQAAeSwMKJrCXdX&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lrFzvPITKiuSojXkYmzKwz29asq1HGI21CYDnmxPBQN7YRoAr07aZ0zv1blptYm%2B4IAFRKh44CKRqEctyhF%2BoQSF%2FoHZ3Po9NAtF0XzvWm%2FmR0j0TWNZdjvJaXdowxfdng0gA17HxIDM69NrGbfWDCd1FfqTjp2edWyE%2FSdKP6YhLC3pznXQgb7Cj%2BPEhgfmSX0BCPuJfL5rp4vilwDHl%2FXFktc1i47OgdsVFX%2BnMlMhVhZN%2BEwPZRrppvkn5pePHC6ZfLqMWqxUoUkZOQTFy%2F",
+   "url": "https://www.ebay.fr/itm/860182108155?_skw=ssd&hash=itemc846d957fb:g:OeQAAeSwMKJrCXdX&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lrFzvPITKiuSojXkYmzKwz29asq1HGI21CYDnmxPBQN7YRoAr07aZ0zv1blptYm%2B4IAFRKh44CKRqEctyhF%2BoQSF%2FoHZ3Po9NAtF0XzvWm%2FmR0j0TWNZdjvJaXdowxfdnShZXodhFwQl3qfHPfnCTmP9i8EX6oBjESlDqXRVBhPtDSmqVjAFPseNZgjjH5r6fEJoNPYPOmha4r6ugU9BtlrTRJD1tLCc%2Fa9Ah0%2B99UCXHDiIIwP90lxQHEfynUs4zL06EXh5XAa8Bynrp3C6Yc",
    "posted_at": "2026-11-27T12:29:00+00:00"
   },
   {
-   "title": "Tablette 11\" Apple iPad A16 2025 - RAM 6 Go, 128 Go, Argent ou Bleu (Via 80€ sur la Carte de Fidélité & 83,18€ en BA - En Magasin)",
-   "price_raw": "335,82€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-apple-ipad-a16-2025-128-go-argent-ou-bleu-via-80eur-fidelite-8318eur-en-ba-en-magasin-3478229",
-   "posted_at": "2026-12-04T04:56:17+00:00"
-  },
-  {
-   "title": "Ecouteurs sans fil Sennheiser Momentum True Wireless 3 - Bluetooth, Graphite ou Blanc",
-   "price_raw": "69€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-sennheiser-momentum-true-wireless-3-graphite-3478219",
-   "posted_at": "2026-12-04T02:12:54+00:00"
-  },
-  {
-   "title": "Souris sans fil Logitech MX Master 4",
-   "price_raw": "94,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/logitech-mx-master-4-3478190",
-   "posted_at": "2026-12-03T23:47:43+00:00"
-  },
-  {
-   "title": "Carte Graphique Asus NVIDIA GeForce 210 / en210 Silent/di/512md2",
-   "price_raw": "14.01 EUR",
+   "title": "Carte mère HP ProDesk 600 G1 TWR 696549-003 Merlin LGA1150 Q85 DDR3 testée",
+   "price_raw": "43.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237225945457?_skw=carte+graphique&hash=item373bc4a971:g:BI8AAeSwjzRrEe~X",
-   "posted_at": "2026-12-03T22:43:15+00:00"
+   "url": "https://www.ebay.fr/itm/287743372406?_skw=carte+m%C3%A8re&hash=item42fed76c76:g:wfUAAeSwZF9rAA18&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lS0lElyAKvheN%2BijGmtzbrRYNNkkG3xpWUqZvpnclcWLpfjk25kGYx14bW90LGOo%2BRrX%2Fx%2FVaQyKNGbuvoPadJqCclMKH1Hde1EZolGTFPgFG580bLOQFoqk%2Bx1E%2FMs22c9H3LemqsGOzoZ1c072VBIGJl0TdsCuPHblopzHH8k9%2FX%2FqKwvk9u8C%2Fk5U1sjmOuC6qaLerCP%2F56q85Kpbgd2qWW2bB3U1UD%2BdoE8ThGoNZR83u2Rg%2BqOA%2F2uPsdA0XqBFvcBB7KzKJjw%2BsUQV5z6ijHpLRzIGzpOiRubZI5JQ%3D%3D",
+   "posted_at": "2026-11-20T09:33:01+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1623,
-  "models_with_reference": 76
+  "listings_seen": 1622,
+  "models_with_reference": 73
  }
 }
