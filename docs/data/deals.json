@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T09:08:00Z",
+ "generated_at": "2026-12-05T09:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 341,
-   "last_ok": "2026-12-05T09:08:00.673705+00:00"
+   "last_ok": "2026-12-05T09:38:00.674173+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 389,
-   "last_ok": "2026-12-05T09:08:00.673705+00:00"
+   "items": 388,
+   "last_ok": "2026-12-05T09:38:00.674173+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-05T09:08:00.673705+00:00"
+   "items": 9,
+   "last_ok": "2026-12-05T09:38:00.674173+00:00"
   }
  },
  "watchlist": [
@@ -415,6 +415,23 @@
    "posted_at": "2026-11-21T20:54:35+00:00"
   },
   {
+   "title": "SSD SATA 128Gb SanDisk X600 M.2 2280 100%✅",
+   "model": "SSD:SATA-128Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 13.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 13.99,
+   "median_eur": 17.1,
+   "discount_pct": 18.2,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · ppiteso_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860202676731?_skw=ssd&hash=itemc8481331fb:g:AwkAAeSww0VrEnfd",
+   "posted_at": "2026-12-04T08:22:43+00:00"
+  },
+  {
    "title": "Écran PC 23.8\" AOC - FHD, 180Hz, IPS, 0,5 ms, HDR10 Adaptive Sync",
    "model": "MON:24-FHD-180Hz",
    "category": "MON",
@@ -447,23 +464,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
-  },
-  {
-   "title": "SSD SATA 128Gb SanDisk X600 M.2 2280 100%✅",
-   "model": "SSD:SATA-128Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 13.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 13.99,
-   "median_eur": 16.95,
-   "discount_pct": 17.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · ppiteso_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860202676731?_skw=ssd&hash=itemc8481331fb:g:AwkAAeSww0VrEnfd",
-   "posted_at": "2026-12-04T08:22:43+00:00"
   },
   {
    "title": "SSD SATA 512Gb Micron M.2 2280 ",
@@ -587,14 +587,14 @@
    "title": "Disque SSD Samsung PM851 mSATA 256G",
    "price_raw": "41.26 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/127866570634?_skw=ssd&hash=item1dc571078a:g:93QAAeSw3HxqBynR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l%2F2yfUIsCLBnyjAhcMNRf7I7WqoK1zhdYnZpT8NgrNJHmBfVuhAP%2FiLkhXvmi%2Bsu%2BWELrhOsR%2BDyeWdWcWYcAYOxN8tEuVyFxZBlfthIa8BR869GrNQLXkoIHPE4W568v56oJg3NLXULLyDV5DDXRJqHAoOQA8goCEq1eiA7bgFFAnw206qZaIa9n0SFiL8Vn%2Busq0rDXLnnwZBKOZuIXinQICRAZqAEk0nCLS1q5mLYlp792eMvsqypF01jBWgUxf3q2zUgg1k2YJMCcpx3ub",
+   "url": "https://www.ebay.fr/itm/127866570634?_skw=ssd&hash=item1dc571078a:g:93QAAeSw3HxqBynR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l%2F2yfUIsCLBnyjAhcMNRf7I7WqoK1zhdYnZpT8NgrNJHmBfVuhAP%2FiLkhXvmi%2Bsu%2BWELrhOsR%2BDyeWdWcWYcAYOxN8tEuVyFxZBlfthIa8BR869GrNQLXkoIHPE4W568tUNtemAYP4piluVlRlkr2occJhCvR%2FaK5ZO4teVwEG1GEFmQ%2BvNtroGhutX%2FOUbKnvcgVx0R6po8W4ywd42ZZYB%2FdjpnmBk%2Fz--SOMG89vHg1pfEPgaxdXm6VLEQA7kly8uHfun%2BMfoDscIOPs5MbF",
    "posted_at": "2026-05-15T14:14:42+00:00"
   },
   {
    "title": "Barrette RAM Kingston 32 Go DDR4 3200 MHz SO-DIMM PC Portable",
    "price_raw": "173.34 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287780558637?_skw=ddr4&hash=item43010ed72d:g:jsgAAeSwOrdrE3pI&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lT4LwE5ZrGy5zmnwoAinii6V%2BhAmGPlhKF%2BnXEsfBqNCNwkvhlnYNx5ehLU8aDTX%2BhNOzAzaNSlCx5h6FHvXpY9O8flE6f1f0pAH2oRT%2FMd6WuYqmDm%2FPlWl3z6CS5uf6kvSoPXTDsey8V%2FkMZGcnum0%2FvKRGPUSl3uVUZ5QtqRxP1xXZJs1bxuKb18WLzlKlWhdyBJMUQsSH0BAIdPQ1NUk%2FS2tCXc%2FjaYuB%2Fwb39wV5Zc%2FBKiMH%2B2LfYieUO%2FMnyCIcRIfef4vIztIbgun6j",
+   "url": "https://www.ebay.fr/itm/287780558637?_skw=ddr4&hash=item43010ed72d:g:jsgAAeSwOrdrE3pI",
    "posted_at": "2026-12-05T02:45:11+00:00"
   },
   {
@@ -811,7 +811,7 @@
    "title": "Carte mère HP ProDesk 600 G1 TWR 696549-003 Merlin LGA1150 Q85 DDR3 testée",
    "price_raw": "43.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287743372406?_skw=carte+m%C3%A8re&hash=item42fed76c76:g:wfUAAeSwZF9rAA18&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lS0lElyAKvheN%2BijGmtzbrRYNNkkG3xpWUqZvpnclcWLpfjk25kGYx14bW90LGOo%2BRrX%2Fx%2FVaQyKNGbuvoPadJqCclMKH1Hde1EZolGTFPgFG580bLOQFoqk%2Bx1E%2FMs21TTNZZUOF1Mxu%2FiR8p0uZu69KWQGeptiN0qL7PgtOIc2%2Bui3SrwSPc5VpggnX51AxSkG8ZlPZuIjAWm%2BkVGoB7MSZsByJlgE9SlHDbfFCFEGeaRDP7yZDL%2BDzu7H2OJYnxZj6L6T5ExDNgpxuDa%2BTaMaz62KV3dPSGkANZD73S2A%3D%3D",
+   "url": "https://www.ebay.fr/itm/287743372406?_skw=carte+m%C3%A8re&hash=item42fed76c76:g:wfUAAeSwZF9rAA18&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lS0lElyAKvheN%2BijGmtzbrRYNNkkG3xpWUqZvpnclcWLpfjk25kGYx14bW90LGOo%2BRrX%2Fx%2FVaQyKNGbuvoPadJqCclMKH1Hde1EZolGTFPgFG580bLOQFoqk%2Bx1E%2FMs20wr%2FPLSLWKig9v2IN1itgbtmPaysF7QP0MpaVmNGc%2B%2F2i8Z5L3kOD9PM9dR5%2BaGoo7aqy%2BwpotvJqw%2B6saoSX2pmu41i4rIaOGtY09r7FUojPzhujGuA%2B2fT6O3FrG%2BmvpVvI8DVStGVtn26UWtHORbMa0rb46nnfA8uBXDtY1Gg%3D%3D",
    "posted_at": "2026-11-20T09:33:01+00:00"
   },
   {
@@ -867,7 +867,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxroWFGoHo9ZNq%2F9HtPaMnVJZ5ow%2BCCaPxHmokz8ZppD0k9fkzdNVdiXU72%2F7F3P7aVor66h%2FXdlLaWRTolhswBTtu%2FT2bdPpVTXPc%2B9Yi5huDeWyKcY2gwYafezYP4%2FMg53duFMVGCPoF3mfCjOKjWo6pRCBE2u5HgsFdfh43Zm2g%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxpUNZSWYsWk7q5YPbVHzsj6jlDKTsvwyNv0xuevvXKKvBEf8BWyapfw00Gm%2FwGJn95xPdPPzQiySbLOfpHURLXQTsRunVrHu9o6aT36sz%2BZqiupIkJzLVwAKaw9KDWWfM7MCdG1xpPnXkuXSIfy6%2B1AQ%2FxxQ%2BbwIC4mF3v3bO%2FOvg%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
