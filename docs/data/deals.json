@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T12:08:00Z",
+ "generated_at": "2026-12-05T12:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-05T12:08:00.678583+00:00"
+   "last_ok": "2026-12-05T12:38:00.674626+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 387,
-   "last_ok": "2026-12-05T12:08:00.678583+00:00"
+   "items": 383,
+   "last_ok": "2026-12-05T12:38:00.674626+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 2,
-   "last_ok": "2026-12-05T12:08:00.678583+00:00"
+   "items": 9,
+   "last_ok": "2026-12-05T12:38:00.674626+00:00"
   }
  },
  "watchlist": [
@@ -56,6 +56,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b860m-e-micro-atx-socket-lga-1851-intel-core-ultra-serie-2-ddr5-8800-mhz-oc-2-m2-pcie-40-3477640",
    "posted_at": "2026-12-03T09:47:57+00:00"
+  },
+  {
+   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 83.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 83.99,
+   "median_eur": 149.99,
+   "discount_pct": 44.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lD5dcBLg3dry%2F%2BDhv8rXPwac5xFL3G%2Br2bK5dAGId1%2BKrHOXdpLAuAiKoyrGcOoKTMPqvhHr1ZTn6xJf6436Sfdr2syiAbbJs8XfrMO4N66CLdV9vZblPoEa3chuS8xbOUbOv3zeSVFsnmN1eawT8yujDjhFjSFc1hf8LvlJ9zt9SzvaW6DtHaJ0XiWHzIwew1mEGPTdjl1ZMg9oozWqVJyBnwVQtNqlwd3SwcBNxQNpi%2F5afJB3Qs81AFrvMqLL1VbmW8qvonBf1zIhZGdFXx",
+   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Écran PC 27\" MAG 274QF X24 - QHD 240Hz Fast IPS 0.5ms FreeSync Premium",
@@ -160,6 +177,23 @@
    "posted_at": "2026-11-30T10:08:33+00:00"
   },
   {
+   "title": "8Go RAM Samsung DDR4-2666 M471A1K43CB1-CTD PC4-21300 1.2v 260Pin CL19 SODIMM PC",
+   "model": "RAM:DDR4-8Go-2666",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 51.65,
+   "shipping_eur": 0.0,
+   "effective_eur": 51.65,
+   "median_eur": 79.74,
+   "discount_pct": 35.2,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · docamania_fr (99,1 %, 627 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198312605653?_skw=ddr4&hash=item2e2c5a37d5:g:NYgAAeSwoJhp7gyA",
+   "posted_at": "2026-04-26T13:01:51+00:00"
+  },
+  {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
    "model": "PSU:550W",
    "category": "PSU",
@@ -228,23 +262,6 @@
    "posted_at": "2026-12-04T07:19:16+00:00"
   },
   {
-   "title": "SSD M.2 2To PCIe 4.0 NVMe 7200Mo/s PS5 Compatible 2TB 3D NAND Interne Disque Dur",
-   "model": "SSD:NVMe-2To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 215.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 215.99,
-   "median_eur": 289.99,
-   "discount_pct": 25.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · mazkar55 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137963202238?_skw=ssd&hash=item201f3f66be:g:RG8AAeSwhCZrB3ux&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7n7gDSb9aYl1%2FdKQC3kvczKnj%2FoLT169r63UXZDrVcpL0NElByj1yvrRXlRUngoCYWdYE5utzjYT3dZqZGIPxy8C7vl5P2uKu3wkZC2cZ2poVrgs5Gte2t%2FWoru9wMfalqD75mb7D0uXb1Tnh%2B6MpuoeOYYm5weD2WtFAA%2FLDziCvp7GqtXRi2LdD6pTK3PeJg%2FhlasOkuc0g5Updi4Sek90h4QLqtiGzE6t4vJDaiPbiID9l5LH%2BQmSd%2BHtJBS3TS%2FisyUskMKvLG6AoT8Bmvc",
-   "posted_at": "2026-11-26T00:22:05+00:00"
-  },
-  {
    "title": "Ecran PC 27\" Koorui G2741L - Dual Mode 4K UHD 3840x2160 at 160Hz et FHD at 320Hz, Fast IPS 1ms HDR 400, 2xHDMI 2.1 & DP 1.4",
    "model": "MON:27-UHD-160Hz",
    "category": "MON",
@@ -290,7 +307,7 @@
    "discount_pct": 22.1,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · vazo13 (99,3 %, 3 512 avis)",
+   "merchant": "eBay · vazo13 (99,3 %, 3 522 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336929847582?_skw=ddr4&hash=item4e7295791e:g:9hsAAeSwKRpqvfAK",
    "posted_at": "2026-12-05T05:55:20+00:00"
@@ -303,8 +320,8 @@
    "price_eur": 23.0,
    "shipping_eur": 0.0,
    "effective_eur": 23.0,
-   "median_eur": 29.45,
-   "discount_pct": 21.9,
+   "median_eur": 29.48,
+   "discount_pct": 22.0,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · rajasud22 (pro)",
@@ -536,6 +553,27 @@
  ],
  "unclassified": [
   {
+   "title": "Srh3j Processeur I3 10300 3.70ghz",
+   "price_raw": "47.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/326879359460?_skw=processeur&hash=item4c1b8731e4:g:Of8AAeSwyRdpIfDG",
+   "posted_at": "2025-11-22T17:20:13+00:00"
+  },
+  {
+   "title": "processeur AMD E2-Series ED3200OJZ22GX 2,4 GHZ E2-3200",
+   "price_raw": "12.20 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/226011720903?_skw=processeur&hash=item349f592cc7:g:W2wAAOSwoeZoJawH",
+   "posted_at": "2024-02-20T12:28:31+00:00"
+  },
+  {
+   "title": "Lian Li O11 Vision Compact Blanc Boîtier PC ATX Gaming Verre Trempé Neuf Premium",
+   "price_raw": "155.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168131953760?_skw=boitier+pc&hash=item2725720460:g:~CEAAeSwGVppgdTK",
+   "posted_at": "2026-02-03T11:09:46+00:00"
+  },
+  {
    "title": "Miuzei Boîtier Aluminium Raspberry Pi 4 avec Alimentation 5V 3A et Dissipateurs",
    "price_raw": "28.99 EUR",
    "source": "ebay",
@@ -564,32 +602,11 @@
    "posted_at": "2026-12-05T07:51:43+00:00"
   },
   {
-   "title": "Disque SSD Samsung PM851 mSATA 256G",
-   "price_raw": "41.26 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/127866570634?_skw=ssd&hash=item1dc571078a:g:93QAAeSw3HxqBynR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l%2F2yfUIsCLBnyjAhcMNRf7I7WqoK1zhdYnZpT8NgrNJHmBfVuhAP%2FiLkhXvmi%2Bsu%2BWELrhOsR%2BDyeWdWcWYcAYOxN8tEuVyFxZBlfthIa8BR869GrNQLXkoIHPE4W568sAOD85dOFrdMm%2B97T5kd%2B9vh95hqZlGU3v6lusTZsrb2x5XGCoX0awfpXB6qXgec9L1%2Be7U%2BYfL0nQYwYh5jqWL4mm%2Fo3l7vWVLeiF8LwDxGBeMsqvR5P7wp6PhMqsjuujmdt9lrpOMRIjvPHu%2FXq3",
-   "posted_at": "2026-05-15T14:14:42+00:00"
-  },
-  {
-   "title": "Barrette RAM Kingston 32 Go DDR4 3200 MHz SO-DIMM PC Portable",
-   "price_raw": "173.34 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287780558637?_skw=ddr4&hash=item43010ed72d:g:jsgAAeSwOrdrE3pI",
-   "posted_at": "2026-12-05T02:45:11+00:00"
-  },
-  {
    "title": "Alimentation 750W Bronze ASUS Prime - Noir 750W, format ATX, double Roulement à Billes, Câbles Gravés, Garantie 6 Ans",
    "price_raw": "63,99€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/asus-prime-alimentation-750w-bronze-noir-750w-format-atx-double-roulement-a-billes-cables-graves-garantie-6-ans-3478897",
    "posted_at": "2026-12-05T02:03:43+00:00"
-  },
-  {
-   "title": "Processeur Intel® Core™ I3-6320 2X 3.90GHz Socket 1151 2 Cœurs",
-   "price_raw": "18.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237228236001?_skw=processeur&hash=item373be79ce1:g:~2gAAeSwt1ZqPUgZ",
-   "posted_at": "2026-12-04T23:26:31+00:00"
   },
   {
    "title": "PC Portable 13\" Apple Macbook Neo A18 Pro - Liquid Retina",
@@ -618,13 +635,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/326906538630?_skw=carte+graphique&hash=item4c1d25ea86:g:6MEAAOSwjdhn8RHb",
    "posted_at": "2025-12-09T19:09:25+00:00"
-  },
-  {
-   "title": "Samsung M425R1GB4PB0-CWMOL Mémoire Laptop RAM DDR5 SO-DIMM 8GB 5600MHz PC5-44800",
-   "price_raw": "134.07 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880178426347?_skw=ddr5&hash=itemcceeb8f1eb:g:BmUAAeSwritrAEoh",
-   "posted_at": "2026-12-04T19:16:27+00:00"
   },
   {
    "title": "Samsung Écran PC 27\" S27R650FDU IPS LED FHD 1920x1080 75Hz LS27R650FDUXEN",
@@ -795,13 +805,6 @@
    "posted_at": "2026-12-04T06:36:34+00:00"
   },
   {
-   "title": "Lexar EQ790 SSD NVMe PCIe Gen4 M.2 2280 avec dissipateur PS5",
-   "price_raw": "179.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860182108155?_skw=ssd&hash=itemc846d957fb:g:OeQAAeSwMKJrCXdX&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lrFzvPITKiuSojXkYmzKwz29asq1HGI21CYDnmxPBQN7YRoAr07aZ0zv1blptYm%2B4IAFRKh44CKRqEctyhF%2BoQSF%2FoHZ3Po9NAtF0XzvWm%2FmR0j0TWNZdjvJaXdowxfdnygMRPNakjHqiP8OyRlR7gwz5WwseTj%2BIZhnfNyRSZr8KhEQiEACO5tcdL820gliPXpBfQgjlKlYMXsUnwNE1X6UzeziqwFsPp3McOB%2BqIXWiNioxD2sGKLMf8b8qELpBjgNClVAPX8%2B8oIWyJZQVc",
-   "posted_at": "2026-11-27T12:29:00+00:00"
-  },
-  {
    "title": "Tablette 11\" Apple iPad A16 2025 - RAM 6 Go, 128 Go, Argent ou Bleu (Via 80€ sur la Carte de Fidélité & 83,18€ en BA - En Magasin)",
    "price_raw": "335,82€",
    "source": "dealabs",
@@ -854,7 +857,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxp8m34S0XWQmkkbw%2BOtWKCSYsfUlxAcuYSQmtMsfL%2Boyr2Wj4E%2FKRJ5fRFxOiGwEG4G1BlRPPHpdIuRpZb2MH62kEhQpC9sMcImLAvKWMY3MWBetngettTRXafM%2FXi5fXiQPuPhlyk314WLMlKCvbb9PuE9Ol0oObA3WOtJu0FLKA%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxrcNi6HQdwOy373H4tbpIkdoUkMHsUdHEaUanxq8atXTgf1QpKIwr4yU7nO654MsxB3PJw2sWLS6zSksku%2Buv6GvZZKvvt3VodySX4BlWs694AiSrUJtC3J88sB%2FttjnKyg4BnSX3S%2FgXnI2FfQvE8Mb5uudKPy9eJvrAGQVFL3Vg%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -872,22 +875,36 @@
    "posted_at": "2026-12-03T18:39:23+00:00"
   },
   {
-   "title": "Samsung 32Go DDR5 SDRAM SO-DIMM PC5-5600B 1 Module M425R4GA3EB0-CWM0L",
-   "price_raw": "338.20 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267862437692?_skw=ddr5&hash=item3e5dd86f3c:g:JAsAAeSwG3JqwTke",
-   "posted_at": "2026-12-03T16:40:26+00:00"
-  },
-  {
    "title": "Corsair Dominator Titanium DDR5 Light Enhancement Kit 2 modules DIMM",
    "price_raw": "260.70 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/920214305457?_skw=ddr5&hash=itemd6410bfab1:g:kx8AAeSwtPFrEY~S",
    "posted_at": "2026-12-03T15:52:55+00:00"
+  },
+  {
+   "title": "Reconditionné : PC portable 14\" DELL Latitude 3420 - FHD, i5-1145G7 @ 4,4 GHz, 16 Go RAM, 250 Go SSD, Windows 11 Pro (État Correct)",
+   "price_raw": "299€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/reconditionne-pc-portable-14-dell-latitude-3420-fhd-i5-1145g7-at-44-ghz-16-go-ram-250-go-ssd-windows-11-pro-etat-correct-3477904",
+   "posted_at": "2026-12-03T15:35:08+00:00"
+  },
+  {
+   "title": "Pack clavier et souris filaire PHILIPS (SPT6237B/19) - AZERTY, Noir",
+   "price_raw": "7,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pack-clavier-et-souris-filaire-philips-spt6237b19-azerty-noir-3477873",
+   "posted_at": "2026-12-03T14:45:59+00:00"
+  },
+  {
+   "title": "Tablette 11,2\" Xiaomi Pad 8 - RAM 8 Go, 128 Go (Via 70€ d'ODR)",
+   "price_raw": "329,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-tactile-xiaomi-pad-8-112-128-go-3477812",
+   "posted_at": "2026-12-03T13:30:06+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1620,
+  "listings_seen": 1618,
   "models_with_reference": 79
  }
 }
