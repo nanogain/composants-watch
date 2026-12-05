@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T14:08:00Z",
+ "generated_at": "2026-12-05T14:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-05T14:08:00.644301+00:00"
+   "last_ok": "2026-12-05T14:38:00.624233+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 380,
-   "last_ok": "2026-12-05T14:08:00.644301+00:00"
+   "items": 379,
+   "last_ok": "2026-12-05T14:38:00.624233+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 78,
-   "last_ok": "2026-12-05T14:08:00.644301+00:00"
+   "items": 80,
+   "last_ok": "2026-12-05T14:38:00.624233+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · fanxiang-brand-store (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lD5dcBLg3dry%2F%2BDhv8rXPwac5xFL3G%2Br2bK5dAGId1%2BKrHOXdpLAuAiKoyrGcOoKTMPqvhHr1ZTn6xJf6436Sfdr2syiAbbJs8XfrMO4N66CLdV9vZblPoEa3chuS8xbNJkfJ3oQn9euUSTScoxxdeK5Q6REHrNM%2FAxUpBFJt9swbVMkHgFEk%2Bd8DgYyep26aRIZFxRpktHYnRPwCAwo2PP0td54Fj69S7POp0lS%2F6Ck18B6UmIZ4X6T4hEF4hpxN5Dq%2F1oSDJubKdXqmlm4Yo",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lD5dcBLg3dry%2F%2BDhv8rXPwac5xFL3G%2Br2bK5dAGId1%2BKrHOXdpLAuAiKoyrGcOoKTMPqvhHr1ZTn6xJf6436Sfdr2syiAbbJs8XfrMO4N66CLdV9vZblPoEa3chuS8xbMcz4UO913TRaTo9via3JlQZwvSFCcEJo4NfzJqFhLuWh9gp0SmrpcORsjHKYf1WTVMG47udxqt8A7fnq3HkQ7IFz6c6ipkmYiovEsxor6j9uhD4cbaQ2UXqWLdVPcTxXOcTh%2FRs%2B%2BrJCsGG4uPeOsj",
    "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
@@ -502,6 +502,13 @@
  ],
  "unclassified": [
   {
+   "title": "Kingston 8 Go DDR4 SDRAM SO-DIMM PC4-3200AA KKRVFX-MIE 1340B010",
+   "price_raw": "29.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206748530996?_skw=ddr4&hash=item30232c3934:g:Ci0AAeSwnfBrFB~Z",
+   "posted_at": "2026-12-05T14:31:50+00:00"
+  },
+  {
    "title": "Miuzei Boîtier Aluminium Raspberry Pi 4 avec Alimentation 5V 3A et Dissipateurs",
    "price_raw": "29.81 EUR",
    "source": "ebay",
@@ -663,13 +670,6 @@
    "posted_at": "2026-12-04T14:07:22+00:00"
   },
   {
-   "title": "PC Portable 14\" Apple MacBook Pro - Puce M5, 24 Go RAM, 1 To SSD (Via 429,8€ en Bon d'Achat) - Estancarbon (31)",
-   "price_raw": "1 719,20€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-14-apple-macbook-pro-puce-m5-24-go-ram-1-to-ssd-via-4298eur-en-bon-dachat-estancarbon-31-3478557",
-   "posted_at": "2026-12-04T14:01:47+00:00"
-  },
-  {
    "title": "[Via Scalapay] Mini PC SOYO M5 - Ryzen 4300U, 16 Go LPDDR4, SSD 512 Go, triple écran 4K, Wi-Fi 5, Windows 11 Pro",
    "price_raw": "154,68€",
    "source": "dealabs",
@@ -761,13 +761,6 @@
    "posted_at": "2026-12-04T06:36:34+00:00"
   },
   {
-   "title": "Lexar EQ790 SSD NVMe PCIe Gen4 M.2 2280 avec dissipateur PS5",
-   "price_raw": "179.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860182108155?_skw=ssd&hash=itemc846d957fb:g:OeQAAeSwMKJrCXdX&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lrFzvPITKiuSojXkYmzKwz29asq1HGI21CYDnmxPBQN7YRoAr07aZ0zv1blptYm%2B4IAFRKh44CKRqEctyhF%2BoQSF%2FoHZ3Po9NAtF0XzvWm%2FmR0j0TWNZdjvJaXdowxfdlLGrbbtSesVIZMefSCt1CwPUlFjNe9ch%2FybmoCvO5PYuIN9RglX72iKIS0SPKDNo8Q5AlM3LqBOU3n2SGoy3z1YeTl3oY8gahDi4vPeWTzdkXqHbpPoFsMGpXElNXcJoM3chCOMCMagGUU2mLGtu8T",
-   "posted_at": "2026-11-27T12:29:00+00:00"
-  },
-  {
    "title": "Tablette 11\" Apple iPad A16 2025 - RAM 6 Go, 128 Go, Argent ou Bleu (Via 80€ sur la Carte de Fidélité & 83,18€ en BA - En Magasin)",
    "price_raw": "335,82€",
    "source": "dealabs",
@@ -780,13 +773,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-sennheiser-momentum-true-wireless-3-graphite-3478219",
    "posted_at": "2026-12-04T02:12:54+00:00"
-  },
-  {
-   "title": "PC Portable 16\" Gigabyte Aero X16 – Ryzen 9, 16 Go Ram, 1 To, RTX 5060",
-   "price_raw": "1 349,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-gamer-gigabyte-aero-x16-ryzen-9-rtx-5060-16-go-1-to-3478197",
-   "posted_at": "2026-12-03T23:57:14+00:00"
   },
   {
    "title": "Souris sans fil Logitech MX Master 4",
@@ -813,7 +799,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxqQXYRKNp48KJTW7yPlezFzHb0kwr7PpGZ6tGOnjcUBXSjJAS%2FNcnqExv%2FKsIJjIyrp4S1lljKTuRhhaD%2Bmzwzko5I7TXOo3fVrp64ZWsbe1SN22lmH1dp7OG%2F4A7dtcxpYoI12Q32D7VtBA17rH8md2pveNUe%2BK66sn7f9NxnFzA%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxr1QZLkpE3kB6gyl4FrVCHkMVDubhGJ2uN4%2FFsJtu82Ra4Qqd%2FonW9EulIuh2bBoWcYhUg54XRjuOv9WiKIlUFFKlLmQgECBjrDE%2FPmEjEXaaEyAlQuBhJBXGzRtHBx5ssNq2whvT59lx5IK3T0DLyf7BQDQf%2BhEC170qNEXOuwow%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -850,10 +836,24 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pack-clavier-et-souris-filaire-philips-spt6237b19-azerty-noir-3477873",
    "posted_at": "2026-12-03T14:45:59+00:00"
+  },
+  {
+   "title": "Tablette 11,2\" Xiaomi Pad 8 - RAM 8 Go, 128 Go (Via 70€ d'ODR)",
+   "price_raw": "329,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-tactile-xiaomi-pad-8-112-128-go-3477812",
+   "posted_at": "2026-12-03T13:30:06+00:00"
+  },
+  {
+   "title": "[Nouveaux clients] Boîtier Externe RAID 2 Baies USB-C - Pour HDD/SSD SATA 2,5 et 3,5 Pouces",
+   "price_raw": "35,11€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/nouveaux-clients-boitier-externe-raid-2-baies-usb-c-pour-hddssd-sata-25-et-35-pouces-3477797",
+   "posted_at": "2026-12-03T13:10:37+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1613,
+  "listings_seen": 1609,
   "models_with_reference": 79
  }
 }
