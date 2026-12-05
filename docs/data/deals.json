@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T02:38:00Z",
+ "generated_at": "2026-12-05T03:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-05T02:38:00.667512+00:00"
+   "last_ok": "2026-12-05T03:08:00.620079+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 376,
-   "last_ok": "2026-12-05T02:38:00.667512+00:00"
+   "items": 377,
+   "last_ok": "2026-12-05T03:08:00.620079+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 9,
-   "last_ok": "2026-12-05T02:38:00.667512+00:00"
+   "items": 0,
+   "last_ok": "2026-12-05T03:08:00.620079+00:00"
   }
  },
  "watchlist": [
@@ -158,23 +158,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-interne-pny-cs900-250-go-sata-iii-25-3475191",
    "posted_at": "2026-11-30T10:08:33+00:00"
-  },
-  {
-   "title": "8Go RAM Samsung DDR4-2666 M471A1K43CB1-CTD PC4-21300 1.2v 260Pin CL19 SODIMM PC",
-   "model": "RAM:DDR4-8Go-2666",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 51.65,
-   "shipping_eur": 0.0,
-   "effective_eur": 51.65,
-   "median_eur": 79.74,
-   "discount_pct": 35.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · docamania_fr (99,1 %, 627 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198312605653?_skw=ddr4&hash=item2e2c5a37d5:g:NYgAAeSwoJhp7gyA",
-   "posted_at": "2026-04-26T13:01:51+00:00"
   },
   {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
@@ -553,6 +536,13 @@
  ],
  "unclassified": [
   {
+   "title": "Barrette RAM Kingston 32 Go DDR4 3200 MHz SO-DIMM PC Portable",
+   "price_raw": "173.34 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287780558637?_skw=ddr4&hash=item43010ed72d:g:jsgAAeSwOrdrE3pI",
+   "posted_at": "2026-12-05T02:45:11+00:00"
+  },
+  {
    "title": "ASUS Prime - Alimentation 750W Bronze, Noir 750W, format ATX, double roulement à billes, câbles gravés, garantie 6 ans",
    "price_raw": "63,99€",
    "source": "dealabs",
@@ -588,10 +578,17 @@
    "posted_at": "2026-12-04T22:25:52+00:00"
   },
   {
+   "title": "be quiet! Silent Base 802 Blanc | Boîtier PC ARGB Mini ITX / Micro ATX / ATX / E",
+   "price_raw": "128.95 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820437190955?_skw=boitier+pc&hash=itembf05de092b:g:1U8AAeSwaVBrEz7P",
+   "posted_at": "2026-12-04T22:29:32+00:00"
+  },
+  {
    "title": "SK hynix RAM DDR4 SDRAM ECC 8Go DIMM PC4-2133P 288 broches HMA41GU7AFR8N-TF",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227647289299?_skw=ddr4&hash=item3500d5f7d3:g:npUAAeSwauFrEy3W&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l9MuWhrLBwX0mRxYUHpBLCdFBIyd16oVWyKF7E4oYpH%2Fw2gD2Q6Pv2%2FicKmAtRyZpP330KxoJPa84gPAjLdV5sR%2FaRNuFPOe7eE3e1f7Tr3N2CJ%2BJm%2BT6FOGl23v%2F0zCgrVyClarFfFqOhxAvooKB971ohYRcMVKVPOzBslcNoBlWfTzYjjJ2arSUh4TZFYTShhoRSwXTqzKp0V8Nzli5GD06N%2BW69%2FlnFd65MYZspPuQNC89B3dzoY9laRuCH5zbml7h6YBuDvrG%2BAsG48eGA",
+   "url": "https://www.ebay.fr/itm/227647289299?_skw=ddr4&hash=item3500d5f7d3:g:npUAAeSwauFrEy3W&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l9MuWhrLBwX0mRxYUHpBLCdFBIyd16oVWyKF7E4oYpH%2Fw2gD2Q6Pv2%2FicKmAtRyZpP330KxoJPa84gPAjLdV5sR%2FaRNuFPOe7eE3e1f7Tr3N2CJ%2BJm%2BT6FOGl23v%2F0zChJdAfWDp2zf3DZzws%2FHbiO5Si83t5KDJ0XSYQNX5u9dkwwlFbdVeFe8MJ5CP%2FDCmGSobrdRoBqSNrt6etnT%2BsTbLJ4S%2FPxNjwIgNDOX8EihANkM66a%2FeM4VAKiUpAl2KY53aVRsnuHCnSjyzlcy0Jv",
    "posted_at": "2026-12-04T21:18:12+00:00"
   },
   {
@@ -612,7 +609,7 @@
    "title": "SK hynix RAM DDR4 2Go SO-DIMM PC4-2400T 260 broches HMA425S6AFR6N-UH",
    "price_raw": "6.52 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227647270945?_skw=ddr4&hash=item3500d5b021:g:gScAAeSwzXNrEynz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDb1L0m%2BPXrHhsRui5E2oUHQWya2d%2BtUVTmTaEtOF1i0ArVkUPaTXQZZpZqh9GlVcrXtcqWfRE9C4%2FKap%2Fh5GZg2fCmK%2BQqRIyc9gWNq4ZJAPNAqDUwChxEZcldDYtwLSk3W6I8HLX2riThqly40eF%2F7uuPwTw8QQWmOMdpDlQQXi8v0m0MqOaPX%2BSNJADSPAft8%2FOxFtd8Nj8L%2FKe6cq4n2oM4%2FTpuR4zdEIH64ivn2T0uHTKH8BUrYubBpWKoPG88HzcOBxjJSb8xTQugdTM",
+   "url": "https://www.ebay.fr/itm/227647270945?_skw=ddr4&hash=item3500d5b021:g:gScAAeSwzXNrEynz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDb1L0m%2BPXrHhsRui5E2oUHQWya2d%2BtUVTmTaEtOF1i0ArVkUPaTXQZZpZqh9GlVcrXtcqWfRE9C4%2FKap%2Fh5GZg2fCmK%2BQqRIyc9gWNq4ZJAPNAqDUwChxEZcldDYtwLR5kaa%2Fs7WnNMjvVwlWz9JIwrqpI3U46ZbngOoMN7hBH%2F%2BbTWIomYVm%2BUsXAgiBpk12IBsYgu6%2F7GMtTJOzQ3VyWoSlYavmhAeRJhlJZTsyCo8%2BZ5oFozcMob1TL6ytT9ZI%2FqXXzlYbycygsbD5ITVQ",
    "posted_at": "2026-12-04T21:01:47+00:00"
   },
   {
@@ -707,6 +704,13 @@
    "posted_at": "2026-12-04T13:27:55+00:00"
   },
   {
+   "title": "Disque SSD mSATA  16 Go SDSA5DK-016G-1004",
+   "price_raw": "6.52 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/326990412616?_skw=ssd&hash=item4c2225bb48:g:cf0AAeSwx1tph0a4",
+   "posted_at": "2026-02-07T14:10:18+00:00"
+  },
+  {
    "title": "PC Portable 16\" Gaming Gigabyte Aero X16 3VHL3FRC94DH WQXGA",
    "price_raw": "1 349€",
    "source": "dealabs",
@@ -791,13 +795,6 @@
    "posted_at": "2026-12-04T06:36:34+00:00"
   },
   {
-   "title": "Lexar EQ790 SSD NVMe PCIe Gen4 M.2 2280 avec dissipateur PS5",
-   "price_raw": "179.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860182108155?_skw=ssd&hash=itemc846d957fb:g:OeQAAeSwMKJrCXdX&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lrFzvPITKiuSojXkYmzKwz29asq1HGI21CYDnmxPBQN7YRoAr07aZ0zv1blptYm%2B4IAFRKh44CKRqEctyhF%2BoQSF%2FoHZ3Po9NAtF0XzvWm%2FmR0j0TWNZdjvJaXdowxfdmzoNpOiizgeQ4GK%2Fj0c%2FOZxba28%2BKA1w2nx%2FH69vBX7bv%2BR9PPJkMG1gfql2bU%2BUxnn2EUZ2fYe4yu1cIgnnhQpKFO7PsyC0Wg2XIYYFby%2BR0M2qbSXe56LQJ9BLNhbPnVXAqyfDku1FJPOM80fOBY",
-   "posted_at": "2026-11-27T12:29:00+00:00"
-  },
-  {
    "title": "Tablette 11\" Apple iPad A16 2025 - RAM 6 Go, 128 Go, Argent ou Bleu (Via 80€ sur la Carte de Fidélité & 83,18€ en BA - En Magasin)",
    "price_raw": "335,82€",
    "source": "dealabs",
@@ -850,7 +847,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxqvCIgxj7ILLsPfWh6Yskzi6nSoMMAIYKCX66w00HS3e%2BYW8DGQNMybZDUdmrLtCgDcI65g9%2FmzxALLbfBMkiH4wsCr76Op7SeFwkaidpAiR3BvIBbd58BSEMfx%2FmjKrToDp0ajsCWNLIcBqwfZZOZiycpJIz3md060FbwIZ6yhPA%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxqRl07j%2FWXedcqNmFJC6PR5AnT7zpCsjwmxo8emwx8gQP%2B05K6aPoGb25A%2Freop2LZ8ao7Hqsg%2FXeU4xQM38Tv98R6MKTr5q9bd%2FGVTCumqWLeJVQmPDuc5PLyFMkOvYsNX7RfHafjWiE%2FYS34JvuUoOr1WyKFh54fLLX2cTKXkWg%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -887,24 +884,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pack-clavier-et-souris-filaire-philips-spt6237b19-azerty-noir-3477873",
    "posted_at": "2026-12-03T14:45:59+00:00"
-  },
-  {
-   "title": "Tablette 11,2\" Xiaomi Pad 8 - RAM 8 Go, 128 Go (Via 70€ d'ODR)",
-   "price_raw": "329,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-tactile-xiaomi-pad-8-112-128-go-3477812",
-   "posted_at": "2026-12-03T13:30:06+00:00"
-  },
-  {
-   "title": "[Nouveaux clients] Boîtier Externe RAID 2 Baies USB-C - Pour HDD/SSD SATA 2,5 et 3,5 Pouces",
-   "price_raw": "35,11€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/nouveaux-clients-boitier-externe-raid-2-baies-usb-c-pour-hddssd-sata-25-et-35-pouces-3477797",
-   "posted_at": "2026-12-03T13:10:37+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1641,
-  "models_with_reference": 79
+  "listings_seen": 1637,
+  "models_with_reference": 80
  }
 }
