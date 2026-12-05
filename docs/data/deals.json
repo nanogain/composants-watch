@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T03:38:00Z",
+ "generated_at": "2026-12-05T04:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-05T03:38:00.622214+00:00"
+   "last_ok": "2026-12-05T04:08:00.675050+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 380,
-   "last_ok": "2026-12-05T03:38:00.622214+00:00"
+   "items": 381,
+   "last_ok": "2026-12-05T04:08:00.675050+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-05T03:38:00.622214+00:00"
+   "items": 43,
+   "last_ok": "2026-12-05T04:08:00.675050+00:00"
   }
  },
  "watchlist": [
@@ -56,6 +56,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b860m-e-micro-atx-socket-lga-1851-intel-core-ultra-serie-2-ddr5-8800-mhz-oc-2-m2-pcie-40-3477640",
    "posted_at": "2026-12-03T09:47:57+00:00"
+  },
+  {
+   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 83.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 83.99,
+   "median_eur": 149.99,
+   "discount_pct": 44.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
+   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Écran PC 27\" MAG 274QF X24 - QHD 240Hz Fast IPS 0.5ms FreeSync Premium",
@@ -194,23 +211,6 @@
    "posted_at": "2026-12-01T16:50:29+00:00"
   },
   {
-   "title": "SK hynix SC311 512 Go SSD 2,5\" SATA III 7mm - Occasion testé",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 33.98,
-   "shipping_eur": 3.0,
-   "effective_eur": 36.98,
-   "median_eur": 55.48,
-   "discount_pct": 33.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · loumii (98,9 %, 109 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407408229449?_skw=ssd&hash=item5edb6c3c49:g:~MMAAeSwQX1q50wL",
-   "posted_at": "2026-12-03T15:18:34+00:00"
-  },
-  {
    "title": "SSD Crucial BX500 480 Go 2,5\" SATA III 6Gb/s CT480BX500SSD1 – Testé",
    "model": "SSD:SATA-480Go",
    "category": "SSD",
@@ -320,8 +320,8 @@
    "price_eur": 23.0,
    "shipping_eur": 0.0,
    "effective_eur": 23.0,
-   "median_eur": 29.45,
-   "discount_pct": 21.9,
+   "median_eur": 29.41,
+   "discount_pct": 21.8,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · rajasud22 (pro)",
@@ -449,6 +449,23 @@
    "posted_at": "2026-11-20T13:57:09+00:00"
   },
   {
+   "title": "SSD SATA 128Gb SanDisk X600 M.2 2280 100%✅",
+   "model": "SSD:SATA-128Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 13.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 13.99,
+   "median_eur": 16.95,
+   "discount_pct": 17.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · ppiteso_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860202676731?_skw=ssd&hash=itemc8481331fb:g:AwkAAeSww0VrEnfd",
+   "posted_at": "2026-12-04T08:22:43+00:00"
+  },
+  {
    "title": "Western Digital PC SN730 SSD interne 256 Go M.2 NVMe PCIe SDPNY-256G-1012",
    "model": "SSD:NVMe-256Go",
    "category": "SSD",
@@ -456,14 +473,31 @@
    "price_eur": 21.5,
    "shipping_eur": 2.78,
    "effective_eur": 24.28,
-   "median_eur": 29.45,
-   "discount_pct": 17.6,
+   "median_eur": 29.41,
+   "discount_pct": 17.4,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · lamaletale (100,0 %, 535 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/117556321894?_skw=ssd&hash=item1b5ee71e66:g:Uj0AAeSwV1ZrElcm",
    "posted_at": "2026-12-04T06:05:19+00:00"
+  },
+  {
+   "title": "SSD SATA 512Gb Micron M.2 2280 ",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 45.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 45.99,
+   "median_eur": 55.48,
+   "discount_pct": 17.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · ppiteso_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860202711447?_skw=ssd&hash=itemc84813b997:g:SeMAAeSwiydrEny5",
+   "posted_at": "2026-12-04T08:41:48+00:00"
   },
   {
    "title": "Processeur CPU Intel Core I3-4160 3.6Ghz 3Mo 5GT/s LGA1150 Dual Core SR1PK",
@@ -534,23 +568,6 @@
    "posted_at": "2026-11-23T22:10:33+00:00"
   },
   {
-   "title": "SSD SATA 512Gb Intel M.2 2280 Disque Dur ",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 46.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 46.99,
-   "median_eur": 55.48,
-   "discount_pct": 15.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · ppiteso_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860202669334?_skw=ssd&hash=itemc848131516:g:GWMAAeSw9AFrEnav",
-   "posted_at": "2026-12-04T08:17:39+00:00"
-  },
-  {
    "title": "Transcend 112S 512 Go SSD M.2 3D NAND NVMe PCIe 3.0",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -612,11 +629,11 @@
    "posted_at": "2026-12-04T22:25:52+00:00"
   },
   {
-   "title": "SK hynix RAM DDR4 SDRAM ECC 8Go DIMM PC4-2133P 288 broches HMA41GU7AFR8N-TF",
-   "price_raw": "21.50 EUR",
+   "title": "be quiet! Silent Base 802 Blanc | Boîtier PC ARGB Mini ITX / Micro ATX / ATX / E",
+   "price_raw": "128.95 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227647289299?_skw=ddr4&hash=item3500d5f7d3:g:npUAAeSwauFrEy3W&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l9MuWhrLBwX0mRxYUHpBLCdFBIyd16oVWyKF7E4oYpH%2Fw2gD2Q6Pv2%2FicKmAtRyZpP330KxoJPa84gPAjLdV5sR%2FaRNuFPOe7eE3e1f7Tr3N2CJ%2BJm%2BT6FOGl23v%2F0zCgUX5gNoRnquD%2BwBkZSAF5S8RL3UnkxEjE1IaAvrvnoXlOhYAhVZUmOyftyYO4AmP76y79MnIsJwVnDU0OI3SO3i%2FgINUFLJQJctT6tRVW%2B9UW74F0KlbY5cWV7fKRhLZC6OYP1arWmPoBYt6a6iD0B",
-   "posted_at": "2026-12-04T21:18:12+00:00"
+   "url": "https://www.ebay.fr/itm/820437190955?_skw=boitier+pc&hash=itembf05de092b:g:1U8AAeSwaVBrEz7P",
+   "posted_at": "2026-12-04T22:29:32+00:00"
   },
   {
    "title": "[Adhérents] PC portable 16\" Acer Predator Helios Neo 16 AI PHN16 I71-950V - WQXGA, 32 Go RAM, 1 To SSD, GeForce RTX 5070 Ti",
@@ -636,7 +653,7 @@
    "title": "SK hynix RAM DDR4 2Go SO-DIMM PC4-2400T 260 broches HMA425S6AFR6N-UH",
    "price_raw": "6.52 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227647270945?_skw=ddr4&hash=item3500d5b021:g:gScAAeSwzXNrEynz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDb1L0m%2BPXrHhsRui5E2oUHQWya2d%2BtUVTmTaEtOF1i0ArVkUPaTXQZZpZqh9GlVcrXtcqWfRE9C4%2FKap%2Fh5GZg2fCmK%2BQqRIyc9gWNq4ZJAPNAqDUwChxEZcldDYtwLSrT%2BwLboCxJ362Zr1%2FdGbZOqqLylnczt2UyCx2cGr1etcXPiguExrhQyuba85g2jBjTniMboLHiX9XB8a0jkszQYmT9VOMeQulfBvXDB%2BjDFlfZDOuwJd10pVe8KVuNL0itw24QvDQQUy%2Bg4WdpFJd",
+   "url": "https://www.ebay.fr/itm/227647270945?_skw=ddr4&hash=item3500d5b021:g:gScAAeSwzXNrEynz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDb1L0m%2BPXrHhsRui5E2oUHQWya2d%2BtUVTmTaEtOF1i0ArVkUPaTXQZZpZqh9GlVcrXtcqWfRE9C4%2FKap%2Fh5GZg2fCmK%2BQqRIyc9gWNq4ZJAPNAqDUwChxEZcldDYtwLQFGTcdZndjN4rnJTpug0tKlzP0m2lWmTmRYNmqi8ilfFh2MGBu312dLe6Z4UDCaXtGmVdx2TBitWSwlloIeWwaizeSm1nCuGIS4YP7eTW83TVwEn7crS%2FgH0IeUG7im1DojFKc5HMt%2BOy0YCo3bwl5",
    "posted_at": "2026-12-04T21:01:47+00:00"
   },
   {
@@ -669,7 +686,7 @@
   },
   {
    "title": "Console de jeu Acer Atlas 8 - Arc G3, 16Go, SSD 512Go",
-   "price_raw": "999€",
+   "price_raw": "999,99€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/acer-atlas-8-arc-g3-16go-ssd-512go-3478660",
    "posted_at": "2026-12-04T16:16:09+00:00"
@@ -729,13 +746,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/137985713967?_skw=ddr5&hash=item202096e72f:g:DJ4AAeSwU2VrEr~Q",
    "posted_at": "2026-12-04T13:27:55+00:00"
-  },
-  {
-   "title": "Disque SSD mSATA  16 Go SDSA5DK-016G-1004",
-   "price_raw": "6.52 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/326990412616?_skw=ssd&hash=item4c2225bb48:g:cf0AAeSwx1tph0a4",
-   "posted_at": "2026-02-07T14:10:18+00:00"
   },
   {
    "title": "PC Portable 16\" Gaming Gigabyte Aero X16 3VHL3FRC94DH WQXGA",
@@ -822,13 +832,6 @@
    "posted_at": "2026-12-04T06:36:34+00:00"
   },
   {
-   "title": "Lexar EQ790 SSD NVMe PCIe Gen4 M.2 2280 avec dissipateur PS5",
-   "price_raw": "179.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860182108155?_skw=ssd&hash=itemc846d957fb:g:OeQAAeSwMKJrCXdX&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lrFzvPITKiuSojXkYmzKwz29asq1HGI21CYDnmxPBQN7YRoAr07aZ0zv1blptYm%2B4IAFRKh44CKRqEctyhF%2BoQSF%2FoHZ3Po9NAtF0XzvWm%2FmR0j0TWNZdjvJaXdowxfdlCWuk60%2Be4fRkj2PuM7epWyMTwDyLh4TJtIp730XWtjR7nHD6tC64Oy%2BfUQ4uGocKBlFIGorRuKOqQBJoReXK0e7NAEsbOIb%2FiHBTp27jbp33v3sTkq8%2Fvpr68Oyo9CrJBNpClkZndquPRIe9lXttV",
-   "posted_at": "2026-11-27T12:29:00+00:00"
-  },
-  {
    "title": "Tablette 11\" Apple iPad A16 2025 - RAM 6 Go, 128 Go, Argent ou Bleu (Via 80€ sur la Carte de Fidélité & 83,18€ en BA - En Magasin)",
    "price_raw": "335,82€",
    "source": "dealabs",
@@ -881,7 +884,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxpBp7rR9p1ESTQLSzsY1mpEffV6vKEHXr3lxaho1F5aQIHcXazLh6KR9XoL91FXqeffIYzfHlStYg%2BnB8UR6r3ANuE2Vcb1n2aD%2F%2BR9zAbMbShkz%2BTUa7yONu5lKTAD6tnEkfVVUFrlH8BDw%2BgApfMrhMMQoQmu5E58N4gIP9gfEQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxropVZl2Cxvranb%2FlVXS506QRseqJ84ka%2FPJbTm97yYBxC495%2BIG7sEfhlYQlfIu7sh41M6LdhwZ%2FbfsHchYMOeOZkepzNFDhsgGYKtcth5THQXFfYAXwvcoaEVUgbcSjK951xn5KP1f5jzV9SQ6HizOKyL04GfX92t1RLZsHh3nA%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -918,10 +921,24 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pack-clavier-et-souris-filaire-philips-spt6237b19-azerty-noir-3477873",
    "posted_at": "2026-12-03T14:45:59+00:00"
+  },
+  {
+   "title": "Tablette 11,2\" Xiaomi Pad 8 - RAM 8 Go, 128 Go (Via 70€ d'ODR)",
+   "price_raw": "329,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-tactile-xiaomi-pad-8-112-128-go-3477812",
+   "posted_at": "2026-12-03T13:30:06+00:00"
+  },
+  {
+   "title": "[Nouveaux clients] Boîtier Externe RAID 2 Baies USB-C - Pour HDD/SSD SATA 2,5 et 3,5 Pouces",
+   "price_raw": "35,11€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/nouveaux-clients-boitier-externe-raid-2-baies-usb-c-pour-hddssd-sata-25-et-35-pouces-3477797",
+   "posted_at": "2026-12-03T13:10:37+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1633,
-  "models_with_reference": 78
+  "listings_seen": 1620,
+  "models_with_reference": 79
  }
 }
