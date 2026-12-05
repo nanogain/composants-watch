@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T01:38:00Z",
+ "generated_at": "2026-12-05T02:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-05T01:38:00.681775+00:00"
+   "last_ok": "2026-12-05T02:08:00.650811+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 380,
-   "last_ok": "2026-12-05T01:38:00.681775+00:00"
+   "items": 374,
+   "last_ok": "2026-12-05T02:08:00.650811+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 52,
-   "last_ok": "2026-12-05T01:38:00.681775+00:00"
+   "items": 1,
+   "last_ok": "2026-12-05T02:08:00.650811+00:00"
   }
  },
  "watchlist": [
@@ -226,6 +226,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407408228339?_skw=ssd&hash=item5edb6c37f3:g:O3EAAeSww4NrEpgK",
    "posted_at": "2026-12-03T15:17:42+00:00"
+  },
+  {
+   "title": "Barrette mémoire RAM 16 Go DDR4 3200 MHz – Samsung / SK Hynix – SO-DIMM",
+   "model": "RAM:DDR4-16Go-3200",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 67.26,
+   "shipping_eur": 1.99,
+   "effective_eur": 69.25,
+   "median_eur": 94.3,
+   "discount_pct": 26.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · infotech-93 (99,6 %, 378 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287780509346?_skw=ddr4&hash=item43010e16a2:g:4vAAAeSwPjFrE2l2",
+   "posted_at": "2026-12-05T01:45:21+00:00"
   },
   {
    "title": "SK hynix BC901 1 To SSD M.2 2280 NVMe PCIe 4.0 + dissipateur - Occasion testé",
@@ -466,23 +483,6 @@
    "posted_at": "2026-12-03T23:48:27+00:00"
   },
   {
-   "title": "Mémoire RAM DDR5 ADATA 8GB 5600MHz AD5U56008G-S",
-   "model": "RAM:DDR5-8Go-5600",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 175.88,
-   "shipping_eur": 0.0,
-   "effective_eur": 175.88,
-   "median_eur": 210.38,
-   "discount_pct": 16.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · pcxeon (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960273483300?_skw=ddr5&hash=itemdf94c28624:g:0IYAAeSwAxxrEyf9",
-   "posted_at": "2026-12-04T16:46:07+00:00"
-  },
-  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -553,6 +553,13 @@
  ],
  "unclassified": [
   {
+   "title": "ASUS Prime - Alimentation 750W Bronze, Noir 750W, format ATX, double roulement à billes, câbles gravés, garantie 6 ans",
+   "price_raw": "63,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/asus-prime-alimentation-750w-bronze-noir-750w-format-atx-double-roulement-a-billes-cables-graves-garantie-6-ans-3478897",
+   "posted_at": "2026-12-05T02:03:43+00:00"
+  },
+  {
    "title": "Processeur Intel® Core™ I3-6320 2X 3.90GHz Socket 1151 2 Cœurs",
    "price_raw": "18.00 EUR",
    "source": "ebay",
@@ -581,13 +588,6 @@
    "posted_at": "2026-12-04T22:37:34+00:00"
   },
   {
-   "title": "iiyama ProLite XU2491H-B1 écran plat de PC 60,5 cm (23.8) 1920 x 1080 pixels Ful",
-   "price_raw": "89.81 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820437289307?_skw=%C3%A9cran+pc&hash=itembf05df895b:g:bFkAAeSwkARrE0Xs",
-   "posted_at": "2026-12-04T22:59:53+00:00"
-  },
-  {
    "title": "PC Portable 17.3\" MSI Cyborg 17 - Intel Core i5 210H, GeForce RTX 5060, 16 Go, 512 Go SSD",
    "price_raw": "1 166€",
    "source": "dealabs",
@@ -595,17 +595,10 @@
    "posted_at": "2026-12-04T22:25:52+00:00"
   },
   {
-   "title": "be quiet! Silent Base 802 Blanc | Boîtier PC ARGB Mini ITX / Micro ATX / ATX / E",
-   "price_raw": "128.95 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820437190955?_skw=boitier+pc&hash=itembf05de092b:g:1U8AAeSwaVBrEz7P",
-   "posted_at": "2026-12-04T22:29:32+00:00"
-  },
-  {
    "title": "SK hynix RAM DDR4 SDRAM ECC 8Go DIMM PC4-2133P 288 broches HMA41GU7AFR8N-TF",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227647289299?_skw=ddr4&hash=item3500d5f7d3:g:npUAAeSwauFrEy3W&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l9MuWhrLBwX0mRxYUHpBLCdFBIyd16oVWyKF7E4oYpH%2Fw2gD2Q6Pv2%2FicKmAtRyZpP330KxoJPa84gPAjLdV5sR%2FaRNuFPOe7eE3e1f7Tr3N2CJ%2BJm%2BT6FOGl23v%2F0zCgJLcjYlwjlZh%2Bw1sDlXvokF7w%2Bxfe9IzxkPDHmmLCxxFSI2pCZpBgvaOY6u3qibm9YxjPNPZltObUeXlg1RFa1Kt8GFXWOG60m7Iz0Ap99aVm%2FqrgHsIT82vsKvtQ8mj3y1I%2F0zDdQ4qvyXTUMqS2s",
+   "url": "https://www.ebay.fr/itm/227647289299?_skw=ddr4&hash=item3500d5f7d3:g:npUAAeSwauFrEy3W&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l9MuWhrLBwX0mRxYUHpBLCdFBIyd16oVWyKF7E4oYpH%2Fw2gD2Q6Pv2%2FicKmAtRyZpP330KxoJPa84gPAjLdV5sR%2FaRNuFPOe7eE3e1f7Tr3N2CJ%2BJm%2BT6FOGl23v%2F0zCh%2BU01Axnip3jYa1XUoTqGdk8SxabsBgkaiKzLdeBAEN%2FJoGRPvXxVvmaSnTnq0jb1Ol%2BFesyBn8pSF%2BAjr%2Fq7SdFxkq1Ecg3slNDVG8vTb743jXa%2BVlTTgiiA4TgWDSOnOEpHaCX9Cj7LlfCROoVU8",
    "posted_at": "2026-12-04T21:18:12+00:00"
   },
   {
@@ -626,7 +619,7 @@
    "title": "SK hynix RAM DDR4 2Go SO-DIMM PC4-2400T 260 broches HMA425S6AFR6N-UH",
    "price_raw": "6.52 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227647270945?_skw=ddr4&hash=item3500d5b021:g:gScAAeSwzXNrEynz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDb1L0m%2BPXrHhsRui5E2oUHQWya2d%2BtUVTmTaEtOF1i0ArVkUPaTXQZZpZqh9GlVcrXtcqWfRE9C4%2FKap%2Fh5GZg2fCmK%2BQqRIyc9gWNq4ZJAPNAqDUwChxEZcldDYtwLSe9DuWef2dfSzNKy80eQf%2FZNU9IVOcIMeKdkEhDPWgwa2F3rWhP6TGhAL2F3Ln18%2BsGtoXo7pctUHq0txhtvNihctI0G%2BNRnqoT4uFW5pI1UPbvOn4610Buuc7bXLEGmF4HqPwH6XRqtglx8vvo27Q",
+   "url": "https://www.ebay.fr/itm/227647270945?_skw=ddr4&hash=item3500d5b021:g:gScAAeSwzXNrEynz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDb1L0m%2BPXrHhsRui5E2oUHQWya2d%2BtUVTmTaEtOF1i0ArVkUPaTXQZZpZqh9GlVcrXtcqWfRE9C4%2FKap%2Fh5GZg2fCmK%2BQqRIyc9gWNq4ZJAPNAqDUwChxEZcldDYtwLS7h9F8yR4xAoPaXxuR1%2BLScl5DZVvFYMz%2FZMyrBmi1Yv%2BoY61pQkdVv7Jq7dxGab79J9N9q4HDdpGSAHQ8Es1uWurC6OIwFb%2BkRWaquAAnv6wjrQXtON1vuAfEHr%2BfJ6IiJ%2BAJs3TNB30vR38ycZmy",
    "posted_at": "2026-12-04T21:01:47+00:00"
   },
   {
@@ -808,7 +801,7 @@
    "title": "Lexar EQ790 SSD NVMe PCIe Gen4 M.2 2280 avec dissipateur PS5",
    "price_raw": "179.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860182108155?_skw=ssd&hash=itemc846d957fb:g:OeQAAeSwMKJrCXdX&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lrFzvPITKiuSojXkYmzKwz29asq1HGI21CYDnmxPBQN7YRoAr07aZ0zv1blptYm%2B4IAFRKh44CKRqEctyhF%2BoQSF%2FoHZ3Po9NAtF0XzvWm%2FmR0j0TWNZdjvJaXdowxfdlCuxBRF4bCP6qYw92YyUcR2m3XYpeAnn6XHdqcdsFSexVeVlnfQOjCamUH345oQBZpq7FFEl6xVcC5gEIVTpB8ZKg5CYweERx3Vx8OJaNG7IUmdIXKOtvvr4AIAq9ioZ37IodAVugZ%2B6yNTq20bbqH",
+   "url": "https://www.ebay.fr/itm/860182108155?_skw=ssd&hash=itemc846d957fb:g:OeQAAeSwMKJrCXdX&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lrFzvPITKiuSojXkYmzKwz29asq1HGI21CYDnmxPBQN7YRoAr07aZ0zv1blptYm%2B4IAFRKh44CKRqEctyhF%2BoQSF%2FoHZ3Po9NAtF0XzvWm%2FmR0j0TWNZdjvJaXdowxfdlWx6w7fN5KZbITvmmbwzSUm14rMAY%2Fsv979l1Crnb542o5CgV8wJbEwvl1Di95yM3BbRhf2tM6AVnhlZUj4VrRHThxiLfoOPgpIfUoR3a9mn42frcNoqY42QLyZIGGZmeCGq9REDpx5MXkJ3EzNzqs",
    "posted_at": "2026-11-27T12:29:00+00:00"
   },
   {
@@ -864,7 +857,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxqhY7QjBDaw88AHVCfp2z1B9r6SsX%2B3r%2FIxIK6yM9wXg4C%2Fnclww6lnAfItZDuO4axcaMNA9xRvgjwy9mgt7NqU0GBxWHN1Nk6Tngeguj%2B42YVBJM2Hi9LlVn0JAdYAVrXE7dfg4xpdsLEXyzJfqGBr69QhZF9SVeLQXeI56GfFQQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxqY9VGrYOOTwrIsvllOKWIyl%2FH2THJKGyMX9sPsIvh2zAKNEVzgDUSOqDV3Y6C%2FHUFk%2Bs3%2Bzo7KA6qcyjvkwL%2BbtFUS0ZljdnxVzRdf0OmuuuDxktvOkOWKWFZfcPOc6AaYhfSM58VGhwTDvjEF1KF3il0OFMndW89%2F4If7zLnhdg%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -901,10 +894,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pack-clavier-et-souris-filaire-philips-spt6237b19-azerty-noir-3477873",
    "posted_at": "2026-12-03T14:45:59+00:00"
+  },
+  {
+   "title": "Tablette 11,2\" Xiaomi Pad 8 - RAM 8 Go, 128 Go (Via 70€ d'ODR)",
+   "price_raw": "329,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-tactile-xiaomi-pad-8-112-128-go-3477812",
+   "posted_at": "2026-12-03T13:30:06+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1637,
-  "models_with_reference": 80
+  "listings_seen": 1640,
+  "models_with_reference": 78
  }
 }
