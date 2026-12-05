@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T13:08:00Z",
+ "generated_at": "2026-12-05T13:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-05T13:08:00.738020+00:00"
+   "last_ok": "2026-12-05T13:38:00.626840+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 382,
-   "last_ok": "2026-12-05T13:08:00.738020+00:00"
+   "items": 381,
+   "last_ok": "2026-12-05T13:38:00.626840+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 2,
-   "last_ok": "2026-12-05T13:08:00.738020+00:00"
+   "items": 0,
+   "last_ok": "2026-12-05T13:38:00.626840+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · fanxiang-brand-store (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lD5dcBLg3dry%2F%2BDhv8rXPwac5xFL3G%2Br2bK5dAGId1%2BKrHOXdpLAuAiKoyrGcOoKTMPqvhHr1ZTn6xJf6436Sfdr2syiAbbJs8XfrMO4N66CLdV9vZblPoEa3chuS8xbPvUdlNSSkrxu56yVzJDTDBWEugKKrg6NAF8y64naU%2Fa8oZI6RQqEfv5pVNCe1dRNszQn1WQ6WUQpJv5dSqK655%2BwclfEr2bKeieslXaziwPKv65niOBKLSa4YwYT3s2vrsbei%2BUUTFgodcsEuZI1yk",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lD5dcBLg3dry%2F%2BDhv8rXPwac5xFL3G%2Br2bK5dAGId1%2BKrHOXdpLAuAiKoyrGcOoKTMPqvhHr1ZTn6xJf6436Sfdr2syiAbbJs8XfrMO4N66CLdV9vZblPoEa3chuS8xbOXWa41Xy%2BiFrz%2FMCLnXf2CqGm%2B77TrF71ipBsd3uPdOFxBkRkhkHWMcXQ%2Bfp8fS16NdFwiMoTQYdWxottt62x%2Bs8W7FeeVno6ZzzATib7tLS0mPhcTXfZaOFki2Hf2%2F3FJRpb%2Fi2dYZzeBfgSWZcVe",
    "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
@@ -296,23 +296,6 @@
    "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
-   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
-   "model": "RAM:DDR5-32Go-6000",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 389.99,
-   "shipping_eur": 1.99,
-   "effective_eur": 391.98,
-   "median_eur": 500.3,
-   "discount_pct": 21.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · dr.click_34 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
-   "posted_at": "2026-10-14T12:03:59+00:00"
-  },
-  {
    "title": "Carte mère Gigabyte Z790 EAGLE AX DDR5 LGA1700 ATX WiFi 6E 12/13/14...",
    "model": "MB:Z790",
    "category": "MB",
@@ -535,13 +518,6 @@
   }
  ],
  "unclassified": [
-  {
-   "title": "Logitech Signature Slim Solar+ clavier sans fil AZERTY français",
-   "price_raw": "122.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198846821447?_skw=clavier&hash=item2e4c31b447:g:3S4AAeSw5qVrFAgC",
-   "posted_at": "2026-12-05T12:48:13+00:00"
-  },
   {
    "title": "Srh3j Processeur I3 10300 3.70ghz",
    "price_raw": "47.50 EUR",
@@ -791,7 +767,7 @@
    "title": "Lexar EQ790 SSD NVMe PCIe Gen4 M.2 2280 avec dissipateur PS5",
    "price_raw": "179.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860182108155?_skw=ssd&hash=itemc846d957fb:g:OeQAAeSwMKJrCXdX&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lrFzvPITKiuSojXkYmzKwz29asq1HGI21CYDnmxPBQN7YRoAr07aZ0zv1blptYm%2B4IAFRKh44CKRqEctyhF%2BoQSF%2FoHZ3Po9NAtF0XzvWm%2FmR0j0TWNZdjvJaXdowxfdnTHOlrWvC2ucRJfdjzTQqQV%2FhlL3l4AiNoHeG32wxQ%2FQvX2BD9YJfLLr8HYo0pJjoy9lCmghSUxRpyfG3VuUDr%2Bo7q%2FKMd8oWjwj%2F33zGAkOQT0vRoP33C%2FOPIufKGuQJx1cd2rFwFW3kxYqeL1%2FSM",
+   "url": "https://www.ebay.fr/itm/860182108155?_skw=ssd&hash=itemc846d957fb:g:OeQAAeSwMKJrCXdX&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lrFzvPITKiuSojXkYmzKwz29asq1HGI21CYDnmxPBQN7YRoAr07aZ0zv1blptYm%2B4IAFRKh44CKRqEctyhF%2BoQSF%2FoHZ3Po9NAtF0XzvWm%2FmR0j0TWNZdjvJaXdowxfdmBwrZcFxSqoem55VzeQ5aGDIe%2F4UtqqMK2ZchRyCZzNMsE3DApWz0tB48tGC1Bit7qk11PmkOl8OdAOvR0Ow02NuKTSfHrx5X0YLY2eKyMA96FLrNh77wuCxvPQCbZJySGZj0IVveZwjnwCaGKvwyl",
    "posted_at": "2026-11-27T12:29:00+00:00"
   },
   {
@@ -837,17 +813,10 @@
    "posted_at": "2026-12-03T21:46:43+00:00"
   },
   {
-   "title": "TOSHIBA SAS SSD PX05SVB080",
-   "price_raw": "21.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307316974862?_skw=ssd&hash=item478d84e50e:g:Hp0AAeSwcYNrEcxQ",
-   "posted_at": "2026-12-03T20:16:18+00:00"
-  },
-  {
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxqpjj4wwI4aoIW939j4aoz79myAMEEdWaRR8tnrXC7%2B0jhJNvCFX5V54X3deOr4SSdNdDGLIRTMiRuL5hD4m1mFOUI2GbEKifK%2BdhO1qZ4wLXaXiu9nDUpfU%2BH%2FOEyYUSVnlVRhBOBKl0aTttYz%2F7g6dEjkDt9KkOVF6QN1--Cm5g%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxpIjSb%2Fgjlat3Xz5zvSltZdznFqIicq9LJALOREunvpKi9vkKBa9ECmwsYqG7XggBVIZUfJ3CzqnYSMFuL%2FZBemnqVCZdl3HXsMyzuFthexy0CN9m6uIxENNdVZnUTen4Qq51gtlbq1rmSopWwRLYANYWF3m%2FuMnZI5keQRFP9F%2BQ%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -884,10 +853,24 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pack-clavier-et-souris-filaire-philips-spt6237b19-azerty-noir-3477873",
    "posted_at": "2026-12-03T14:45:59+00:00"
+  },
+  {
+   "title": "Tablette 11,2\" Xiaomi Pad 8 - RAM 8 Go, 128 Go (Via 70€ d'ODR)",
+   "price_raw": "329,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-tactile-xiaomi-pad-8-112-128-go-3477812",
+   "posted_at": "2026-12-03T13:30:06+00:00"
+  },
+  {
+   "title": "[Nouveaux clients] Boîtier Externe RAID 2 Baies USB-C - Pour HDD/SSD SATA 2,5 et 3,5 Pouces",
+   "price_raw": "35,11€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/nouveaux-clients-boitier-externe-raid-2-baies-usb-c-pour-hddssd-sata-25-et-35-pouces-3477797",
+   "posted_at": "2026-12-03T13:10:37+00:00"
   }
  ],
  "stats": {
   "listings_seen": 1616,
-  "models_with_reference": 79
+  "models_with_reference": 78
  }
 }
