@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T05:08:00Z",
+ "generated_at": "2026-12-05T05:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-05T05:08:00.626430+00:00"
+   "last_ok": "2026-12-05T05:38:00.619399+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 385,
-   "last_ok": "2026-12-05T05:08:00.626430+00:00"
+   "items": 382,
+   "last_ok": "2026-12-05T05:38:00.619399+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 52,
-   "last_ok": "2026-12-05T05:08:00.626430+00:00"
+   "items": 1,
+   "last_ok": "2026-12-05T05:38:00.619399+00:00"
   }
  },
  "watchlist": [
@@ -432,21 +432,38 @@
    "posted_at": "2026-11-20T13:57:09+00:00"
   },
   {
-   "title": "Western Digital PC SN730 SSD interne 256 Go M.2 NVMe PCIe SDPNY-256G-1012",
-   "model": "SSD:NVMe-256Go",
+   "title": "SSD SATA 128Gb SanDisk X600 M.2 2280 100%✅",
+   "model": "SSD:SATA-128Go",
    "category": "SSD",
    "condition": "used",
-   "price_eur": 21.5,
-   "shipping_eur": 2.78,
-   "effective_eur": 24.28,
-   "median_eur": 29.41,
-   "discount_pct": 17.4,
+   "price_eur": 13.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 13.99,
+   "median_eur": 16.95,
+   "discount_pct": 17.5,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · lamaletale (100,0 %, 535 avis)",
+   "merchant": "eBay · ppiteso_0 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/117556321894?_skw=ssd&hash=item1b5ee71e66:g:Uj0AAeSwV1ZrElcm",
-   "posted_at": "2026-12-04T06:05:19+00:00"
+   "url": "https://www.ebay.fr/itm/860202676731?_skw=ssd&hash=itemc8481331fb:g:AwkAAeSww0VrEnfd",
+   "posted_at": "2026-12-04T08:22:43+00:00"
+  },
+  {
+   "title": "SSD SATA 512Gb Micron M.2 2280 ",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 45.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 45.99,
+   "median_eur": 55.48,
+   "discount_pct": 17.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · ppiteso_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860202711447?_skw=ssd&hash=itemc84813b997:g:SeMAAeSwiydrEny5",
+   "posted_at": "2026-12-04T08:41:48+00:00"
   },
   {
    "title": "Processeur CPU Intel Core I3-4160 3.6Ghz 3Mo 5GT/s LGA1150 Dual Core SR1PK",
@@ -462,7 +479,7 @@
    "suspect": false,
    "merchant": "eBay · monsieurcyberman (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/143598474550?_skw=processeur&hash=item216f22d536:g:aigAAeSwVltrE06U",
+   "url": "https://www.ebay.fr/itm/143598474550?_skw=processeur&hash=item216f22d536:g:YhoAAeSwn3FrE6Hy",
    "posted_at": "2020-05-07T15:58:10+00:00"
   },
   {
@@ -517,23 +534,6 @@
    "posted_at": "2026-11-23T22:10:33+00:00"
   },
   {
-   "title": "SSD SATA 512Gb Intel M.2 2280 Disque Dur ",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 46.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 46.99,
-   "median_eur": 55.48,
-   "discount_pct": 15.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · ppiteso_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860202669334?_skw=ssd&hash=itemc848131516:g:GWMAAeSw9AFrEnav",
-   "posted_at": "2026-12-04T08:17:39+00:00"
-  },
-  {
    "title": "Transcend 112S 512 Go SSD M.2 3D NAND NVMe PCIe 3.0",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -552,6 +552,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Barrette mémoire KINGSTON - KTD3KX-MIB - 8Gb 1Rx8 PC4-2133P-SE1-11",
+   "price_raw": "44.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407352933633?_skw=ddr4&hash=item5ed8207d01:g:gTIAAeSw75ppvQAG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7n2cNn1oPzPNs29SjT6i5cTRC34ARYL7RtJyPY%2F90WfJqq135Vlv382Csye2ytHOd7hKwaFNfY0f9MxC7QT4Uov5GJHh9dDOOk6D%2FbhAdTGxPKZpKEucX0i%2BMqVMdgfsRFN7Bnrubwty%2Fvsa4X0N%2BWwOSopjVua8PTY1N63R03JmXtubIiaYOYoI%2F3qzUjFQlU4M7YQ1nFmHtbwLQigma5J%2Fiops0%2BIqGRmEGrPt4OXWetTflR3cPGxF7W6t92HEZ2zMUtHSpcncbDk7oejSYCF",
+   "posted_at": "2026-11-10T12:11:11+00:00"
+  },
   {
    "title": "Barrette RAM Kingston 32 Go DDR4 3200 MHz SO-DIMM PC Portable",
    "price_raw": "173.34 EUR",
@@ -686,13 +693,6 @@
    "posted_at": "2026-12-04T13:23:10+00:00"
   },
   {
-   "title": "Disque SSD mSATA  16 Go SDSA5DK-016G-1004",
-   "price_raw": "6.52 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/326990412616?_skw=ssd&hash=item4c2225bb48:g:cf0AAeSwx1tph0a4",
-   "posted_at": "2026-02-07T14:10:18+00:00"
-  },
-  {
    "title": "PC Portable 16\" Gaming Gigabyte Aero X16 3VHL3FRC94DH WQXGA",
    "price_raw": "1 349€",
    "source": "dealabs",
@@ -705,13 +705,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-16-hp-omnibook-3-16-by0068nfx-windows-11-wuxga-ips-ryzen-5-7520u-ram-8go-stockage-512go-ssd-azerty-3478484",
    "posted_at": "2026-12-04T12:20:37+00:00"
-  },
-  {
-   "title": "Carte Graphique NVIDIA GeForce GT730 - 2 Go - 802315-001 HP Standafd Profile",
-   "price_raw": "21.49 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227198271542?_skw=carte+graphique&hash=item34e6128036:g:ppwAAeSwjoxpf5RV",
-   "posted_at": "2026-02-01T18:12:03+00:00"
   },
   {
    "title": "Carte mère ASUS ROG Crosshair VII Hero (Wi-Fi)",
@@ -784,13 +777,6 @@
    "posted_at": "2026-12-04T06:36:34+00:00"
   },
   {
-   "title": "Lexar EQ790 SSD NVMe PCIe Gen4 M.2 2280 avec dissipateur PS5",
-   "price_raw": "179.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860182108155?_skw=ssd&hash=itemc846d957fb:g:OeQAAeSwMKJrCXdX&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lrFzvPITKiuSojXkYmzKwz29asq1HGI21CYDnmxPBQN7YRoAr07aZ0zv1blptYm%2B4IAFRKh44CKRqEctyhF%2BoQSF%2FoHZ3Po9NAtF0XzvWm%2FmR0j0TWNZdjvJaXdowxfdkI%2BBmyAKmx18cwe9vYvVS78EoHzEzxeh9LsLYS4RXzi3R6U424aoB8dsvEuCE3HbaEtFzmW7m9OoAQwBZDQu2JsvC%2Fe2vsHReWoHMna0FrCsFfNYvuzewXllbV8gOfQhxIxRM4%2BCh%2BilRg4fEGJxsi",
-   "posted_at": "2026-11-27T12:29:00+00:00"
-  },
-  {
    "title": "Tablette 11\" Apple iPad A16 2025 - RAM 6 Go, 128 Go, Argent ou Bleu (Via 80€ sur la Carte de Fidélité & 83,18€ en BA - En Magasin)",
    "price_raw": "335,82€",
    "source": "dealabs",
@@ -843,7 +829,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxrfDHCxrSVyMHHkjvrluWn2x4dcSwM8g%2FWFdie4H46%2B6k3MqUchfvU8fVRRwiQbVGvjHHR%2BK5RKme6ubYbvuq4Jha4CdfRHGdys1W%2FxDj%2Fz4TeElTuamnhQtI9Os1MlFrDqKyyjx7ndmEEoNQDhOeYkkZ%2FlpBsYm4jVVgMGFDX%2Frg%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxplP4hv7u0AVCkGwDsQD67msmhytFyLNpMIbPvWRScmCB9U50CYXxT%2BWZkV%2FHnVqCqEToebRPbuYHTTExS24aq%2FyNa8LXq9wvzA662agrg3ewlmwnVY5fdH4VW3UZvwj6xGxQ4LxRMGoxSXVYzyGqBgbtdPtF2n96nMnmeksIP6kA%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -901,10 +887,24 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267778824606?_skw=%C3%A9cran+pc&hash=item3e58dc999e:g:dXMAAOSwo4NjR8Tn",
    "posted_at": "2026-09-07T17:32:56+00:00"
+  },
+  {
+   "title": "Mini PC Geekom A9 Max 2026 Edition - AMD Ryzen AI 9 HX 470, 32 Go de RAM, 2 To de SSD, windows 11",
+   "price_raw": "1 359,20€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/mini-pc-geekom-a9-max-amd-ryzen-ai-9-hx-470-32-go-ram-ddr5-ssd-nvme-2-to-radeon-890m-wi-fi-7-windows-11-pro-3477749",
+   "posted_at": "2026-12-03T11:52:00+00:00"
+  },
+  {
+   "title": "Ecran PC 32\" AOC AG326UZD2 - QD-OLED, 240 Hz (frontaliers Suisse)",
+   "price_raw": "533,32€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ecran-gaming-aoc-ag326uzd2-3477748",
+   "posted_at": "2026-12-03T11:51:21+00:00"
   }
  ],
  "stats": {
   "listings_seen": 1625,
-  "models_with_reference": 79
+  "models_with_reference": 80
  }
 }
