@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T15:08:00Z",
+ "generated_at": "2026-12-05T15:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 340,
-   "last_ok": "2026-12-05T15:08:00.618206+00:00"
+   "items": 339,
+   "last_ok": "2026-12-05T15:38:00.676142+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 374,
-   "last_ok": "2026-12-05T15:08:00.618206+00:00"
+   "items": 373,
+   "last_ok": "2026-12-05T15:38:00.676142+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 6,
-   "last_ok": "2026-12-05T15:08:00.618206+00:00"
+   "items": 12,
+   "last_ok": "2026-12-05T15:38:00.676142+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · fanxiang-brand-store (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lD5dcBLg3dry%2F%2BDhv8rXPwac5xFL3G%2Br2bK5dAGId1%2BKrHOXdpLAuAiKoyrGcOoKTMPqvhHr1ZTn6xJf6436Sfdr2syiAbbJs8XfrMO4N66CLdV9vZblPoEa3chuS8xbPfWb0h6zheeLxAhnGRWP%2BTtncUzTHlWJImCVmhTrZP%2FSVsr3R5ZmmXliUVq8GtbASaL8SnlJnsXvMLW0PsLzEC2KH3fGE14BSvRoMJK0imoaaZlIRWpWc6b7UN5znY2BnpqMEqzPjUf%2BGNZ0Lh8mew",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lD5dcBLg3dry%2F%2BDhv8rXPwac5xFL3G%2Br2bK5dAGId1%2BKrHOXdpLAuAiKoyrGcOoKTMPqvhHr1ZTn6xJf6436Sfdr2syiAbbJs8XfrMO4N66CLdV9vZblPoEa3chuS8xbNdy7b1zwi5xlYX%2BvyzFp30sukkKhIhDRK2keMDm0O1otGIYQKwGPyqbBfvZ35yMlFPpZDP%2BLybjjmL73qwjFZ5S0UKP22mBK2KkCL8yiuERGp%2BsrEEWn2FQ5Bzc%2B9KlKSJ6JF0dvVmjURuILIlwSBd",
    "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
@@ -273,7 +273,7 @@
    "discount_pct": 22.1,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · vazo13 (99,3 %, 3 512 avis)",
+   "merchant": "eBay · vazo13 (99,3 %, 3 522 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336929847582?_skw=ddr4&hash=item4e7295791e:g:9hsAAeSwKRpqvfAK",
    "posted_at": "2026-12-05T05:55:20+00:00"
@@ -502,18 +502,25 @@
  ],
  "unclassified": [
   {
+   "title": "Carte graphique KFA2 GeForce GTX 1060 OC 3 Go (Complète en boite)",
+   "price_raw": "54.78 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137987961750?_skw=carte+graphique&hash=item2020b93396:g:4CEAAeSwMNRrFCYG",
+   "posted_at": "2026-12-05T15:06:46+00:00"
+  },
+  {
+   "title": "Carte graphique ASUS GT 710 1 Go fanless",
+   "price_raw": "13.47 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267864296131?_skw=carte+graphique&hash=item3e5df4cac3:g:B9sAAeSwrMhrFCnN",
+   "posted_at": "2026-12-05T15:14:10+00:00"
+  },
+  {
    "title": "Kingston 8 Go DDR4 SDRAM SO-DIMM PC4-3200AA KKRVFX-MIE 1340B010",
    "price_raw": "30.86 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/206748530996?_skw=ddr4&hash=item30232c3934:g:Ci0AAeSwnfBrFB~Z",
    "posted_at": "2026-12-05T14:31:50+00:00"
-  },
-  {
-   "title": "Miuzei Boîtier Aluminium Raspberry Pi 4 avec Alimentation 5V 3A et Dissipateurs",
-   "price_raw": "29.81 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147715312292?_skw=boitier+pc&hash=item226484caa4:g:VXMAAeSw9nFrFBbJ",
-   "posted_at": "2026-12-05T13:51:16+00:00"
   },
   {
    "title": "Srh3j Processeur I3 10300 3.70ghz",
@@ -605,13 +612,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/imprimante-thermique-a4-d80-portable-sans-encre-gris-remise-au-panier-3478694",
    "posted_at": "2026-12-04T17:21:09+00:00"
-  },
-  {
-   "title": "SAPPHIRE Vapor-X HD 7970 Edition 3GB GDDR5 carte graphique",
-   "price_raw": "47.40 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307318667679?_skw=carte+graphique&hash=item478d9eb99f:g:i9sAAeSw0XhrEvXz",
-   "posted_at": "2026-12-04T17:20:43+00:00"
   },
   {
    "title": "Console de Jeu Acer Atlas 8 - Arc G3, 16Go, SSD 512Go, Sans Chargeur",
@@ -750,7 +750,7 @@
    "title": "Lexar EQ790 SSD NVMe PCIe Gen4 M.2 2280 avec dissipateur PS5",
    "price_raw": "179.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860182108155?_skw=ssd&hash=itemc846d957fb:g:OeQAAeSwMKJrCXdX&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lrFzvPITKiuSojXkYmzKwz29asq1HGI21CYDnmxPBQN7YRoAr07aZ0zv1blptYm%2B4IAFRKh44CKRqEctyhF%2BoQSF%2FoHZ3Po9NAtF0XzvWm%2FmR0j0TWNZdjvJaXdowxfdklanpcy5n1x9Vu5PY9i7Ubd2AdBAi8ICQ9Djn0%2B%2BSQx9rVxNlqdP52fLcNAtomWc%2BdK1dp0M2Ray8OJCBke0uO3Vb%2BvR05f4aV1RjUR7MbwmwSINT4jGHm1mbk2yAUuS3A%2B87WlqeeWfbCz0R08yy9",
+   "url": "https://www.ebay.fr/itm/860182108155?_skw=ssd&hash=itemc846d957fb:g:OeQAAeSwMKJrCXdX&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lrFzvPITKiuSojXkYmzKwz29asq1HGI21CYDnmxPBQN7YRoAr07aZ0zv1blptYm%2B4IAFRKh44CKRqEctyhF%2BoQSF%2FoHZ3Po9NAtF0XzvWm%2FmR0j0TWNZdjvJaXdowxfdmB8I%2FV30qSIFavT%2FGm6HyH7kieMXkM4MSfmVKGU1R0fNqrAj7x5oYKl15HY6r9h3fwJd4UQjcTgH8gCo0iNH%2FxvwW16XhtrwDZUcRnfZpG%2B8n8yoXGMs9ZVfmMfCKghilPwn9gw3PTLNz2woTxQNtZ",
    "posted_at": "2026-11-27T12:29:00+00:00"
   },
   {
@@ -792,7 +792,7 @@
    "title": "Alimentation Pc FSP300",
    "price_raw": "42.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2Foxp8CzBDAhvRypiZ%2F1DYttiSTiKiwUjdelaqgXiwYixWLNhOhKSto%2FV5tnlGuXjSoRyhkFHrQh1jK%2FwV7W2FrB0%2BJOCfgbFCDehEFts%2FLUJlEEx%2FP8F0EEMIbWmSChtsKTUFwzTJkwnXxdu6pz%2B8oYIaJsGKDogqOvqTD%2B7pp6e9Og%3D%3D",
+   "url": "https://www.ebay.fr/itm/237154553247?_skw=alimentation+pc&hash=item3737834d9f:g:11sAAOSwE3hm8BQo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lnx93Eo1tjKHvRC%2Bnox3jUwBDw9SvrUzc8c27zGL4o%2Fcl185oEHfDis8yTrHuyoCIRo6RxBlAUsrj0mYccOV7d9jW4a9SzcKCuGqEK34m%2BmzaEs4zdOS8otYzG2xn%2FoxpoGNVt5NJkDTZ0sWToraOrSEfBR0mlpsMbrwkeLXgLy%2BGKXVfW3ktmmRbMZ4ap1he5%2Fo%2BTMXHuwiZIQ5DFy0lLSh7trwQ8DT654TjZgL%2BxfNTMIESvnUdzynenWaR0SBfI0R2b%2BfRaBiWkmt4ViguBqi2bPPOXnyfpNbEewdV2Lg%3D%3D",
    "posted_at": "2026-10-31T17:04:28+00:00"
   },
   {
@@ -853,7 +853,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1610,
-  "models_with_reference": 79
+  "listings_seen": 1612,
+  "models_with_reference": 77
  }
 }
