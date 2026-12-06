@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-06T03:08:00Z",
+ "generated_at": "2026-12-06T03:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 341,
-   "last_ok": "2026-12-06T03:08:00.688943+00:00"
+   "last_ok": "2026-12-06T03:38:00.632480+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 370,
-   "last_ok": "2026-12-06T03:08:00.688943+00:00"
+   "items": 372,
+   "last_ok": "2026-12-06T03:38:00.632480+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 79,
-   "last_ok": "2026-12-06T03:08:00.688943+00:00"
+   "items": 0,
+   "last_ok": "2026-12-06T03:38:00.632480+00:00"
   }
  },
  "watchlist": [
@@ -56,6 +56,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b860m-e-micro-atx-socket-lga-1851-intel-core-ultra-serie-2-ddr5-8800-mhz-oc-2-m2-pcie-40-3477640",
    "posted_at": "2026-12-03T09:47:57+00:00"
+  },
+  {
+   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 83.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 83.99,
+   "median_eur": 149.99,
+   "discount_pct": 44.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lD5dcBLg3dry%2F%2BDhv8rXPwac5xFL3G%2Br2bK5dAGId1%2BKrHOXdpLAuAiKoyrGcOoKTMPqvhHr1ZTn6xJf6436Sfdr2syiAbbJs8XfrMO4N66CLdV9vZblPoEa3chuS8xbNVzLbeJRNT4ysdGBuoWtjXUzbwfRZ8jOde1DlYQCbqOrYJ6ov9PwXFW70dA%2FLOuJgaGOzx5VmhIlbcSMLLxqklUrOAZlvXygfQcZoRm1STSC4f2vcqgXal%2FuXZNu7C6Rj5dhgPwBypoMbeLsB7eYCE",
+   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Écran PC 27\" MAG 274QF X24 - QHD 240Hz Fast IPS 0.5ms FreeSync Premium",
@@ -478,7 +495,7 @@
    "title": "Barrette mémoire KINGSTON - KMKYF9-HYA - 8GB 1Rx8 PC4-2400T - SA1 - 11",
    "price_raw": "39.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407352933660?_skw=ddr4&hash=item5ed8207d1c:g:uVUAAeSwZqVpuVX8&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDs%2FIPveG27UfWnx11Q6yxmXP2UKMC46t3IPKIfVP71o0NLdNj187Xr3RIP%2BEN0hL%2Ft8lBnhzE5bvt4QYmdsccft%2FZkx0rAdA%2Fwpi4EkMGn6yLKfrfuC9x6DgSv0RxiooHbCfBZ2vIZgIS%2FFx3YYa8zAuEEuCmCI6W5GUCe3SuSGl71OcOrGZXvEjBUFntkMONhSvMKh3hIRnW7%2FNiDrDn0vtaGMZmLddCAks%2FZFLgekv1OgwVNNIj0lCnmGIG8SXRZw6mFJksOgfLhmFoN%2BhB",
+   "url": "https://www.ebay.fr/itm/407352933660?_skw=ddr4&hash=item5ed8207d1c:g:uVUAAeSwZqVpuVX8&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDs%2FIPveG27UfWnx11Q6yxmXP2UKMC46t3IPKIfVP71o0NLdNj187Xr3RIP%2BEN0hL%2Ft8lBnhzE5bvt4QYmdsccft%2FZkx0rAdA%2Fwpi4EkMGn6yLKfrfuC9x6DgSv0RxiorQ4toN%2BJ0ZmQP9H8jOZt3RvnRYPNDXESPCXQk3Mts4YfMyP4hqHTFoNxGSvlS9OJ3LJmN%2FeThZZHJcBbBcWb8VWVx3CxmYChn3YGHWpwt7AeUbbqoCHx%2FSAFVJwCTZlX5J9punMLWhmOn04KyGRdBc",
    "posted_at": "2026-11-10T12:11:11+00:00"
   },
   {
@@ -534,7 +551,7 @@
    "title": "Processeurs CPU AMD - Socket 939 à AM3+",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mMqvTbzbbvBiyTMGUeHEdyjGQUJnqqRi7KQ%2FzCg3%2BKS3cuH5FzDxB4R%2BCABVQSmHXj0fTpxLB9SBv7xTThO5g5%2BcBwNoN%2FvprPbQjocph%2B220pPeriJDaQcQpQe3cH45a%2FDq89Bq7QSVQYm2fIlenlXEsfx%2F91Ofy4ZWkR0sghQecgXdFcSOnkji5x1nwF9zv%2FgPb%2BLGgRzADug8kga0uiHE8qJJms%2F3O%2FOHniVMR5IKJAdAKDbwV1EwmiN58UCzIY2ZAN45SAkiPynfzCfg5K",
+   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mMqvTbzbbvBiyTMGUeHEdyjGQUJnqqRi7KQ%2FzCg3%2BKS3cuH5FzDxB4R%2BCABVQSmHXj0fTpxLB9SBv7xTThO5g5%2BcBwNoN%2FvprPbQjocph%2B220pPeriJDaQcQpQe3cH45Y5ui86KsC0H%2Bh7rENUMy7wJGsmwqI%2Fhey1oRldGkUk9WUVP8gRFWu2T6DnDCEuhOCppbZMb97fxGbbOt7TpYym2yWHNeJ2%2FV22mv86VZ1EPRgUIbtXTg5gmZ7icv8Gh49HcVgSuy47cfqUbpI%2FLLFD",
    "posted_at": "2026-07-12T11:52:14+00:00"
   },
   {
@@ -548,14 +565,14 @@
    "title": "BARETTE MEMOIRE G.SKILL SNIPER 2 x 8Go DDR3 2400  F3-2400C11D-16GSR",
    "price_raw": "65.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168907352553?_skw=ddr4&hash=item2753a9a9e9:g:T1gAAeSwxxhrFEYF&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mDJ6mfq351rG%2F2V5pNzgsyzR8jIR8j5tW%2F7JLX88W7rS4eyq7ia6Xvaxbzkk072Nv1fc5jTbVXLXx6TflW0kp%2FSlMSuix6NQAbGEPrBR9GfbNbhBUGpZbsrU5XqyPbf4FTZ6iL2WySvZ%2F1cexiLp2g5w8m6sOSXzNaFQCdCFOQd9iviBdpCqt0Urc8hfJC843Zvwr54gVMMFi2jMLrkbMWSA476hLvlMJPyZ%2Fsq8utyxMIP28pbZQAdLJw1xcQoDGYtTLlM%2F6vMxGb6LwMyvas",
+   "url": "https://www.ebay.fr/itm/168907352553?_skw=ddr4&hash=item2753a9a9e9:g:T1gAAeSwxxhrFEYF&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mDJ6mfq351rG%2F2V5pNzgsyzR8jIR8j5tW%2F7JLX88W7rS4eyq7ia6Xvaxbzkk072Nv1fc5jTbVXLXx6TflW0kp%2FSlMSuix6NQAbGEPrBR9GfbNbhBUGpZbsrU5XqyPbf4ECPNUS0h2O3AXMwG%2BRwexLDMdrkeyGGl7qyRlfM3mflizIpyspUU8dIHSFrLlCHUlqetE4l2yhvZv23l7vg%2F6%2FDg1YNjcEltt1P4uux1Al3dhqiEq0SPiF7P%2BaLPqmLmlFwHGBRAHETbWbVocsYPlp",
    "posted_at": "2026-12-05T17:19:12+00:00"
   },
   {
    "title": "BARETTE MEMOIRE G.SKILL SNIPER 2 x 4Go DDR3 1600  PC3-12800 F3-12800CL9D-8GSR",
    "price_raw": "35.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168907335455?_skw=ddr4&hash=item2753a9671f:g:mBAAAeSwrMhrFEQB&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nuWFGowQ4QqTAHabyoD2TP%2BbvtzFqZOE9nTXO84vOwfaOIZlIeLMlpK%2FQqF0Nb%2B7rw%2FZCUi2urfjhCB74iymqv7xdFDDS66j2LfrNRAJC%2FsmO7%2FJUPvhBamNH%2BZ1X0juqAPZrv1xxRHWIXrMO3qhPfHG%2B5YfA9MDFfS6Fu3XUSo2MHkg0z51e1myMu%2BdO7waNRg22mYBPziGnYvhhXiiCuYO6fL5B1RmyN5vbFyNOXy54h6zofdriR1d9KPh3n47lV%2FVGad6VGoAfP6Ctok%2B6Y",
+   "url": "https://www.ebay.fr/itm/168907335455?_skw=ddr4&hash=item2753a9671f:g:mBAAAeSwrMhrFEQB&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nuWFGowQ4QqTAHabyoD2TP%2BbvtzFqZOE9nTXO84vOwfaOIZlIeLMlpK%2FQqF0Nb%2B7rw%2FZCUi2urfjhCB74iymqv7xdFDDS66j2LfrNRAJC%2FsmO7%2FJUPvhBamNH%2BZ1X0jurQ%2BqA%2BvVX5BkrjuqzYszPPYj6BsBotycErPMeeNYiOUWWi6EeCbqCECQkrUrLL5nHQuGkryB%2BRlYnc%2F8km0ZxW9klKTq2tsQ5D2rvItMBRp%2Fmocp6Jz%2B6ijp%2B6InF06bAlblk0HSg%2FxQmkmGHTeKwB",
    "posted_at": "2026-12-05T17:06:24+00:00"
   },
   {
@@ -819,7 +836,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1607,
-  "models_with_reference": 77
+  "listings_seen": 1600,
+  "models_with_reference": 76
  }
 }
