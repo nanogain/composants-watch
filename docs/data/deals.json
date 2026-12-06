@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-06T16:38:00Z",
+ "generated_at": "2026-12-06T17:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 344,
-   "last_ok": "2026-12-06T16:38:00.640866+00:00"
+   "last_ok": "2026-12-06T17:08:00.680545+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 382,
-   "last_ok": "2026-12-06T16:38:00.640866+00:00"
+   "items": 379,
+   "last_ok": "2026-12-06T17:08:00.680545+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-06T16:38:00.640866+00:00"
+   "items": 73,
+   "last_ok": "2026-12-06T17:08:00.680545+00:00"
   }
  },
  "watchlist": [
@@ -41,6 +41,23 @@
  ],
  "opportunities": [
   {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 28.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 28.99,
+   "median_eur": 95.64,
+   "discount_pct": 69.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
    "title": "Carte mère Gigabyte B860M E - Micro-ATX, Socket LGA 1851, Intel Core Ultra Série 2, DDR5 8800 MHz (OC), 2× M.2 PCIe 4.0",
    "model": "MB:B860",
    "category": "MB",
@@ -56,23 +73,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b860m-e-micro-atx-socket-lga-1851-intel-core-ultra-serie-2-ddr5-8800-mhz-oc-2-m2-pcie-40-3477640",
    "posted_at": "2026-12-03T09:47:57+00:00"
-  },
-  {
-   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 83.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 83.99,
-   "median_eur": 149.99,
-   "discount_pct": 44.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
-   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Écran PC 27\" MAG 274QF X24 - QHD 240Hz Fast IPS 0.5ms FreeSync Premium",
@@ -539,24 +539,31 @@
    "posted_at": "2026-12-06T11:38:14+00:00"
   },
   {
+   "title": "Carte graphique MSI MS-8808 AGP NVIDIA Vanta / TNT2 M64 PC rétro",
+   "price_raw": "19.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/257887706052?_skw=carte+graphique&hash=item3c0b4e1bc4:g:yI8AAeSw8Q9rFUad&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kPX%2BuZ3kjOjqIyiQYvJI%2BNYpIIxxQon4jTS5kOvwMIvyKRjTc5OT3vZSexRGDr4UVae7EZjvVpx%2BsQAaKd%2BHUNpb%2B2DS40AIQ8%2FsMHiIUfODcRLI8g%2BW1hR3SOQ0CIwjiXMaXYiGnUXR%2BDX%2BKRvKtz3k8y3V9o5O4vY7gE6GAO4rSDHFczoVKxx8GtdJ9gnKKKIdhzi1ugu18JikDYcAqQGzQsOjE0TrvRYcvEZyRU%2BEHPfPithccUPnRzjqtkOqKHTtVjILHgd3KyaxZHKBKUoZNzBBm0dUlbThHT%2BV367w%3D%3D",
+   "posted_at": "2026-12-06T11:47:20+00:00"
+  },
+  {
    "title": "Processeur Intel Xeon E3-1220 v3 SR154 LGA1150 3,10 GHz 4 cœurs",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287783129530?_skw=processeur&hash=item43013611ba:g:~6oAAeSw1blpKEmL&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m74Z3mMHP6m3mO2kZtStQOhPibz7P9qnDXnyiAZs%2BaO2MmO%2BD1%2FcVqZlGdhE46I%2BrFI%2FC%2FmyqHy2G3GS1RBd1dOGfu2NPxTlqJ9%2B0SoZSIABHO7suqDCmZiRS58%2Fan1ErvU2dYW8AjS5R3u0D4blKNkmxTqwurl%2FpAHnBeAJ2ZCjQKWWJZVyJh67OTOR1ONoJUsK0q3QZlFP%2Brv22xYY%2FGKdF1wTo5JCB8BmmYJOyydogAmhgUeYBSYl9XV8ZnsNVg85sotVV4fFGMWIdm22htR5cn%2F6XGXhnmWvJzBmzM4w%3D%3D",
+   "url": "https://www.ebay.fr/itm/287783129530?_skw=processeur&hash=item43013611ba:g:~6oAAeSw1blpKEmL&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m74Z3mMHP6m3mO2kZtStQOhPibz7P9qnDXnyiAZs%2BaO2MmO%2BD1%2FcVqZlGdhE46I%2BrFI%2FC%2FmyqHy2G3GS1RBd1dOGfu2NPxTlqJ9%2B0SoZSIABHO7suqDCmZiRS58%2Fan1EpeQ2%2FlZLVa2fZNLmx%2BhPcJAppQKelNNVTCITAyWzWDkqXBU5Z7lR8gZOlB8g5FbWpKrhigv15dY8ZUmiyMW8EYUrM2Uy8k%2FEVU8RZ5%2By0422EyWsPek8hoy1LhgDCGFPZzrjc2LuWTxhIME7ZKappdga22wxnV2K5%2BoEC%2B4Pfmdg%3D%3D",
    "posted_at": "2026-12-06T11:47:20+00:00"
   },
   {
    "title": "Processeur Intel Celeron G3900 SR2HV LGA1151 2,80 GHz 2 cœurs Skylake",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287783129528?_skw=processeur&hash=item43013611b8:g:rN4AAeSwPGtpKFfP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nxRltEAHU5AnoB6UY66waorxh4dS7LPPIk9LuWMAWO2EVUB%2BvWC%2BKOTGha%2BgEcgNK764EvShu5LORLhwhMalOV2rQLfaasJ8DQkzadSztR1RsGGSyOS4%2FzM%2FUT8oTg6GVdh1oDwKj3ijdMQQmdPvdxg%2B8qXVqOp4tQLEkAQHaQjsIQttdvB2FVMJ%2BWg19P3o471StUGC%2Be2bPeCEsMC3ciu652KvtSmzi%2F1n0b2H%2BClDMeH7nznqlvMQhotL6G%2BAsVY5Wj9iEhzFQL%2BLrIUXC7JZeq6XO80lMr%2BqVa%2BetzTw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287783129528?_skw=processeur&hash=item43013611b8:g:rN4AAeSwPGtpKFfP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nxRltEAHU5AnoB6UY66waorxh4dS7LPPIk9LuWMAWO2EVUB%2BvWC%2BKOTGha%2BgEcgNK764EvShu5LORLhwhMalOV2rQLfaasJ8DQkzadSztR1RsGGSyOS4%2FzM%2FUT8oTg6GUx0cS1COEYHEdu0Z%2BXKybPoFT0SUADQgO6q8bBQ35yC%2FEq6dT0W3e8GTZYZIkssD%2B7De108ph%2FXYMwQzS%2Fr9oK9W%2B53KJkXoOG%2FWJaAD68YKiUe3T%2B7ZoR%2BDF4ZXlgZjEmxb34Igi3qXKbBPfZ6qxnMiBruoK3j3WJRA%2BrxEU54g%3D%3D",
    "posted_at": "2026-12-06T11:47:20+00:00"
   },
   {
    "title": "Mini clavier VicTsing AZERTY sans fil avec pavé tactile pour Smart TV / PC - Neu",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801010140657?_skw=clavier&hash=itemba7fecc5f1:g:VR8AAeSwfV1rFUcL&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k%2Fv6AGkhDTZvztVQAgi3BgOrysHYi4Q63uutJ%2BbolVpxse73yhJfL8s5toAvspgBQ4P65KJZUOwnSOFXs73SBQkv%2FzEUznJNxctcbaUHpx662mogG520jrpA%2BIGNGPoaOvW8WluY9ax8kYj%2FhlsMIJAHXAz04DRk3ww4uExqOe9tZXrn6QuilVsOZhM7CKEdavqZtYaELkoXLRTf1KgZrLuDslOmD5wesUmYP6k9qi3ICEiSFqbs29SMyDkeqEzcwW66zhk7eoanEJqNpS4C%2BV",
+   "url": "https://www.ebay.fr/itm/801010140657?_skw=clavier&hash=itemba7fecc5f1:g:VR8AAeSwfV1rFUcL&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k%2Fv6AGkhDTZvztVQAgi3BgOrysHYi4Q63uutJ%2BbolVpxse73yhJfL8s5toAvspgBQ4P65KJZUOwnSOFXs73SBQkv%2FzEUznJNxctcbaUHpx662mogG520jrpA%2BIGNGPoaPUY3XrDOYplPRft%2Fdx4RTLeVjYQfFja9J%2B2ULm46YDimwUMtfnZzK8vUhKf2JYqH%2BZM8RUo3n8TVICDDLxANzVTMZOA2HDesEzTIZXnkUmujxkFoaX5oO5%2FPCkstA3IBmhu%2F%2BEF5u2x02aNxvQHXER",
    "posted_at": "2026-12-06T11:31:17+00:00"
   },
   {
@@ -593,13 +600,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/corsair-nautilus-360-rs-argb-liquid-cooling-360mm-3479435",
    "posted_at": "2026-12-06T08:43:13+00:00"
-  },
-  {
-   "title": "LC-Power Gaming 712MB PolynomX boîtier PC MICRO ATX noir avec fenêtre neuf",
-   "price_raw": "70.41 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206750031394?_skw=boitier+pc&hash=item3023431e22:g:o9oAAOSwDDJluk2w",
-   "posted_at": "2026-12-06T07:51:50+00:00"
   },
   {
    "title": "Carte Graphique Sapphire ATI X1950 GT 256Mo AGP",
@@ -649,6 +649,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/webcam-logitech-brio-4k-via-odr-15eur-12eur-carte-cadeau-3479201",
    "posted_at": "2026-12-05T15:45:30+00:00"
+  },
+  {
+   "title": "Processeurs CPU AMD - Socket 939 à AM3+",
+   "price_raw": "21.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mMqvTbzbbvBiyTMGUeHEdyjGQUJnqqRi7KQ%2FzCg3%2BKS3cuH5FzDxB4R%2BCABVQSmHXj0fTpxLB9SBv7xTThO5g5%2BcBwNoN%2FvprPbQjocph%2B220pPeriJDaQcQpQe3cH45Z9KkeyyF%2BaDGdbm7vFAqcbPUqp6TSJJsdA%2BxrAIxm1WkbAdh92fkfiyTQnqEuodGcAqtbbSSdg9jynDUag8dmcG8mBp%2F3386Tp9lFWudASxRPywm78To0t831XMfQr76Xs89JDfSEM89Y7vvS837vj",
+   "posted_at": "2026-07-12T11:52:14+00:00"
   },
   {
    "title": "DDR5 16Go PC5-5600S",
@@ -775,17 +782,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/acer-atlas-8-arc-g3-16go-ssd-512go-3478660",
    "posted_at": "2026-12-04T16:16:09+00:00"
-  },
-  {
-   "title": "Carte graphique Zotac Nvidia GeForce GTX 285 / Vintage / Iconique / Bon état",
-   "price_raw": "29.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267676598611?_skw=carte+graphique&hash=item3e52c4c153:g:JVsAAeSw7LZqDxk0",
-   "posted_at": "2026-05-21T14:52:47+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1591,
+  "listings_seen": 1590,
   "models_with_reference": 72
  }
 }
