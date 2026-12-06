@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-06T10:38:00Z",
+ "generated_at": "2026-12-06T11:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 341,
-   "last_ok": "2026-12-06T10:38:00.674594+00:00"
+   "last_ok": "2026-12-06T11:08:00.689695+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 390,
-   "last_ok": "2026-12-06T10:38:00.674594+00:00"
+   "items": 386,
+   "last_ok": "2026-12-06T11:08:00.689695+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 73,
-   "last_ok": "2026-12-06T10:38:00.674594+00:00"
+   "items": 15,
+   "last_ok": "2026-12-06T11:08:00.689695+00:00"
   }
  },
  "watchlist": [
@@ -177,6 +177,23 @@
    "posted_at": "2026-11-30T10:08:33+00:00"
   },
   {
+   "title": "Samsung 990 PRO 2TB PCIe NVMe 4.0 M.2 Disque dur interne SSD",
+   "model": "SSD:NVMe-2To",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 290.86,
+   "shipping_eur": 8.0,
+   "effective_eur": 298.86,
+   "median_eur": 458.98,
+   "discount_pct": 34.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · crocoretro (100,0 %, 1 013 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/920224331845?_skw=ssd&hash=itemd641a4f845:g:KNEAAeSwOrtrFTx6",
+   "posted_at": "2026-12-06T10:42:45+00:00"
+  },
+  {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
    "model": "PSU:550W",
    "category": "PSU",
@@ -201,8 +218,8 @@
    "price_eur": 37.1,
    "shipping_eur": 3.0,
    "effective_eur": 40.1,
-   "median_eur": 58.0,
-   "discount_pct": 30.9,
+   "median_eur": 58.5,
+   "discount_pct": 31.5,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · loumii (98,9 %, 109 avis)",
@@ -468,18 +485,18 @@
  ],
  "unclassified": [
   {
+   "title": "Boitier PC Corsair Frame 4000X RS ARGB - Noir",
+   "price_raw": "78,30€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/boitier-pc-corsair-frame-4000x-rs-argb-noir-3479515",
+   "posted_at": "2026-12-06T10:56:45+00:00"
+  },
+  {
    "title": "Reconditionné : Watercooling AIO Corsair iCUE Link Titan 360 RX LCD",
    "price_raw": "129€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/reconditionne-corsair-icue-link-titan-360-rx-lcd-3479501",
    "posted_at": "2026-12-06T10:24:46+00:00"
-  },
-  {
-   "title": "Intel Pentium G3250 3.20GHz SR1K7 LGA1150 Dual-Core CPU Processeur testé OK",
-   "price_raw": "9.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287783049716?_skw=processeur&hash=item430134d9f4:g:xq0AAeSwymlpALK3",
-   "posted_at": "2026-12-06T10:25:52+00:00"
   },
   {
    "title": "Tablette 11\" Apple iPad A16 2025 - RAM 6 Go, 128 Go, Argent ou Bleu (Via 80€ sur la Carte de Fidélité )",
@@ -503,13 +520,6 @@
    "posted_at": "2026-12-06T08:43:13+00:00"
   },
   {
-   "title": "Carte graphique Geforce PALIT GTX260 Sonic 216SP 896M DDR3 DVI",
-   "price_raw": "60.33 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206750035680?_skw=carte+graphique&hash=item3023432ee0:g:69sAAOSwPWZnQqbV",
-   "posted_at": "2026-12-06T07:57:13+00:00"
-  },
-  {
    "title": "LC-Power Gaming 712MB PolynomX boîtier PC MICRO ATX noir avec fenêtre neuf",
    "price_raw": "70.41 EUR",
    "source": "ebay",
@@ -527,7 +537,7 @@
    "title": "Barrette mémoire KINGSTON - KMKYF9-HYA - 8GB 1Rx8 PC4-2400T - SA1 - 11",
    "price_raw": "39.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407352933660?_skw=ddr4&hash=item5ed8207d1c:g:uVUAAeSwZqVpuVX8&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDs%2FIPveG27UfWnx11Q6yxmXP2UKMC46t3IPKIfVP71o0NLdNj187Xr3RIP%2BEN0hL%2Ft8lBnhzE5bvt4QYmdsccft%2FZkx0rAdA%2Fwpi4EkMGn6yLKfrfuC9x6DgSv0RxiopOcFvrNeWrQ%2FR%2BFUAmyr8mJBUzkfUEsFPU%2FTRQBk36NYZvJMxyfXNZo5oVNnlWCI2zaY%2Bh7GCWw%2BeulUoP4Kp8O5WAnWL0RZ1ole7%2Bhw92P%2BZQ%2BhIO2fJRjdmJfYWAz1kzutP5TstrptpbsVexDdrS",
+   "url": "https://www.ebay.fr/itm/407352933660?_skw=ddr4&hash=item5ed8207d1c:g:uVUAAeSwZqVpuVX8&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDs%2FIPveG27UfWnx11Q6yxmXP2UKMC46t3IPKIfVP71o0NLdNj187Xr3RIP%2BEN0hL%2Ft8lBnhzE5bvt4QYmdsccft%2FZkx0rAdA%2Fwpi4EkMGn6yLKfrfuC9x6DgSv0Rxior%2BNCrnGUXsR4zVuTurSiGvnwWeBF0%2Fjvb%2ByZRXRAGgVKP6Upo7l326GX%2FwiLW8L7zhmJncM6Svk04Y7%2BgU%2BjLIOiG4sc6n24i7jxVxCWX%2F%2BzI5hK%2FPKjgyLor473hwmSFJ%2B3bit0jJJfRdEE0Cusax",
    "posted_at": "2026-11-10T12:11:11+00:00"
   },
   {
@@ -583,7 +593,7 @@
    "title": "Processeurs CPU AMD - Socket 939 à AM3+",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mMqvTbzbbvBiyTMGUeHEdyjGQUJnqqRi7KQ%2FzCg3%2BKS3cuH5FzDxB4R%2BCABVQSmHXj0fTpxLB9SBv7xTThO5g5%2BcBwNoN%2FvprPbQjocph%2B220pPeriJDaQcQpQe3cH45YWXhcVy1kjn0kma20L0VrLCsGzG6VVmMx4hHci9fwo1dnGHD4HxxiqhyidGDc5YuBQlh%2BRYOXOs1hy2Q4BLmFYablekZ5zJnVNaE8%2BegtwbBpov0oSseMbY4X0Abx%2FduiBJ7Wr44alG0l6iLqWd5iO",
+   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mMqvTbzbbvBiyTMGUeHEdyjGQUJnqqRi7KQ%2FzCg3%2BKS3cuH5FzDxB4R%2BCABVQSmHXj0fTpxLB9SBv7xTThO5g5%2BcBwNoN%2FvprPbQjocph%2B220pPeriJDaQcQpQe3cH45YE5Q4ygg7ZuC%2FP6%2FKgkdohmV0GP7CmUkTPrksJZ%2FcAEsOS0Jk39RokzBkujhW8xGeTHhL%2B%2BRuBTLeSxVXWiICqjQokm61Qf9F26o6nzB6BeNMHFdtQajuQDFzrw3gy8zSjIOujzIl0Cm%2Bx0z63WMP%2F",
    "posted_at": "2026-07-12T11:52:14+00:00"
   },
   {
@@ -816,10 +826,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/logitech-g-powerplay-2-tapis-de-souris-avec-recharge-sans-fil-3478452",
    "posted_at": "2026-12-04T11:22:08+00:00"
+  },
+  {
+   "title": "Reconditionné : boitier PC lian li SUP-01 - ATX, noir",
+   "price_raw": "25,41€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/reconditionne-boitier-pc-lian-li-sup-01-atx-noir-3478443",
+   "posted_at": "2026-12-04T11:08:54+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1598,
-  "models_with_reference": 73
+  "listings_seen": 1596,
+  "models_with_reference": 74
  }
 }
