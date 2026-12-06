@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-06T18:08:00Z",
+ "generated_at": "2026-12-06T18:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 344,
-   "last_ok": "2026-12-06T18:08:00.673255+00:00"
+   "last_ok": "2026-12-06T18:38:00.620795+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 378,
-   "last_ok": "2026-12-06T18:08:00.673255+00:00"
+   "items": 377,
+   "last_ok": "2026-12-06T18:38:00.620795+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 25,
-   "last_ok": "2026-12-06T18:08:00.673255+00:00"
+   "items": 0,
+   "last_ok": "2026-12-06T18:38:00.620795+00:00"
   }
  },
  "watchlist": [
@@ -158,23 +158,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960231379225?_skw=carte+m%C3%A8re&hash=itemdf92401119:g:EVMAAeSwm~ZrDYqU",
    "posted_at": "2026-11-22T22:16:21+00:00"
-  },
-  {
-   "title": "Samsung 990 PRO 2TB PCIe NVMe 4.0 M.2 Disque dur interne SSD",
-   "model": "SSD:NVMe-2To",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 290.86,
-   "shipping_eur": 8.0,
-   "effective_eur": 298.86,
-   "median_eur": 458.98,
-   "discount_pct": 34.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · crocoretro (100,0 %, 1 013 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920224331845?_skw=ssd&hash=itemd641a4f845:g:KNEAAeSwOrtrFTx6",
-   "posted_at": "2026-12-06T10:42:45+00:00"
   },
   {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
@@ -377,7 +360,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 131 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kjViZxRB15KEKshe5CPOsA4MexhHWhYrGP7k6%2BX8NNug%2F8jdo5bO25vRqRM%2BJKrnKrE7Nuz8DKlXeBhxHATFfv0tnSiYq09DGr8roYrAD84JnokimsL1t2jcl3eEDXVDx15FS5E%2FbVGgWcoNDSb4czLvzaLg8jI7S6lR1Tv3oGvPW92t8lInZBHNiJ8%2F3nwwNfZ3dsyk4h1iLVp8NkADmHSxKRF1vKCu8lv1T4LiJGhxXS2v3%2FMZZrA7TicU%2FEWZMhOoPusLNYR7zWOQAfo1p6",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kjViZxRB15KEKshe5CPOsA4MexhHWhYrGP7k6%2BX8NNug%2F8jdo5bO25vRqRM%2BJKrnKrE7Nuz8DKlXeBhxHATFfv0tnSiYq09DGr8roYrAD84JnokimsL1t2jcl3eEDXVDzWzmuBW6c2REIiZS6AyMOm%2BTch%2BbiEbGDtf1ICZjHT3VL1%2Fd9gbX1EbHdOLCN%2B9a4VPNAkyHqRVd4LzesKMVHCO2cvDoAQ8%2FEoPmeBvjxYH%2BIS%2FOwTBHxDFJ0NGOVkS56UQmUT%2BPscuPpnGUaPtSlx",
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
@@ -416,6 +399,20 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Processeur Intel I5 480M 2.667GHz 3Mo Socket G1 (rPGA988A) SLC27",
+   "price_raw": "17.49 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377709847498?_skw=processeur&hash=item57f142e3ca:g:nGoAAeSwp5NrFaVg",
+   "posted_at": "2026-12-06T18:18:54+00:00"
+  },
+  {
+   "title": "Mémoire vive serveur Samsung 16 Go DDR4",
+   "price_raw": "79.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/900151016187?_skw=ddr4&hash=itemd1952e7afb:g:1iQAAeSw~VprFaP1",
+   "posted_at": "2026-12-06T18:05:58+00:00"
+  },
   {
    "title": "PC Portable 16\" Asus Rog Strix G16 - IPS 300Hz, Intel Core Ultra 9 290HX Plus, RAM 16 Go, RTX 5070 Ti, 1 To SSD, WIN11",
    "price_raw": "2 408,85€",
@@ -560,14 +557,14 @@
    "title": "Processeur Intel Xeon E3-1220 v3 SR154 LGA1150 3,10 GHz 4 cœurs",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287783129530?_skw=processeur&hash=item43013611ba:g:~6oAAeSw1blpKEmL&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m74Z3mMHP6m3mO2kZtStQOhPibz7P9qnDXnyiAZs%2BaO2MmO%2BD1%2FcVqZlGdhE46I%2BrFI%2FC%2FmyqHy2G3GS1RBd1dOGfu2NPxTlqJ9%2B0SoZSIABHO7suqDCmZiRS58%2Fan1EpHxf8BAGwg63XgbDiwYlui4BtRPwcLzgkVmZVwD9nK43js6pPaXendqWIAz5uy3kBNLlA%2BrxkmApjUFDkgA04rptexcYFfUZLlGRPbDa2hbCDygk9TtEYkjWaiNOgIhCN5Yl3WA43Qg1%2BG0Jgk%2Biy8zBA6EJhXSqFMe9VjiyGzgg%3D%3D",
+   "url": "https://www.ebay.fr/itm/287783129530?_skw=processeur&hash=item43013611ba:g:~6oAAeSw1blpKEmL&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m74Z3mMHP6m3mO2kZtStQOhPibz7P9qnDXnyiAZs%2BaO2MmO%2BD1%2FcVqZlGdhE46I%2BrFI%2FC%2FmyqHy2G3GS1RBd1dOGfu2NPxTlqJ9%2B0SoZSIABHO7suqDCmZiRS58%2Fan1EpweR9z0%2Fa5bai3zY2c7I7j%2F0kvHerccjnjflLdLZLbv9FEdK7j6I%2FF%2FeobgQpyBVkXYDAQ35h0KVsFfNopWc4J7fvCbr6UtqLGs3DE4yWIKtuboeEV7MAv5Qbu4T72fzdNOSyIQKBVRF%2FPcCjsLutIDYrulGNxeAWZpItinFOLkA%3D%3D",
    "posted_at": "2026-12-06T11:47:20+00:00"
   },
   {
    "title": "Processeur Intel Celeron G3900 SR2HV LGA1151 2,80 GHz 2 cœurs Skylake",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287783129528?_skw=processeur&hash=item43013611b8:g:rN4AAeSwPGtpKFfP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nxRltEAHU5AnoB6UY66waorxh4dS7LPPIk9LuWMAWO2EVUB%2BvWC%2BKOTGha%2BgEcgNK764EvShu5LORLhwhMalOV2rQLfaasJ8DQkzadSztR1RsGGSyOS4%2FzM%2FUT8oTg6GUHFHGok5QcwJLsK66YIa0KTNrtPoMRoZC1UPgqxQ2PfmgFjpYKoUpsllAkIygEH5htbKEFxA88s%2FB6PMmJ0vjXTJ0nsa6NgSqnwa4XGJBjsnjhtzrIrhQO%2FiePrrtzrxjKUaddYKEOktTD1S%2F63Mw%2FTR0QGMnm9TfiKYIeanaslg%3D%3D",
+   "url": "https://www.ebay.fr/itm/287783129528?_skw=processeur&hash=item43013611b8:g:rN4AAeSwPGtpKFfP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nxRltEAHU5AnoB6UY66waorxh4dS7LPPIk9LuWMAWO2EVUB%2BvWC%2BKOTGha%2BgEcgNK764EvShu5LORLhwhMalOV2rQLfaasJ8DQkzadSztR1RsGGSyOS4%2FzM%2FUT8oTg6GUvrpvNBNYKutM75lzMyWzyo%2FLJedV%2BVdw2t6DBvv%2Bw29IXIa23jAy7XwrpugUFMzNacP2jUVXJdOvBVxg9OXp41RVOKIYvKCkItrZZedes0FS3rG%2FpFLT87CzL7Gf9WWv7KtPRfhNmxxXAyGGCqjU%2FQ7gTbNTJWhP9hcafTUt94Q%3D%3D",
    "posted_at": "2026-12-06T11:47:20+00:00"
   },
   {
@@ -627,6 +624,13 @@
    "posted_at": "2026-12-05T17:45:15+00:00"
   },
   {
+   "title": "Barrette mémoire KINGSTON - KMKYF9-HYA - 8GB 1Rx8 PC4-2400T - SA1 - 11",
+   "price_raw": "39.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407352933660?_skw=ddr4&hash=item5ed8207d1c:g:uVUAAeSwZqVpuVX8&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDs%2FIPveG27UfWnx11Q6yxmXP2UKMC46t3IPKIfVP71o0NLdNj187Xr3RIP%2BEN0hL%2Ft8lBnhzE5bvt4QYmdsccft%2FZkx0rAdA%2Fwpi4EkMGn6yLKfrfuC9x6DgSv0Rxioplct5UDUPKRkBz6ri%2FfZjF1vchq2Nbt0E%2BZJoy8Xrmby9PsyKDtf8NTM8KqHPxtWfKnC%2BLx5bpek16x3bFq3zccz4zXpJ125ZoW0FkxZaZy1ZGCYfY6FVCq%2FaHzzwDmklu0TJOxkP%2Bh2uQGIl4sv6v",
+   "posted_at": "2026-11-10T12:11:11+00:00"
+  },
+  {
    "title": "PC Portable Gamer 16\" ASUS TUF Gaming A16 - WUXGA IPS, 144Hz, Ryzen 7 253, RTX 5070 8Go (115W), 16Go RAM, 512Go SSD, Sans OS",
    "price_raw": "1 489€",
    "source": "dealabs",
@@ -669,6 +673,13 @@
    "posted_at": "2026-12-05T15:45:30+00:00"
   },
   {
+   "title": "Processeurs CPU AMD - Socket 939 à AM3+",
+   "price_raw": "21.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mMqvTbzbbvBiyTMGUeHEdyjGQUJnqqRi7KQ%2FzCg3%2BKS3cuH5FzDxB4R%2BCABVQSmHXj0fTpxLB9SBv7xTThO5g5%2BcBwNoN%2FvprPbQjocph%2B220pPeriJDaQcQpQe3cH45Z3VdS9cVgtuJFnXeTISoj6QzejMUGhkmSkajwFGm2xHux4s3MscBNHd34HlZDIqS%2BKWF8EgLribO5yiLdGiWP8AS0VpC5tdUO%2F6VM%2BmQiro%2FGGX%2B3VLMLKlgvck%2FNY%2Bgucne7FL2g90ukgr7ESfDAh",
+   "posted_at": "2026-07-12T11:52:14+00:00"
+  },
+  {
    "title": "DDR5 16Go PC5-5600S",
    "price_raw": "250.00 EUR",
    "source": "ebay",
@@ -707,7 +718,7 @@
    "title": "Barrette mémoire PC portable DDR4 4Go RAM Samsung DDR4-2400T M471A5244CB0-CRC",
    "price_raw": "14.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168907293708?_skw=ddr4&hash=item2753a8c40c:g:I5AAAeSwv1FrFDyr&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k%2Fp9HwEYntlak8YNSfFW3MGULyquIKB8isNMp%2BPyMIUKEW6k7eT9NuH1V6ZbFrzJNZW0J1xU2MN4EAOYhrjKaLDdlIOMSvhwVRsUDAbO%2FRkTnxYjyAf2F8T5CZIOu6GbiYiah1h%2BAroBrmQItcmjrpCjY9V%2FFLLh1g%2BcjsiR1%2FpJxqnkAYymqYBuu0lNdCHFB5UMNkmiD6%2Bvgs1cw6iNX4HO6TvlZUAp0MTSM5xCt0p0z3CFdRYe%2F7QY34F4ltMfHh6P9ZeTHaEqB0ES%2FZ%2FtDh",
+   "url": "https://www.ebay.fr/itm/168907293708?_skw=ddr4&hash=item2753a8c40c:g:I5AAAeSwv1FrFDyr&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k%2Fp9HwEYntlak8YNSfFW3MGULyquIKB8isNMp%2BPyMIUKEW6k7eT9NuH1V6ZbFrzJNZW0J1xU2MN4EAOYhrjKaLDdlIOMSvhwVRsUDAbO%2FRkTnxYjyAf2F8T5CZIOu6GbhESpBpBYAeydLVr9y3ywneG7K0TYdKxC2WTdeo8kCH1bkbi4uEswcB9BgVwpxB1%2BKAtpA20nmOz2lqQnn%2B5DPkxAJkA%2BGLN9PEtQl76cyH4QwyXhu0bN%2FW2pgkipeekwmw9B6mu3mqIOGWocgB5ODF",
    "posted_at": "2026-12-05T16:33:22+00:00"
   },
   {
@@ -737,38 +748,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/mini-pc-apple-mac-mini-m5-pro-2026-1-to-48-go-16-coeurs-3478995",
    "posted_at": "2026-12-05T08:57:00+00:00"
-  },
-  {
-   "title": "Alimentation 750W Bronze ASUS Prime - Noir 750W, format ATX, double Roulement à Billes, Câbles Gravés, Garantie 6 Ans",
-   "price_raw": "63,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/asus-prime-alimentation-750w-bronze-noir-750w-format-atx-double-roulement-a-billes-cables-graves-garantie-6-ans-3478897",
-   "posted_at": "2026-12-05T02:03:43+00:00"
-  },
-  {
-   "title": "PC Portable 13\" Apple Macbook Neo A18 Pro - Liquid Retina",
-   "price_raw": "849€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/apple-macbook-neo-13-liquid-retina-a18-pro-multiple-couleur-et-version-3478852",
-   "posted_at": "2026-12-04T22:37:34+00:00"
-  },
-  {
-   "title": "PC Portable 17.3\" MSI Cyborg 17 - Intel Core i5 210H, GeForce RTX 5060, 16 Go, 512 Go SSD",
-   "price_raw": "1 166€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/msi-cyborg-17-ordinateur-portable-gaming-173-full-hd-intel-core-i5-210h-geforce-rtx-5060-16-gb-512-gb-ssd-windows-3478843",
-   "posted_at": "2026-12-04T22:25:52+00:00"
-  },
-  {
-   "title": "[Adhérents] PC portable 16\" Acer Predator Helios Neo 16 AI PHN16 I71-950V - WQXGA, 32 Go RAM, 1 To SSD, GeForce RTX 5070 Ti",
-   "price_raw": "2 699,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-gaming-acer-predator-helios-neo-16-ai-phn16-i71-950v-16-3478810",
-   "posted_at": "2026-12-04T21:02:50+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1588,
-  "models_with_reference": 72
+  "listings_seen": 1594,
+  "models_with_reference": 71
  }
 }
