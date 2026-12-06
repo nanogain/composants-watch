@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-06T15:38:00Z",
+ "generated_at": "2026-12-06T16:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 343,
-   "last_ok": "2026-12-06T15:38:00.652442+00:00"
+   "last_ok": "2026-12-06T16:08:00.702744+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 384,
-   "last_ok": "2026-12-06T15:38:00.652442+00:00"
+   "items": 386,
+   "last_ok": "2026-12-06T16:08:00.702744+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-06T15:38:00.652442+00:00"
+   "items": 76,
+   "last_ok": "2026-12-06T16:08:00.702744+00:00"
   }
  },
  "watchlist": [
@@ -109,6 +109,23 @@
    "posted_at": "2026-11-18T18:28:36+00:00"
   },
   {
+   "title": "16 GB (2x 8gb) DDR4 3200MHz ECC RDIMM Micron",
+   "model": "RAM:DDR4-16Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 75.0,
+   "shipping_eur": 6.19,
+   "effective_eur": 81.19,
+   "median_eur": 137.5,
+   "discount_pct": 41.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · 123vinb (100,0 %, 109 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/940149517132?_skw=ddr4&hash=itemdae5472b4c:g:wF0AAeSwI4lrFMNs",
+   "posted_at": "2026-12-06T15:52:01+00:00"
+  },
+  {
    "title": "Écran PC 27\" Acer Nitro XF273UW2BMIIPRX - IPS, 16:9, 2560 x 1440 WQHD, 1 ms, 240 Hz, HDR, FreeSync, HDMI/DisplayPort",
    "model": "MON:27-QHD-240Hz",
    "category": "MON",
@@ -171,7 +188,7 @@
    "discount_pct": 34.9,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · crocoretro (100,0 %, 1 015 avis)",
+   "merchant": "eBay · crocoretro (100,0 %, 1 013 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/920224331845?_skw=ssd&hash=itemd641a4f845:g:KNEAAeSwOrtrFTx6",
    "posted_at": "2026-12-06T10:42:45+00:00"
@@ -294,23 +311,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336926551719?_skw=carte+m%C3%A8re&hash=item4e72632ea7:g:1ZoAAeSwCzhq7K6b",
    "posted_at": "2026-12-02T20:08:06+00:00"
-  },
-  {
-   "title": "Mémoire PC Adata XPG 16 Go 3200MHz DDR4 (2x8Go)",
-   "model": "RAM:DDR4-16Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 117.46,
-   "shipping_eur": null,
-   "effective_eur": 117.46,
-   "median_eur": 146.12,
-   "discount_pct": 19.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Rue du Commerce",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/adata-xpg-16go-3200mhz-ddr4-3475230",
-   "posted_at": "2026-11-30T10:33:32+00:00"
   },
   {
    "title": "Ecran PC 27\" HKC - 320Hz, Fast IPS, QHD, 1440p, VESA (Vendeur Tiers)",
@@ -528,31 +528,24 @@
    "posted_at": "2026-12-06T11:38:14+00:00"
   },
   {
-   "title": "Carte graphique MSI MS-8808 AGP NVIDIA Vanta / TNT2 M64 PC rétro",
-   "price_raw": "19.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257887706052?_skw=carte+graphique&hash=item3c0b4e1bc4:g:yI8AAeSw8Q9rFUad&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kPX%2BuZ3kjOjqIyiQYvJI%2BNYpIIxxQon4jTS5kOvwMIvyKRjTc5OT3vZSexRGDr4UVae7EZjvVpx%2BsQAaKd%2BHUNpb%2B2DS40AIQ8%2FsMHiIUfODcRLI8g%2BW1hR3SOQ0CIwjhu4JaNDZPAXyo%2BXgE0Ucuk28qDUcgfkNsxPKhVtUK90MwPHqplnyQZ%2FAhcYryowGYMCcIjzRZdewqj2XiRdACkt19kxI1fy%2BYG1wT%2FzgFE%2FPaSJmOoqQyIU7RZALgQBiPQenhzI7nySb2kmU%2FyR1fBT6jyDi5mnCZQ50g3Rz%2FEQg%3D%3D",
-   "posted_at": "2026-12-06T11:47:20+00:00"
-  },
-  {
    "title": "Processeur Intel Xeon E3-1220 v3 SR154 LGA1150 3,10 GHz 4 cœurs",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287783129530?_skw=processeur&hash=item43013611ba:g:~6oAAeSw1blpKEmL&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m74Z3mMHP6m3mO2kZtStQOhPibz7P9qnDXnyiAZs%2BaO2MmO%2BD1%2FcVqZlGdhE46I%2BrFI%2FC%2FmyqHy2G3GS1RBd1dOGfu2NPxTlqJ9%2B0SoZSIABHO7suqDCmZiRS58%2Fan1EqrygoVU3IAe6O5ri8Y7GFZfBOlE7RWh3Q9PwxDOvcXQUKHhQm6JtF636iwqlvDfMuONIrYmPMnhtDHXMc3yyPHR4Mbvg9z%2FJYWUWJhUg4jBXKoXNpnYErclOfzLbI%2FUQEFw3LeGH1SGI5TwlQsybWG7VUEqJ00SgBOw34GOBcWdA%3D%3D",
+   "url": "https://www.ebay.fr/itm/287783129530?_skw=processeur&hash=item43013611ba:g:~6oAAeSw1blpKEmL&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m74Z3mMHP6m3mO2kZtStQOhPibz7P9qnDXnyiAZs%2BaO2MmO%2BD1%2FcVqZlGdhE46I%2BrFI%2FC%2FmyqHy2G3GS1RBd1dOGfu2NPxTlqJ9%2B0SoZSIABHO7suqDCmZiRS58%2Fan1ErmoX%2Fz5ZrMTC3QiZ8eX0DRg390HFJsgDHEgWRRzsl2jW2f5UeHNmIOZC2CBWvf91Rrx0rCYthfbvz%2F9WjjGSaYVy5Wu7KYa194Mn2TtbdsaIdPz96N68VihcD53CxohyJrXZWnRjDjTBRKdAxhcj5mPcxOpn5pfxgiUmMVGzDeNA%3D%3D",
    "posted_at": "2026-12-06T11:47:20+00:00"
   },
   {
    "title": "Processeur Intel Celeron G3900 SR2HV LGA1151 2,80 GHz 2 cœurs Skylake",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287783129528?_skw=processeur&hash=item43013611b8:g:rN4AAeSwPGtpKFfP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nxRltEAHU5AnoB6UY66waorxh4dS7LPPIk9LuWMAWO2EVUB%2BvWC%2BKOTGha%2BgEcgNK764EvShu5LORLhwhMalOV2rQLfaasJ8DQkzadSztR1RsGGSyOS4%2FzM%2FUT8oTg6GV7eyrqBFml5ZADDeMGRH3Srhwx12mga6MuI2iyhEfO%2BqUUzZM5xUyq97MNfdm4h%2BrkTTqXKblbfjKolQD7Nn0qmphcNX5ArgnQ7ouHeymmCD84U%2BagrXqT0iVcAucEDDDEQIf8i9zMZWbJchI5J2%2BCuzjcdvshOV39PZt8poEoFQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287783129528?_skw=processeur&hash=item43013611b8:g:rN4AAeSwPGtpKFfP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nxRltEAHU5AnoB6UY66waorxh4dS7LPPIk9LuWMAWO2EVUB%2BvWC%2BKOTGha%2BgEcgNK764EvShu5LORLhwhMalOV2rQLfaasJ8DQkzadSztR1RsGGSyOS4%2FzM%2FUT8oTg6GW1HZevSkbFCNNQFtSs4WcKOiR4Gig2paCbh89kxaAp%2FAWjlJ3IogQrNdxeKVR3G8D8%2BThnKTB5PHZdL97Em0guIwSIYAyFXjbhS9saO2QrFIIG46PgFUlsWhEkaopMzw%2BbakycZ5IIp7RoIgqpYfV350sk4xAP8mMzOR2puoUxSg%3D%3D",
    "posted_at": "2026-12-06T11:47:20+00:00"
   },
   {
    "title": "Mini clavier VicTsing AZERTY sans fil avec pavé tactile pour Smart TV / PC - Neu",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801010140657?_skw=clavier&hash=itemba7fecc5f1:g:VR8AAeSwfV1rFUcL&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k%2Fv6AGkhDTZvztVQAgi3BgOrysHYi4Q63uutJ%2BbolVpxse73yhJfL8s5toAvspgBQ4P65KJZUOwnSOFXs73SBQkv%2FzEUznJNxctcbaUHpx662mogG520jrpA%2BIGNGPoaMdaBLElofq27nOO%2FnP%2BYp%2FsDXmav4sfjWpKaQdgsAGXIi%2Ba%2BoVkeXca5mOLlQyusK6D1IA00%2FYVSLYTwnSaHYLMBG682WdvRnFYNzKUeGwOm%2FwgBcYB8R4UVZx23AltZPmLI%2FjB%2BsKZUUhyN6Z61tM",
+   "url": "https://www.ebay.fr/itm/801010140657?_skw=clavier&hash=itemba7fecc5f1:g:VR8AAeSwfV1rFUcL&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k%2Fv6AGkhDTZvztVQAgi3BgOrysHYi4Q63uutJ%2BbolVpxse73yhJfL8s5toAvspgBQ4P65KJZUOwnSOFXs73SBQkv%2FzEUznJNxctcbaUHpx662mogG520jrpA%2BIGNGPoaORdJxWSr9LiFux5l8a0h61dIFjUZAm87z%2FBAkJRPOfmlpiDeKGO0pfjeQNbLVlRMEHTpTN8Q8Rh2O1QOUY1sFoL6zSg8KGct5HreB0C67AgRAaTGZyJjsdtACDz02FVpZ2mqK0kcPdmz9O1hKMzkr%2F",
    "posted_at": "2026-12-06T11:31:17+00:00"
   },
   {
@@ -615,7 +608,7 @@
    "title": "Barrette mémoire KINGSTON - KMKYF9-HYA - 8GB 1Rx8 PC4-2400T - SA1 - 11",
    "price_raw": "39.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407352933660?_skw=ddr4&hash=item5ed8207d1c:g:uVUAAeSwZqVpuVX8&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDs%2FIPveG27UfWnx11Q6yxmXP2UKMC46t3IPKIfVP71o0NLdNj187Xr3RIP%2BEN0hL%2Ft8lBnhzE5bvt4QYmdsccft%2FZkx0rAdA%2Fwpi4EkMGn6yLKfrfuC9x6DgSv0Rxiopq1awcs7D8tHP0KDPppFEAnsatxHxPN8MiTys9AF32cz%2FB0P3PThKHvscXx%2FCMOsw%2Fm2FZ5R1xv7SkWrr%2Bh72tPM0%2B53RVTkZW7xHB4bI5E6WoN6%2FrFDK3L1w1oXUbK5vv6wpYaWsHVQo3nUmA7hY7",
+   "url": "https://www.ebay.fr/itm/407352933660?_skw=ddr4&hash=item5ed8207d1c:g:uVUAAeSwZqVpuVX8&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDs%2FIPveG27UfWnx11Q6yxmXP2UKMC46t3IPKIfVP71o0NLdNj187Xr3RIP%2BEN0hL%2Ft8lBnhzE5bvt4QYmdsccft%2FZkx0rAdA%2Fwpi4EkMGn6yLKfrfuC9x6DgSv0RxiopyDkB8pxdlnPAtbmSLlCdLYGAey9hRxbNvdsvogVC3SJFxASgHi4uYQe73dIDXH39vDssYXJsCBgLAXaVTKYiU1xnhpDiZuJDlpXYOOcRARf2qh6lEYvxCNaf%2Fbqb0u4FkpUdeKl%2Fc%2FKozCWyl15wC",
    "posted_at": "2026-11-10T12:11:11+00:00"
   },
   {
@@ -799,10 +792,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/apple-136-macbook-air-m5-2026-ram-16go-stockage-512go-3478617",
    "posted_at": "2026-12-04T15:32:55+00:00"
+  },
+  {
+   "title": "[Via Scalapay] Mini PC FIREBAT R3 - Ryzen 5 7430U (6C/12T), 16 Go LPDDR4, SSD 512 Go, WiFi 6, triple affichage 4K, Windows 11",
+   "price_raw": "217,68€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/via-scalapay-mini-pc-firebat-r3-ryzen-5-7430u-6c12t-16-go-lpddr4-ssd-512-go-wifi-6-triple-affichage-4k-windows-11-3478594",
+   "posted_at": "2026-12-04T15:05:25+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1601,
-  "models_with_reference": 72
+  "listings_seen": 1595,
+  "models_with_reference": 73
  }
 }
