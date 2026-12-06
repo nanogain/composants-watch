@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-06T13:38:00Z",
+ "generated_at": "2026-12-06T14:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 342,
-   "last_ok": "2026-12-06T13:38:00.680743+00:00"
+   "last_ok": "2026-12-06T14:08:00.666507+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 386,
-   "last_ok": "2026-12-06T13:38:00.680743+00:00"
+   "items": 385,
+   "last_ok": "2026-12-06T14:08:00.666507+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 73,
-   "last_ok": "2026-12-06T13:38:00.680743+00:00"
+   "items": 0,
+   "last_ok": "2026-12-06T14:08:00.666507+00:00"
   }
  },
  "watchlist": [
@@ -41,23 +41,6 @@
  ],
  "opportunities": [
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 28.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 28.99,
-   "median_eur": 95.64,
-   "discount_pct": 69.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
    "title": "Carte mère Gigabyte B860M E - Micro-ATX, Socket LGA 1851, Intel Core Ultra Série 2, DDR5 8800 MHz (OC), 2× M.2 PCIe 4.0",
    "model": "MB:B860",
    "category": "MB",
@@ -73,6 +56,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b860m-e-micro-atx-socket-lga-1851-intel-core-ultra-serie-2-ddr5-8800-mhz-oc-2-m2-pcie-40-3477640",
    "posted_at": "2026-12-03T09:47:57+00:00"
+  },
+  {
+   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 83.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 83.99,
+   "median_eur": 149.99,
+   "discount_pct": 44.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
+   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Écran PC 27\" MAG 274QF X24 - QHD 240Hz Fast IPS 0.5ms FreeSync Premium",
@@ -171,7 +171,7 @@
    "discount_pct": 34.9,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · crocoretro (100,0 %, 1 013 avis)",
+   "merchant": "eBay · crocoretro (100,0 %, 1 015 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/920224331845?_skw=ssd&hash=itemd641a4f845:g:KNEAAeSwOrtrFTx6",
    "posted_at": "2026-12-06T10:42:45+00:00"
@@ -475,13 +475,6 @@
    "posted_at": "2026-12-06T13:24:10+00:00"
   },
   {
-   "title": "Lot 4 Claviers Filaires PS/2 AZERTY FR Connectland Heden Bower Testés OK",
-   "price_raw": "18.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377709171335?_skw=clavier&hash=item57f1389287:g:LZIAAeSwr7ZrFWGh",
-   "posted_at": "2026-12-06T13:24:26+00:00"
-  },
-  {
    "title": "Ecran PC 32\" MSI MPG 322UR QD-OLED X24",
    "price_raw": "843,38€",
    "source": "dealabs",
@@ -496,25 +489,11 @@
    "posted_at": "2026-10-06T05:14:05+00:00"
   },
   {
-   "title": "Ram So-dimm DDR4 - 4 à 8Go",
-   "price_raw": "16.15 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840194965592?_skw=ddr4&hash=itemc39f85c058:g:UR4AAeSww29rFEmd",
-   "posted_at": "2026-12-05T17:45:15+00:00"
-  },
-  {
    "title": "Carte Mère ESPRIMO P556/E85+ i5-6400 D3400-A11",
    "price_raw": "39.50 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407070996422?_skw=carte+m%C3%A8re&hash=item5ec75277c6:g:LakAAeSw9HxqVYT9",
    "posted_at": "2026-07-14T00:38:50+00:00"
-  },
-  {
-   "title": "GeeekPi Boîtier Métal Raspberry Pi 5 avec Active Cooler Officiel",
-   "price_raw": "39.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820444323310?_skw=boitier+pc&hash=itembf064addee:g:KWgAAeSwG5trFVX9",
-   "posted_at": "2026-12-06T12:33:13+00:00"
   },
   {
    "title": "Support Ordinateur Portable EOIWUY - Rotation 360 (vendeur tiers)",
@@ -541,7 +520,7 @@
    "title": "Carte graphique MSI MS-8808 AGP NVIDIA Vanta / TNT2 M64 PC rétro",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257887706052?_skw=carte+graphique&hash=item3c0b4e1bc4:g:yI8AAeSw8Q9rFUad&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kPX%2BuZ3kjOjqIyiQYvJI%2BNYpIIxxQon4jTS5kOvwMIvyKRjTc5OT3vZSexRGDr4UVae7EZjvVpx%2BsQAaKd%2BHUNpb%2B2DS40AIQ8%2FsMHiIUfODcRLI8g%2BW1hR3SOQ0CIwjhvS9n2oITHxQ5GzmPymZSZLVlVwqE%2FJEggLbjmdutI7SL%2B8qg9JQtlcYaJ8JfWUjGSOYCENxN2rL6%2B5qOSvJ5mfWNnOxMH8YnllZOUQ%2Blf8ixGqJ06JfUvOJ5IHuhYE1rmnpOwb2LRfE0xXv0gG4yW9rGhU9jG36f87yBFL4XVJw%3D%3D",
+   "url": "https://www.ebay.fr/itm/257887706052?_skw=carte+graphique&hash=item3c0b4e1bc4:g:yI8AAeSw8Q9rFUad&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kPX%2BuZ3kjOjqIyiQYvJI%2BNYpIIxxQon4jTS5kOvwMIvyKRjTc5OT3vZSexRGDr4UVae7EZjvVpx%2BsQAaKd%2BHUNpb%2B2DS40AIQ8%2FsMHiIUfODcRLI8g%2BW1hR3SOQ0CIwjiYw99NKtx2hv1P%2FK9SpMblKOlBBRmFrDu%2B5A%2BHji240ppmFycQ1tXFCGh80C8JlF0S42J8dgx2pI0YrKJwn1hcHOCDl9TnxW8LPGRwYW0%2FEbcC4NjkjRihioLOx%2Bfwnf%2BG39%2Fx0n74P7xBN00r4kNqRFvLMt7g4SCQKfY2A500SA%3D%3D",
    "posted_at": "2026-12-06T11:47:20+00:00"
   },
   {
@@ -559,17 +538,10 @@
    "posted_at": "2026-12-06T11:47:20+00:00"
   },
   {
-   "title": "Processeur Intel Pentium G630 2,70 GHz LGA1155 Sandy Bridge 2 cœurs",
-   "price_raw": "9.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287783129529?_skw=processeur&hash=item43013611b9:g:CEQAAOSwgMljSQ2Q",
-   "posted_at": "2026-12-06T11:47:20+00:00"
-  },
-  {
    "title": "Mini clavier VicTsing AZERTY sans fil avec pavé tactile pour Smart TV / PC - Neu",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801010140657?_skw=clavier&hash=itemba7fecc5f1:g:VR8AAeSwfV1rFUcL&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k%2Fv6AGkhDTZvztVQAgi3BgOrysHYi4Q63uutJ%2BbolVpxse73yhJfL8s5toAvspgBQ4P65KJZUOwnSOFXs73SBQkv%2FzEUznJNxctcbaUHpx662mogG520jrpA%2BIGNGPoaP1x0dx6QP2hM6hPpit7Tvkrt8ORp%2FZiKHBf8GFMmPnshQcItS8TKf7tANZE7nT%2FDc1vzohxbdeBk2FFbicGmN5sxPLMB0u7zON0myk5MHIQzg6m89Zp6524fpd1YRGhczwkQn0U9Y%2BCXm4ev8t6SV9",
+   "url": "https://www.ebay.fr/itm/801010140657?_skw=clavier&hash=itemba7fecc5f1:g:VR8AAeSwfV1rFUcL&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k%2Fv6AGkhDTZvztVQAgi3BgOrysHYi4Q63uutJ%2BbolVpxse73yhJfL8s5toAvspgBQ4P65KJZUOwnSOFXs73SBQkv%2FzEUznJNxctcbaUHpx662mogG520jrpA%2BIGNGPoaPh8bwbqBdFY1x7UCe%2BGPkzDLCvgWMEP6csrNV0GEItSl%2BlpURxP63YaZfpvJbevtp6amggkgCc%2Ft78Gr78RilJre2MvBQRnklmd1kCbG0MH3awhCj1KsboSLBxP9HYaedlKm%2FFbNqR5xjab%2B1Xg7hd",
    "posted_at": "2026-12-06T11:31:17+00:00"
   },
   {
@@ -622,6 +594,13 @@
    "posted_at": "2026-10-15T11:15:16+00:00"
   },
   {
+   "title": "Barrette mémoire KINGSTON - KMKYF9-HYA - 8GB 1Rx8 PC4-2400T - SA1 - 11",
+   "price_raw": "39.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407352933660?_skw=ddr4&hash=item5ed8207d1c:g:uVUAAeSwZqVpuVX8&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDs%2FIPveG27UfWnx11Q6yxmXP2UKMC46t3IPKIfVP71o0NLdNj187Xr3RIP%2BEN0hL%2Ft8lBnhzE5bvt4QYmdsccft%2FZkx0rAdA%2Fwpi4EkMGn6yLKfrfuC9x6DgSv0Rxior9Fz0L0wo3PrQuvvrQU0Z21m1eu056rPJ496mfyBCmLgVkE5sdgAchONbbo%2B%2BvEuVeBaE339G3mCX63wFk5pbE61FxOzl%2B%2BorcQ7HX1Twv1rQrZwMz4sT1c00tLa5vM0YrsQnc%2F1SShCSSeBHpbE5e",
+   "posted_at": "2026-11-10T12:11:11+00:00"
+  },
+  {
    "title": "PC Portable Gamer 16\" ASUS TUF Gaming A16 - WUXGA IPS, 144Hz, Ryzen 7 253, RTX 5070 8Go (115W), 16Go RAM, 512Go SSD, Sans OS",
    "price_raw": "1 489€",
    "source": "dealabs",
@@ -667,8 +646,15 @@
    "title": "Processeurs CPU AMD - Socket 939 à AM3+",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mMqvTbzbbvBiyTMGUeHEdyjGQUJnqqRi7KQ%2FzCg3%2BKS3cuH5FzDxB4R%2BCABVQSmHXj0fTpxLB9SBv7xTThO5g5%2BcBwNoN%2FvprPbQjocph%2B220pPeriJDaQcQpQe3cH45ZY2%2Bus1ckK6TlI1a3DqjEImkJITPd3eQ%2FcGSVV78va%2Fybo9BbTzKw4ma%2Fp7DrGuw4Uz44Wa%2B6qnm2cUKMybV9tj%2BfTgyD17XIT1IuTecKLpBqEdUHkg%2F6%2By%2FMsVt2Rhk9kvY7uwkSWnY59qbeCB%2Bus",
+   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mMqvTbzbbvBiyTMGUeHEdyjGQUJnqqRi7KQ%2FzCg3%2BKS3cuH5FzDxB4R%2BCABVQSmHXj0fTpxLB9SBv7xTThO5g5%2BcBwNoN%2FvprPbQjocph%2B220pPeriJDaQcQpQe3cH45ZNLpumHFF4h5SaccK3sDJAO3%2BR6Yv0RO839D6Hle5Fx2QUQ8aPCqxI6e6RHyWLyU9vxjbGe%2FIntCEyE8oIe3ezMVdoagiWDQiVI0k2lhgP38u41Ncia9VM3JTAlS2Stya7SLaVH%2F9LhndLBjsebjoy",
    "posted_at": "2026-07-12T11:52:14+00:00"
+  },
+  {
+   "title": "Ram So-dimm DDR4 - 4 à 8Go",
+   "price_raw": "26.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840194965592?_skw=ddr4&hash=itemc39f85c058:g:UR4AAeSww29rFEmd",
+   "posted_at": "2026-12-05T17:45:15+00:00"
   },
   {
    "title": "DDR5 16Go PC5-5600S",
@@ -816,6 +802,20 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/via-scalapay-mini-pc-firebat-r3-ryzen-5-7430u-6c12t-16-go-lpddr4-ssd-512-go-wifi-6-triple-affichage-4k-windows-11-3478594",
    "posted_at": "2026-12-04T15:05:25+00:00"
+  },
+  {
+   "title": "Moniteur de fréquence Cardiaque Garmin HRM 200 - Taille M–XL",
+   "price_raw": "64,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/garmin-hrm-200-moniteur-de-frequence-cardiaque-taille-m-xl-3478593",
+   "posted_at": "2026-12-04T15:04:11+00:00"
+  },
+  {
+   "title": "[Via Scalapay] Mini PC CHUWI LarkBox X - Intel Core i3-1220P, 8 Go RAM, SSD 256 Go, WiFi 6, Bluetooth 5.2, Windows 11",
+   "price_raw": "185,47€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/via-scalapay-mini-pc-chuwi-larkbox-x-intel-core-i3-1220p-8-go-ram-ssd-256-go-wifi-6-bluetooth-52-windows-11-3478561",
+   "posted_at": "2026-12-04T14:07:22+00:00"
   }
  ],
  "stats": {
