@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-06T09:38:00Z",
+ "generated_at": "2026-12-06T10:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 340,
-   "last_ok": "2026-12-06T09:38:00.670968+00:00"
+   "items": 341,
+   "last_ok": "2026-12-06T10:08:00.626062+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 390,
-   "last_ok": "2026-12-06T09:38:00.670968+00:00"
+   "items": 389,
+   "last_ok": "2026-12-06T10:08:00.626062+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-06T09:38:00.670968+00:00"
+   "items": 2,
+   "last_ok": "2026-12-06T10:08:00.626062+00:00"
   }
  },
  "watchlist": [
@@ -41,23 +41,6 @@
  ],
  "opportunities": [
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 28.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 28.99,
-   "median_eur": 87.99,
-   "discount_pct": 67.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
    "title": "Carte mère Gigabyte B860M E - Micro-ATX, Socket LGA 1851, Intel Core Ultra Série 2, DDR5 8800 MHz (OC), 2× M.2 PCIe 4.0",
    "model": "MB:B860",
    "category": "MB",
@@ -73,6 +56,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b860m-e-micro-atx-socket-lga-1851-intel-core-ultra-serie-2-ddr5-8800-mhz-oc-2-m2-pcie-40-3477640",
    "posted_at": "2026-12-03T09:47:57+00:00"
+  },
+  {
+   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 83.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 83.99,
+   "median_eur": 149.99,
+   "discount_pct": 44.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
+   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Écran PC 27\" MAG 274QF X24 - QHD 240Hz Fast IPS 0.5ms FreeSync Premium",
@@ -347,6 +347,23 @@
    "posted_at": "2026-11-20T13:57:09+00:00"
   },
   {
+   "title": "SSD SATA 128Gb LITE-ON M.2 2280 Disque Dur 100%✅",
+   "model": "SSD:SATA-128Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 13.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 13.99,
+   "median_eur": 16.95,
+   "discount_pct": 17.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · ppiteso_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860202778629?_skw=ssd&hash=itemc84814c005:g:vO0AAeSw841rEoOe",
+   "posted_at": "2026-12-04T09:17:06+00:00"
+  },
+  {
    "title": "SSD 512gb SK hynix 2.5\" sata 3",
    "model": "SSD:SATA-512Go",
    "category": "SSD",
@@ -468,6 +485,13 @@
  ],
  "unclassified": [
   {
+   "title": "Tablette 11\" Apple iPad A16 2025 - RAM 6 Go, 128 Go, Argent ou Bleu (Via 80€ sur la Carte de Fidélité )",
+   "price_raw": "419€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ipad-11-128-go-wi-fi-argent-md3y4tya-apple-3479472",
+   "posted_at": "2026-12-06T09:43:40+00:00"
+  },
+  {
    "title": "PC Portable 15\" Lenovo LOQ 15 - R7-Windows 11 Home, 16 Go, 1 To SSD, RTX 5050",
    "price_raw": "1 149€",
    "source": "dealabs",
@@ -499,7 +523,7 @@
    "title": "Barrette mémoire KINGSTON - KMKYF9-HYA - 8GB 1Rx8 PC4-2400T - SA1 - 11",
    "price_raw": "39.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407352933660?_skw=ddr4&hash=item5ed8207d1c:g:uVUAAeSwZqVpuVX8&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDs%2FIPveG27UfWnx11Q6yxmXP2UKMC46t3IPKIfVP71o0NLdNj187Xr3RIP%2BEN0hL%2Ft8lBnhzE5bvt4QYmdsccft%2FZkx0rAdA%2Fwpi4EkMGn6yLKfrfuC9x6DgSv0RxiorKabtB%2FHzFuaJdDAb3zn0Kr9ejcO%2Fq48kIppjsOfLWkQXdBGP5Pfz9CRXliX7YEAuLrMN%2Bdw8vT%2FGhNc6wpBHlMWSi6CTn27vvEte4--V2rQ%2F5eH3HlGd21plC3W8QkPEb7lpo%2B6mnnEL%2B7fhZlQAp",
+   "url": "https://www.ebay.fr/itm/407352933660?_skw=ddr4&hash=item5ed8207d1c:g:uVUAAeSwZqVpuVX8&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDs%2FIPveG27UfWnx11Q6yxmXP2UKMC46t3IPKIfVP71o0NLdNj187Xr3RIP%2BEN0hL%2Ft8lBnhzE5bvt4QYmdsccft%2FZkx0rAdA%2Fwpi4EkMGn6yLKfrfuC9x6DgSv0RxioqQlznVhezkZy3vQAkezOMOpkdPQNtXxCJh%2FBXIibbTerKaMtqcKPS19c4BPbilr7GqteCycysMZ5FCspqQhnAmjeoRLo%2BlHF64tWldDHUsXPNy5ygoLAr%2FG2GB%2BkojFwHQ8EszN3zs6uz2y2CzBKY0",
    "posted_at": "2026-11-10T12:11:11+00:00"
   },
   {
@@ -555,7 +579,7 @@
    "title": "Processeurs CPU AMD - Socket 939 à AM3+",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mMqvTbzbbvBiyTMGUeHEdyjGQUJnqqRi7KQ%2FzCg3%2BKS3cuH5FzDxB4R%2BCABVQSmHXj0fTpxLB9SBv7xTThO5g5%2BcBwNoN%2FvprPbQjocph%2B220pPeriJDaQcQpQe3cH45aJ6n9ANo%2FVTM%2FOUT3wUccf%2FRH7wUPHvJhTT2QCEuBiV0O7%2ByagQtprqSfQKnNrDREua15kksjmaCibV%2BWcCRUOooJ7aEQiaaubX4%2FmW0IvjamTQcpzJBoRYw18fLFUVZwsa%2FFLib9iDREKBBbLvkvu",
+   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mMqvTbzbbvBiyTMGUeHEdyjGQUJnqqRi7KQ%2FzCg3%2BKS3cuH5FzDxB4R%2BCABVQSmHXj0fTpxLB9SBv7xTThO5g5%2BcBwNoN%2FvprPbQjocph%2B220pPeriJDaQcQpQe3cH45Ylg2c%2BxBAu7KWHBWfch8Ll8Lu3k2yxJ6ALj%2BgJr4%2BlN7gB%2Bekr%2B0ngdfZvWKnh10Cxt%2BVT0Be%2BNnVPLg%2B3H31Zc4MC6A%2Fy5o3uURXTSUHtcOVZ9PYRTxxq0j444LqPAszD88JDaMUMUOeUYpmBUsAD",
    "posted_at": "2026-07-12T11:52:14+00:00"
   },
   {
@@ -639,7 +663,7 @@
    "title": "Disque SSD Samsung PM851 mSATA 256G",
    "price_raw": "41.26 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/127866570634?_skw=ssd&hash=item1dc571078a:g:93QAAeSw3HxqBynR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l%2F2yfUIsCLBnyjAhcMNRf7I7WqoK1zhdYnZpT8NgrNJHmBfVuhAP%2FiLkhXvmi%2Bsu%2BWELrhOsR%2BDyeWdWcWYcAYOxN8tEuVyFxZBlfthIa8BR869GrNQLXkoIHPE4W568tK%2BwbnIDzF35iBP8aipg57gcxYSV2YLJXuzGHd12iYOLFQNhqvN4CR5d%2F1rXx1H09ZMtvdleY4czzzrKSBx21Jebs2hEDREUqSujSh4754kte%2FBNBoCm%2B%2FVH1nuriHzsOqRpncoklKDUN0U9mrX1sR",
+   "url": "https://www.ebay.fr/itm/127866570634?_skw=ssd&hash=item1dc571078a:g:93QAAeSw3HxqBynR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l%2F2yfUIsCLBnyjAhcMNRf7I7WqoK1zhdYnZpT8NgrNJHmBfVuhAP%2FiLkhXvmi%2Bsu%2BWELrhOsR%2BDyeWdWcWYcAYOxN8tEuVyFxZBlfthIa8BR869GrNQLXkoIHPE4W568tQ%2FZenaM6PoN32eXyIl9KrInUYjfh9QJjfZtAI4hlDrYw%2F47N16paD7HacJ%2FPNWrB3crErWU%2B4DtUuDXrDoX%2BD4JPjFTvKEO9PsrqnqIVD2tyuHlYjrxQwXoN5zPuPjCRv%2B%2BcyxK5wIZF5LiH20N6L",
    "posted_at": "2026-05-15T14:14:42+00:00"
   },
   {
@@ -809,17 +833,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/acer-aspire-17pouces-i7-16go-ram-512ssd-3478399",
    "posted_at": "2026-12-04T10:06:42+00:00"
-  },
-  {
-   "title": "Sélection d'appareils reconditionnés en promotion - Ex : PC Portable Dell 14'' Latitude 3410 i5-10 16Go RAM 256 Go SSD (Reconditionné)",
-   "price_raw": "349,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/selection-dappareils-reconditionnes-en-promotion-ex-pc-portable-dell-14-latitude-3410-i5-10-16go-ram-256-go-ssd-reconditionne-3478346",
-   "posted_at": "2026-12-04T09:02:23+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1598,
-  "models_with_reference": 73
+  "listings_seen": 1597,
+  "models_with_reference": 72
  }
 }
