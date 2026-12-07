@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T16:38:00Z",
+ "generated_at": "2026-12-07T17:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 335,
-   "last_ok": "2026-12-07T16:38:00.639986+00:00"
+   "last_ok": "2026-12-07T17:08:00.696720+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 391,
-   "last_ok": "2026-12-07T16:38:00.639986+00:00"
+   "last_ok": "2026-12-07T17:08:00.696720+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 4,
-   "last_ok": "2026-12-07T16:38:00.639986+00:00"
+   "items": 40,
+   "last_ok": "2026-12-07T17:08:00.696720+00:00"
   }
  },
  "watchlist": [
@@ -343,7 +343,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 131 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kjViZxRB15KEKshe5CPOsA4MexhHWhYrGP7k6%2BX8NNug%2F8jdo5bO25vRqRM%2BJKrnKrE7Nuz8DKlXeBhxHATFfv0tnSiYq09DGr8roYrAD84JnokimsL1t2jcl3eEDXVDyG3qXHTg8d3QHBmMH0VAGlyrUoJVtiVg8Lq8rDW5AW%2B8WJh3kPY3aJedvj8wsG86eqpnyie%2BZcFE4HjsHRcezotU86EhqeO4IK0NGIl%2FqdlvLbtRCzONh3xohl4JblnQsAJTZLt7QCQ41uzMStUZ4d",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
@@ -433,6 +433,20 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Ecran PC Asus Gaming ROG XG27AQWMG-R 26,5\" 280 Hz OLED",
+   "price_raw": "469,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ecran-pc-asus-gaming-rog-xg27aqwmg-r-265-280-hz-oled-3480491",
+   "posted_at": "2026-12-07T17:05:35+00:00"
+  },
+  {
+   "title": "SK hynix 8Go DDR4 SDRAM PC4-2400T SO-DIMM 260p HMA81GS6AFR8N-UH",
+   "price_raw": "26.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168911569587?_skw=ddr4&hash=item2753ea02b3:g:PuQAAeSwzytq6wcF",
+   "posted_at": "2026-12-07T16:58:19+00:00"
+  },
   {
    "title": "PC Portable 15.6\" Firebat AS1 - AMD R5 7430U, 16 Go DDR4, 512 Go SSD, Windows 11, QWERTY",
    "price_raw": "374,78€",
@@ -640,14 +654,14 @@
    "title": "Samsung RAM 8 Go DDR4 SDRAM SO-DIMM PC4-2666V M471A1K43CB1-CTD",
    "price_raw": "27.20 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753005931?_skw=ddr4&hash=item302370816b:g:Te0AAeSwniBrFqzM&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lkHAej5Wd4qPzxk%2FN2j0IC%2BKP%2FLG9R1XEtCE8Uz6r1yvgg6lDuLGhJTiFx718F9IQjZ1dTOwBLOu62LglxlgE4ymQ0L7LYt89TxcnY%2FidBprvnseC%2FOqHyq5CdUhQ9YT1z37Hv23SCCmK3S8yEmQghokw1UGOeNHuYe%2BGo8geyeZVqrAEYb53bMKdg74DKqDb4x9WAFrX2IiNAtnRvjGGWJ1acBO8Mdcel%2Fj4sQEstQOKnzzVr%2FBWTt23U3iMD3GCTJ%2F5l0MqrNwGz4wI2D6hu",
+   "url": "https://www.ebay.fr/itm/206753005931?_skw=ddr4&hash=item302370816b:g:Te0AAeSwniBrFqzM&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lkHAej5Wd4qPzxk%2FN2j0IC%2BKP%2FLG9R1XEtCE8Uz6r1yvgg6lDuLGhJTiFx718F9IQjZ1dTOwBLOu62LglxlgE4ymQ0L7LYt89TxcnY%2FidBprvnseC%2FOqHyq5CdUhQ9YT0iK2njOQRF%2B%2FBTdiAef5YEnQC4iY7gR7ofkouEaaGPeI9j%2BBmnaPhMUzXrCiJlbG7T36I4W2UdnLUt7a%2FLTYat5Pcj3HpgkJtPjiYnb3BKA9CMZuOxFnn1j7llWpvt%2F5ZUYExlAUf2DgIJc3yGtR1Q",
    "posted_at": "2026-12-07T12:56:36+00:00"
   },
   {
    "title": "Ramaxel RAM 4 Go DDR4 SDRAM DIMM PC4-2400T 1Rx8 288 broches 01AG804",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753017104?_skw=ddr4&hash=item302370ad10:g:UzMAAeSwh95rFq0a",
+   "url": "https://www.ebay.fr/itm/206753017104?_skw=ddr4&hash=item302370ad10:g:UzMAAeSwh95rFq0a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kaUk2vTm%2F07dYy4J9hpmGEU4Sa4Vi7GCwRafeBJi3Q61iVO8E8Vkc8Mpz6VMaUITo9dXHuOC4hSnZb0EEhMS9j9wU6dHzYWECwqCHRKR%2BQbOahzqCFbwpcPZp1O0pZ1DOeKrsCfE6EZT2%2F3ZhrehQf7MgZxIfx6WcWsB4HxIVuTq4SnJF4Wc5FmOwuMSeGQziuYf2jPyVq4%2BtkEAhbmIns1JHP5S3N5hZONCUbG%2B7LG4SfgWiJpURkBn37HYUOZZQ6yJolfem%2Fv1dH0TxySrAH",
    "posted_at": "2026-12-07T12:58:58+00:00"
   },
   {
@@ -668,7 +682,7 @@
    "title": "MSI MPG GUNGNIR 110R Boîtier PC Gaming ATX Moyen-Tour Verre Trempé ARGB",
    "price_raw": "127.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785029385?_skw=boitier+pc&hash=item4301530f09:g:91cAAeSwGl5rFqOs&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kPacrw%2Bpgv0znQn2y0pebLjoc%2BzzlnlufAwMHfE0AwPOcj0P5dgDwCDM2DpBePhzn0jcC8uCd7%2BNJSgxzDdWw1ZAsU3CqxetrNzZnuUrG6JzmmlGCr9yve8hkN251E60%2FU%2FYH9%2FMPwQv4EtBapwzVt9Cu2pSudwFmszT09s8BAzj%2FHwhDanOpaNXkS6KsPGc0u6TCgQTQHNybpc%2FQ%2BbacCCeFKG0qIf28c3ri0sQwO8GJlpUuigT45hd6Z5o06eiQybwjI67e04Y6on2MHPFDSZEaVBWukMMJ9hzdtBQKXPQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287785029385?_skw=boitier+pc&hash=item4301530f09:g:91cAAeSwGl5rFqOs&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kPacrw%2Bpgv0znQn2y0pebLjoc%2BzzlnlufAwMHfE0AwPOcj0P5dgDwCDM2DpBePhzn0jcC8uCd7%2BNJSgxzDdWw1ZAsU3CqxetrNzZnuUrG6JzmmlGCr9yve8hkN251E609LyJpCaf9wOh9lH1OqU5Qxg1t0DI%2BpX6sPjxzlIxP2JE9h5MzniTFu809c9e5W2JPlZCZYBvN4iy2AYuJO4AoRq0a3aBv48eVK6phRPQtdL4EYy4WjTz5da3%2FJddlXQMRQYuNBtr8Jrc06MtSkrpsz%2B2RCQP3QZb2WtLhrZtVGNQ%3D%3D",
    "posted_at": "2026-12-07T12:16:56+00:00"
   },
   {
@@ -679,24 +693,17 @@
    "posted_at": "2026-12-07T11:46:58+00:00"
   },
   {
-   "title": "Samsung RAM 8 Go DDR4 SDRAM DIMM PC4-2400T Non ECC M378A1K43CB2-CRC",
-   "price_raw": "25.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206752906396?_skw=ddr4&hash=item30236efc9c:g:PdAAAeSwszVrFp9B",
-   "posted_at": "2026-12-07T11:59:18+00:00"
-  },
-  {
    "title": "16 GO RAM  Portable DDR4 3200  SO-DIMM Mémoire pour Ordinateur Portable",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327496620148?_skw=ddr4&hash=item4c4051d874:g:I~MAAeSwPztrFp1m&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mqqyU4Ub2CX%2BMmYMIdx%2FBEj6MYOC7CRE%2FYX4ohbHTuEchpBFSUOO52euQV13kvbmyndCszgi2WvuyQTDgIZn4uOfZbrrIzN02SpjQpzcI%2FgpivT7%2BVF2drIJMftLn%2FG4wfv2YhetQAaFDp4QrBp35V7CT8adpuAmghqFoGwMSa%2FPejOzha9iaoZPQKFd603BP32BXWc4CLpwHk0QYI7we%2BNXepOOcXMNAft0FgzSn%2FYrS7KUMHSZs0Rv6Y60wUlocC%2BWMD6S5NQt9%2BQoq9qjjg",
+   "url": "https://www.ebay.fr/itm/327496620148?_skw=ddr4&hash=item4c4051d874:g:I~MAAeSwPztrFp1m&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mqqyU4Ub2CX%2BMmYMIdx%2FBEj6MYOC7CRE%2FYX4ohbHTuEchpBFSUOO52euQV13kvbmyndCszgi2WvuyQTDgIZn4uOfZbrrIzN02SpjQpzcI%2FgpivT7%2BVF2drIJMftLn%2FG4yFVpGBs2uaDMnn3ZVk5svw%2BZ09F9Yx0mdS%2BUW2PY11%2Bwn83qR1%2BhQkbETC%2BBvRlyuXF3UMN3ybYA2iwu1pE7dUHtmCHGJTZ4y5vkJjdSAaV8E3HCZvoCuwB4wi6II5ghX6V1affTAqCi1sfqJRtVo0",
    "posted_at": "2026-12-07T11:13:10+00:00"
   },
   {
    "title": "16 GO RAM  Portable DDR4 2666  SO-DIMM Mémoire pour Ordinateur Portable",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327496625932?_skw=ddr4&hash=item4c4051ef0c:g:i1UAAeSwvD5pihil&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kC5fj0FzuKGm4YclFF2HY4URXv0f5y6srCzADdLlnAyyCbxIitQcg7iT8MFw8DrkpZiWK33v%2F78hdXJRtk8JSPX33aWIu--4YScb3Rl0KfYOh91kBQwI1NBrVeBAZ9fkT3dm9X%2FhiD0VSQLy0VOggApczvSStNpodMtnGKAsl5L%2BiWIYpManZNvNDhJuNPh6AFTx6svDMtqOefMlIqgw5qzIwIraUCjQypL7yWahU1Mf3dmatq99oSIhF0fbFqlMrNgH30mGEkMwQj3Ms0en2i",
+   "url": "https://www.ebay.fr/itm/327496625932?_skw=ddr4&hash=item4c4051ef0c:g:i1UAAeSwvD5pihil&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kC5fj0FzuKGm4YclFF2HY4URXv0f5y6srCzADdLlnAyyCbxIitQcg7iT8MFw8DrkpZiWK33v%2F78hdXJRtk8JSPX33aWIu--4YScb3Rl0KfYOh91kBQwI1NBrVeBAZ9fkRh2cOLyKwgerfqoVB%2FhGxl6VUSnA8vFmNq%2B0jE1gSK8UG0Pg5K9nfNfP8XIPlk9jx6NfYUUPLx1DC2I7Evln%2FJUSOmZjsRsURZHFA0utPYzhoqadoRHkKj9tW5QpWAH7xlLkzrEr6qCvf4HtWze9DY",
    "posted_at": "2026-12-07T11:14:51+00:00"
   },
   {
@@ -775,17 +782,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-logitech-signature-m650-l-grande-taille-rose-blanc-ou-noir-3480140",
    "posted_at": "2026-12-07T09:37:10+00:00"
-  },
-  {
-   "title": "Dynatron J12 Ventirad Serveur 3U AMD EPYC Genoa SP5 PWM 80mm Cuivre Aluminium",
-   "price_raw": "77.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137991335582?_skw=ventirad&hash=item2020ecae9e:g:~bIAAeSwDVxrFnzd",
-   "posted_at": "2026-12-07T09:47:42+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1672,
-  "models_with_reference": 78
+  "listings_seen": 1674,
+  "models_with_reference": 77
  }
 }
