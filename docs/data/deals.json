@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T09:38:00Z",
+ "generated_at": "2026-12-07T10:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 350,
-   "last_ok": "2026-12-07T09:38:00.677301+00:00"
+   "items": 349,
+   "last_ok": "2026-12-07T10:08:00.621847+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 387,
-   "last_ok": "2026-12-07T09:38:00.677301+00:00"
+   "last_ok": "2026-12-07T10:08:00.621847+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 4,
-   "last_ok": "2026-12-07T09:38:00.677301+00:00"
+   "items": 78,
+   "last_ok": "2026-12-07T10:08:00.621847+00:00"
   }
  },
  "watchlist": [
@@ -262,6 +262,23 @@
    "posted_at": "2026-12-05T01:45:21+00:00"
   },
   {
+   "title": "SSD interne 1 To Netac NV3000 - M.2 2280 NVMe PCIe 3.0 x4, jusqu'à 3100 Mo/s, dissipateur graphène",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 111.01,
+   "shipping_eur": null,
+   "effective_eur": 111.01,
+   "median_eur": 149.99,
+   "discount_pct": 26.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "AliExpress",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ssd-interne-1-to-netac-nv3000-m2-2280-nvme-pcie-30-x4-jusqua-3100-mos-dissipateur-graphene-3480160",
+   "posted_at": "2026-12-07T09:52:59+00:00"
+  },
+  {
    "title": "[Via Scalapay] SSD interne 1 To CUSU CV3500Q - M.2 2280 NVMe PCIe 3.0 x4",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -313,21 +330,21 @@
    "posted_at": "2026-11-23T23:43:58+00:00"
   },
   {
-   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
-   "model": "SSD:NVMe-256Go",
+   "title": "Samsung 870 EVO SSD interne 2,5\" SATA 250 Go V-NAND Noir MZ7L3250HCJQ",
+   "model": "SSD:SATA-250Go",
    "category": "SSD",
    "condition": "used",
-   "price_eur": 23.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 23.0,
-   "median_eur": 29.48,
-   "discount_pct": 22.0,
+   "price_eur": 28.24,
+   "shipping_eur": 2.78,
+   "effective_eur": 31.02,
+   "median_eur": 39.88,
+   "discount_pct": 22.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · rajasud22 (pro)",
+   "merchant": "eBay · poyepodomi (100,0 %, 411 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
-   "posted_at": "2026-09-12T22:24:41+00:00"
+   "url": "https://www.ebay.fr/itm/128238173764?_skw=ssd&hash=item1ddb973e44:g:hegAAeSw8gFrFoRe",
+   "posted_at": "2026-12-07T10:04:39+00:00"
   },
   {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
@@ -379,23 +396,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-koorui-g2721e-27-dalle-ips-qhd-2560-x-1440-320-hz-1-ms-adaptive-sync-hdr-pied-reglable-en-hauteur-vendeur-darty-3479723",
    "posted_at": "2026-12-06T17:57:59+00:00"
-  },
-  {
-   "title": "[Via Scalapay] Processeur AMD Ryzen 7 7800X3D - 8 cœurs / 16 threads, 4.2 / 5.0 GHz, 96 Mo 3D V-Cache, socket AM5, sans ventirad",
-   "model": "CPU:Ryzen 7 7800X3D",
-   "category": "CPU",
-   "condition": "new",
-   "price_eur": 197.43,
-   "shipping_eur": null,
-   "effective_eur": 197.43,
-   "median_eur": 239.5,
-   "discount_pct": 17.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "AliExpress",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-7-7800x3d-8-coeurs-16-threads-42-50-ghz-96-mo-3d-v-cache-socket-am5-sans-ventirad-3478572",
-   "posted_at": "2026-12-04T14:26:12+00:00"
   },
   {
    "title": "Processeur CPU Intel Core I3-4160 3.6Ghz 3Mo 5GT/s LGA1150 Dual Core SR1PK",
@@ -485,6 +485,27 @@
  ],
  "unclassified": [
   {
+   "title": "Souris sans fil Logitech Signature M650 L - Rose, Blanc ou Noir",
+   "price_raw": "28,24€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-logitech-signature-m650-l-grande-taille-rose-blanc-ou-noir-3480140",
+   "posted_at": "2026-12-07T09:37:10+00:00"
+  },
+  {
+   "title": "Carte-mère MSI GF63 MS-16GR1 i7 8750H GTX 1050ti 4GB GDDR5 fonctionnel ",
+   "price_raw": "192.06 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/940151150659?_skw=carte+m%C3%A8re&hash=itemdae5601843:g:X9wAAeSweXtrFn~s",
+   "posted_at": "2026-12-07T09:46:10+00:00"
+  },
+  {
+   "title": "Dynatron J12 Ventirad Serveur 3U AMD EPYC Genoa SP5 PWM 80mm Cuivre Aluminium",
+   "price_raw": "77.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137991335582?_skw=ventirad&hash=item2020ecae9e:g:~bIAAeSwDVxrFnzd",
+   "posted_at": "2026-12-07T09:47:42+00:00"
+  },
+  {
    "title": "Souris sans fil Ugreen - Verticale, ergonomique, 2,4G ou Bluetooth 5.4, 4000 DPI, 6 boutons (vendeur tiers)",
    "price_raw": "17,13€",
    "source": "dealabs",
@@ -497,13 +518,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/227650679556?_skw=ddr5&hash=item350109b304:g:xL0AAeSw~Opq9tEw",
    "posted_at": "2026-12-07T09:22:29+00:00"
-  },
-  {
-   "title": "ASUS ROG G75V, G75VX carte mere PN: 60-NLEMB1101-C04 i7 3630QM GTX 670MX",
-   "price_raw": "96.63 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307322420736?_skw=carte+m%C3%A8re&hash=item478dd7fe00:g:Uv4AAeSw~ZZrFnwh",
-   "posted_at": "2026-12-07T09:29:02+00:00"
   },
   {
    "title": "Dynatron J24 Ventirad Serveur 3U AMD EPYC SP7 600W PWM 80mm Refroidissement",
@@ -562,7 +576,7 @@
    "posted_at": "2026-12-07T08:29:45+00:00"
   },
   {
-   "title": "Tablette 11,2\" Redmi pad 7 - 8 go + 256 go (216.71€ via Scalapay)",
+   "title": "Tablette 11,2\" Xiaomi pad 7 - 8 go + 256 go (216.71€ via Scalapay)",
    "price_raw": "236,71€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/redmi-pad-7-8go-256-3480064",
@@ -639,20 +653,6 @@
    "posted_at": "2026-12-07T06:41:59+00:00"
   },
   {
-   "title": "Carte Graphique MSI GeForce GTX 750 Ti 2Go DDR5",
-   "price_raw": "40.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960282771999?_skw=carte+graphique&hash=itemdf9550421f:g:AGwAAeSwAxxrFlXb",
-   "posted_at": "2026-12-07T06:45:57+00:00"
-  },
-  {
-   "title": "Kingston 16GB KCP548SS8-16  LAPTOP DDR5-4800(1x16GB,262P) **tested**549**more**",
-   "price_raw": "155.66 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267865771227?_skw=ddr5&hash=item3e5e0b4cdb:g:alQAAeSwgpdrFlYY",
-   "posted_at": "2026-12-07T06:50:26+00:00"
-  },
-  {
    "title": "Chargeur Mural USB C Amazon Basics - Nano GaN, Chargement Rapide, 120W, 3 Ports, pour Ordinateurs Portables, Tablettes & Téléphones, Noir",
    "price_raw": "23,99€",
    "source": "dealabs",
@@ -684,7 +684,7 @@
    "title": "Corsair iCUE? FRAME 4000D RS ARGB Boîtier PC ATX Mid-Tower Modulaire Blanc",
    "price_raw": "94.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307317593525?_skw=boitier+pc&hash=item478d8e55b5:g:HV8AAeSwQRBq6w4c&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nlDt--ON5oMiY96igqxxaEc5d8R%2F%2BTY8J%2BsIXspmVz8iumEZclEk%2B2EO2K1XEUfDmrX2lKv%2FqSTq%2FEeKFhGHl0UFkiPH1RiIfmwtvHW%2B44BtqAbJJcMSnqBqsxL7YsSCd%2Bly%2F8C9c5TwV9ybpx735vRqF5ra2TyMp0C6HxYoKlWt0bsXAKGgSI%2FK0MsVjYDPMa7yhqQjq56eLH4lDcnVF9T2fKBcBzIfFiVc%2BQAAjRWPvFMmtej8JPNemm6BSYEwou%2F7lx4%2BWRh8IS8KcEXNOn7oHhoes9M6AhavkpYk30zw%3D%3D",
+   "url": "https://www.ebay.fr/itm/307317593525?_skw=boitier+pc&hash=item478d8e55b5:g:HV8AAeSwQRBq6w4c&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nlDt--ON5oMiY96igqxxaEc5d8R%2F%2BTY8J%2BsIXspmVz8iumEZclEk%2B2EO2K1XEUfDmrX2lKv%2FqSTq%2FEeKFhGHl0UFkiPH1RiIfmwtvHW%2B44BtqAbJJcMSnqBqsxL7YsSCduCovd%2B2kWZ3H%2FM5FWADVWZcvFrxc4QSgaRBE4Wdx4lthPcdMXsZZQil%2Bigs8cScaDJjGAbLfAoqEVfd1sBTuMxk0aKJiUONF3c2q%2FZMa0nfm1PW%2B0xDTglMQ%2BYl1TaTHh3M%2BMexeDMfRUtjroO3CIU%2F%2Bjmknnyn59tCbVMaF%2FTQ%3D%3D",
    "posted_at": "2026-12-04T03:37:51+00:00"
   },
   {
@@ -810,14 +810,14 @@
    "title": "Processeur Intel Celeron G3900 SR2HV LGA1151 2,80 GHz 2 cœurs Skylake",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287783129528?_skw=processeur&hash=item43013611b8:g:rN4AAeSwPGtpKFfP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nxRltEAHU5AnoB6UY66waorxh4dS7LPPIk9LuWMAWO2EVUB%2BvWC%2BKOTGha%2BgEcgNK764EvShu5LORLhwhMalOV2rQLfaasJ8DQkzadSztR1RsGGSyOS4%2FzM%2FUT8oTg6GVXOjD3hz9IwgAybTmXyYq1%2Bz74O3%2FwbEmmyTB0IpOIYizVQYE2MdGD2X8%2BiI23X2T4scO3erjo%2Fd0Ng0GttZaYc0ikmWXhXqAZh1rmkSFtRcUiz4agLLXqDmT7whbfl2V3FOGVE1%2Fj5ppFZzBNCMJu7TEuTpeCAAwHsfDhyj46EQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287783129528?_skw=processeur&hash=item43013611b8:g:rN4AAeSwPGtpKFfP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nxRltEAHU5AnoB6UY66waorxh4dS7LPPIk9LuWMAWO2EVUB%2BvWC%2BKOTGha%2BgEcgNK764EvShu5LORLhwhMalOV2rQLfaasJ8DQkzadSztR1RsGGSyOS4%2FzM%2FUT8oTg6GVtXqqqEXtbvG8ZhjhmoXirvJnHnfqnQMVdCbuNpf5bmoAj7vzoBOMawBGU80AL58ZgUkuhVQPRZGqi9fwFk0XnRXEEnxpfe1SCoLdRUmlIqNl9OrO438JuA1oJsIznsd97wFt3gRfOwGkZUmVIGaUlaNz1SAggq%2BCTH6r%2F6hqcHQ%3D%3D",
    "posted_at": "2026-12-06T11:47:20+00:00"
   },
   {
    "title": "Mini clavier VicTsing AZERTY sans fil avec pavé tactile pour Smart TV / PC - Neu",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801010140657?_skw=clavier&hash=itemba7fecc5f1:g:VR8AAeSwfV1rFUcL&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k%2Fv6AGkhDTZvztVQAgi3BgOrysHYi4Q63uutJ%2BbolVpxse73yhJfL8s5toAvspgBQ4P65KJZUOwnSOFXs73SBQkv%2FzEUznJNxctcbaUHpx662mogG520jrpA%2BIGNGPoaNh%2BNwkiYPZ6hLJGQ1DowEFeSBy3HQgdk1YPh4dx4GgOAXA2cmfeCPpUoI9sz9tc8tsPp3cb%2FEFNf8JE8QPwFG6VMUXJ5iQE5PuZj5dIa7YSWEZyJb2k5YBntVqixP07XuVQ6vRn%2BUNafYxiydq8C6a",
+   "url": "https://www.ebay.fr/itm/801010140657?_skw=clavier&hash=itemba7fecc5f1:g:VR8AAeSwfV1rFUcL&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k%2Fv6AGkhDTZvztVQAgi3BgOrysHYi4Q63uutJ%2BbolVpxse73yhJfL8s5toAvspgBQ4P65KJZUOwnSOFXs73SBQkv%2FzEUznJNxctcbaUHpx662mogG520jrpA%2BIGNGPoaNLTnkiSYzlNg8Pql6IL9qwSr4JuvSozOjv1z%2BSeM4qd2ZjijPoskFA6BZw3Xc4sTiMsT2O3SAyNn%2FtuYTl3uYQXY3upkyAjHbbJZlwoBdH%2FXgC%2B%2FxkQJeUmy8YJRm7lQ45xes%2FcnEym4ltcVkLB8he",
    "posted_at": "2026-12-06T11:31:17+00:00"
   },
   {
@@ -836,7 +836,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1623,
+  "listings_seen": 1624,
   "models_with_reference": 77
  }
 }
