@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T13:08:00Z",
+ "generated_at": "2026-12-07T13:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-07T13:08:00.654774+00:00"
+   "last_ok": "2026-12-07T13:38:00.669385+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 389,
-   "last_ok": "2026-12-07T13:08:00.654774+00:00"
+   "items": 390,
+   "last_ok": "2026-12-07T13:38:00.669385+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 79,
-   "last_ok": "2026-12-07T13:08:00.654774+00:00"
+   "items": 2,
+   "last_ok": "2026-12-07T13:38:00.669385+00:00"
   }
  },
  "watchlist": [
@@ -56,6 +56,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b860m-e-micro-atx-socket-lga-1851-intel-core-ultra-serie-2-ddr5-8800-mhz-oc-2-m2-pcie-40-3477640",
    "posted_at": "2026-12-03T09:47:57+00:00"
+  },
+  {
+   "title": "Écran PC 23,8\" Ochama W2427SG - Full HD IPS, 100 Hz, filtre lumière bleue, bordures fines",
+   "model": "MON:24-FHD-100Hz",
+   "category": "MON",
+   "condition": "new",
+   "price_eur": 43.79,
+   "shipping_eur": null,
+   "effective_eur": 43.79,
+   "median_eur": 96.56,
+   "discount_pct": 54.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "JoyBuy",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ecran-pc-238-ochama-w2427sg-full-hd-ips-100-hzfiltre-lumiere-bleue-bordures-fines-3480337",
+   "posted_at": "2026-12-07T13:25:02+00:00"
   },
   {
    "title": "SSD 2 To Lexar NM710 M.2 2280 NVMe PCIe 4.0 x4 – Santé 100 % CrystalDiskInfo",
@@ -434,6 +451,13 @@
  ],
  "unclassified": [
   {
+   "title": "[Via Scalapay] Mini PC barebone CHUWI AuBox - Ryzen 7 8745HS, Radeon 780M, OCuLink + USB4, 2x DDR5, 2x M.2 PCIe 4.0, Wi-Fi 6 sans RAM/SSD/OS",
+   "price_raw": "198,93€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/via-scalapay-mini-pc-barebone-chuwi-aubox-ryzen-7-8745hs-radeon-780m-oculink-usb4-2x-ddr5-2x-m2-pcie-40-wi-fi-6-sans-ramssdos-3480329",
+   "posted_at": "2026-12-07T13:13:24+00:00"
+  },
+  {
    "title": "Mémoire RAM DDR4 CORSAIR Vengeance LPX 8 GB 8 Go DDR 4",
    "price_raw": "37.09 EUR",
    "source": "ebay",
@@ -455,11 +479,11 @@
    "posted_at": "2026-12-07T12:58:58+00:00"
   },
   {
-   "title": "Samsung RAM 4 Go DDR4 SDRAM SO-DIMM 260 broches PC4-2400T M471A5244CB0-CRC",
-   "price_raw": "13.90 EUR",
+   "title": "Carte Graphique Amd Radeon R5 430 2g",
+   "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206752979616?_skw=ddr4&hash=item3023701aa0:g:PCgAAeSwnJ1rFqfl",
-   "posted_at": "2026-12-07T12:36:38+00:00"
+   "url": "https://www.ebay.fr/itm/326551241742?_skw=carte+graphique&hash=item4c07f8840e:g:UgcAAOSwR-NoDK2W",
+   "posted_at": "2025-04-26T09:58:22+00:00"
   },
   {
    "title": "SK hynix 16 Go DDR4 SDRAM SO-DIMM 260 broches PC4-3200AA HMA82GS6DJR8N-XN",
@@ -493,21 +517,21 @@
    "title": "MSI MPG GUNGNIR 110R Boîtier PC Gaming ATX Moyen-Tour Verre Trempé ARGB",
    "price_raw": "127.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785029385?_skw=boitier+pc&hash=item4301530f09:g:91cAAeSwGl5rFqOs&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kPacrw%2Bpgv0znQn2y0pebLjoc%2BzzlnlufAwMHfE0AwPOcj0P5dgDwCDM2DpBePhzn0jcC8uCd7%2BNJSgxzDdWw1ZAsU3CqxetrNzZnuUrG6JzmmlGCr9yve8hkN251E60%2FaMhYpqD4U3KXQs1z3QamA0TsaA%2FeUfhG%2BlRE%2BPWShdB54OOE67IyqKChXtq7N8pwhTeJou2%2FKMADngIGEOlSij2Np3b%2FQWZ3DYF7Sjwi%2BpO0l43%2BU4w3Up%2BTcbRriCv1jaWIDC5f4O9lzZHuLiqYtMO3wqQummyC9GL54nI3XGQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287785029385?_skw=boitier+pc&hash=item4301530f09:g:91cAAeSwGl5rFqOs",
    "posted_at": "2026-12-07T12:16:56+00:00"
   },
   {
    "title": "MUSETEX Boîtier PC Gamer ATX Mid Tower 7 Ventilateurs ARGB Verre Trempé Noir K2",
    "price_raw": "117.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785021834?_skw=boitier+pc&hash=item430152f18a:g:EnwAAeSwSkhrFqL0",
+   "url": "https://www.ebay.fr/itm/287785021834?_skw=boitier+pc&hash=item430152f18a:g:EnwAAeSwSkhrFqL0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nZm22%2FjrvCHNoQWcMpXr4vfDXLNXiMzh3BFcrsU%2Bn432trDRLMp45t3uyVZ7%2BhD%2BdSK0FjtuBJUxQ8vzo2WT7vQBS2WIREiD0Bdx9V3tlqDTF9hnsgSx48i2ytkwfA2dUegdTemT9P3GNBnG7fZy3WCLqpoqZT9ExFME5OuahiowWTAOOgAx6gepDcsUoqie4UJtBBwlX7QB1J61Pd2FKsnldL0ic0cNHnGNoL3%2BT76V%2Fv%2Bu5aR5DECfLu0Ttia67fCLp21kwwS508QzbNfEJ5dnTrSVuZBLxQrKD8FN%2BaWA%3D%3D",
    "posted_at": "2026-12-07T12:13:51+00:00"
   },
   {
    "title": "ASUS Prime AP201 Boîtier PC MicroATX Mesh Noir USB-C",
    "price_raw": "121.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785024137?_skw=boitier+pc&hash=item430152fa89:g:MNMAAeSw5QFrFqMq&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7luYjz8IcZ3gGTzNEwjySg1UgZTcYY3eSxQGFI%2F1WzKRsPvMJL1CPkz4P6QOPKuooMxhmW5ZkyNiO50QoLbfSDK8EUf3awGvp%2B6f3CRNW1ncLvxZ%2FrigM0%2FpxlLoQt%2BFy40LVw1A94uvF%2BnlJuF2ktycijMV6QyeUHVjKW2sRzwp6yxdLh7m25VAmyWpgbUBaBg59%2FnZyOwbKuxCzv8y5PIM5jFnVz6bnoI1EcCRX8TC810sn9SILQ5umPxdEiV2TLTaxvCeGrbAiV6LEZPKK31T1SZw7J0%2Fvi3IJFiajTSjw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287785024137?_skw=boitier+pc&hash=item430152fa89:g:MNMAAeSw5QFrFqMq&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7luYjz8IcZ3gGTzNEwjySg1UgZTcYY3eSxQGFI%2F1WzKRsPvMJL1CPkz4P6QOPKuooMxhmW5ZkyNiO50QoLbfSDK8EUf3awGvp%2B6f3CRNW1ncLvxZ%2FrigM0%2FpxlLoQt%2BFy48rE0fxlWY3AjoYSd2JoKbahzB9JWD2C81tbozP6kmuUy%2Fdv6DaS8L2GLV31hFatFUOAlB0%2FKdHD0tVlV3nktiY9nnUaQsrw480O7KnXVd0sboGAmUi%2BZjqw6%2FxG8YwaCu5wyRI70lJdHaOpffeuiXTstg9S4Xud6L25fzQCmRuw%3D%3D",
    "posted_at": "2026-12-07T12:14:50+00:00"
   },
   {
@@ -525,24 +549,17 @@
    "posted_at": "2026-12-07T11:59:18+00:00"
   },
   {
-   "title": "Samsung RAM 8 Go DDR4 SDRAM DIMM PC4-3200AA M378A1G44AB0-CWE L47721-001",
-   "price_raw": "29.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206752896286?_skw=ddr4&hash=item30236ed51e:g:JyoAAeSwLTlrFp5D",
-   "posted_at": "2026-12-07T11:54:55+00:00"
-  },
-  {
    "title": "16 GO RAM  Portable DDR4 3200  SO-DIMM Mémoire pour Ordinateur Portable",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327496620148?_skw=ddr4&hash=item4c4051d874:g:I~MAAeSwPztrFp1m&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mqqyU4Ub2CX%2BMmYMIdx%2FBEj6MYOC7CRE%2FYX4ohbHTuEchpBFSUOO52euQV13kvbmyndCszgi2WvuyQTDgIZn4uOfZbrrIzN02SpjQpzcI%2FgpivT7%2BVF2drIJMftLn%2FG4zMhuKuzQQvIF0gDJKwIK%2FbLz%2ByY4O23VdG%2B6y3Z3itTe9qWl79DpoLG2givQVcyy7JQPMM8KroK9TJveUaCfwhds199%2FpxiU%2BcIOIDQslU9g8xMRVRdySP0Vualm26qKBKw1MVOQqV%2F7TLeeasV4X5",
+   "url": "https://www.ebay.fr/itm/327496620148?_skw=ddr4&hash=item4c4051d874:g:I~MAAeSwPztrFp1m&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mqqyU4Ub2CX%2BMmYMIdx%2FBEj6MYOC7CRE%2FYX4ohbHTuEchpBFSUOO52euQV13kvbmyndCszgi2WvuyQTDgIZn4uOfZbrrIzN02SpjQpzcI%2FgpivT7%2BVF2drIJMftLn%2FG4zOLsIs8onrO36cpVGN%2FCCeZrgiust8XXlaZuNbiakODbbLv0SOEAMPqZVH8JgGvouuc6fTe48vZVF53aJ3g8HVENpyQXfuMTzjKZz0YYf3oPE5Sz%2BPMLxzgPR%2F2xnI2PJpwLgSl3keTW%2FkZ1ycBsuZ",
    "posted_at": "2026-12-07T11:13:10+00:00"
   },
   {
    "title": "16 GO RAM  Portable DDR4 2666  SO-DIMM Mémoire pour Ordinateur Portable",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327496625932?_skw=ddr4&hash=item4c4051ef0c:g:i1UAAeSwvD5pihil&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kC5fj0FzuKGm4YclFF2HY4URXv0f5y6srCzADdLlnAyyCbxIitQcg7iT8MFw8DrkpZiWK33v%2F78hdXJRtk8JSPX33aWIu--4YScb3Rl0KfYOh91kBQwI1NBrVeBAZ9fkRqb4uiGtP55AqICBt8%2BAFxJ%2BVOjOUjYtUlU1jJsz47bvdKA51Je1EXq1RORnzSvS0KnZ%2FZmD%2F07dUYisZHnLiiwu7ZFC6TBXWmEY8QinTzDJJgp%2Fcj3fPKKLyAxS%2FAaq%2FUPEI3XeAbn2xyHgba25as",
+   "url": "https://www.ebay.fr/itm/327496625932?_skw=ddr4&hash=item4c4051ef0c:g:i1UAAeSwvD5pihil&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kC5fj0FzuKGm4YclFF2HY4URXv0f5y6srCzADdLlnAyyCbxIitQcg7iT8MFw8DrkpZiWK33v%2F78hdXJRtk8JSPX33aWIu--4YScb3Rl0KfYOh91kBQwI1NBrVeBAZ9fkS7eaTqcvzLP3jUNJ%2FUta1Pf3neN%2B0cRvmVgNoyuIqI%2Fkfh4MlmeCnMvLdX5C3WftT0LVzOVB%2F%2B%2B1z78dSAqEpcI3JAmca6HwGtq1DxGtlZKeEFmc1obR8xRSG46u9qKXNJipIxn8pa8eAdSlnsGpMA",
    "posted_at": "2026-12-07T11:14:51+00:00"
   },
   {
@@ -785,7 +802,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1651,
-  "models_with_reference": 75
+  "listings_seen": 1650,
+  "models_with_reference": 77
  }
 }
