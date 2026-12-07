@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T08:38:00Z",
+ "generated_at": "2026-12-07T09:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 350,
-   "last_ok": "2026-12-07T08:38:00.675211+00:00"
+   "last_ok": "2026-12-07T09:08:00.621576+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 387,
-   "last_ok": "2026-12-07T08:38:00.675211+00:00"
+   "items": 388,
+   "last_ok": "2026-12-07T09:08:00.621576+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 5,
-   "last_ok": "2026-12-07T08:38:00.675211+00:00"
+   "items": 62,
+   "last_ok": "2026-12-07T09:08:00.621576+00:00"
   }
  },
  "watchlist": [
@@ -40,40 +40,6 @@
   }
  ],
  "opportunities": [
-  {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 28.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 28.99,
-   "median_eur": 95.64,
-   "discount_pct": 69.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 29.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 29.99,
-   "median_eur": 95.64,
-   "discount_pct": 68.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
-  },
   {
    "title": "Carte mère Gigabyte B860M E - Micro-ATX, Socket LGA 1851, Intel Core Ultra Série 2, DDR5 8800 MHz (OC), 2× M.2 PCIe 4.0",
    "model": "MB:B860",
@@ -211,6 +177,23 @@
    "posted_at": "2026-12-03T15:17:42+00:00"
   },
   {
+   "title": "Mémoire PC RAM 16 Go (2x8Go) Netac Shadow 3 White - DDR4, 3200Mhz, CL16",
+   "model": "RAM:DDR4-16Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 98.69,
+   "shipping_eur": null,
+   "effective_eur": 98.69,
+   "median_eur": 137.5,
+   "discount_pct": 28.2,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "AliExpress",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981",
+   "posted_at": "2026-12-07T07:07:58+00:00"
+  },
+  {
    "title": "SK hynix SC311 512 Go SSD 2,5\" SATA III 7mm - Occasion testé",
    "model": "SSD:SATA-512Go",
    "category": "SSD",
@@ -226,6 +209,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407408229449?_skw=ssd&hash=item5edb6c3c49:g:~MMAAeSwQX1q50wL",
    "posted_at": "2026-12-03T15:18:34+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 69.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 69.99,
+   "median_eur": 95.64,
+   "discount_pct": 26.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "Barrette mémoire RAM 16 Go DDR4 3200 MHz – Samsung / SK Hynix – SO-DIMM",
@@ -260,23 +260,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/via-scalapay-ssd-interne-1-to-cusu-cv3500q-m2-2280-nvme-pcie-30-x4-3480001",
    "posted_at": "2026-12-07T07:29:46+00:00"
-  },
-  {
-   "title": "Mémoire PC RAM 16 Go (2x8Go) Netac Shadow 3 - DDR4, 3200Mhz, CL16",
-   "model": "RAM:DDR4-16Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 104.71,
-   "shipping_eur": null,
-   "effective_eur": 104.71,
-   "median_eur": 137.5,
-   "discount_pct": 23.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "AliExpress",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981",
-   "posted_at": "2026-12-07T07:07:58+00:00"
   },
   {
    "title": "Ecran PC 27\" Koorui G2741L - Dual Mode 4K UHD 3840x2160 at 160Hz et FHD at 320Hz, Fast IPS 1ms HDR 400, 2xHDMI 2.1 & DP 1.4",
@@ -485,6 +468,27 @@
  ],
  "unclassified": [
   {
+   "title": "Imprimante Laser Brother HL-L1240W Monochrome A4",
+   "price_raw": "94,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/imprimante-laser-brother-hl-l1240w-monochrome-a4-3480079",
+   "posted_at": "2026-12-07T08:46:08+00:00"
+  },
+  {
+   "title": "Lot de 4 cartes graphique AMD fire pro 2270",
+   "price_raw": "31.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/147717963991?_skw=carte+graphique&hash=item2264ad40d7:g:NV4AAeSw8DZqxQJM",
+   "posted_at": "2026-12-07T08:56:49+00:00"
+  },
+  {
+   "title": "Dynatron Q7 Ventirad Serveur 1U Intel LGA1700 LGA1851 150W Cuivre PWM 80mm",
+   "price_raw": "55.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137991276379?_skw=ventirad&hash=item2020ebc75b:g:MsgAAeSwyDxrFnKn",
+   "posted_at": "2026-12-07T08:50:25+00:00"
+  },
+  {
    "title": "Mini PC SOYO Y5 Plus - Intel Core i7-4650U jusqu'à 3.3 GHz, 8 Go DDR3, SSD M.2 128 Go, Wi-Fi double bande, double HDMI 4K, Windows 11 Pro",
    "price_raw": "91,87€",
    "source": "dealabs",
@@ -506,7 +510,7 @@
    "posted_at": "2026-12-07T08:29:45+00:00"
   },
   {
-   "title": "Tablette 11,2\" Redmi pad 7 - 8 go + 256 go",
+   "title": "Tablette 11,2\" Redmi pad 7 - 8 go + 256 go (216.71€ via Scalapay)",
    "price_raw": "236,71€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/redmi-pad-7-8go-256-3480064",
@@ -628,7 +632,7 @@
    "title": "Corsair iCUE? FRAME 4000D RS ARGB Boîtier PC ATX Mid-Tower Modulaire Blanc",
    "price_raw": "94.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307317593525?_skw=boitier+pc&hash=item478d8e55b5:g:HV8AAeSwQRBq6w4c&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nlDt--ON5oMiY96igqxxaEc5d8R%2F%2BTY8J%2BsIXspmVz8iumEZclEk%2B2EO2K1XEUfDmrX2lKv%2FqSTq%2FEeKFhGHl0UFkiPH1RiIfmwtvHW%2B44BtqAbJJcMSnqBqsxL7YsSCcrS75W4HjP0rbay6zDYg1Tr--CL%2BBmmGewPmpU%2BgOkwTQYTmOiZf8ishyjpJQeDrujz3sRjtHeOTUGJVJ8JKTtTI8ec0PIBSjU7SiRQHQqaj%2BqGe9MG5HA8RSM4rjgqY118uKcGX3L0ETRikwf5cVfLFlddC%2BJ4Cfjk%2FcUC2ToyQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/307317593525?_skw=boitier+pc&hash=item478d8e55b5:g:HV8AAeSwQRBq6w4c&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nlDt--ON5oMiY96igqxxaEc5d8R%2F%2BTY8J%2BsIXspmVz8iumEZclEk%2B2EO2K1XEUfDmrX2lKv%2FqSTq%2FEeKFhGHl0UFkiPH1RiIfmwtvHW%2B44BtqAbJJcMSnqBqsxL7YsSCeOduO2UvoY4%2BmgbmGrqdYkjWjkSMGm1dVO2i4UTbTyuAfQbl5E2eBtEVH%2FIn0dtsa5qzlZFJKZaWieGWsDxumlOSIf1F%2FKLHelSvkSc546mu%2B3c%2F1QgXyn0D5G1BDKe%2BPklSpYy1IH162b%2Fgam1uFbgOhxvhTA3PNkfjQUSHumyA%3D%3D",
    "posted_at": "2026-12-04T03:37:51+00:00"
   },
   {
@@ -754,14 +758,14 @@
    "title": "Processeur Intel Celeron G3900 SR2HV LGA1151 2,80 GHz 2 cœurs Skylake",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287783129528?_skw=processeur&hash=item43013611b8:g:rN4AAeSwPGtpKFfP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nxRltEAHU5AnoB6UY66waorxh4dS7LPPIk9LuWMAWO2EVUB%2BvWC%2BKOTGha%2BgEcgNK764EvShu5LORLhwhMalOV2rQLfaasJ8DQkzadSztR1RsGGSyOS4%2FzM%2FUT8oTg6GX7YCNVtZNeuplt%2F6tyfzuahJEa%2F9R4WBcJHYJZewArRSoMftdn2m6fPe3W8nuSPoO4Fks5HPQu%2FuT56QaCneCxusMEtCeIc0qDbW4jFjhZo09uWhzlxx82OcyCjVIEJPeIAR2d2%2B50fiOedGsf9V6%2BWSVQGq1qhszaizzJ494ltg%3D%3D",
+   "url": "https://www.ebay.fr/itm/287783129528?_skw=processeur&hash=item43013611b8:g:rN4AAeSwPGtpKFfP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nxRltEAHU5AnoB6UY66waorxh4dS7LPPIk9LuWMAWO2EVUB%2BvWC%2BKOTGha%2BgEcgNK764EvShu5LORLhwhMalOV2rQLfaasJ8DQkzadSztR1RsGGSyOS4%2FzM%2FUT8oTg6GVPJKcEQHfVB%2F8xQ50caRK%2B84pmOQObovZValfAtgYxRPggn%2FYTb4GQq47p%2BSm3gii2VFAjyUoA3ECtKIK11oCpiEWGMQKPk3a58xa62LDGSQ3Xy3EKHXy06YkruRDP%2FfzwEDX5EXmmMJnXVANiVCiI37iM5ZOL2Sk3GTXSCfIfGA%3D%3D",
    "posted_at": "2026-12-06T11:47:20+00:00"
   },
   {
    "title": "Mini clavier VicTsing AZERTY sans fil avec pavé tactile pour Smart TV / PC - Neu",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801010140657?_skw=clavier&hash=itemba7fecc5f1:g:VR8AAeSwfV1rFUcL&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k%2Fv6AGkhDTZvztVQAgi3BgOrysHYi4Q63uutJ%2BbolVpxse73yhJfL8s5toAvspgBQ4P65KJZUOwnSOFXs73SBQkv%2FzEUznJNxctcbaUHpx662mogG520jrpA%2BIGNGPoaNthwYWtpeKb1yS93e840%2FZrMsjub6U8S%2Fxqu91H3tgE7I%2BRuH1lkx%2Fzubct%2Bw9VPSxDR2e1I%2BQInSYmCBTQLmruPMY2h22DgVaFApiMzNUp0eoCoF3VMwXdqIMoehexVf%2BmVc8uuC6ZFpEWsrh64Wn",
+   "url": "https://www.ebay.fr/itm/801010140657?_skw=clavier&hash=itemba7fecc5f1:g:VR8AAeSwfV1rFUcL&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k%2Fv6AGkhDTZvztVQAgi3BgOrysHYi4Q63uutJ%2BbolVpxse73yhJfL8s5toAvspgBQ4P65KJZUOwnSOFXs73SBQkv%2FzEUznJNxctcbaUHpx662mogG520jrpA%2BIGNGPoaMUVNnyNtHZj26rw50FQuUSzDIHeru8tGhhtS2QlgCRo6pDGylH6PR86W2W232U7%2Fjvdx764snK1vj115MBGcCMm%2BOz%2Bb9ZqzUUwbTLltvsLKbsStgFBefLS9nLyJuuu8IKtvDGIfthuNhY1%2FE7q0Hw",
    "posted_at": "2026-12-06T11:31:17+00:00"
   },
   {
@@ -812,27 +816,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/317502860420?_skw=ventirad&hash=item49eca52c84:g:LkkAAeSwtexpOC~E",
    "posted_at": "2025-11-04T17:08:32+00:00"
-  },
-  {
-   "title": "RAM SK hynix 8 Go DDR4 PC4-2666V DIMM 288 broches - HMA81GU6JJR8N-VK",
-   "price_raw": "42.30 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407196781781?_skw=ddr4&hash=item5eced1ccd5:g:y4gAAeSwmElqnUM7",
-   "posted_at": "2026-09-06T10:42:50+00:00"
-  },
-  {
-   "title": "be quiet! Dark Rock Pro 5 | Ventirad double tour, socket Intel et AMD",
-   "price_raw": "104.32 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307219970566?_skw=ventirad&hash=item4787bcba06:g:TVsAAeSwyLNrE0Rj",
-   "posted_at": "2026-10-07T21:51:02+00:00"
-  },
-  {
-   "title": "PC Portable 16\" OLED HP OmniBook 3 NG AI PC 16-bz0049nfx - Snapdragon X, 8 Go RAM LPDDR5x, 256 Go SSD",
-   "price_raw": "529,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-16-oled-hp-omnibook-3-ng-ai-pc-16-bz0049nfx-snapdragon-x-8-go-ram-lpddr5x-256-go-ssd-3479279",
-   "posted_at": "2026-12-05T19:19:12+00:00"
   }
  ],
  "stats": {
