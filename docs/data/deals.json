@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T06:08:00Z",
+ "generated_at": "2026-12-07T06:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 346,
-   "last_ok": "2026-12-07T06:08:00.670927+00:00"
+   "items": 347,
+   "last_ok": "2026-12-07T06:38:00.682286+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 383,
-   "last_ok": "2026-12-07T06:08:00.670927+00:00"
+   "items": 384,
+   "last_ok": "2026-12-07T06:38:00.682286+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 3,
-   "last_ok": "2026-12-07T06:08:00.670927+00:00"
+   "items": 75,
+   "last_ok": "2026-12-07T06:38:00.682286+00:00"
   }
  },
  "watchlist": [
@@ -171,7 +171,7 @@
    "discount_pct": 31.5,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · loumii (98,9 %, 110 avis)",
+   "merchant": "eBay · loumii (99,0 %, 112 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407408228339?_skw=ssd&hash=item5edb6c37f3:g:O3EAAeSww4NrEpgK",
    "posted_at": "2026-12-03T15:17:42+00:00"
@@ -188,7 +188,7 @@
    "discount_pct": 27.1,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · loumii (98,9 %, 110 avis)",
+   "merchant": "eBay · loumii (99,0 %, 112 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407408229449?_skw=ssd&hash=item5edb6c3c49:g:~MMAAeSwQX1q50wL",
    "posted_at": "2026-12-03T15:18:34+00:00"
@@ -468,6 +468,20 @@
  ],
  "unclassified": [
   {
+   "title": "Amazon Basics Chargeur Mural USB C Nano GaN à Chargement Rapide, 120W, 3 Ports, Pour Ordinateurs Portables, Tablettes et Téléphones, Noir",
+   "price_raw": "23,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/amazon-basics-chargeur-mural-usb-c-nano-gan-a-chargement-rapide-120w-3-ports-pour-ordinateurs-portables-tablettes-et-telephones-noir-3479964",
+   "posted_at": "2026-12-07T06:32:52+00:00"
+  },
+  {
+   "title": "Souris sans fil Logitech G G502 X PLUS",
+   "price_raw": "89,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/logitech-g-g502-x-plus-3479918",
+   "posted_at": "2026-12-07T01:29:31+00:00"
+  },
+  {
    "title": "Carte graphique Nvidia Geforce GTX 1060 HP | GDDR5 192Bit | 3GB | 909616-001",
    "price_raw": "74.90 EUR",
    "source": "ebay",
@@ -492,7 +506,7 @@
    "title": "Corsair iCUE? FRAME 4000D RS ARGB Boîtier PC ATX Mid-Tower Modulaire Blanc",
    "price_raw": "94.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307317593525?_skw=boitier+pc&hash=item478d8e55b5:g:HV8AAeSwQRBq6w4c&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nlDt--ON5oMiY96igqxxaEc5d8R%2F%2BTY8J%2BsIXspmVz8iumEZclEk%2B2EO2K1XEUfDmrX2lKv%2FqSTq%2FEeKFhGHl0UFkiPH1RiIfmwtvHW%2B44BtqAbJJcMSnqBqsxL7YsSCfVdXsXQBtWBz8v4V%2BCw8AK3Mpv%2BE2xrh%2FIOxJeyz84MMpsYInpJjNcCVSa22UVW9i89DrAVzP6BpLW6EenSwD3FcNhNt%2BEoAyc8YiqaZ%2BC6xuapJnl8k%2Bxn60mAsIy8zZ130j%2BurJFCVGGH8HK2NN3GAsowOnLavHChLkrvwNGuA%3D%3D",
+   "url": "https://www.ebay.fr/itm/307317593525?_skw=boitier+pc&hash=item478d8e55b5:g:HV8AAeSwQRBq6w4c&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nlDt--ON5oMiY96igqxxaEc5d8R%2F%2BTY8J%2BsIXspmVz8iumEZclEk%2B2EO2K1XEUfDmrX2lKv%2FqSTq%2FEeKFhGHl0UFkiPH1RiIfmwtvHW%2B44BtqAbJJcMSnqBqsxL7YsSCfyYzyW15Kx%2B3R%2FWk5tcYM36jOAht%2FHnbZOonFNV0RhAzdtjeey3saHDKyvXC8DCmz4l%2BNhlpf%2FYGtI0OkDFqau8UCcvOONZIRaUq5kGnqz4omTYs1HzKzN9Lgnk6vlMKi0cdEhDcU2byRnTOXt0WDl1zNk5cQffdqx4dS1uw%2BmHw%3D%3D",
    "posted_at": "2026-12-04T03:37:51+00:00"
   },
   {
@@ -618,8 +632,15 @@
    "title": "Processeur Intel Celeron G3900 SR2HV LGA1151 2,80 GHz 2 cœurs Skylake",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287783129528?_skw=processeur&hash=item43013611b8:g:rN4AAeSwPGtpKFfP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nxRltEAHU5AnoB6UY66waorxh4dS7LPPIk9LuWMAWO2EVUB%2BvWC%2BKOTGha%2BgEcgNK764EvShu5LORLhwhMalOV2rQLfaasJ8DQkzadSztR1RsGGSyOS4%2FzM%2FUT8oTg6GX11gYF2A9bdDimMU%2BixELm8I3khWFI1mTT18P7HfLE%2Br0mE7S3Eyg3KOuhORmPYlHzsRRnF5IbCoCmr2xvx4Q9qnLwMGR0ONZsH1DMlsVvrXvkOhrp1V57WvqZSVWGmrC%2BuhRsMT2qBwfwr7OC%2FUKtdf04dYxFK9JluDLpgheRag%3D%3D",
+   "url": "https://www.ebay.fr/itm/287783129528?_skw=processeur&hash=item43013611b8:g:rN4AAeSwPGtpKFfP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nxRltEAHU5AnoB6UY66waorxh4dS7LPPIk9LuWMAWO2EVUB%2BvWC%2BKOTGha%2BgEcgNK764EvShu5LORLhwhMalOV2rQLfaasJ8DQkzadSztR1RsGGSyOS4%2FzM%2FUT8oTg6GW0DPkyCPskUN%2BlalId03AnLtLXa4GD9zvD83M2gOw%2BK0r2T5So5YQdf1hWOGZjeAbzpvkXD10UY%2B29YFqLqHQLguB7TkcOzeJee%2F%2Bbs5JKx9oybszC1HzyPTVL%2BJqfL8vPYnWYx3XTUe2tsBqBaJ7srkvx9NuAHGfH3Q2Jmcg8Uw%3D%3D",
    "posted_at": "2026-12-06T11:47:20+00:00"
+  },
+  {
+   "title": "Mini clavier VicTsing AZERTY sans fil avec pavé tactile pour Smart TV / PC - Neu",
+   "price_raw": "12.94 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801010140657?_skw=clavier&hash=itemba7fecc5f1:g:VR8AAeSwfV1rFUcL&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k%2Fv6AGkhDTZvztVQAgi3BgOrysHYi4Q63uutJ%2BbolVpxse73yhJfL8s5toAvspgBQ4P65KJZUOwnSOFXs73SBQkv%2FzEUznJNxctcbaUHpx662mogG520jrpA%2BIGNGPoaMGlDXkXPWkhpSSi8DVy%2B8zHHkgl6FZrZop1WkrijqE5b3if3pht2POL1TODi1%2B3Jr%2BV6dY5eUOlqfCvytBJSrIw5nvxz0W8uD1%2FkUNUJtz3mJMsJ40Op31SXsWNSEfOkDJdDPgbBgNfG8Y1owg2l59",
+   "posted_at": "2026-12-06T11:31:17+00:00"
   },
   {
    "title": "Boitier PC Corsair Frame 4000X RS ARGB - Noir",
@@ -655,13 +676,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/corsair-nautilus-360-rs-argb-liquid-cooling-360mm-3479435",
    "posted_at": "2026-12-06T08:43:13+00:00"
-  },
-  {
-   "title": "Barrette mémoire KINGSTON - KMKYF9-HYA - 8GB 1Rx8 PC4-2400T - SA1 - 11",
-   "price_raw": "39.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407352933660?_skw=ddr4&hash=item5ed8207d1c:g:uVUAAeSwZqVpuVX8&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDs%2FIPveG27UfWnx11Q6yxmXP2UKMC46t3IPKIfVP71o0NLdNj187Xr3RIP%2BEN0hL%2Ft8lBnhzE5bvt4QYmdsccft%2FZkx0rAdA%2Fwpi4EkMGn6yLKfrfuC9x6DgSv0Rxiopn7dwEeZ8v3Q6e%2B9TyHn0oiZ13zuCQB0dGOnsjwh%2BR2rshOAHEK5s8ZT8RTJ0NUQWG0reqv29k6zuhDXW3qiY%2F9hSzT0fMhsiRUuZLw21UX8AV4--AlOPC%2BrM3GSI024X1818v1OPGH%2FtEBBU%2BujgT",
-   "posted_at": "2026-11-10T12:11:11+00:00"
   },
   {
    "title": "PC Portable Gamer 16\" ASUS TUF Gaming A16 - WUXGA IPS, 144Hz, Ryzen 7 253, RTX 5070 8Go (115W), 16Go RAM, 512Go SSD, Sans OS",
@@ -709,7 +723,7 @@
    "title": "Processeurs CPU AMD - Socket 939 à AM3+",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mMqvTbzbbvBiyTMGUeHEdyjGQUJnqqRi7KQ%2FzCg3%2BKS3cuH5FzDxB4R%2BCABVQSmHXj0fTpxLB9SBv7xTThO5g5%2BcBwNoN%2FvprPbQjocph%2B220pPeriJDaQcQpQe3cH45bX02DaUgp8fRuA0iBep0XBYrrHEmJoox1Yr25b2ODzWb1%2Bf96pyZBkMTHoaw0z%2BHDsRKC1YkjCP%2BV77bbTr6BMfrQQphJ%2BxekvE9r888IJXZ8qr09ZkB7%2FhHdAJXnEMNXxhGG%2FEwZmp7vQBzRFH3bQ",
+   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mMqvTbzbbvBiyTMGUeHEdyjGQUJnqqRi7KQ%2FzCg3%2BKS3cuH5FzDxB4R%2BCABVQSmHXj0fTpxLB9SBv7xTThO5g5%2BcBwNoN%2FvprPbQjocph%2B220pPeriJDaQcQpQe3cH45Z8UO9SmJHsArJzwiygmScDlyNU6gtxLf7DeAnsUq1ERC0%2FHWJtFHyKB7MEbJH%2BeSR7%2Bz98so8MS9u2SQVPBhWUB7MAcIGh90jOpRtauOINLPWHXFZ%2BjuaKEGaTuAVe4SuKrQBAt97ANRbii5VH%2B79u",
    "posted_at": "2026-07-12T11:52:14+00:00"
   },
   {
@@ -802,24 +816,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/326906538630?_skw=carte+graphique&hash=item4c1d25ea86:g:6MEAAOSwjdhn8RHb",
    "posted_at": "2025-12-09T19:09:25+00:00"
-  },
-  {
-   "title": "Samsung Écran PC 27\" S27R650FDU IPS LED FHD 1920x1080 75Hz LS27R650FDUXEN",
-   "price_raw": "60.45 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880178426492?_skw=%C3%A9cran+pc&hash=itemcceeb8f27c:g:weEAAeSweXtrEHNE",
-   "posted_at": "2026-12-04T19:16:31+00:00"
-  },
-  {
-   "title": "Imprimante Thermique A4 D80 - Portable sans Encre, Gris (Remise Au Panier - Vendeur Tiers)",
-   "price_raw": "37,78€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-thermique-a4-d80-portable-sans-encre-gris-remise-au-panier-3478694",
-   "posted_at": "2026-12-04T17:21:09+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1598,
-  "models_with_reference": 76
+  "listings_seen": 1600,
+  "models_with_reference": 77
  }
 }
