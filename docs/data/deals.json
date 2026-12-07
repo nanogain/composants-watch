@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T03:08:00Z",
+ "generated_at": "2026-12-07T03:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 346,
-   "last_ok": "2026-12-07T03:08:00.663773+00:00"
+   "last_ok": "2026-12-07T03:38:00.628432+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 380,
-   "last_ok": "2026-12-07T03:08:00.663773+00:00"
+   "items": 381,
+   "last_ok": "2026-12-07T03:38:00.628432+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-07T03:08:00.663773+00:00"
+   "items": 74,
+   "last_ok": "2026-12-07T03:38:00.628432+00:00"
   }
  },
  "watchlist": [
@@ -158,23 +158,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
-  },
-  {
-   "title": "Carte graphique Gigabyte GeForce RTX 5060 Ti WINDFORCE Max OC 8G",
-   "model": "GPU:RTX 5060 Ti",
-   "category": "GPU",
-   "condition": "new",
-   "price_eur": 506.1,
-   "shipping_eur": null,
-   "effective_eur": 506.1,
-   "median_eur": 739.02,
-   "discount_pct": 31.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/gigabyte-geforce-rtx-5060-ti-windforce-max-oc-8g-3479904",
-   "posted_at": "2026-12-06T23:59:52+00:00"
   },
   {
    "title": "SSD Crucial BX500 480 Go 2,5\" SATA III 6Gb/s CT480BX500SSD1 – Testé",
@@ -471,7 +454,7 @@
    "title": "AMD Athlon 64 X2 4000+ AM2 2,1 GHz 65 W ADO4000IAA5DD Processeur Vintage",
    "price_raw": "11.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287781256475?_skw=processeur&hash=item4301197d1b:g:oBYAAeSwpctrE~W6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lsrqxcZ7WtqFfW02kYSO8ttprWr5aaHkFAvku7g7rS3ry8BCiBboJZi%2Bi9xIlt9Nxn2TWDptwx5HhYOOU8Jgph3Q81EJSyNGqmbEIFt%2BmbxN8nXe2da90elRXrFZWSaGiZs%2BFDNtVzDDzaMCbbR1uw48KiMQu82QDRYhGV%2FVzlpfXsCvLo9ilv9Enq7TvoBuRuvjNPoMMMIyJSTmiygmkrOHb%2FfUgQGCk1DIqyALfK464%2Fqy7UMS4Ap9S%2FTn%2Fuy7rDtAYuJJ6gD2ZchmQ31Xbqq8YCrj6kiSx118jiUebECw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287781256475?_skw=processeur&hash=item4301197d1b:g:oBYAAeSwpctrE~W6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lsrqxcZ7WtqFfW02kYSO8ttprWr5aaHkFAvku7g7rS3ry8BCiBboJZi%2Bi9xIlt9Nxn2TWDptwx5HhYOOU8Jgph3Q81EJSyNGqmbEIFt%2BmbxN8nXe2da90elRXrFZWSaGg6husKUoAfHXxqOcX2%2FzniWaRQPUAmYLByszZn8oQ9EGXqPg32ERKnR8X%2FFUV6B2rQx%2BV7dYhC0P15LFra%2B7AOXYNXj67tSMfdgZpDM8dq8KZQNMU1SgGMousH3yx9jJ%2BlNjwa2hyc%2BQNzweanK71TbsgxgUzv3%2FSLIczjQ8FUsw%3D%3D",
    "posted_at": "2026-12-05T11:40:26+00:00"
   },
   {
@@ -534,7 +517,7 @@
    "title": "Mémoire vive serveur Samsung 16 Go DDR4",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900151016187?_skw=ddr4&hash=itemd1952e7afb:g:1iQAAeSw~VprFaP1&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nCksPacI1BxNrcCNGGFLZHd%2FNsV0Lupsqijr2F0SNPD4drgIzh9BFRy4HDkXR%2BhdqQk%2BrwAslx71%2Fb3DeRdbJIbSipGtE2dOBvVcmrdRCGohZ7fXJdY6%2FXNPUaEAQIt3qilwxHtYNtk%2B8kc9tECcawU%2FZ8ExQkVK1Ixjg3z9TiEb1aec%2B5d2OgwntgTcS0i9REolTN0hH4rMo6HSFa%2Bq3ptyzTcovRIaW%2FFtZLlu1JjH%2B53WDjjksz4bksRCrznh7N1Mvw6qDk%2BUlDopEIaC5y",
+   "url": "https://www.ebay.fr/itm/900151016187?_skw=ddr4&hash=itemd1952e7afb:g:1iQAAeSw~VprFaP1&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nCksPacI1BxNrcCNGGFLZHd%2FNsV0Lupsqijr2F0SNPD4drgIzh9BFRy4HDkXR%2BhdqQk%2BrwAslx71%2Fb3DeRdbJIbSipGtE2dOBvVcmrdRCGohZ7fXJdY6%2FXNPUaEAQIt3p9DAATGhdnwKp0Vjs2O1mBh78wwRYyL7CZj%2B56RAxwc3YRQ5177jH8QWeOZ%2BIJ2q9iUMmdI7aIXfUgTJlw6uYHEeYwNdBuLeE210wFOPdFPtIFmPFLe3RmO1KqTfwyMqZ4liwV3NpFoPDRhY%2BNk%2Fnj",
    "posted_at": "2026-12-06T18:05:58+00:00"
   },
   {
@@ -653,14 +636,14 @@
    "title": "Processeur Intel Celeron G3900 SR2HV LGA1151 2,80 GHz 2 cœurs Skylake",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287783129528?_skw=processeur&hash=item43013611b8:g:rN4AAeSwPGtpKFfP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nxRltEAHU5AnoB6UY66waorxh4dS7LPPIk9LuWMAWO2EVUB%2BvWC%2BKOTGha%2BgEcgNK764EvShu5LORLhwhMalOV2rQLfaasJ8DQkzadSztR1RsGGSyOS4%2FzM%2FUT8oTg6GX3Gpx%2FFsoc%2FFQJwFkXrWO2uKXfeUl9dYI582wGAu5KMYEtqKoravT9E%2FBpOFJ8fC1lcenNXMJGaMoMgDQvKVNYmWF9GHTeeMrGVWGwBUVss%2FTxnkm9wMtlNoKOCHKDP6f3zxbRTjfX39hP7O8hUwZ3I4fWG9xI9ATld%2FOuTN3dOQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287783129528?_skw=processeur&hash=item43013611b8:g:rN4AAeSwPGtpKFfP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nxRltEAHU5AnoB6UY66waorxh4dS7LPPIk9LuWMAWO2EVUB%2BvWC%2BKOTGha%2BgEcgNK764EvShu5LORLhwhMalOV2rQLfaasJ8DQkzadSztR1RsGGSyOS4%2FzM%2FUT8oTg6GXrc5biaiL8lO4ENsvMd9kswssYrwnKYOBxdBiVGLNDbQdcQzCRlqagvtewL%2Fg49xw88WK4Qely12Qwq2KAU2CAjcoK6m%2BpDPk3fPcEmEO0ABapfKWe7nT3VSQdWpl5b2vco3k2545lVjJRVA7%2BOOwhuZjWPSie1i5Yh9gsdBCzCw%3D%3D",
    "posted_at": "2026-12-06T11:47:20+00:00"
   },
   {
    "title": "Mini clavier VicTsing AZERTY sans fil avec pavé tactile pour Smart TV / PC - Neu",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801010140657?_skw=clavier&hash=itemba7fecc5f1:g:VR8AAeSwfV1rFUcL&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k%2Fv6AGkhDTZvztVQAgi3BgOrysHYi4Q63uutJ%2BbolVpxse73yhJfL8s5toAvspgBQ4P65KJZUOwnSOFXs73SBQkv%2FzEUznJNxctcbaUHpx662mogG520jrpA%2BIGNGPoaOtAMqfER99gwWxkCGfaUH9ynWNZb3cAlzqDXAfffoSPSqO1EnwkDJuFjp9AchjImo%2BDxmf10OKl1Vl5oHY3qPopqbbUIKLCAArlLi%2BmTYnSM3xr5bAnkx2a%2BBvbSoDNPYjt6bfiQtPPg%2BwxK%2FEYQiv",
+   "url": "https://www.ebay.fr/itm/801010140657?_skw=clavier&hash=itemba7fecc5f1:g:VR8AAeSwfV1rFUcL&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k%2Fv6AGkhDTZvztVQAgi3BgOrysHYi4Q63uutJ%2BbolVpxse73yhJfL8s5toAvspgBQ4P65KJZUOwnSOFXs73SBQkv%2FzEUznJNxctcbaUHpx662mogG520jrpA%2BIGNGPoaOZl5ukBCsmpQVZlC5fcks6FbRZnWxltVfEyHxRFUhi6t983TU7i6MaMRo8MTVK%2B20kO2L3f1DAjySKUggEDsGXJCcIytX0UibhDHKDv3iYHbh5plaWa5vz5Zo61v%2Fn3QIRkftWbyo5%2B5j%2B7ujm3vL%2B",
    "posted_at": "2026-12-06T11:31:17+00:00"
   },
   {
@@ -744,7 +727,7 @@
    "title": "Processeurs CPU AMD - Socket 939 à AM3+",
    "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mMqvTbzbbvBiyTMGUeHEdyjGQUJnqqRi7KQ%2FzCg3%2BKS3cuH5FzDxB4R%2BCABVQSmHXj0fTpxLB9SBv7xTThO5g5%2BcBwNoN%2FvprPbQjocph%2B220pPeriJDaQcQpQe3cH45YijwYcJSICIGLk2b99OONUvgf%2FunoH8xDcBi6Wvx924Aqg%2FAIK615rFM5o30i9onFh2CPYCNrq1SGLVsKLjlHWJGMtDBaq3OQfr17SRILrlZxUdM3htdGHyVCwblUqF%2BeFPepM%2FzvQi%2FjPS0nxCYy9",
+   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mMqvTbzbbvBiyTMGUeHEdyjGQUJnqqRi7KQ%2FzCg3%2BKS3cuH5FzDxB4R%2BCABVQSmHXj0fTpxLB9SBv7xTThO5g5%2BcBwNoN%2FvprPbQjocph%2B220pPeriJDaQcQpQe3cH45YDRMeW6EPgNYLDoNoC0ydspiOX4QjCtcgEbhyiasr2KSLnShPy0d1gTPS0%2BfPKNDWv2XnA%2F0eXvDwXWxIg3%2F%2BX5wYTXhN3Lme0B7ee8P19QrE9wqOiIuN4MNn28UC8ifGgBj5RWi9KjWqqSx0b0t%2F8",
    "posted_at": "2026-07-12T11:52:14+00:00"
   },
   {
@@ -758,7 +741,7 @@
    "title": "Barrette mémoire PC portable DDR4 8Go RAM RAMAXEL RMSA3260ME78H9F-2666",
    "price_raw": "29.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168907305918?_skw=ddr4&hash=item2753a8f3be:g:F-sAAeSwEFZrFD5-&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kZdtl2aZtpDVLVdQlw%2FP9fK0C5joTk9PyVuWfOFX8Rhu4b%2BOG977ZTBJmo%2FrfOtxJtl9ps7yoIvWSSjqGxudgTsuMH6wJ99zsW7MCjJnUTa%2BLV%2BYfUjcwzuFFBoLkokdjzvezN3umo9INZY8tBYFxvLrTBTk0xCdAOZQK0XclhjHVIBn7%2Fa14EhwNOeT0rxRS30JaE6rqLzEYu833rtJpPmol8pGm%2BOquw0KFRNeOo20yCvZ1HjgucawKEitR6M1%2BGsKAxIn%2F0lcy5cG2gcDQZ",
+   "url": "https://www.ebay.fr/itm/168907305918?_skw=ddr4&hash=item2753a8f3be:g:F-sAAeSwEFZrFD5-&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kZdtl2aZtpDVLVdQlw%2FP9fK0C5joTk9PyVuWfOFX8Rhu4b%2BOG977ZTBJmo%2FrfOtxJtl9ps7yoIvWSSjqGxudgTsuMH6wJ99zsW7MCjJnUTa%2BLV%2BYfUjcwzuFFBoLkokdioYgAbie%2FXuartRBoO%2FwmFwjhd6hVr6rqSrMb1qGTGUD78pVOkggu1I9qpMFW3PfqVgWohhIDFOj2El9timhtlWbc2ZOuue6PTl85TitADXz1CfSdF15iKBk0m8rG4cyWmhgrulWh8f93LV%2FJJfKvf",
    "posted_at": "2026-12-05T16:41:16+00:00"
   },
   {
@@ -800,7 +783,7 @@
    "title": "Disque SSD Samsung PM851 mSATA 256G",
    "price_raw": "41.26 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/127866570634?_skw=ssd&hash=item1dc571078a:g:93QAAeSw3HxqBynR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l%2F2yfUIsCLBnyjAhcMNRf7HXCCg8Ggt3xXSOcMoc0cRrjZUBnqI4I%2FTcSkKcSJumvMWD9MxXyl3gbOzizrlb%2FCjVPdQLRx9oN%2Fx1whrgEAFE%2Fu%2BXNfYHP1hZWNVGlh6HNAZSSWvxx36B41%2FRIlCZXAviZ2OOllg%2BniF8ej%2FAt6Y1DAK2nih7qt2DupH5dcipja1HCrUocRRCTQpnLigMvTJqf%2BeDLphqL3hx63FCPjToH6ebCPUKLeheOk%2BNta9B1phaFaaBC1hQt2wAFF7TNX",
+   "url": "https://www.ebay.fr/itm/127866570634?_skw=ssd&hash=item1dc571078a:g:93QAAeSw3HxqBynR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7l%2F2yfUIsCLBnyjAhcMNRf7HXCCg8Ggt3xXSOcMoc0cRrjZUBnqI4I%2FTcSkKcSJumvMWD9MxXyl3gbOzizrlb%2FCjVPdQLRx9oN%2Fx1whrgEAFE%2Fu%2BXNfYHP1hZWNVGlh6HPrcP9eKO0NspV6R%2Bj0SuX6f%2FpqnsCWaZsQm9pdz%2BcBkJ%2BeZowLaMLIXawgNGN%2BvsNo7N3YWe%2Fr4HAl33YY5zSlUG6vhqO8%2F17U4h2Rh%2FZ0Rc2X%2BJRVgK4WHTj4x8vXoTi%2FbOSSLN3J74ZdS2hVbsny",
    "posted_at": "2026-05-15T14:14:42+00:00"
   },
   {
@@ -819,7 +802,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1611,
-  "models_with_reference": 78
+  "listings_seen": 1605,
+  "models_with_reference": 77
  }
 }
