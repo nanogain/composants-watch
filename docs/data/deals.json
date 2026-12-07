@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T15:38:00Z",
+ "generated_at": "2026-12-07T16:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 339,
-   "last_ok": "2026-12-07T15:38:00.675164+00:00"
+   "items": 337,
+   "last_ok": "2026-12-07T16:08:00.675257+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 392,
-   "last_ok": "2026-12-07T15:38:00.675164+00:00"
+   "items": 389,
+   "last_ok": "2026-12-07T16:08:00.675257+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-07T15:38:00.675164+00:00"
+   "items": 80,
+   "last_ok": "2026-12-07T16:08:00.675257+00:00"
   }
  },
  "watchlist": [
@@ -141,6 +141,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960231379225?_skw=carte+m%C3%A8re&hash=itemdf92401119:g:EVMAAeSwm~ZrDYqU",
    "posted_at": "2026-11-22T22:16:21+00:00"
+  },
+  {
+   "title": "SSD Interne M.2 NVMe CUSU CV3500Q - 1 To (via scalapay)",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 94.99,
+   "shipping_eur": null,
+   "effective_eur": 94.99,
+   "median_eur": 149.99,
+   "discount_pct": 36.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "AliExpress",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ssd-interne-m2-nvme-cusu-cv3500q-1-to-via-scalapay-3480461",
+   "posted_at": "2026-12-07T16:02:33+00:00"
   },
   {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
@@ -313,23 +330,6 @@
    "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
-   "title": "Ecran PC 27\" HKC - 320Hz, Fast IPS, QHD, 1440p, VESA (Vendeur Tiers)",
-   "model": "MON:27-QHD-320Hz",
-   "category": "MON",
-   "condition": "new",
-   "price_eur": 169.99,
-   "shipping_eur": null,
-   "effective_eur": 169.99,
-   "median_eur": 209.9,
-   "discount_pct": 19.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/hkc-ecran-pc-gamer-27-pouces-320hz-fast-ips-qhd-1440p-vesa-gaming-moniteur-3475522",
-   "posted_at": "2026-11-30T16:03:44+00:00"
-  },
-  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -434,6 +434,34 @@
  ],
  "unclassified": [
   {
+   "title": "Console Portable 7'' MSI Claw 7 AI+ A2VM-021FR - Intel Core Ultra 7 258V - 32GB LPDDR5x - SSD 512GB",
+   "price_raw": "691,82€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/console-portable-7-msi-claw-7-ai-a2vm-021fr-intel-core-ultra-7-258v-32gb-lpddr5x-ssd-512gb-3480447",
+   "posted_at": "2026-12-07T15:39:40+00:00"
+  },
+  {
+   "title": "PC portable 16\" Asus TUF 16 F16-TUF610JH-TU014W Full HD+ 144 Hz - Intel Core i5 16 Go RAM, 512 Go SSD, RTX 5050",
+   "price_raw": "1 119,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-gamer-asus-tuf-16-f16-tuf610jh-tu014w-16-full-hd-144-hz-intel-core-i5-16-go-ram-512-go-ssd-nvidia-geforce-rtx-5050-3480451",
+   "posted_at": "2026-12-07T15:47:42+00:00"
+  },
+  {
+   "title": "SK hynix 8 Go DDR4 SO-DIMM 260 broches PC4-2400T HMA81GS6AFR8N-UH",
+   "price_raw": "32.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206753363391?_skw=ddr4&hash=item302375f5bf:g:xjEAAeSweZpq4wnp",
+   "posted_at": "2026-12-07T15:59:59+00:00"
+  },
+  {
+   "title": "Micron 8 Go DDR4 SO-DIMM 260 broches PC4-3200AA MTA4ATF1G64HZ-3G2E2 MEMTEST OK",
+   "price_raw": "30.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206753373472?_skw=ddr4&hash=item3023761d20:g:miMAAeSw2KprBG12",
+   "posted_at": "2026-12-07T16:02:51+00:00"
+  },
+  {
    "title": "Carte graphique Msi GTX 1060 3 go OC",
    "price_raw": "47.45 EUR",
    "source": "ebay",
@@ -442,7 +470,7 @@
   },
   {
    "title": "Carte graphique MSI GeForce GT 730 N730K-2GD3H/LPV1",
-   "price_raw": "26.88 EUR",
+   "price_raw": "24.62 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/940151836534?_skw=carte+graphique&hash=itemdae56a8f76:g:VRIAAeSwiGZrFtB~",
    "posted_at": "2026-12-07T15:30:26+00:00"
@@ -542,8 +570,15 @@
    "title": "Samsung RAM 4 Go DDR4 SDRAM SO-DIMM 260 broches PC4-2400T M471A5244CB0-CRC",
    "price_raw": "13.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206752979616?_skw=ddr4&hash=item3023701aa0:g:PCgAAeSwnJ1rFqfl&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lN8pKxDUX5HkD0%2BE%2BQk5pHmGaZU902UY7uPFGdcMSHrAbksuqrhtTdUAE9Hr5ukHwUoW5WVnr3VIhQUFoIHcpWMf3IZvHQiRGO%2FW%2FP%2BoexW7UjGBNFi5BeAgdfoq%2FE8uXixshGlaZ1BZ6ZLk7fWNmtOjTuJvbPkNBO9rCpYc2zASEVvMUwqo1fEXHPjCdIsIvSwkxio1L1ff%2BEqyN0eODnaXo%2F4H1OhYgICYnV9gIFsZR2SqBU192%2BVtpyHPbtQS2u5AhKrSyrh1CfCnagFOeh",
+   "url": "https://www.ebay.fr/itm/206752979616?_skw=ddr4&hash=item3023701aa0:g:PCgAAeSwnJ1rFqfl&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lN8pKxDUX5HkD0%2BE%2BQk5pHmGaZU902UY7uPFGdcMSHrAbksuqrhtTdUAE9Hr5ukHwUoW5WVnr3VIhQUFoIHcpWMf3IZvHQiRGO%2FW%2FP%2BoexW7UjGBNFi5BeAgdfoq%2FE8uUvXWOrtMgiqnir0ix0lBmuQjia4DHNfCU0MzszEUD1JyZWCDvNKz9RFpz3bw0qYKUhXff4mknuFh0IrH9KyTFACi0aEukvGjl%2FRPPWdphKjch%2FVpIY5TQ2l0lvqiFWrtcAUM3YuEZoD1k939m221nf",
    "posted_at": "2026-12-07T12:36:38+00:00"
+  },
+  {
+   "title": "Carte Graphique Amd Radeon R5 430 2g",
+   "price_raw": "12.94 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/326551241742?_skw=carte+graphique&hash=item4c07f8840e:g:UgcAAOSwR-NoDK2W",
+   "posted_at": "2025-04-26T09:58:22+00:00"
   },
   {
    "title": "Kingston RAM 8 Go DDR4 SDRAM SO-DIMM 1x8 Go KCP421SS8/8 9905624-008.A00G",
@@ -570,14 +605,14 @@
    "title": "MSI MPG GUNGNIR 110R Boîtier PC Gaming ATX Moyen-Tour Verre Trempé ARGB",
    "price_raw": "127.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785029385?_skw=boitier+pc&hash=item4301530f09:g:91cAAeSwGl5rFqOs&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kPacrw%2Bpgv0znQn2y0pebLjoc%2BzzlnlufAwMHfE0AwPOcj0P5dgDwCDM2DpBePhzn0jcC8uCd7%2BNJSgxzDdWw1ZAsU3CqxetrNzZnuUrG6JzmmlGCr9yve8hkN251E60%2B7xvpHudMOMESreasBZU724yuPNJ6N97MtD7FNQSvcLSep0JEgfZzfrcbxeVS0fTC3ctfAjPmJZgwkB8xoYF%2FfqVbREImtRHp%2BvbOrQmAOo0eDmIqX%2BmNsaTbYFU4e0Mq%2F%2B8rn7D3%2FLUP6ibImjxlXW7FSrvrrpBovY55ez98Huw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287785029385?_skw=boitier+pc&hash=item4301530f09:g:91cAAeSwGl5rFqOs&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kPacrw%2Bpgv0znQn2y0pebLjoc%2BzzlnlufAwMHfE0AwPOcj0P5dgDwCDM2DpBePhzn0jcC8uCd7%2BNJSgxzDdWw1ZAsU3CqxetrNzZnuUrG6JzmmlGCr9yve8hkN251E60%2BcLlvDL9XURIfQVCqTpMoP33BECusVe%2FXmUbxiXWfOHul8eAf3njrQRm%2BWERYyLaOmOeXK8WfGb9QGs1MpEYmXYVfSttOG5zySybzNaPQDt2GaY6EEA9Xxj4RpKDQrBVHmPfmEkD%2BeYmrH0OwZLq7VVNrK3TpUF9qXItFKB41aZA%3D%3D",
    "posted_at": "2026-12-07T12:16:56+00:00"
   },
   {
    "title": "MUSETEX Boîtier PC Gamer ATX Mid Tower 7 Ventilateurs ARGB Verre Trempé Noir K2",
    "price_raw": "117.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785021834?_skw=boitier+pc&hash=item430152f18a:g:EnwAAeSwSkhrFqL0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nZm22%2FjrvCHNoQWcMpXr4vfDXLNXiMzh3BFcrsU%2Bn432trDRLMp45t3uyVZ7%2BhD%2BdSK0FjtuBJUxQ8vzo2WT7vQBS2WIREiD0Bdx9V3tlqDTF9hnsgSx48i2ytkwfA2dUhBsvwxzELFWxn%2Bb1oFcZ3sICVCVnO6Mebp8pNDO9SSgOXKqpZJ4hfQ5znfmKTeRowN5oRI%2BjISCXOWpHrHu27yOTu8t9%2F08UiJjVXNHJWquNRXdrcbY6TYMAt8kbQfuCmHYJ57Iu9ag%2FGH1NwZ5xxArEHrnpBdyfPKI%2BLXM68wQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287785021834?_skw=boitier+pc&hash=item430152f18a:g:EnwAAeSwSkhrFqL0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nZm22%2FjrvCHNoQWcMpXr4vfDXLNXiMzh3BFcrsU%2Bn432trDRLMp45t3uyVZ7%2BhD%2BdSK0FjtuBJUxQ8vzo2WT7vQBS2WIREiD0Bdx9V3tlqDTF9hnsgSx48i2ytkwfA2dWFmc3TBOmwNZzRJWmCOsXoVw6ZbD%2F6V4xg1Ud3D8qbuCrs7ROkqWzDtghBzYLJhxl705NV9OXcWTM2yMShiavs7MdLkmbBTlamsDZZRBNpd76WgbisGJMagKDaeZ%2BJ77t8qFc%2F4kX%2FeqU%2BZYZ%2Bhdmuu1iadOIVaeE7vTG2ZRIScg%3D%3D",
    "posted_at": "2026-12-07T12:13:51+00:00"
   },
   {
@@ -591,28 +626,28 @@
    "title": "Samsung RAM 8 Go DDR4 SDRAM DIMM PC4-2400T Non ECC M378A1K43CB2-CRC",
    "price_raw": "25.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206752906396?_skw=ddr4&hash=item30236efc9c:g:PdAAAeSwszVrFp9B&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7k27zUzw%2Bm3chNLWSrfE%2FAtFB0GzBTkP9lCEqIcBFzlZ8QLmfspYWJUp2T%2F62JwaBeRJ1dUMm90kPGyVZirbtG13%2FbEmDZmOKjDFC8wKd4HnpJQ2osb1EQmA3spbu1mYwyL9LexOpIK%2FOpPGj7YLqjzPkJymBz22Q9n1%2FS%2BRHOSxX2jT%2Bi3N6e6BY0RAl31AVm%2BqO5mLqcD9gFcRO2j6RzkX98kcYd2oKJwy0DOoqHAup2ZdMRAvgoHgELYZeIMoZzjV46liYYrIe2uiBfzowzY",
+   "url": "https://www.ebay.fr/itm/206752906396?_skw=ddr4&hash=item30236efc9c:g:PdAAAeSwszVrFp9B",
    "posted_at": "2026-12-07T11:59:18+00:00"
   },
   {
    "title": "Samsung RAM 8 Go DDR4 SDRAM DIMM PC4-3200AA M378A1G44AB0-CWE L47721-001",
    "price_raw": "29.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206752896286?_skw=ddr4&hash=item30236ed51e:g:JyoAAeSwLTlrFp5D&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kLZcoT2Nlw0PLWouLX0Xi8F0Ui%2FuuBp%2BWnBkwxeWRI2n1VzxleMZoLIUwgzh6nhpQYvQ4k582SNyK4TvvCGcEBJcQFAi7M%2FXV4s4%2BC9dJdxQLMtLwdIdmnhwwzCUagnY1VHQPIndeKBH3KkBt56SHrE7NV3NiHTRLczfubUktfHnQ2nmFL9t1oOha3IRjLB8M1wDbYx%2B1c78c25Q1zww8v%2FkOR9Q6zvqPNI8%2BOXHP1J54DBBXHQL6vXHiXKboAvrkiLWnHEwE4Okz%2Bf53lgkFS",
+   "url": "https://www.ebay.fr/itm/206752896286?_skw=ddr4&hash=item30236ed51e:g:JyoAAeSwLTlrFp5D&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kLZcoT2Nlw0PLWouLX0Xi8F0Ui%2FuuBp%2BWnBkwxeWRI2n1VzxleMZoLIUwgzh6nhpQYvQ4k582SNyK4TvvCGcEBJcQFAi7M%2FXV4s4%2BC9dJdxQLMtLwdIdmnhwwzCUagnY3SxqMxfyRtpagHN0OLYaL9s9o%2Fl%2BGUzAUxAw6nN4OFV2f3%2FmDPWKvckoObVpcWrM6BfbuSz2uP9pJ6jAn1mPaiwU%2FAjRz%2BuLTQOL8W8jyPPXMD20xM4J0BGFinHcVCGTawIs9m533%2BJD6jSTPx4bO5",
    "posted_at": "2026-12-07T11:54:55+00:00"
   },
   {
    "title": "16 GO RAM  Portable DDR4 3200  SO-DIMM Mémoire pour Ordinateur Portable",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327496620148?_skw=ddr4&hash=item4c4051d874:g:I~MAAeSwPztrFp1m&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mqqyU4Ub2CX%2BMmYMIdx%2FBEj6MYOC7CRE%2FYX4ohbHTuEchpBFSUOO52euQV13kvbmyndCszgi2WvuyQTDgIZn4uOfZbrrIzN02SpjQpzcI%2FgpivT7%2BVF2drIJMftLn%2FG4wQkINCw%2BA%2BxEQluJ5G4OWVXMEXvr%2FoTvSUmmfRG4kB8NNnt2dlh8C0TIM9emJxMPdLe4A5%2BCoqJdRHMZMZeRBXgTCZn6sAMVwkCmgL7H34PzH2YdJhD5lPDneKdVAhuL6O8UmHA0oFhR2b%2FyDvey63",
+   "url": "https://www.ebay.fr/itm/327496620148?_skw=ddr4&hash=item4c4051d874:g:I~MAAeSwPztrFp1m&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mqqyU4Ub2CX%2BMmYMIdx%2FBEj6MYOC7CRE%2FYX4ohbHTuEchpBFSUOO52euQV13kvbmyndCszgi2WvuyQTDgIZn4uOfZbrrIzN02SpjQpzcI%2FgpivT7%2BVF2drIJMftLn%2FG4z4FeRQ3T24yIp9QkAsmrbxL5crPRrwS5%2BR%2BowVUjcXmZClP9uTvbstUS9oYxWxtlDUMObPKW%2B8e17ZBcU58GT4gqW1wZ25cdcQp7%2Bc8hPTpPcdgV1qF3T7Ngvq3MXxaJuqQxna1C2k7zgFLDMRzyl0",
    "posted_at": "2026-12-07T11:13:10+00:00"
   },
   {
    "title": "16 GO RAM  Portable DDR4 2666  SO-DIMM Mémoire pour Ordinateur Portable",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327496625932?_skw=ddr4&hash=item4c4051ef0c:g:i1UAAeSwvD5pihil&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kC5fj0FzuKGm4YclFF2HY4URXv0f5y6srCzADdLlnAyyCbxIitQcg7iT8MFw8DrkpZiWK33v%2F78hdXJRtk8JSPX33aWIu--4YScb3Rl0KfYOh91kBQwI1NBrVeBAZ9fkR85sElm9dXlDXEfiuHDwzI%2FIDpyusG4yUzFCgA5%2BNtgZYiQ%2BTSoMIiaQgTP%2FoIQj3id1zJprcDHkVd5uAi0fcX3A5PykdsQ78o9ij%2BLU4sINStdtJ0BQh%2BS425ciLD46xWpHzPC%2BRgSDfQ3LXmZcTp",
+   "url": "https://www.ebay.fr/itm/327496625932?_skw=ddr4&hash=item4c4051ef0c:g:i1UAAeSwvD5pihil&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kC5fj0FzuKGm4YclFF2HY4URXv0f5y6srCzADdLlnAyyCbxIitQcg7iT8MFw8DrkpZiWK33v%2F78hdXJRtk8JSPX33aWIu--4YScb3Rl0KfYOh91kBQwI1NBrVeBAZ9fkS%2FgXVS9UVl4XUNhCYAAdae2awBz9qjgfbji6DjjU1vZ%2FtJMA%2FdSFtyBZTmSY8fDyEtLNXz5X1Th5Or%2FVwnsqZI9Knxa7GVifcscTANrkVe8Tm%2BiIvvQc6RnbFeh1sq7lUBEOEyx1lAsBcIF4GDzPHx",
    "posted_at": "2026-12-07T11:14:51+00:00"
   },
   {
@@ -747,45 +782,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/mini-pc-soyo-y5-plus-intel-core-i7-4650u-jusqua-33-ghz-8-go-ddr3-ssd-m2-128-go-wi-fi-double-bande-double-hdmi-4k-windows-11-pro-3480046",
    "posted_at": "2026-12-07T08:08:09+00:00"
-  },
-  {
-   "title": "[Via Scalapay] Tablette 11\" Samsung Galaxy Tab A11+ WiFi 8 + 256 Go gris - LCD 90 Hz, 7040 mAh, charge 25W, 4 haut-parleurs Dolby Atmos",
-   "price_raw": "180,78€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/via-scalapay-tablette-11-samsung-galaxy-tab-a11-wifi-8-256-go-gris-lcd-90-hz-7040-mah-charge-25w-4-haut-parleurs-dolby-atmos-3480068",
-   "posted_at": "2026-12-07T08:34:05+00:00"
-  },
-  {
-   "title": "Routeur Tenda 4G LTE, Cat4 Carte SIM Nano, WiFi N300 2,4 GHz 4G03 Pro V2.0",
-   "price_raw": "37,89€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tenda-routeur-4g-lte-cat4-carte-sim-nano-wifi-n300-24-ghz-4g03-pro-v20-3480066",
-   "posted_at": "2026-12-07T08:29:45+00:00"
-  },
-  {
-   "title": "Tablette 11,2\" Xiaomi pad 7 - 8 go + 256 go (216.71€ via Scalapay)",
-   "price_raw": "236,71€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/redmi-pad-7-8go-256-3480064",
-   "posted_at": "2026-12-07T08:29:09+00:00"
-  },
-  {
-   "title": "Appareil Photo numérique instantané Instax Mini LiPlay+ Hybride - Avec imprimante Photo",
-   "price_raw": "149,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/instax-mini-liplay-appareil-photo-numerique-instantane-hybride-et-imprimante-photo-3480058",
-   "posted_at": "2026-12-07T08:26:59+00:00"
-  },
-  {
-   "title": "Souris sans fil Logitech MX Vertical - Ergonomique (via 40€ fidélité et 15€ ODR)",
-   "price_raw": "24,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-logitech-mx-vertical-ergonomique-via-40eur-fidelite-et-15eur-odr-3480041",
-   "posted_at": "2026-12-07T08:05:04+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1659,
-  "models_with_reference": 77
+  "listings_seen": 1663,
+  "models_with_reference": 79
  }
 }
