@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T10:38:00Z",
+ "generated_at": "2026-12-07T11:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 349,
-   "last_ok": "2026-12-07T10:38:00.672841+00:00"
+   "items": 348,
+   "last_ok": "2026-12-07T11:08:00.672042+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 386,
-   "last_ok": "2026-12-07T10:38:00.672841+00:00"
+   "items": 387,
+   "last_ok": "2026-12-07T11:08:00.672042+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 35,
-   "last_ok": "2026-12-07T10:38:00.672841+00:00"
+   "items": 6,
+   "last_ok": "2026-12-07T11:08:00.672042+00:00"
   }
  },
  "watchlist": [
@@ -40,6 +40,40 @@
   }
  ],
  "opportunities": [
+  {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 28.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 28.99,
+   "median_eur": 95.64,
+   "discount_pct": 69.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 29.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 29.99,
+   "median_eur": 95.64,
+   "discount_pct": 68.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
+  },
   {
    "title": "Carte mère Gigabyte B860M E - Micro-ATX, Socket LGA 1851, Intel Core Ultra Série 2, DDR5 8800 MHz (OC), 2× M.2 PCIe 4.0",
    "model": "MB:B860",
@@ -109,23 +143,6 @@
    "posted_at": "2026-12-02T13:26:18+00:00"
   },
   {
-   "title": "Kit Dual Channel 2 barrettes de RAM Corsair Vengeance LPX Series Low Profile 32 Go (2 x 16 Go) DDR4 3600 MHz CL18",
-   "model": "RAM:DDR4-32Go-3600",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 244.99,
-   "shipping_eur": null,
-   "effective_eur": 244.99,
-   "median_eur": 401.9,
-   "discount_pct": 39.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Rue du Commerce",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/corsair-vengeance-lpx-series-low-profile-32-go-2-x-16-go-ddr4-3600-mhz-cl18-3475251",
-   "posted_at": "2026-11-30T10:45:49+00:00"
-  },
-  {
    "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
    "model": "MB:B450",
    "category": "MB",
@@ -154,7 +171,7 @@
    "discount_pct": 33.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · tcorporationfr (98,5 %, 1 056 avis)",
+   "merchant": "eBay · tcorporationfr (98,7 %, 1 056 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
@@ -209,23 +226,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407408229449?_skw=ssd&hash=item5edb6c3c49:g:~MMAAeSwQX1q50wL",
    "posted_at": "2026-12-03T15:18:34+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 69.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 69.99,
-   "median_eur": 95.64,
-   "discount_pct": 26.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "Barrette mémoire RAM 16 Go DDR4 3200 MHz – Samsung / SK Hynix – SO-DIMM",
@@ -345,6 +345,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
    "posted_at": "2026-09-12T22:24:41+00:00"
+  },
+  {
+   "title": "Corsair Vengeance RGB Pro 32Go (2x16Go) DDR4-3600 DIMM RGB CMW32GX4M2C3600C18",
+   "model": "RAM:DDR4-32Go-3600",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 182.7,
+   "shipping_eur": 2.78,
+   "effective_eur": 185.48,
+   "median_eur": 234.1,
+   "discount_pct": 20.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · miss-yoshie (100,0 %, 424 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168910961552?_skw=ddr4&hash=item2753e0bb90:g:btYAAeSwo9prFo1M",
+   "posted_at": "2026-12-07T10:45:57+00:00"
   },
   {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
@@ -485,6 +502,34 @@
  ],
  "unclassified": [
   {
+   "title": "[Via Scalapay] Mini PC Firebat F1P - Ryzen 7 H255 8C/16T jusqu'à 4.9 GHz, Radeon 780M, 16 Go LPDDR5, SSD 512 Go, USB4, Wi-Fi 6, Win11 Pro",
+   "price_raw": "307,23€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/via-scalapay-mini-pc-firebat-f1p-ryzen-7-h255-8c16t-jusqua-49-ghz-radeon-780m-16-go-lpddr5-ssd-512-go-usb4-wi-fi-6-win11-pro-3480216",
+   "posted_at": "2026-12-07T11:01:42+00:00"
+  },
+  {
+   "title": "Dynatron K2 Ventirad Serveur 1U Intel LGA1150 1151 1155 1156 1200 125W PWM",
+   "price_raw": "53.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137991407932?_skw=ventirad&hash=item2020edc93c:g:STgAAeSw-ONrFpCx",
+   "posted_at": "2026-12-07T10:57:31+00:00"
+  },
+  {
+   "title": "Dynatron K199 Ventirad Processeur Intel LGA 115X/1200 Serveur 1U PWM 125W",
+   "price_raw": "53.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137991371456?_skw=ventirad&hash=item2020ed3ac0:g:njMAAeSwRelrFoh8",
+   "posted_at": "2026-12-07T10:20:49+00:00"
+  },
+  {
+   "title": "Dynatron K985 Ventirad Serveur 3U Intel LGA1150 1151 1155 1156 1200 PWM 92mm",
+   "price_raw": "52.79 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137991399606?_skw=ventirad&hash=item2020eda8b6:g:sxkAAeSwCBBrFo4C",
+   "posted_at": "2026-12-07T10:44:43+00:00"
+  },
+  {
    "title": "Tablette 11,5\" Honor Pad X9a - 6/128 Go, WiFi, Gris, Version Mondiale",
    "price_raw": "139,39€",
    "source": "dealabs",
@@ -518,13 +563,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-logitech-signature-m650-l-grande-taille-rose-blanc-ou-noir-3480140",
    "posted_at": "2026-12-07T09:37:10+00:00"
-  },
-  {
-   "title": "Carte-mère MSI GF63 MS-16GR1 i7 8750H GTX 1050ti 4GB GDDR5 fonctionnel ",
-   "price_raw": "192.06 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/940151150659?_skw=carte+m%C3%A8re&hash=itemdae5601843:g:X9wAAeSweXtrFn~s",
-   "posted_at": "2026-12-07T09:46:10+00:00"
   },
   {
    "title": "Dynatron J12 Ventirad Serveur 3U AMD EPYC Genoa SP5 PWM 80mm Cuivre Aluminium",
@@ -689,7 +727,7 @@
   },
   {
    "title": "Processeur Intel Pentium Gold G7400 (3,7 Ghz) LGA 1700",
-   "price_raw": "35.02 EUR",
+   "price_raw": "41.26 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/940150667840?_skw=processeur&hash=itemdae558ba40:g:m2QAAeSwSkhrFi2b",
    "posted_at": "2026-12-07T03:54:01+00:00"
@@ -705,7 +743,7 @@
    "title": "Corsair iCUE? FRAME 4000D RS ARGB Boîtier PC ATX Mid-Tower Modulaire Blanc",
    "price_raw": "94.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307317593525?_skw=boitier+pc&hash=item478d8e55b5:g:HV8AAeSwQRBq6w4c&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nlDt--ON5oMiY96igqxxaEc5d8R%2F%2BTY8J%2BsIXspmVz8iumEZclEk%2B2EO2K1XEUfDmrX2lKv%2FqSTq%2FEeKFhGHl0UFkiPH1RiIfmwtvHW%2B44BtqAbJJcMSnqBqsxL7YsSCeeQS6wisi7fqeCm5kLUIBjtATzMYnGG%2Fat%2FMqMgD1W5OmyE8l9zVSqUeKf%2Ft6KJ8os1Ut%2BDpmWVxVxrfSH4dYBLVQ4%2BlkytzOpOBv8c%2BHVZdc05HXPp2d%2BtRuxBVvqx1W1s8hySUK%2BlvM1OlQFSMtE6I%2FT4xU0LR1Zy154njbX3A%3D%3D",
+   "url": "https://www.ebay.fr/itm/307317593525?_skw=boitier+pc&hash=item478d8e55b5:g:HV8AAeSwQRBq6w4c&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nlDt--ON5oMiY96igqxxaEc5d8R%2F%2BTY8J%2BsIXspmVz8iumEZclEk%2B2EO2K1XEUfDmrX2lKv%2FqSTq%2FEeKFhGHl0UFkiPH1RiIfmwtvHW%2B44BtqAbJJcMSnqBqsxL7YsSCdfxY1UDCM9%2BN12qp%2Fx%2FU3rMWL995P6gamNv8njSt0NrwQ3IYSJfTtr1e3fhz2P%2Br%2FU7JLaSiYuxMTsbNqbBRL2aD6QtVYNAb%2FMgzy9YKrvix8xvwiKUIzQQNQpObcyYAT%2FLz%2FiSJ1O2onVWQNfGVSR2dZR5V1YChFniGveubTHag%3D%3D",
    "posted_at": "2026-12-04T03:37:51+00:00"
   },
   {
@@ -812,31 +850,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/eoiwuy-support-ordinateur-portable-rotation-360-3479548",
    "posted_at": "2026-12-06T12:04:08+00:00"
-  },
-  {
-   "title": "Caméra de surveillance intérieure 2K TP-Link Tapo TC71 - 3MP, Motorisée 360°, Vision nocturne",
-   "price_raw": "19,90€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/camera-de-surveillance-interieure-2k-tp-link-tapo-tc71-3mp-motorisee-360-vision-nocturne-3479543",
-   "posted_at": "2026-12-06T11:58:03+00:00"
-  },
-  {
-   "title": "Ecran PC 24,5\" Lenovo Legion 25-10 - IPS, 320Hz, HDMI 2.1, DP 1.4, AMD FreeSync Premium",
-   "price_raw": "109,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-pc-lenovo-legion-25-10-ips-320hz-hdmi-21-dp-14-amd-freesync-premium-3479534",
-   "posted_at": "2026-12-06T11:38:14+00:00"
-  },
-  {
-   "title": "Processeur Intel Celeron G3900 SR2HV LGA1151 2,80 GHz 2 cœurs Skylake",
-   "price_raw": "12.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287783129528?_skw=processeur&hash=item43013611b8:g:rN4AAeSwPGtpKFfP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nxRltEAHU5AnoB6UY66waorxh4dS7LPPIk9LuWMAWO2EVUB%2BvWC%2BKOTGha%2BgEcgNK764EvShu5LORLhwhMalOV2rQLfaasJ8DQkzadSztR1RsGGSyOS4%2FzM%2FUT8oTg6GV0dfmqP7sjmoGpe6XY5ePMo8WvI9KYXyuKeVlIjdHWFBqdasldBCANwRDsK%2BX8T%2F5tnysAKYPIgpwXw%2BxifpxQurWrEBgrUoQLOCm3zT4EPc15S6tECyz5AeZUNaXe%2FYrKfk2m6foB%2FhCzbgFN6NzrAJ61%2Bjdzj73dTrLITX1YYQ%3D%3D",
-   "posted_at": "2026-12-06T11:47:20+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1622,
+  "listings_seen": 1626,
   "models_with_reference": 76
  }
 }
