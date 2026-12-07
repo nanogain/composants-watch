@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T18:08:00Z",
+ "generated_at": "2026-12-07T18:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 336,
-   "last_ok": "2026-12-07T18:08:00.627763+00:00"
+   "last_ok": "2026-12-07T18:38:00.683649+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 389,
-   "last_ok": "2026-12-07T18:08:00.627763+00:00"
+   "items": 396,
+   "last_ok": "2026-12-07T18:38:00.683649+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 3,
-   "last_ok": "2026-12-07T18:08:00.627763+00:00"
+   "items": 63,
+   "last_ok": "2026-12-07T18:38:00.683649+00:00"
   }
  },
  "watchlist": [
@@ -73,6 +73,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-238-ochama-w2427sg-full-hd-ips-100-hzfiltre-lumiere-bleue-bordures-fines-3480337",
    "posted_at": "2026-12-07T13:25:02+00:00"
+  },
+  {
+   "title": "SSD interne Lexar NM620 256 Go M.2 2280 NVMe PCIe Gen3x4 (3500 Mo/s en lecture)",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 42.99,
+   "shipping_eur": null,
+   "effective_eur": 42.99,
+   "median_eur": 85.22,
+   "discount_pct": 49.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Amazon",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ssd-interne-lexar-nm620-256-go-m2-2280-nvme-pcie-gen3x4-3500-mos-en-lecture-3480559",
+   "posted_at": "2026-12-07T18:32:20+00:00"
   },
   {
    "title": "SSD 2 To Lexar NM710 M.2 2280 NVMe PCIe 4.0 x4 – Santé 100 % CrystalDiskInfo",
@@ -611,6 +628,13 @@
    "posted_at": "2026-12-07T16:25:24+00:00"
   },
   {
+   "title": "SK hynix 16 Go DDR4 SDRAM SO-DIMM PC4-3200AA HMAA2GS6CJR8N-XN",
+   "price_raw": "63.10 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/117560744486?_skw=ddr4&hash=item1b5f2a9a26:g:XygAAeSwUHprFt0~",
+   "posted_at": "2026-12-07T16:23:12+00:00"
+  },
+  {
    "title": "Kingston 8 Go DDR4 SDRAM SO-DIMM PC4-2666V 1 module 9995624-060.A00G MEMTEST OK",
    "price_raw": "30.00 EUR",
    "source": "ebay",
@@ -740,28 +764,21 @@
    "title": "Samsung RAM 8 Go DDR4 SDRAM SO-DIMM PC4-2666V M471A1K43CB1-CTD",
    "price_raw": "27.20 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753005931?_skw=ddr4&hash=item302370816b:g:Te0AAeSwniBrFqzM&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lkHAej5Wd4qPzxk%2FN2j0IC%2BKP%2FLG9R1XEtCE8Uz6r1yvgg6lDuLGhJTiFx718F9IQjZ1dTOwBLOu62LglxlgE4ymQ0L7LYt89TxcnY%2FidBprvnseC%2FOqHyq5CdUhQ9YT14Culx%2BgCuOPZT5uIDh3u3mzf0la7jgrwEmK5pz1dBw7S0l6Ipa0e%2Bf7HKss595kwerKae3RRynTu0WVnCBHBMTOW8HczhjlHJeTA1T5VcokRweAZpZ1sJlwYO66xmRz%2BXDIFH%2BrS%2BT0XKVbaxaCjV",
+   "url": "https://www.ebay.fr/itm/206753005931?_skw=ddr4&hash=item302370816b:g:Te0AAeSwniBrFqzM&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lkHAej5Wd4qPzxk%2FN2j0IC%2BKP%2FLG9R1XEtCE8Uz6r1yvgg6lDuLGhJTiFx718F9IQjZ1dTOwBLOu62LglxlgE4ymQ0L7LYt89TxcnY%2FidBprvnseC%2FOqHyq5CdUhQ9YT3EMrCu3DUJqKU394X8%2FKgZ1mWZJloiaiOdDJEJUl%2FIeE%2Bw0dxIKkHVbdYhPJOnHJfh3KAvuQsJxnEK8EpF1%2ByEZ8nuiF1RlNNQyMma8sivtT3f1pTG9A111mWasWeG09ooWYS8dfpQ4HuO9oBY8tdx",
    "posted_at": "2026-12-07T12:56:36+00:00"
   },
   {
    "title": "Ramaxel RAM 4 Go DDR4 SDRAM DIMM PC4-2400T 1Rx8 288 broches 01AG804",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753017104?_skw=ddr4&hash=item302370ad10:g:UzMAAeSwh95rFq0a",
+   "url": "https://www.ebay.fr/itm/206753017104?_skw=ddr4&hash=item302370ad10:g:UzMAAeSwh95rFq0a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kaUk2vTm%2F07dYy4J9hpmGEU4Sa4Vi7GCwRafeBJi3Q61iVO8E8Vkc8Mpz6VMaUITo9dXHuOC4hSnZb0EEhMS9j9wU6dHzYWECwqCHRKR%2BQbOahzqCFbwpcPZp1O0pZ1DNt1EEMebTlQ8X2yg3fqRnKgM3u%2FD%2BIn98vFvNLd2b5lbzPUgOjIShHkjb7RcePGpx3mVMJ644toM3ug0BMTuw%2F998C7ieuQ9Gv14STZkuBksMbMlufTJGTmAlo6q5Gyvs2Lh4H9vrg325v%2B71UqQHq",
    "posted_at": "2026-12-07T12:58:58+00:00"
-  },
-  {
-   "title": "Carte Graphique Amd Radeon R5 430 2g",
-   "price_raw": "12.94 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/326551241742?_skw=carte+graphique&hash=item4c07f8840e:g:UgcAAOSwR-NoDK2W",
-   "posted_at": "2025-04-26T09:58:22+00:00"
   },
   {
    "title": "Kingston RAM 8 Go DDR4 SDRAM SO-DIMM 1x8 Go KCP421SS8/8 9905624-008.A00G",
    "price_raw": "25.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206752964980?_skw=ddr4&hash=item30236fe174:g:KuYAAeSw7n9rFqZt",
+   "url": "https://www.ebay.fr/itm/206752964980?_skw=ddr4&hash=item30236fe174:g:KuYAAeSw7n9rFqZt&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mvVJ4lyB1ib%2BFcpjCqgPMceqUciOXJrB52Dl2qEsPY7cUvLXKUn%2FyeeqJFXKnXwkCsAPPkSuSJovrmzLtV0DaULRo7vezDLY1VNWFJvZL0ygkQamVBaEqRo8PzsyZ%2B8tTGXQfo93BSXJdkiDXZGGfV3LD6l18bqZ18yb9iS2vNc5F--N19WC8T6lYhMJGUXaVM84CNnCkxLAE2xh0I1dAMuiMaz2bAUFBDbEp%2BQVpL9LgFUEL5ovy3dcSUChPIGz2e1QtTcc9RDwr7ioUpzJvS",
    "posted_at": "2026-12-07T12:30:13+00:00"
   },
   {
@@ -775,14 +792,14 @@
    "title": "MSI MPG GUNGNIR 110R Boîtier PC Gaming ATX Moyen-Tour Verre Trempé ARGB",
    "price_raw": "127.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785029385?_skw=boitier+pc&hash=item4301530f09:g:91cAAeSwGl5rFqOs&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kPacrw%2Bpgv0znQn2y0pebLjoc%2BzzlnlufAwMHfE0AwPOcj0P5dgDwCDM2DpBePhzn0jcC8uCd7%2BNJSgxzDdWw1ZAsU3CqxetrNzZnuUrG6JzmmlGCr9yve8hkN251E608TqWJdUMYVRw3rio3hDIjujY4e%2B5UujSDawvYlBWdapD%2F8p1KycYJgMYAoHxMvUoi9FrrJNSvpHr1%2BrnyOLL9%2BVqDv34Aeimmx%2FoJJ6y5Ux4GcJGc5FgJAX9oxB8%2BruowYGXi0tVXQLBbZ2y%2BMfiLNhunNhBxIOlDvrJr1aVEyNA%3D%3D",
+   "url": "https://www.ebay.fr/itm/287785029385?_skw=boitier+pc&hash=item4301530f09:g:91cAAeSwGl5rFqOs&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kPacrw%2Bpgv0znQn2y0pebLjoc%2BzzlnlufAwMHfE0AwPOcj0P5dgDwCDM2DpBePhzn0jcC8uCd7%2BNJSgxzDdWw1ZAsU3CqxetrNzZnuUrG6JzmmlGCr9yve8hkN251E60%2BIkrn%2FSUGluuanBwLRLW7kIWjNU034tqhE88XO1eN2H7keA6uQbzYLYahyeXxLo0Mu4lURywyZ1AENgS9OJ9b144QIfIERt7GsnU%2BwwsoyOQLa2sanymLpNoAFHTqCJ4AWVvdRPGO%2FSy7rZLX7eVr1q17p71DGgpBV9SEWvE%2BN1A%3D%3D",
    "posted_at": "2026-12-07T12:16:56+00:00"
   },
   {
    "title": "MUSETEX Boîtier PC Gamer ATX Mid Tower 7 Ventilateurs ARGB Verre Trempé Noir K2",
    "price_raw": "117.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785021834?_skw=boitier+pc&hash=item430152f18a:g:EnwAAeSwSkhrFqL0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nZm22%2FjrvCHNoQWcMpXr4vfDXLNXiMzh3BFcrsU%2Bn432trDRLMp45t3uyVZ7%2BhD%2BdSK0FjtuBJUxQ8vzo2WT7vQBS2WIREiD0Bdx9V3tlqDTF9hnsgSx48i2ytkwfA2dVDhBhiOjfzilToWE4Ym1Ah70zCdukbb2yQLvegIOVgeDE3lXNYUsFxNuSB5UawN9vkzy8tB98SLVGlfp%2BiPY%2FsoRw3RdQ0B%2ByT85QZ4ZU08cKZRjZjv4ljfWYb28UG3Cb0Rz6A7DWgC40PJ8FR6o5zS3XvKuSx42ZGmnZFmMPddA%3D%3D",
+   "url": "https://www.ebay.fr/itm/287785021834?_skw=boitier+pc&hash=item430152f18a:g:EnwAAeSwSkhrFqL0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nZm22%2FjrvCHNoQWcMpXr4vfDXLNXiMzh3BFcrsU%2Bn432trDRLMp45t3uyVZ7%2BhD%2BdSK0FjtuBJUxQ8vzo2WT7vQBS2WIREiD0Bdx9V3tlqDTF9hnsgSx48i2ytkwfA2dWmpJUkveULWrRmMcSP%2BrwKKVI%2BkR%2BlBC4CrxH8pky99SBDoxWAjHklFzljllim3kAD2kKf%2F%2BDg49B%2FYLXaBZkrtfxRG%2FHFVGc2eFCCijWNOPVIIxSJ3bU1m9wRE4aaJv9mxuZTimeSXX7NHA9Ji99DqmBo8M93SkzDB1CURwziLQ%3D%3D",
    "posted_at": "2026-12-07T12:13:51+00:00"
   },
   {
@@ -796,14 +813,14 @@
    "title": "16 GO RAM  Portable DDR4 3200  SO-DIMM Mémoire pour Ordinateur Portable",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327496620148?_skw=ddr4&hash=item4c4051d874:g:I~MAAeSwPztrFp1m&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mqqyU4Ub2CX%2BMmYMIdx%2FBEj6MYOC7CRE%2FYX4ohbHTuEchpBFSUOO52euQV13kvbmyndCszgi2WvuyQTDgIZn4uOfZbrrIzN02SpjQpzcI%2FgpivT7%2BVF2drIJMftLn%2FG4zS7cRXdjde7bxCpB5rq9mNayIE3wZYLmBQg%2FoJB2b6URxrU7Lj2RzRcBLeC3RuYDNf%2FQ3ULVWa5nz5TeY%2Fftpuad6hQKBXo2S1ZaHPbvAOlR4erFU%2FPWLtMVVtLpa9OLXfgYUHIVfFB0pXYQGeunwf",
+   "url": "https://www.ebay.fr/itm/327496620148?_skw=ddr4&hash=item4c4051d874:g:I~MAAeSwPztrFp1m&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mqqyU4Ub2CX%2BMmYMIdx%2FBEj6MYOC7CRE%2FYX4ohbHTuEchpBFSUOO52euQV13kvbmyndCszgi2WvuyQTDgIZn4uOfZbrrIzN02SpjQpzcI%2FgpivT7%2BVF2drIJMftLn%2FG4z8taZAnHB2tP2iErQFYqN7AZiEazIyuerHfIE9RP%2Bz92Nu339W4ZbiRLW2GeHYh5Ag5X6mJy0%2BQ5h5vI1FZdgft6FiYUIxgxPAI7CSbvJnGGf920cax%2FxuhMWOd%2FVvy%2BT%2BRFOq5SwF0F0OlBwmp1cm",
    "posted_at": "2026-12-07T11:13:10+00:00"
   },
   {
    "title": "16 GO RAM  Portable DDR4 2666  SO-DIMM Mémoire pour Ordinateur Portable",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327496625932?_skw=ddr4&hash=item4c4051ef0c:g:i1UAAeSwvD5pihil&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kC5fj0FzuKGm4YclFF2HY4URXv0f5y6srCzADdLlnAyyCbxIitQcg7iT8MFw8DrkpZiWK33v%2F78hdXJRtk8JSPX33aWIu--4YScb3Rl0KfYOh91kBQwI1NBrVeBAZ9fkSBShVFGYR3jjBJggSeqp3b1dvM%2Bl9VHmDvSzboezBX8OTsGSHiY2Nu600tkvjdcrHh3itRl5djWon0J0nB76tmX2LZODl4qlCzIBSxViCiTd7wKCtUqyJIQkZS3RxwC21iMHCOvMmcEVmzGe6m6g0L",
+   "url": "https://www.ebay.fr/itm/327496625932?_skw=ddr4&hash=item4c4051ef0c:g:i1UAAeSwvD5pihil&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kC5fj0FzuKGm4YclFF2HY4URXv0f5y6srCzADdLlnAyyCbxIitQcg7iT8MFw8DrkpZiWK33v%2F78hdXJRtk8JSPX33aWIu--4YScb3Rl0KfYOh91kBQwI1NBrVeBAZ9fkSK%2BiDcSvVtlWAI8IDoEad2vozdECH3%2BmWio5YKzpwa5uY9kWyR%2Fu4sRhBH0ZcpgCpH0QUQ%2FP1M3doLfNa1Bf2ZA5eB7%2BjBvPtQRjEhsXkFOfJEhC22hLspbgz1FzFWPK6G7cWh9n%2BnzrshF%2BTVkiB1",
    "posted_at": "2026-12-07T11:14:51+00:00"
   },
   {
@@ -837,6 +854,6 @@
  ],
  "stats": {
   "listings_seen": 1681,
-  "models_with_reference": 76
+  "models_with_reference": 79
  }
 }
