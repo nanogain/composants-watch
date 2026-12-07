@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T21:38:00Z",
+ "generated_at": "2026-12-07T22:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 337,
-   "last_ok": "2026-12-07T21:38:00.674258+00:00"
+   "last_ok": "2026-12-07T22:08:00.674135+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 393,
-   "last_ok": "2026-12-07T21:38:00.674258+00:00"
+   "items": 395,
+   "last_ok": "2026-12-07T22:08:00.674135+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 2,
-   "last_ok": "2026-12-07T21:38:00.674258+00:00"
+   "items": 62,
+   "last_ok": "2026-12-07T22:08:00.674135+00:00"
   }
  },
  "watchlist": [
@@ -141,23 +141,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
-  },
-  {
-   "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
-   "model": "MB:B450",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 42.6,
-   "shipping_eur": 0.0,
-   "effective_eur": 42.6,
-   "median_eur": 64.0,
-   "discount_pct": 33.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · alpha38 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960231379225?_skw=carte+m%C3%A8re&hash=itemdf92401119:g:EVMAAeSwm~ZrDYqU",
-   "posted_at": "2026-11-22T22:16:21+00:00"
   },
   {
    "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
@@ -451,18 +434,25 @@
  ],
  "unclassified": [
   {
+   "title": "Micron 8 Go DDR4 SDRAM PC4-3200AA SO-DIMM MTA4ATF1G64HZ-3G2E2",
+   "price_raw": "32.86 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327497410553?_skw=ddr4&hash=item4c405de7f9:g:aeMAAeSwSkhrFy0s",
+   "posted_at": "2026-12-07T22:04:36+00:00"
+  },
+  {
+   "title": "ADATA 4 Go DDR4 SDRAM PC4-2400T SO-DIMM 1x4 Go AM1P24HC4U1-B9RS",
+   "price_raw": "22.48 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327497387599?_skw=ddr4&hash=item4c405d8e4f:g:PaYAAeSws0VrFyqB",
+   "posted_at": "2026-12-07T21:53:04+00:00"
+  },
+  {
    "title": "Carte graphique NVIDIA Quadro K2200 4 Go GDDR5 – 2 DisplayPort + DVI",
    "price_raw": "26.70 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287785793833?_skw=carte+graphique&hash=item43015eb929:g:HaAAAeSwLPRrFyKH",
    "posted_at": "2026-12-07T21:18:34+00:00"
-  },
-  {
-   "title": "RAM 8 GB DDR4 2400MHz PC4-2400T SO-DIMM Laptop Mémoire - lot de  RAM",
-   "price_raw": "80.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336581493651?_skw=ddr4&hash=item4e5dd20393:g:CAQAAeSw~RxqBDym",
-   "posted_at": "2026-05-13T08:31:22+00:00"
   },
   {
    "title": "TUF Gaming VG249QM1A - Ecran PC Gamer Esport 23,8 FHD - Dalle IPS - 270Hz - 1ms",
@@ -498,13 +488,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287785735682?_skw=ddr4&hash=item43015dd602:g:ofsAAeSwh2prFxoI",
    "posted_at": "2026-12-07T20:42:25+00:00"
-  },
-  {
-   "title": "Ordinateur Portable 8Go RAM SK Hynix HMA81GS6CJR8N - VK SODIMM DDR4 PC4 -",
-   "price_raw": "56.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336932807747?_skw=ddr4&hash=item4e72c2a443:g:w0oAAeSwQRdrFulr&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7leMlegllajM9T8VUMx507YLfy2dKcbXpUZLZLX3JaMUW6bcwNagEHcWfgn5Lv3%2BlSMnbuApLU1Hsrnnvtey9WWtYEAUESu8gaAKfVWanJXuvwmsjKXrWYmxQnWkmH3y30i7mLU6pnpGF156nBvNwaJcPRnNmaEP4YSjLZIvBqdJBkj57eQLJSP1OJL5zgm6ig0Ls7Jl9w2b%2FQN98%2F7zETNphnbvmDeD6uJzFI08MNqYvevbVPw2M0r7SggtaHdj2eDABWjtBFNjp3eakfSGGdM",
-   "posted_at": "2026-12-07T17:14:16+00:00"
   },
   {
    "title": "Barre lumineuse pour moniteur Yeelight Aries",
@@ -552,7 +535,7 @@
    "title": "Ordinateur Portable 8Go RAM SK Hynix HMA81GS6CJR8N - VK SODIMM DDR4 PC4 -",
    "price_raw": "56.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237233516726?_skw=ddr4&hash=item373c3830b6:g:wusAAeSwBj9rFulr&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nz4DONjjepXPUWhiKE4lq5%2FP8Byd8I9yJM%2FbQtJ4igYLboHy0JAffUjyUv80OjynVLtA%2BkhQzisjBcRAVnRTifyGtxIs0ZW3OGE44hpLWfGu3Tqw5XxeFqcw7Sw6HEgCKtFvwQ%2Btcwiy%2BFIJt48zY592WEH91lr6j%2F9F0HAr3vFpBmi5Wo04O5AbFvvz877cpnBHmyxbpKz2Aub3R%2BRqBwmD6qcmshtv7dPzQmvumNNWJkh1WVHn84I7OuSRbPpMvkhPa40qKEMl8vgzbRSA3l",
+   "url": "https://www.ebay.fr/itm/237233516726?_skw=ddr4&hash=item373c3830b6:g:wusAAeSwBj9rFulr&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nz4DONjjepXPUWhiKE4lq5%2FP8Byd8I9yJM%2FbQtJ4igYLboHy0JAffUjyUv80OjynVLtA%2BkhQzisjBcRAVnRTifyGtxIs0ZW3OGE44hpLWfGu3Tqw5XxeFqcw7Sw6HEgCJu22LWwtZxBQL%2FgyTs6PcOYXc9d2TvkOVylAtVwadMTFWp2V6n3HoDgDNiOH%2FZYrQ1xrBzUOH%2FU70lksEM3C6re%2Bw69r0y4SG4%2BkSfT%2BGsVbE54Jnst2BY2egJm20eF%2FeW9WbckjxTfk48nzXgGtIZ",
    "posted_at": "2026-12-07T17:14:16+00:00"
   },
   {
@@ -776,7 +759,7 @@
    "title": "Ramaxel RAM 4 Go DDR4 SDRAM DIMM PC4-2400T 1Rx8 288 broches 01AG804",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753017104?_skw=ddr4&hash=item302370ad10:g:UzMAAeSwh95rFq0a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kaUk2vTm%2F07dYy4J9hpmGEU4Sa4Vi7GCwRafeBJi3Q61iVO8E8Vkc8Mpz6VMaUITo9dXHuOC4hSnZb0EEhMS9j9wU6dHzYWECwqCHRKR%2BQbOahzqCFbwpcPZp1O0pZ1DNHfsKB0j%2FzSaJ%2FgskQj5fOCGVfH9AnZ9HeMmBVI3Z1afUL5EvRk3LFGQBGyv63P%2BcupTbUo78LzThzvZu3q5RKD5yesKnrfHB7z3h66QgOe9ol1sVbEL5tUcwiLC4VsHYfTAXH8ifl8zln95NbZmfy",
+   "url": "https://www.ebay.fr/itm/206753017104?_skw=ddr4&hash=item302370ad10:g:UzMAAeSwh95rFq0a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kaUk2vTm%2F07dYy4J9hpmGEU4Sa4Vi7GCwRafeBJi3Q61iVO8E8Vkc8Mpz6VMaUITo9dXHuOC4hSnZb0EEhMS9j9wU6dHzYWECwqCHRKR%2BQbOahzqCFbwpcPZp1O0pZ1DM1jkuG0bcLtPOJaRor6tqYgdJBfJE9wQCz0ytnG7ssDRq6jlUSzFZx5gqS8H759FKCN6uB%2FzPhIi5%2F0PQlwSPLoOKmzexqZbgJf%2B52iZYP3A4hGU2tELtc8YK42qK5F5roQPYvOMA7Phf6F%2BFX4lGl",
    "posted_at": "2026-12-07T12:58:58+00:00"
   },
   {
@@ -790,7 +773,7 @@
    "title": "Kingston RAM 8 Go DDR4 SDRAM SO-DIMM 1x8 Go KCP421SS8/8 9905624-008.A00G",
    "price_raw": "25.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206752964980?_skw=ddr4&hash=item30236fe174:g:KuYAAeSw7n9rFqZt&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mvVJ4lyB1ib%2BFcpjCqgPMceqUciOXJrB52Dl2qEsPY7cUvLXKUn%2FyeeqJFXKnXwkCsAPPkSuSJovrmzLtV0DaULRo7vezDLY1VNWFJvZL0ygkQamVBaEqRo8PzsyZ%2B8tTUlxacYIMyTF2yNyuH%2Bz64%2F8D7GszFXZcKaYFGIEIYBh%2FH3vJwo9AGQcNmWIouCURBGZgNAUnWDjI5jsbkQ8ClNbtjCVz8OnoOixLP27cTnii8vXQ2KxHLohPKCOx2iIeXvuDdLovUF%2FELOcyv5kn7",
+   "url": "https://www.ebay.fr/itm/206752964980?_skw=ddr4&hash=item30236fe174:g:KuYAAeSw7n9rFqZt&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mvVJ4lyB1ib%2BFcpjCqgPMceqUciOXJrB52Dl2qEsPY7cUvLXKUn%2FyeeqJFXKnXwkCsAPPkSuSJovrmzLtV0DaULRo7vezDLY1VNWFJvZL0ygkQamVBaEqRo8PzsyZ%2B8tRCFokMIpw8Eg9LGdbhcgWMLg5lPSMDOm2lZeM%2BTfGtI85aaiYXVjs8JdNo1pWb54H93%2Bgzv1z11Wi0ZODH4jEl3t6vJTY2VxmsRX%2BO6ZGCIsFi0RCzBK%2BF6JlppukOsoREwQ%2Bm8PjU2uK9YJAIBv8A",
    "posted_at": "2026-12-07T12:30:13+00:00"
   },
   {
@@ -802,7 +785,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1681,
-  "models_with_reference": 75
+  "listings_seen": 1683,
+  "models_with_reference": 76
  }
 }
