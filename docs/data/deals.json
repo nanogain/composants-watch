@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T22:38:00Z",
+ "generated_at": "2026-12-07T23:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 336,
-   "last_ok": "2026-12-07T22:38:00.671184+00:00"
+   "items": 337,
+   "last_ok": "2026-12-07T23:08:00.624319+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 392,
-   "last_ok": "2026-12-07T22:38:00.671184+00:00"
+   "items": 394,
+   "last_ok": "2026-12-07T23:08:00.624319+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-07T22:38:00.671184+00:00"
+   "items": 2,
+   "last_ok": "2026-12-07T23:08:00.624319+00:00"
   }
  },
  "watchlist": [
@@ -40,23 +40,6 @@
   }
  ],
  "opportunities": [
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 29.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 29.99,
-   "median_eur": 95.64,
-   "discount_pct": 68.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
-  },
   {
    "title": "Carte mère Gigabyte B860M E - Micro-ATX, Socket LGA 1851, Intel Core Ultra Série 2, DDR5 8800 MHz (OC), 2× M.2 PCIe 4.0",
    "model": "MB:B860",
@@ -211,6 +194,23 @@
    "posted_at": "2026-12-07T07:07:58+00:00"
   },
   {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 69.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 69.99,
+   "median_eur": 95.64,
+   "discount_pct": 26.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
+  },
+  {
    "title": "Barrette mémoire RAM 16 Go DDR4 3200 MHz – Samsung / SK Hynix – SO-DIMM",
    "model": "RAM:DDR4-16Go-3200",
    "category": "RAM",
@@ -326,7 +326,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 131 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kjViZxRB15KEKshe5CPOsA4MexhHWhYrGP7k6%2BX8NNug%2F8jdo5bO25vRqRM%2BJKrnKrE7Nuz8DKlXeBhxHATFfv0tnSiYq09DGr8roYrAD84JnokimsL1t2jcl3eEDXVDwhV%2F1JlQjb4gplRm4FOgi6GH45CcePXP0kqQ%2BHEMuD34FaPPBeFCPm0vmBqy9sRH2AfpGNhS3Jc6OVkSpPoa8RHn02BqSh0ytWNkr59d%2BR8PgZDjCGDmDXD6O2Qbz7ZrsDilGsK8vyWjLKHUUK1CQ%2F",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kjViZxRB15KEKshe5CPOsA4MexhHWhYrGP7k6%2BX8NNug%2F8jdo5bO25vRqRM%2BJKrnKrE7Nuz8DKlXeBhxHATFfv0tnSiYq09DGr8roYrAD84JnokimsL1t2jcl3eEDXVDwUvnQTyvlOMf0iALRq28LY%2BBkjtb1Y33DC8ULFaeX4ohtiDJal5eeTvMvwTfLUCAo12M5uV557wBvOkOYUf88uYkH6rRnqjNzX9DJezgtZSdBSjFYKWg1KPymVJZV5mfBxeUHG2uuV1m2yTCoSLrXU",
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
@@ -379,6 +379,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/143598474550?_skw=processeur&hash=item216f22d536:g:q4kAAeSwtl1rFu41",
    "posted_at": "2020-05-07T15:58:10+00:00"
+  },
+  {
+   "title": "32 Go (4 x 8 Go) de mémoire vive SK Hynix DDR4-2400 PC4-19200 UDIMM 1Rx8...",
+   "model": "RAM:DDR4-32Go-2400",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 111.48,
+   "shipping_eur": 15.0,
+   "effective_eur": 126.48,
+   "median_eur": 151.85,
+   "discount_pct": 16.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · itmarktbe (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880187939615?_skw=ddr4&hash=itemccef4a1b1f:g:Wz4AAeSw6HxrFzrF",
+   "posted_at": "2026-12-07T23:01:21+00:00"
   },
   {
    "title": "Alimentation PC 500W FSP Fortron HEXA+ 500 - Format ATX Standard",
@@ -468,6 +485,27 @@
  ],
  "unclassified": [
   {
+   "title": "Ordinateur portable 14'' DELL Latitude 5420 - Intel Core i5, 16 Go RAM DDR4 SDRAM, SSD 256 Go (Reconditionné)",
+   "price_raw": "369,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/dell-latitude-5420-3480734",
+   "posted_at": "2026-12-07T22:43:05+00:00"
+  },
+  {
+   "title": "AOC 24B35HM2 – Écran PC 23,8 pouces Full HD VA 100 Hz",
+   "price_raw": "88.92 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307219969985?_skw=%C3%A9cran+pc&hash=item4787bcb7c1:g:7HIAAeSw8K5rDgHc",
+   "posted_at": "2026-10-07T21:50:57+00:00"
+  },
+  {
+   "title": "AOC 27B3HA2 – Écran PC 27 pouces Full HD IPS 120 Hz",
+   "price_raw": "117.97 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307219970041?_skw=%C3%A9cran+pc&hash=item4787bcb7f9:g:F6MAAeSw8dVrFJXe",
+   "posted_at": "2026-10-07T21:50:57+00:00"
+  },
+  {
    "title": "Carte Graphique MSI NVIDIA Geforce GTX 770 2 GB GDDR5 Pcie 3.0",
    "price_raw": "34.90 EUR",
    "source": "ebay",
@@ -475,39 +513,11 @@
    "posted_at": "2026-09-11T08:48:41+00:00"
   },
   {
-   "title": "Micron 8 Go DDR4 SDRAM PC4-3200AA SO-DIMM MTA4ATF1G64HZ-3G2E2",
-   "price_raw": "32.86 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327497413253?_skw=ddr4&hash=item4c405df285:g:jL8AAeSwBj9rFy2T",
-   "posted_at": "2026-12-07T22:06:10+00:00"
-  },
-  {
-   "title": "Micron 8 Go DDR4 SDRAM PC4-3200AA SO-DIMM MTA4ATF1G64HZ-3G2E2",
-   "price_raw": "32.86 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327497410553?_skw=ddr4&hash=item4c405de7f9:g:aeMAAeSwSkhrFy0s",
-   "posted_at": "2026-12-07T22:04:36+00:00"
-  },
-  {
-   "title": "ADATA 4 Go DDR4 SDRAM PC4-2400T SO-DIMM 1x4 Go AM1P24HC4U1-B9RS",
-   "price_raw": "22.48 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327497387599?_skw=ddr4&hash=item4c405d8e4f:g:PaYAAeSws0VrFyqB",
-   "posted_at": "2026-12-07T21:53:04+00:00"
-  },
-  {
    "title": "Carte graphique NVIDIA Quadro K2200 4 Go GDDR5 – 2 DisplayPort + DVI",
    "price_raw": "26.70 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287785793833?_skw=carte+graphique&hash=item43015eb929:g:HaAAAeSwLPRrFyKH",
    "posted_at": "2026-12-07T21:18:34+00:00"
-  },
-  {
-   "title": "TUF Gaming VG249QM1A - Ecran PC Gamer Esport 23,8 FHD - Dalle IPS - 270Hz - 1ms",
-   "price_raw": "163.73 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820450287467?_skw=%C3%A9cran+pc&hash=itembf06a5df6b:g:odAAAeSwJDhrFyKy",
-   "posted_at": "2026-12-07T21:18:40+00:00"
   },
   {
    "title": "Liseuse électronique Xteink X4 Classic",
@@ -522,20 +532,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287785732443?_skw=ddr4&hash=item43015dc95b:g:z6QAAeSwF0JrFxgb",
    "posted_at": "2026-12-07T20:39:02+00:00"
-  },
-  {
-   "title": "2 X RAM 8GB PC4 DDR 2666V RD1",
-   "price_raw": "47.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785746340?_skw=ddr4&hash=item43015dffa4:g:DtkAAeSwFDxrFxx4",
-   "posted_at": "2026-12-07T20:54:03+00:00"
-  },
-  {
-   "title": "RAM SAMSUNG 16GB DDR4 PC4 2133P RA1",
-   "price_raw": "52.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785735682?_skw=ddr4&hash=item43015dd602:g:ofsAAeSwh2prFxoI",
-   "posted_at": "2026-12-07T20:42:25+00:00"
   },
   {
    "title": "Barre lumineuse pour moniteur Yeelight Aries",
@@ -650,41 +646,6 @@
    "posted_at": "2026-12-07T16:30:43+00:00"
   },
   {
-   "title": "Kingston 8 Go DDR4 SO-DIMM 260 broches PC4-2400T 9995624-019.A00G",
-   "price_raw": "31.80 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753406668?_skw=ddr4&hash=item3023769ecc:g:jzEAAeSwxKprFtzt",
-   "posted_at": "2026-12-07T16:24:12+00:00"
-  },
-  {
-   "title": "Micron 8 Go DDR4 SO-DIMM 260 broches PC4-2666V MTA8ATF1G64HZ-2G6E1",
-   "price_raw": "31.37 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753419715?_skw=ddr4&hash=item302376d1c3:g:Y~8AAeSwkphrFt63",
-   "posted_at": "2026-12-07T16:29:37+00:00"
-  },
-  {
-   "title": "Samsung 8 Go DDR4 SO-DIMM 260 broches PC4-2400T M471A1K43BB1-CRC",
-   "price_raw": "32.37 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753413028?_skw=ddr4&hash=item302376b7a4:g:aLYAAeSw9~JrFt5w",
-   "posted_at": "2026-12-07T16:28:20+00:00"
-  },
-  {
-   "title": "SK hynix 8 Go DDR4 SO-DIMM 260 broches PC4-2133P HMA41GS6AFR8N-TF",
-   "price_raw": "29.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753431378?_skw=ddr4&hash=item302376ff52:g:fxkAAeSw2QxrFt9h",
-   "posted_at": "2026-12-07T16:33:06+00:00"
-  },
-  {
-   "title": "Kingston 8 Go DDR4 SDRAM SO-DIMM PC4-2666V 1 module 9995624-060.A00G MEMTEST OK",
-   "price_raw": "30.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753379525?_skw=ddr4&hash=item30237634c5:g:YNoAAeSw3b5rBG0F",
-   "posted_at": "2026-12-07T16:06:04+00:00"
-  },
-  {
    "title": "Console Portable 7'' MSI Claw 7 AI+ A2VM-021FR - Intel Core Ultra 7 258V - 32GB LPDDR5x - SSD 512GB",
    "price_raw": "691,82€",
    "source": "dealabs",
@@ -697,13 +658,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-gamer-asus-tuf-16-f16-tuf610jh-tu014w-16-full-hd-144-hz-intel-core-i5-16-go-ram-512-go-ssd-nvidia-geforce-rtx-5050-3480451",
    "posted_at": "2026-12-07T15:47:42+00:00"
-  },
-  {
-   "title": "SK hynix 8 Go DDR4 SO-DIMM 260 broches PC4-2400T HMA81GS6AFR8N-UH",
-   "price_raw": "32.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753363391?_skw=ddr4&hash=item302375f5bf:g:xjEAAeSweZpq4wnp",
-   "posted_at": "2026-12-07T15:59:59+00:00"
   },
   {
    "title": "Carte graphique Msi GTX 1060 3 go OC",
@@ -762,13 +716,6 @@
    "posted_at": "2026-12-07T13:43:24+00:00"
   },
   {
-   "title": "SK hynix 8 Go (2x4 Go) DDR4 UDIMM DIMM PC4-2400T 288 broches HMA851U6AFR6N-UH",
-   "price_raw": "30.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128238514106?_skw=ddr4&hash=item1ddb9c6fba:g:v00AAeSwEqxrFrj8",
-   "posted_at": "2026-12-07T13:50:50+00:00"
-  },
-  {
    "title": "Trust Ody II Clavier sans Fil AZERTY Français Silencieux RF 2.4 GHz Noir",
    "price_raw": "26.99 EUR",
    "source": "ebay",
@@ -786,7 +733,7 @@
    "title": "Ramaxel RAM 4 Go DDR4 SDRAM DIMM PC4-2400T 1Rx8 288 broches 01AG804",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753017104?_skw=ddr4&hash=item302370ad10:g:UzMAAeSwh95rFq0a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kaUk2vTm%2F07dYy4J9hpmGEU4Sa4Vi7GCwRafeBJi3Q61iVO8E8Vkc8Mpz6VMaUITo9dXHuOC4hSnZb0EEhMS9j9wU6dHzYWECwqCHRKR%2BQbOahzqCFbwpcPZp1O0pZ1DMLvtzJvpgijBI0Hwmq9eRFgJL1UUad33uzwHgPAHw9lYKujozG%2FfU3CiTe5YEka%2BnZTjVspDn4BYoqE0zZIxTb0qIY6YtyEpf7CoSudcMyhZgse4LrbjQcXfblXgOJ%2BiFb6pJmilhsf7aSE2s%2FY3Za",
+   "url": "https://www.ebay.fr/itm/206753017104?_skw=ddr4&hash=item302370ad10:g:UzMAAeSwh95rFq0a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kaUk2vTm%2F07dYy4J9hpmGEU4Sa4Vi7GCwRafeBJi3Q61iVO8E8Vkc8Mpz6VMaUITo9dXHuOC4hSnZb0EEhMS9j9wU6dHzYWECwqCHRKR%2BQbOahzqCFbwpcPZp1O0pZ1DMUQ0LyQ41XD2PC9SETYc2itS2B2JVrTjGuukZaRWx7lwplU3wmLVt87Uq2825IKOHLBOM5VhbWgrMg1yvEXlJYnHFHKsuZa1h%2FUQl4EozXgCAXBD%2F7Te4W60BGDZq8FDXXaZ7iy585a81nZAxXxnPG",
    "posted_at": "2026-12-07T12:58:58+00:00"
   },
   {
@@ -800,7 +747,7 @@
    "title": "Kingston RAM 8 Go DDR4 SDRAM SO-DIMM 1x8 Go KCP421SS8/8 9905624-008.A00G",
    "price_raw": "25.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206752964980?_skw=ddr4&hash=item30236fe174:g:KuYAAeSw7n9rFqZt&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mvVJ4lyB1ib%2BFcpjCqgPMceqUciOXJrB52Dl2qEsPY7cUvLXKUn%2FyeeqJFXKnXwkCsAPPkSuSJovrmzLtV0DaULRo7vezDLY1VNWFJvZL0ygkQamVBaEqRo8PzsyZ%2B8tTIj3jQO85FApOukNcyA9du20ETfmcyHUrXU98RQF4GR%2Fr5B%2FXltgwYMdWzFQKaOhR%2BotmwwBb4lpe%2FR2%2B%2FBufPe2dzqyzlI0M4bXrD7qJLH00bxv%2BCNItN43KtG2nx0xqERJ3SKen1DUEw9c%2Fe66bP",
+   "url": "https://www.ebay.fr/itm/206752964980?_skw=ddr4&hash=item30236fe174:g:KuYAAeSw7n9rFqZt&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mvVJ4lyB1ib%2BFcpjCqgPMceqUciOXJrB52Dl2qEsPY7cUvLXKUn%2FyeeqJFXKnXwkCsAPPkSuSJovrmzLtV0DaULRo7vezDLY1VNWFJvZL0ygkQamVBaEqRo8PzsyZ%2B8tQD8s9SNoOw6%2F7M%2F%2B7Eg2ceYEjw3yY7qBiYRgK%2FxZ0cacgmXLjIfY3zvopryxk6sIjbjen9WgwbjqbRhIv4DyIOe3ccJJDz78vpOSgk6JhD1fJcTva9HnKZMq%2FElSNWCOs%2F4JX4onDurqnnwub6nHUt",
    "posted_at": "2026-12-07T12:30:13+00:00"
   },
   {
@@ -814,12 +761,82 @@
    "title": "MSI MPG GUNGNIR 110R Boîtier PC Gaming ATX Moyen-Tour Verre Trempé ARGB",
    "price_raw": "127.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785029385?_skw=boitier+pc&hash=item4301530f09:g:91cAAeSwGl5rFqOs&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kPacrw%2Bpgv0znQn2y0pebLjoc%2BzzlnlufAwMHfE0AwPOcj0P5dgDwCDM2DpBePhzn0jcC8uCd7%2BNJSgxzDdWw1ZAsU3CqxetrNzZnuUrG6JzmmlGCr9yve8hkN251E60%2BxkXCS9zxjDH2x0ZlSnZYte47B9uIIl8r3dwpx9By87vodLMsvVRpTZyj%2BJUkeC0j4vLlRHGk%2FLGhRFkBEmJ5mkd8Zs8DAp8apGVc2l1ElQ7Atwr41U58D3pETSI6oEXYtfmKljlTWzQwY%2BF8RPN6OgWHk%2BY%2Btj9ykue4tc3xKDg%3D%3D",
+   "url": "https://www.ebay.fr/itm/287785029385?_skw=boitier+pc&hash=item4301530f09:g:91cAAeSwGl5rFqOs&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kPacrw%2Bpgv0znQn2y0pebLjoc%2BzzlnlufAwMHfE0AwPOcj0P5dgDwCDM2DpBePhzn0jcC8uCd7%2BNJSgxzDdWw1ZAsU3CqxetrNzZnuUrG6JzmmlGCr9yve8hkN251E608BexdtQuM4DY0M33%2B1Qp67bNxrGiFyectkFDkgUMT4%2BPIeZ4UZHrAXh3bXd190GLrJa6pxzhvyUsGalC8u3EMGk0gZ8Wxj%2F46eY3aQEsA6pzbsfcnnna5qN8ZzY05hKF0qqwL6%2BvOHA0ddS1Q3ULBBtfKRAvn76MErg1Gr%2F5mdTQ%3D%3D",
    "posted_at": "2026-12-07T12:16:56+00:00"
+  },
+  {
+   "title": "MUSETEX Boîtier PC Gamer ATX Mid Tower 7 Ventilateurs ARGB Verre Trempé Noir K2",
+   "price_raw": "117.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287785021834?_skw=boitier+pc&hash=item430152f18a:g:EnwAAeSwSkhrFqL0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nZm22%2FjrvCHNoQWcMpXr4vfDXLNXiMzh3BFcrsU%2Bn432trDRLMp45t3uyVZ7%2BhD%2BdSK0FjtuBJUxQ8vzo2WT7vQBS2WIREiD0Bdx9V3tlqDTF9hnsgSx48i2ytkwfA2dXT3CxeVPa%2BbxEjo2Ccu8M403RjrQGT3UzNqWnSGGn1u1TG4l0J9ZdXeljOq%2BmGnEwwkEhr01e%2FHWKlWJEzWgdZKQVWY%2F1qi4i5VNHMnCDLNveU07Gt4qm4Ugs5RWkOBoLM0wxJyPWxstP2CSBM5kL%2BteMXai9M%2BQXEVLayu1p0%2BQ%3D%3D",
+   "posted_at": "2026-12-07T12:13:51+00:00"
+  },
+  {
+   "title": "Manette de jeu filaire MSI Force GC200",
+   "price_raw": "22,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/manette-de-jeu-filaire-msi-force-gc200-3480250",
+   "posted_at": "2026-12-07T11:46:58+00:00"
+  },
+  {
+   "title": "SK hynix DDR5 SODIMM 16GB PC5-5600B-SA0-1010-XT",
+   "price_raw": "169.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327496643197?_skw=ddr5&hash=item4c4052327d:g:2GEAAeSw2bFrFpag",
+   "posted_at": "2026-12-07T11:21:51+00:00"
+  },
+  {
+   "title": "SK hynix DDR5 SODIMM 16GB PC5-4800B-SA0-1010-XT",
+   "price_raw": "169.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327496638546?_skw=ddr5&hash=item4c40522052:g:H2MAAeSwvE9rFp2L",
+   "posted_at": "2026-12-07T11:20:19+00:00"
+  },
+  {
+   "title": "Dynatron R13 Ventirad Serveur 1U Intel LGA2011 2066 Narrow ILM 165W PWM 80mm",
+   "price_raw": "54.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137991421473?_skw=ventirad&hash=item2020edfe21:g:df0AAeSwZLVrFpNG",
+   "posted_at": "2026-12-07T11:07:41+00:00"
+  },
+  {
+   "title": "Dynatron K2 Ventirad Serveur 1U Intel LGA1150 1151 1155 1156 1200 125W PWM",
+   "price_raw": "53.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137991407932?_skw=ventirad&hash=item2020edc93c:g:STgAAeSw-ONrFpCx",
+   "posted_at": "2026-12-07T10:57:31+00:00"
+  },
+  {
+   "title": "Dynatron K199 Ventirad Processeur Intel LGA 115X/1200 Serveur 1U PWM 125W",
+   "price_raw": "53.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137991371456?_skw=ventirad&hash=item2020ed3ac0:g:njMAAeSwRelrFoh8",
+   "posted_at": "2026-12-07T10:20:49+00:00"
+  },
+  {
+   "title": "Dynatron K985 Ventirad Serveur 3U Intel LGA1150 1151 1155 1156 1200 PWM 92mm",
+   "price_raw": "52.79 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137991399606?_skw=ventirad&hash=item2020eda8b6:g:sxkAAeSwCBBrFo4C",
+   "posted_at": "2026-12-07T10:44:43+00:00"
+  },
+  {
+   "title": "Tablette 11,5\" Honor Pad X9a - 6/128 Go, WiFi, Gris, Version Mondiale",
+   "price_raw": "139,39€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-115-honor-pad-x9a-6128-go-wifi-gris-version-mondiale-3480180",
+   "posted_at": "2026-12-07T10:19:14+00:00"
+  },
+  {
+   "title": "Dynatron B23R1 Ventirad Serveur 1U Intel Xeon LGA3647 Narrow 205W PWM 80mm",
+   "price_raw": "73.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137991366863?_skw=ventirad&hash=item2020ed28cf:g:WP8AAeSwID1rFoIJ",
+   "posted_at": "2026-12-07T10:11:09+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1683,
-  "models_with_reference": 77
+  "listings_seen": 1703,
+  "models_with_reference": 80
  }
 }
