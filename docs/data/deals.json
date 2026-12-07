@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T14:38:00Z",
+ "generated_at": "2026-12-07T15:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 339,
-   "last_ok": "2026-12-07T14:38:00.670371+00:00"
+   "last_ok": "2026-12-07T15:08:00.684385+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 394,
-   "last_ok": "2026-12-07T14:38:00.670371+00:00"
+   "last_ok": "2026-12-07T15:08:00.684385+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 9,
-   "last_ok": "2026-12-07T14:38:00.670371+00:00"
+   "items": 64,
+   "last_ok": "2026-12-07T15:08:00.684385+00:00"
   }
  },
  "watchlist": [
@@ -381,23 +381,6 @@
    "posted_at": "2020-05-07T15:58:10+00:00"
   },
   {
-   "title": "SSD Interne M.2 NVMe PNY CS1030 - 1 To",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 124.9,
-   "shipping_eur": null,
-   "effective_eur": 124.9,
-   "median_eur": 149.99,
-   "discount_pct": 16.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Cdiscount",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ssd-interne-1-to-pny-cs1030-m2-nvme-pcie-gen3-3478184",
-   "posted_at": "2026-12-03T23:48:27+00:00"
-  },
-  {
    "title": "Alimentation PC 500W FSP Fortron HEXA+ 500 - Format ATX Standard",
    "model": "PSU:500W",
    "category": "PSU",
@@ -450,6 +433,20 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Tablette 10,1\" Teclast P30T - 3 Go RAM + 13 Go virtuelle, 128 Go, Wi-Fi double bande, 6000 mAh (Via App & Coupon)",
+   "price_raw": "74,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/teclast-p30t-101-android-16-tablette-t7250-octa-core-16go-3go13go-virtuel128go-120hz-1280800-6000mah-5ghz-wifi-widevine-3480389",
+   "posted_at": "2026-12-07T14:57:59+00:00"
+  },
+  {
+   "title": "Chargeur USB-C UGREEN Zapix 45W + câble USB-C 5A 1.5 m - GaN II, PPS, charge Galaxy / iPhone / MacBook Air (vendeur tiers)",
+   "price_raw": "14,24€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/chargeur-usb-c-ugreen-zapix-45w-cable-usb-c-5a-15-m-gan-ii-pps-charge-galaxy-iphone-macbook-air-vendeur-tiers-3480416",
+   "posted_at": "2026-12-07T14:42:46+00:00"
+  },
   {
    "title": "Imprimante Etiquette Expedition 4x6 Bluetooth - 100mm/s 203DPI, Pour Colis 10x15cm (Vendeur Tiers)",
    "price_raw": "37,95€",
@@ -517,8 +514,15 @@
    "title": "Samsung RAM 4 Go DDR4 SDRAM SO-DIMM 260 broches PC4-2400T M471A5244CB0-CRC",
    "price_raw": "13.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206752979616?_skw=ddr4&hash=item3023701aa0:g:PCgAAeSwnJ1rFqfl&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lN8pKxDUX5HkD0%2BE%2BQk5pHmGaZU902UY7uPFGdcMSHrAbksuqrhtTdUAE9Hr5ukHwUoW5WVnr3VIhQUFoIHcpWMf3IZvHQiRGO%2FW%2FP%2BoexW7UjGBNFi5BeAgdfoq%2FE8uWeA2MTc3Hp4g4gINU1jrng3Zda4Kz%2FQsVeVLkjQG%2BEPjGd9Hgc3ad8qbWhavd6nmo8GsQNztB6QoRKF7OuUAcmnz2f3WLuHJnza%2Bh51JFwGx3X7cNDvkqz3F9oUGKqpXHg8EUJYgg4Ka%2FD3%2BGGO4gv",
+   "url": "https://www.ebay.fr/itm/206752979616?_skw=ddr4&hash=item3023701aa0:g:PCgAAeSwnJ1rFqfl&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lN8pKxDUX5HkD0%2BE%2BQk5pHmGaZU902UY7uPFGdcMSHrAbksuqrhtTdUAE9Hr5ukHwUoW5WVnr3VIhQUFoIHcpWMf3IZvHQiRGO%2FW%2FP%2BoexW7UjGBNFi5BeAgdfoq%2FE8uXNh5Naq6Vrg9cF9HrJ8MuaMnd2TrBfm9lHBLhGBUghk2HUkpKkw4Bl1iCxHK%2FJce0rJX1bdgx1SFHmeQwv%2FXn%2FNBi1ca6zhoRY8pZ2NLTQCj7FAmi8Dv99H25OWLY8q1leMTd%2BGksu0WiV%2BwVwkToU",
    "posted_at": "2026-12-07T12:36:38+00:00"
+  },
+  {
+   "title": "Carte Graphique Amd Radeon R5 430 2g",
+   "price_raw": "12.94 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/326551241742?_skw=carte+graphique&hash=item4c07f8840e:g:UgcAAOSwR-NoDK2W",
+   "posted_at": "2025-04-26T09:58:22+00:00"
   },
   {
    "title": "Kingston RAM 8 Go DDR4 SDRAM SO-DIMM 1x8 Go KCP421SS8/8 9905624-008.A00G",
@@ -545,21 +549,21 @@
    "title": "MSI MPG GUNGNIR 110R Boîtier PC Gaming ATX Moyen-Tour Verre Trempé ARGB",
    "price_raw": "127.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785029385?_skw=boitier+pc&hash=item4301530f09:g:91cAAeSwGl5rFqOs&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kPacrw%2Bpgv0znQn2y0pebLjoc%2BzzlnlufAwMHfE0AwPOcj0P5dgDwCDM2DpBePhzn0jcC8uCd7%2BNJSgxzDdWw1ZAsU3CqxetrNzZnuUrG6JzmmlGCr9yve8hkN251E60%2FX6bs0hVHmyv52gTU%2FQbeJABVzSXjK5qjTqf%2FiQVB6nM0y67eH8pV3XK3XmdI%2BmUHrWSJKnYMFFpwRHfl%2FYLfpqHUlkTJHoAm95NkKy0trv7ZeY4vTeFtcvKYeplON2vYuIcPjG89669QUmi3l1DRMNI%2BXoeXRO9qjfGNzdEuONQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287785029385?_skw=boitier+pc&hash=item4301530f09:g:91cAAeSwGl5rFqOs&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kPacrw%2Bpgv0znQn2y0pebLjoc%2BzzlnlufAwMHfE0AwPOcj0P5dgDwCDM2DpBePhzn0jcC8uCd7%2BNJSgxzDdWw1ZAsU3CqxetrNzZnuUrG6JzmmlGCr9yve8hkN251E60%2FBayzKWHD2%2BPEBAQvGgc74D9nH10XWu0Sb%2BQBPfUVFr4EGmt6c59iDBjxp4GklVvsCqt1RapJbYIIulUTfhe41D2g7LDqZWSxypPy%2Fao21WbH8m%2Fejjesvmohmg2vczd%2BCJYcWL6GVrdWAhQKgc3HXWXrT2wrg8TBYRhkotzOsoA%3D%3D",
    "posted_at": "2026-12-07T12:16:56+00:00"
   },
   {
    "title": "MUSETEX Boîtier PC Gamer ATX Mid Tower 7 Ventilateurs ARGB Verre Trempé Noir K2",
    "price_raw": "117.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785021834?_skw=boitier+pc&hash=item430152f18a:g:EnwAAeSwSkhrFqL0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nZm22%2FjrvCHNoQWcMpXr4vfDXLNXiMzh3BFcrsU%2Bn432trDRLMp45t3uyVZ7%2BhD%2BdSK0FjtuBJUxQ8vzo2WT7vQBS2WIREiD0Bdx9V3tlqDTF9hnsgSx48i2ytkwfA2dX0q2Nsqhq2it9wLWmMpTmZx6J29yDkeqJaqBdawrrMtcg1PzLrIAmO%2F4RMs1XIXfOXTFLj%2B36TSTG7Z0ByaAEEGyfIpDxExUa0lQu8zfsqMcMC9ItMs4aZdvZ0IZVrhBPK7Uq5qmJsRgGme6XhVDaf%2B4Galx48o2bYzfZWpRiimQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287785021834?_skw=boitier+pc&hash=item430152f18a:g:EnwAAeSwSkhrFqL0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nZm22%2FjrvCHNoQWcMpXr4vfDXLNXiMzh3BFcrsU%2Bn432trDRLMp45t3uyVZ7%2BhD%2BdSK0FjtuBJUxQ8vzo2WT7vQBS2WIREiD0Bdx9V3tlqDTF9hnsgSx48i2ytkwfA2dXxRc7qyL9mTCegP0Do9Czztq2Yek3SXn14BkMMNP6cwZXBicZcPrll7CpnbhqOmyNqAn2F54LvZdwJ6yVVHtV49FT%2FVEBJ33HkCvAhmQnWXNs3HY1PDFZKeTSHbBs9O2IeQ%2FJsMVsZ858p6KtX0BLf7O303OAAdxvPV7XvgVGTgQ%3D%3D",
    "posted_at": "2026-12-07T12:13:51+00:00"
   },
   {
    "title": "ASUS Prime AP201 Boîtier PC MicroATX Mesh Noir USB-C",
    "price_raw": "121.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785024137?_skw=boitier+pc&hash=item430152fa89:g:MNMAAeSw5QFrFqMq&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7luYjz8IcZ3gGTzNEwjySg1UgZTcYY3eSxQGFI%2F1WzKRsPvMJL1CPkz4P6QOPKuooMxhmW5ZkyNiO50QoLbfSDK8EUf3awGvp%2B6f3CRNW1ncLvxZ%2FrigM0%2FpxlLoQt%2BFy4chGhLPjDrTq1qTAax88bRZ6TPtnA7riB9%2FEyBWFK16iId4cOLqUISwzoyTtr11xG9HyNzgtwihnqTgpPw%2BNOY9ECTrplV1V1lpLxDN1eYmJRxcAZ0ief9b2SNLgVSSPs1FNeUhie1yC8CP41RqtHdVyOuP3xdphGd5W9sizr%2FzA%3D%3D",
+   "url": "https://www.ebay.fr/itm/287785024137?_skw=boitier+pc&hash=item430152fa89:g:MNMAAeSw5QFrFqMq&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7luYjz8IcZ3gGTzNEwjySg1UgZTcYY3eSxQGFI%2F1WzKRsPvMJL1CPkz4P6QOPKuooMxhmW5ZkyNiO50QoLbfSDK8EUf3awGvp%2B6f3CRNW1ncLvxZ%2FrigM0%2FpxlLoQt%2BFy5e9gUn5%2FbyW7yC7tV2dGCwHy9Kul5j1NM7BalotfSaTZyp%2Fr22j8sRwcfwPhf8DYWV%2BEV49%2BfxVv3Cms2k6xOlMzzUPMyEZ9b5xN2UrK9b48cXIi0%2FjYwf1A1j7N25eX7ZbN0eP7%2FC5UUKTx7R0IsjaZqPK8OocyGPs7NTKMJPag%3D%3D",
    "posted_at": "2026-12-07T12:14:50+00:00"
   },
   {
@@ -580,21 +584,21 @@
    "title": "Samsung RAM 8 Go DDR4 SDRAM DIMM PC4-3200AA M378A1G44AB0-CWE L47721-001",
    "price_raw": "29.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206752896286?_skw=ddr4&hash=item30236ed51e:g:JyoAAeSwLTlrFp5D",
+   "url": "https://www.ebay.fr/itm/206752896286?_skw=ddr4&hash=item30236ed51e:g:JyoAAeSwLTlrFp5D&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kLZcoT2Nlw0PLWouLX0Xi8F0Ui%2FuuBp%2BWnBkwxeWRI2n1VzxleMZoLIUwgzh6nhpQYvQ4k582SNyK4TvvCGcEBJcQFAi7M%2FXV4s4%2BC9dJdxQLMtLwdIdmnhwwzCUagnY31iG2ASWZ96TpLr98JfvbEAKmHxBcNK%2BqTayvnOMMyuUJD4D%2FZnY5U1aStWwDoaLDEs9pfCbKAFkWxQg8jiEyrmv8OvymTbLdBvk0xyNojfoptrDaFsSp911TM8s1giKN2%2B4MHATOauVLyya4pWMOI",
    "posted_at": "2026-12-07T11:54:55+00:00"
   },
   {
    "title": "16 GO RAM  Portable DDR4 3200  SO-DIMM Mémoire pour Ordinateur Portable",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327496620148?_skw=ddr4&hash=item4c4051d874:g:I~MAAeSwPztrFp1m&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mqqyU4Ub2CX%2BMmYMIdx%2FBEj6MYOC7CRE%2FYX4ohbHTuEchpBFSUOO52euQV13kvbmyndCszgi2WvuyQTDgIZn4uOfZbrrIzN02SpjQpzcI%2FgpivT7%2BVF2drIJMftLn%2FG4zaIbsQFoC3PvGSm%2B71%2FOJS4CpEVNPUsi53U7ZkDgdODDZXfvGpp1G0cndkcJYa6Guw0opNoHh97jfEEW3nQZkOFdaUCO90HW68WA98nCk48ObO%2Bb0ZEu3pZJu8%2BlOnWA6hq822IcSsTVdrbffx8RsV",
+   "url": "https://www.ebay.fr/itm/327496620148?_skw=ddr4&hash=item4c4051d874:g:I~MAAeSwPztrFp1m&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mqqyU4Ub2CX%2BMmYMIdx%2FBEj6MYOC7CRE%2FYX4ohbHTuEchpBFSUOO52euQV13kvbmyndCszgi2WvuyQTDgIZn4uOfZbrrIzN02SpjQpzcI%2FgpivT7%2BVF2drIJMftLn%2FG4zeQkqzZ9OH52puF9BxLsTeeZuyravTz0h%2BJBB%2Boa6z2zu2HY3j5TMzU7ox9vO%2F91WXVF4dstX%2FMwzYXHmtfW6hbTwUUsoJmfAsXTNebtnRUlOPsOIFCn9d52Ey9UUEOFY3Nu1LlbMr5dMujB4ouVLo",
    "posted_at": "2026-12-07T11:13:10+00:00"
   },
   {
    "title": "16 GO RAM  Portable DDR4 2666  SO-DIMM Mémoire pour Ordinateur Portable",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327496625932?_skw=ddr4&hash=item4c4051ef0c:g:i1UAAeSwvD5pihil&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kC5fj0FzuKGm4YclFF2HY4URXv0f5y6srCzADdLlnAyyCbxIitQcg7iT8MFw8DrkpZiWK33v%2F78hdXJRtk8JSPX33aWIu--4YScb3Rl0KfYOh91kBQwI1NBrVeBAZ9fkTbmAv8UVih4GpkjASW3KOh0PjbNvuHrMX%2Bvm4hL9FOhetunmuZ3AWogQmjIjDFlMLYNpXWj51da5FpPLGYfuKhPPvvOkkKuBoYWEYeRRsFBprINQ78Tiv5Zm1%2FGQg6bh4piOLBljyezkpRmZTAldWM",
+   "url": "https://www.ebay.fr/itm/327496625932?_skw=ddr4&hash=item4c4051ef0c:g:i1UAAeSwvD5pihil&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kC5fj0FzuKGm4YclFF2HY4URXv0f5y6srCzADdLlnAyyCbxIitQcg7iT8MFw8DrkpZiWK33v%2F78hdXJRtk8JSPX33aWIu--4YScb3Rl0KfYOh91kBQwI1NBrVeBAZ9fkTmkfAHIFE6k%2B%2Fy2VRqXYKEFuaVgdA9YykUhGUfWHzDMZ%2F1%2FftkWKFphL3z3RvTAGJJtdU2%2Fl5jH9I0ZyfVq34lsbp8m2BP4qGuMZUYIfQeNShOemos03olP0x%2BZoKRpmtdwuy5tA93ftp3Ho1gfKfR",
    "posted_at": "2026-12-07T11:14:51+00:00"
   },
   {
@@ -778,31 +782,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/reconditionne-pc-portable-hybride-133-hp-probook-x360-435-g8-fhd-tactile-ryzen-3-5400u-8-go-ram-256-go-ssd-w11-etat-correct-3480016",
    "posted_at": "2026-12-07T07:44:52+00:00"
-  },
-  {
-   "title": "PC Portable Lenovo ThinkBook 14x – 14\" IPS 120 Hz, Intel Core Ultra 5 226V, RAM 16 Go, SSD 256 Go, 990 g, Windows 11",
-   "price_raw": "799,01€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-lenovo-thinkbook-14x-14-ips-120-hz-intel-core-ultra-5-226v-ram-16-go-ssd-256-go-990-g-windows-11-3480003",
-   "posted_at": "2026-12-07T07:30:41+00:00"
-  },
-  {
-   "title": "Samsung 8 Go DDR4 SO-DIMM 260 broches PC4-2666V M471A1K43CB1-CTD",
-   "price_raw": "37.10 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267865776898?_skw=ddr4&hash=item3e5e0b6302:g:ipQAAeSwhsdrFls3",
-   "posted_at": "2026-12-07T07:07:40+00:00"
-  },
-  {
-   "title": "Imprimante portable thermique A4 ST80 ByteCintia (Vendeurs Tiers - via remise panier)",
-   "price_raw": "36,79€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-thermique-a4-st80-portable-sans-encre-autonomie-4h-pour-200-pages-3479974",
-   "posted_at": "2026-12-07T07:01:07+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1656,
+  "listings_seen": 1654,
   "models_with_reference": 79
  }
 }
