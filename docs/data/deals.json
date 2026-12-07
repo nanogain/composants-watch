@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T12:08:00Z",
+ "generated_at": "2026-12-07T12:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 346,
-   "last_ok": "2026-12-07T12:08:00.669673+00:00"
+   "items": 345,
+   "last_ok": "2026-12-07T12:38:00.672243+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 385,
-   "last_ok": "2026-12-07T12:08:00.669673+00:00"
+   "items": 392,
+   "last_ok": "2026-12-07T12:38:00.672243+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 59,
-   "last_ok": "2026-12-07T12:08:00.669673+00:00"
+   "items": 1,
+   "last_ok": "2026-12-07T12:38:00.672243+00:00"
   }
  },
  "watchlist": [
@@ -137,7 +137,7 @@
    "discount_pct": 33.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · tcorporationfr (98,7 %, 1 056 avis)",
+   "merchant": "eBay · tcorporationfr (98,7 %, 1 057 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
@@ -245,6 +245,23 @@
    "posted_at": "2026-12-07T07:29:46+00:00"
   },
   {
+   "title": "Écran PC Gaming Koorui G2721E 27\" - Dalle IPS QHD 2560 x 1440, 320 Hz, 1 ms, Adaptive-Sync, HDR, Pied Réglable en Hauteur (Vendeur tiers)",
+   "model": "MON:27-QHD-320Hz",
+   "category": "MON",
+   "condition": "new",
+   "price_eur": 159.99,
+   "shipping_eur": null,
+   "effective_eur": 159.99,
+   "median_eur": 209.9,
+   "discount_pct": 23.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Cdiscount",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-koorui-g2721e-27-dalle-ips-qhd-2560-x-1440-320-hz-1-ms-adaptive-sync-hdr-pied-reglable-en-hauteur-vendeur-darty-3479723",
+   "posted_at": "2026-12-06T17:57:59+00:00"
+  },
+  {
    "title": "Ecran PC 27\" Koorui G2741L - Dual Mode 4K UHD 3840x2160 at 160Hz et FHD at 320Hz, Fast IPS 1ms HDR 400, 2xHDMI 2.1 & DP 1.4",
    "model": "MON:27-UHD-160Hz",
    "category": "MON",
@@ -279,23 +296,6 @@
    "posted_at": "2026-11-23T23:43:58+00:00"
   },
   {
-   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 23.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 23.0,
-   "median_eur": 29.48,
-   "discount_pct": 22.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · rajasud22 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
-   "posted_at": "2026-09-12T22:24:41+00:00"
-  },
-  {
    "title": "Corsair Vengeance RGB Pro 32Go (2x16Go) DDR4-3600 DIMM RGB CMW32GX4M2C3600C18",
    "model": "RAM:DDR4-32Go-3600",
    "category": "RAM",
@@ -311,6 +311,40 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168910961552?_skw=ddr4&hash=item2753e0bb90:g:btYAAeSwo9prFo1M",
    "posted_at": "2026-12-07T10:45:57+00:00"
+  },
+  {
+   "title": "Ecran PC 27\" HKC - 320Hz, Fast IPS, QHD, 1440p, VESA (Vendeur Tiers)",
+   "model": "MON:27-QHD-320Hz",
+   "category": "MON",
+   "condition": "new",
+   "price_eur": 169.99,
+   "shipping_eur": null,
+   "effective_eur": 169.99,
+   "median_eur": 209.9,
+   "discount_pct": 19.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Amazon",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/hkc-ecran-pc-gamer-27-pouces-320hz-fast-ips-qhd-1440p-vesa-gaming-moniteur-3475522",
+   "posted_at": "2026-11-30T16:03:44+00:00"
+  },
+  {
+   "title": "Samsung PM991 SSD interne 128 Go M.2 NVMe MZVLQ128HBHQ-000H1 HP L65186-002",
+   "model": "SSD:NVMe-128Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 12.2,
+   "shipping_eur": 3.9,
+   "effective_eur": 16.1,
+   "median_eur": 19.81,
+   "discount_pct": 18.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fastseller59 (99,7 %, 314 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206752945570?_skw=ssd&hash=item30236f95a2:g:1NMAAeSwSbxrFqKO",
+   "posted_at": "2026-12-07T12:21:27+00:00"
   },
   {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
@@ -345,23 +379,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
-  },
-  {
-   "title": "Écran PC Gaming Koorui G2721E 27\" - Dalle IPS QHD 2560 x 1440, 320 Hz, 1 ms, Adaptive-Sync, HDR, Pied Réglable en Hauteur (Vendeur tiers)",
-   "model": "MON:27-QHD-320Hz",
-   "category": "MON",
-   "condition": "new",
-   "price_eur": 159.99,
-   "shipping_eur": null,
-   "effective_eur": 159.99,
-   "median_eur": 194.2,
-   "discount_pct": 17.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Cdiscount",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-koorui-g2721e-27-dalle-ips-qhd-2560-x-1440-320-hz-1-ms-adaptive-sync-hdr-pied-reglable-en-hauteur-vendeur-darty-3479723",
-   "posted_at": "2026-12-06T17:57:59+00:00"
   },
   {
    "title": "Processeur CPU Intel Core I3-4160 3.6Ghz 3Mo 5GT/s LGA1150 Dual Core SR1PK",
@@ -451,6 +468,69 @@
  ],
  "unclassified": [
   {
+   "title": "Carte Graphique Amd Radeon R5 430 2g",
+   "price_raw": "12.94 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/326551241742?_skw=carte+graphique&hash=item4c07f8840e:g:UgcAAOSwR-NoDK2W",
+   "posted_at": "2025-04-26T09:58:22+00:00"
+  },
+  {
+   "title": "SK hynix 16 Go DDR4 SDRAM SO-DIMM 260 broches PC4-3200AA HMA82GS6DJR8N-XN",
+   "price_raw": "57.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/117560541381?_skw=ddr4&hash=item1b5f2780c5:g:EEQAAeSwBlBrFqFE",
+   "posted_at": "2026-12-07T12:07:38+00:00"
+  },
+  {
+   "title": "Kingston RAM 8 Go DDR4 SDRAM SO-DIMM 1x8 Go KCP421SS8/8 9905624-008.A00G",
+   "price_raw": "25.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206752964980?_skw=ddr4&hash=item30236fe174:g:KuYAAeSw7n9rFqZt",
+   "posted_at": "2026-12-07T12:30:13+00:00"
+  },
+  {
+   "title": "SK hynix RAM 8 Go (2x 4 Go) DDR4 SDRAM SO-DIMM PC4-2400T HMA851S6AFR6N-UH",
+   "price_raw": "25.80 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206752974599?_skw=ddr4&hash=item3023700707:g:Bq0AAeSwtl1rFqc8",
+   "posted_at": "2026-12-07T12:33:16+00:00"
+  },
+  {
+   "title": "RAM SAMSUNG 16GB DDR4 3200 - PC PORTABLE - TEST OK",
+   "price_raw": "65.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/237233010563?_skw=ddr4&hash=item373c307783:g:UqMAAeSwKv9rFqTw",
+   "posted_at": "2026-12-07T12:23:50+00:00"
+  },
+  {
+   "title": "MUSETEX Boîtier PC Gamer ATX Mid Tower 6 Ventilateurs ARGB Verre trempé Noir",
+   "price_raw": "92.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287785027518?_skw=boitier+pc&hash=item43015307be:g:6qcAAeSwDi1rFqNw",
+   "posted_at": "2026-12-07T12:15:54+00:00"
+  },
+  {
+   "title": "MSI MPG GUNGNIR 110R Boîtier PC Gaming ATX Moyen-Tour Verre Trempé ARGB",
+   "price_raw": "127.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287785029385?_skw=boitier+pc&hash=item4301530f09:g:91cAAeSwGl5rFqOs",
+   "posted_at": "2026-12-07T12:16:56+00:00"
+  },
+  {
+   "title": "MUSETEX Boîtier PC Gamer ATX Mid Tower 7 Ventilateurs ARGB Verre Trempé Noir K2",
+   "price_raw": "117.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287785021834?_skw=boitier+pc&hash=item430152f18a:g:EnwAAeSwSkhrFqL0",
+   "posted_at": "2026-12-07T12:13:51+00:00"
+  },
+  {
+   "title": "ASUS Prime AP201 Boîtier PC MicroATX Mesh Noir USB-C",
+   "price_raw": "121.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287785024137?_skw=boitier+pc&hash=item430152fa89:g:MNMAAeSw5QFrFqMq",
+   "posted_at": "2026-12-07T12:14:50+00:00"
+  },
+  {
    "title": "Manette de jeu filaire MSI Force GC200",
    "price_raw": "22,99€",
    "source": "dealabs",
@@ -475,7 +555,7 @@
    "title": "16 GO RAM  Portable DDR4 3200  SO-DIMM Mémoire pour Ordinateur Portable",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327496620148?_skw=ddr4&hash=item4c4051d874:g:I~MAAeSwPztrFp1m&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mqqyU4Ub2CX%2BMmYMIdx%2FBEj6MYOC7CRE%2FYX4ohbHTuEchpBFSUOO52euQV13kvbmyndCszgi2WvuyQTDgIZn4uOfZbrrIzN02SpjQpzcI%2FgpivT7%2BVF2drIJMftLn%2FG4y9LP%2F8MfmjubigQSRQST%2BBdgzRQE%2F8KTXf3lEWr9tvqMKM1Si27XaTooC5%2FWktHnvkRL8Qy346%2F7jK3NnyoO0ecl9RBYcnCxD6vosqeMMThK1T2eUMMxVW5UDudRclzhMq6ysSxhuhluFmyLNqOgOi",
+   "url": "https://www.ebay.fr/itm/327496620148?_skw=ddr4&hash=item4c4051d874:g:I~MAAeSwPztrFp1m&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mqqyU4Ub2CX%2BMmYMIdx%2FBEj6MYOC7CRE%2FYX4ohbHTuEchpBFSUOO52euQV13kvbmyndCszgi2WvuyQTDgIZn4uOfZbrrIzN02SpjQpzcI%2FgpivT7%2BVF2drIJMftLn%2FG4y%2B42J8oIxlM6dResxDh1JSk4QaAZ7WpF12F%2BiUV2047hnkX6klZnwVxFkC4qonX5U8G57KSMQAIiIk8lf%2FI8iURtfR3wriyx6%2Fka0Ns61ADwGfgVZMmxZ3tyrjncwgwXEXWCMDruSVy6iW%2BVyxX9J%2F",
    "posted_at": "2026-12-07T11:13:10+00:00"
   },
   {
@@ -736,73 +816,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/hp-omnibook-3-pc-portable-16-snapdragon-c1-8-go-ram-stockage-128-go-microsoft-365-inclus-ecran-fhd-ips-1610-antireflet-clavier-3479822",
    "posted_at": "2026-12-06T20:50:39+00:00"
-  },
-  {
-   "title": "Corsair iCUE? FRAME 4000D RS ARGB Boîtier PC ATX Mid-Tower Modulaire Blanc",
-   "price_raw": "94.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307317593525?_skw=boitier+pc&hash=item478d8e55b5:g:HV8AAeSwQRBq6w4c&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nlDt--ON5oMiY96igqxxaEc5d8R%2F%2BTY8J%2BsIXspmVz8iumEZclEk%2B2EO2K1XEUfDmrX2lKv%2FqSTq%2FEeKFhGHl0UFkiPH1RiIfmwtvHW%2B44BtqAbJJcMSnqBqsxL7YsSCc5d9PVLq361cXpg0N4zbwOr8eVlPAQUj9Hq99%2Bwi5B%2FNmxe2%2Fimfq0%2FmHOdvirpCygIF4Te%2By82Jzkx%2FMlk3bBv8S5zV3qmbA92ImspwuYwlHBLonfbM7JWJsdsaMQdqwxxQ8WAd1XCdFClZmwmhw3mAcGSJbQYWhuJ4GSs7auqw%3D%3D",
-   "posted_at": "2026-12-04T03:37:51+00:00"
-  },
-  {
-   "title": "Pack Gaming G-Lab Clavier AZERTY Rétroéclairé Souris 3200DPI Tapis PC PS4 PS5",
-   "price_raw": "42.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377357181547?_skw=clavier&hash=item57dc3da26b:g:3uEAAeSwv99qXnGM",
-   "posted_at": "2026-07-20T19:07:14+00:00"
-  },
-  {
-   "title": "PC Portable 16\" Asus TUF Gaming A16 FA608UP-TU148W-BE - Ryzen 7 260, RAM 16 Go, 1 To SSD, RTX 5070 - 16\", 144Hz, IPS",
-   "price_raw": "1 741,90€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/asus-tuf-gaming-a16-fa608up-tu148w-be-amd-ryzen-7-260-16gb-1tb-rtx-5070-16-wuxga-144hz-ips-azbe-w11-3479775",
-   "posted_at": "2026-12-06T19:43:54+00:00"
-  },
-  {
-   "title": "PC Portable 13\" Apple MacBook Neo A18 Pro - 8Go RAM, 512Go SSD",
-   "price_raw": "899€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/macbook-neo-512go-3479772",
-   "posted_at": "2026-12-06T19:39:43+00:00"
-  },
-  {
-   "title": "PC Portable 16“ Gigabyte Gaming A16 CWH, 165Hz WUXGA, Core i7-13620H, Nvidia RTX 5070, 32 Go DDR5 5200MHz, 11 To Gen4 SSD",
-   "price_raw": "1 849,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/gigabyte-gaming-a16-cwh-ordinateur-portable-160-165hz-wuxga-core-i7-13620h-nvidia-rtx-5070-32go-ddr5-5200mhz-11to-gen4-ssd-3479769",
-   "posted_at": "2026-12-06T19:36:17+00:00"
-  },
-  {
-   "title": "ADATA 32Go DDR5 EC4 SDRAM SO-DIMM PC5-5600B",
-   "price_raw": "373.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128237049481?_skw=ddr5&hash=item1ddb861689:g:DXQAAeSwqNtrFbMo",
-   "posted_at": "2026-12-06T19:04:26+00:00"
-  },
-  {
-   "title": "PC Portable 16\" Asus Rog Strix G16 - IPS 300Hz, Intel Core Ultra 9 290HX Plus, RAM 16 Go, RTX 5070 Ti, 1 To SSD, WIN11",
-   "price_raw": "2 408,85€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/asus-rog-strix-g16-16-ips-300hz-intel-core-ultra-9-290hx-plus-ram-16gb-rtx-5070-ti-1tb-ssd-win11-3479730",
-   "posted_at": "2026-12-06T18:04:50+00:00"
-  },
-  {
-   "title": "Imprimante laser monochrome HP LaserJet M223dw - Wi-Fi, recto verso automatique",
-   "price_raw": "89,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-laser-monochrome-hp-laserjet-m223dw-wi-fi-recto-verso-automatique-3479719",
-   "posted_at": "2026-12-06T17:54:15+00:00"
-  },
-  {
-   "title": "Imprimante Thermique A4, Portable Bluetooth, Sans Encre (remise au panier - vendeur tiers)",
-   "price_raw": "39,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-thermique-a4-portable-bluetooth-sans-encre-remise-au-panier-3479717",
-   "posted_at": "2026-12-06T17:50:19+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1629,
-  "models_with_reference": 74
+  "listings_seen": 1644,
+  "models_with_reference": 77
  }
 }
