@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T05:38:00Z",
+ "generated_at": "2026-12-07T06:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 346,
-   "last_ok": "2026-12-07T05:38:00.676948+00:00"
+   "last_ok": "2026-12-07T06:08:00.670927+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 383,
-   "last_ok": "2026-12-07T05:38:00.676948+00:00"
+   "last_ok": "2026-12-07T06:08:00.670927+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 65,
-   "last_ok": "2026-12-07T05:38:00.676948+00:00"
+   "items": 3,
+   "last_ok": "2026-12-07T06:08:00.670927+00:00"
   }
  },
  "watchlist": [
@@ -171,7 +171,7 @@
    "discount_pct": 31.5,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · loumii (98,9 %, 109 avis)",
+   "merchant": "eBay · loumii (98,9 %, 110 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407408228339?_skw=ssd&hash=item5edb6c37f3:g:O3EAAeSww4NrEpgK",
    "posted_at": "2026-12-03T15:17:42+00:00"
@@ -188,7 +188,7 @@
    "discount_pct": 27.1,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · loumii (98,9 %, 109 avis)",
+   "merchant": "eBay · loumii (98,9 %, 110 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407408229449?_skw=ssd&hash=item5edb6c3c49:g:~MMAAeSwQX1q50wL",
    "posted_at": "2026-12-03T15:18:34+00:00"
@@ -260,6 +260,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
    "posted_at": "2026-11-23T23:43:58+00:00"
+  },
+  {
+   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 23.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 23.0,
+   "median_eur": 29.48,
+   "discount_pct": 22.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · rajasud22 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
+   "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
    "title": "Mémoire PC Adata XPG 16 Go 3200MHz DDR4 (2x8Go)",
@@ -475,7 +492,7 @@
    "title": "Corsair iCUE? FRAME 4000D RS ARGB Boîtier PC ATX Mid-Tower Modulaire Blanc",
    "price_raw": "94.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307317593525?_skw=boitier+pc&hash=item478d8e55b5:g:HV8AAeSwQRBq6w4c&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nlDt--ON5oMiY96igqxxaEc5d8R%2F%2BTY8J%2BsIXspmVz8iumEZclEk%2B2EO2K1XEUfDmrX2lKv%2FqSTq%2FEeKFhGHl0UFkiPH1RiIfmwtvHW%2B44BtqAbJJcMSnqBqsxL7YsSCeJ1tTOcFkM3VPT6mqI6dSpRvXFr90LXEM60%2B%2BAR%2BYZwwHn0x8jO4Jd2lN1PBxNo7l1bX0ZmVfagyjQ5Vwhd88LyW1kIAnk8PZMysfqxCbKnps4yCR%2FSdAW9gQSYSzkEpxGxfp%2FQ87OeGa%2BEvAopYdhoTkugoRitUBxqrpMCtkC6Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/307317593525?_skw=boitier+pc&hash=item478d8e55b5:g:HV8AAeSwQRBq6w4c&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nlDt--ON5oMiY96igqxxaEc5d8R%2F%2BTY8J%2BsIXspmVz8iumEZclEk%2B2EO2K1XEUfDmrX2lKv%2FqSTq%2FEeKFhGHl0UFkiPH1RiIfmwtvHW%2B44BtqAbJJcMSnqBqsxL7YsSCfVdXsXQBtWBz8v4V%2BCw8AK3Mpv%2BE2xrh%2FIOxJeyz84MMpsYInpJjNcCVSa22UVW9i89DrAVzP6BpLW6EenSwD3FcNhNt%2BEoAyc8YiqaZ%2BC6xuapJnl8k%2Bxn60mAsIy8zZ130j%2BurJFCVGGH8HK2NN3GAsowOnLavHChLkrvwNGuA%3D%3D",
    "posted_at": "2026-12-04T03:37:51+00:00"
   },
   {
@@ -601,7 +618,7 @@
    "title": "Processeur Intel Celeron G3900 SR2HV LGA1151 2,80 GHz 2 cœurs Skylake",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287783129528?_skw=processeur&hash=item43013611b8:g:rN4AAeSwPGtpKFfP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nxRltEAHU5AnoB6UY66waorxh4dS7LPPIk9LuWMAWO2EVUB%2BvWC%2BKOTGha%2BgEcgNK764EvShu5LORLhwhMalOV2rQLfaasJ8DQkzadSztR1RsGGSyOS4%2FzM%2FUT8oTg6GVOOq5DkQWmvalL27vo4oaLqHmCNCkK1UknjP2sabIJ7i%2BsyA8RoMuLpaZ0ybmDnSXvFFfnRes6TOqvWigpBfuqJaExnRqcjSa1wLU1HgMr0lqTlsv9yGJfBhgFt5bv1j4WTm8tgAYAUOWAR2Mef%2FrAu8pM0jpAejiYvzf6otSZEQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287783129528?_skw=processeur&hash=item43013611b8:g:rN4AAeSwPGtpKFfP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nxRltEAHU5AnoB6UY66waorxh4dS7LPPIk9LuWMAWO2EVUB%2BvWC%2BKOTGha%2BgEcgNK764EvShu5LORLhwhMalOV2rQLfaasJ8DQkzadSztR1RsGGSyOS4%2FzM%2FUT8oTg6GX11gYF2A9bdDimMU%2BixELm8I3khWFI1mTT18P7HfLE%2Br0mE7S3Eyg3KOuhORmPYlHzsRRnF5IbCoCmr2xvx4Q9qnLwMGR0ONZsH1DMlsVvrXvkOhrp1V57WvqZSVWGmrC%2BuhRsMT2qBwfwr7OC%2FUKtdf04dYxFK9JluDLpgheRag%3D%3D",
    "posted_at": "2026-12-06T11:47:20+00:00"
   },
   {
@@ -643,7 +660,7 @@
    "title": "Barrette mémoire KINGSTON - KMKYF9-HYA - 8GB 1Rx8 PC4-2400T - SA1 - 11",
    "price_raw": "39.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407352933660?_skw=ddr4&hash=item5ed8207d1c:g:uVUAAeSwZqVpuVX8&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDs%2FIPveG27UfWnx11Q6yxmXP2UKMC46t3IPKIfVP71o0NLdNj187Xr3RIP%2BEN0hL%2Ft8lBnhzE5bvt4QYmdsccft%2FZkx0rAdA%2Fwpi4EkMGn6yLKfrfuC9x6DgSv0RxiooD27n0vvVx7%2FiAT8tpEt4n%2BwXqNlqGZgj83sKK1%2BvNB2ycg91JASOV7ApE62sn9StoWYMupvfYq8kxV3pT87p9bb3TyJP86gQILk3W3XxJlh48aNQJTWgG4ImNNr%2ByvU5PtDGb1nZ9t%2FbzhBIfwfbu",
+   "url": "https://www.ebay.fr/itm/407352933660?_skw=ddr4&hash=item5ed8207d1c:g:uVUAAeSwZqVpuVX8&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kDs%2FIPveG27UfWnx11Q6yxmXP2UKMC46t3IPKIfVP71o0NLdNj187Xr3RIP%2BEN0hL%2Ft8lBnhzE5bvt4QYmdsccft%2FZkx0rAdA%2Fwpi4EkMGn6yLKfrfuC9x6DgSv0Rxiopn7dwEeZ8v3Q6e%2B9TyHn0oiZ13zuCQB0dGOnsjwh%2BR2rshOAHEK5s8ZT8RTJ0NUQWG0reqv29k6zuhDXW3qiY%2F9hSzT0fMhsiRUuZLw21UX8AV4--AlOPC%2BrM3GSI024X1818v1OPGH%2FtEBBU%2BujgT",
    "posted_at": "2026-11-10T12:11:11+00:00"
   },
   {
@@ -687,6 +704,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/webcam-logitech-brio-4k-via-odr-15eur-12eur-carte-cadeau-3479201",
    "posted_at": "2026-12-05T15:45:30+00:00"
+  },
+  {
+   "title": "Processeurs CPU AMD - Socket 939 à AM3+",
+   "price_raw": "21.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mMqvTbzbbvBiyTMGUeHEdyjGQUJnqqRi7KQ%2FzCg3%2BKS3cuH5FzDxB4R%2BCABVQSmHXj0fTpxLB9SBv7xTThO5g5%2BcBwNoN%2FvprPbQjocph%2B220pPeriJDaQcQpQe3cH45bX02DaUgp8fRuA0iBep0XBYrrHEmJoox1Yr25b2ODzWb1%2Bf96pyZBkMTHoaw0z%2BHDsRKC1YkjCP%2BV77bbTr6BMfrQQphJ%2BxekvE9r888IJXZ8qr09ZkB7%2FhHdAJXnEMNXxhGG%2FEwZmp7vQBzRFH3bQ",
+   "posted_at": "2026-07-12T11:52:14+00:00"
   },
   {
    "title": "Ram So-dimm DDR4 - 4 à 8Go",
@@ -792,17 +816,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/imprimante-thermique-a4-d80-portable-sans-encre-gris-remise-au-panier-3478694",
    "posted_at": "2026-12-04T17:21:09+00:00"
-  },
-  {
-   "title": "Console de Jeu Acer Atlas 8 - Arc G3, 16Go, SSD 512Go, Sans Chargeur",
-   "price_raw": "999,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/acer-atlas-8-arc-g3-16go-ssd-512go-3478660",
-   "posted_at": "2026-12-04T16:16:09+00:00"
   }
  ],
  "stats": {
   "listings_seen": 1598,
-  "models_with_reference": 79
+  "models_with_reference": 76
  }
 }
