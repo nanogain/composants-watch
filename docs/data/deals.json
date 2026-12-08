@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T10:08:00Z",
+ "generated_at": "2026-12-08T10:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 332,
-   "last_ok": "2026-12-08T10:08:00.686575+00:00"
+   "last_ok": "2026-12-08T10:38:00.680455+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 390,
-   "last_ok": "2026-12-08T10:08:00.686575+00:00"
+   "items": 388,
+   "last_ok": "2026-12-08T10:38:00.680455+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 19,
-   "last_ok": "2026-12-08T10:08:00.686575+00:00"
+   "items": 5,
+   "last_ok": "2026-12-08T10:38:00.680455+00:00"
   }
  },
  "watchlist": [
@@ -141,23 +141,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
-  },
-  {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 64.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 64.99,
-   "median_eur": 95.64,
-   "discount_pct": 32.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
    "title": "Mémoire PC RAM 16 Go (2x8Go) Netac Shadow 3 White - DDR4, 3200Mhz, CL16",
@@ -324,7 +307,7 @@
    "discount_pct": 18.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 131 avis)",
+   "merchant": "eBay · letresup (100,0 %, 132 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
@@ -364,6 +347,23 @@
    "posted_at": "2020-05-07T15:58:10+00:00"
   },
   {
+   "title": "32 Go (4 x 8 Go) de mémoire vive SK Hynix DDR4-2400 PC4-19200 UDIMM 1Rx8...",
+   "model": "RAM:DDR4-32Go-2400",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 111.48,
+   "shipping_eur": 15.0,
+   "effective_eur": 126.48,
+   "median_eur": 151.85,
+   "discount_pct": 16.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · itmarktbe (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880187939615?_skw=ddr4&hash=itemccef4a1b1f:g:Wz4AAeSw6HxrFzrF",
+   "posted_at": "2026-12-07T23:01:21+00:00"
+  },
+  {
    "title": "Alimentation PC 500W FSP Fortron HEXA+ 500 - Format ATX Standard",
    "model": "PSU:500W",
    "category": "PSU",
@@ -398,6 +398,23 @@
    "posted_at": "2026-11-23T22:10:33+00:00"
   },
   {
+   "title": "KIOXIA KBG40ZNS256G 256GB SSD interne M.2 NVMe PCIe HMB RoHS PC 0FWJTG",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 3.47,
+   "effective_eur": 24.97,
+   "median_eur": 29.48,
+   "discount_pct": 15.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · pomartinet (100,0 %, 74 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307303657590?_skw=ssd&hash=item478cb9b076:g:-qcAAeSw995rCLLb",
+   "posted_at": "2026-11-26T22:30:52+00:00"
+  },
+  {
    "title": "SSD Crucial BX500 240 Go – SATA 2.5\"",
    "model": "SSD:SATA-240Go",
    "category": "SSD",
@@ -413,23 +430,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/366866273874?_skw=ssd&hash=item556aef1652:g:K5QAAeSwA8drFvCg",
    "posted_at": "2026-12-07T17:47:16+00:00"
-  },
-  {
-   "title": "SSD WD Green 240 Go – SATA 2.5\"",
-   "model": "SSD:SATA-240Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 24.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 24.99,
-   "median_eur": 29.43,
-   "discount_pct": 15.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · refectio (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366866278165?_skw=ssd&hash=item556aef2715:g:NIsAAeSwPztrFvFZ",
-   "posted_at": "2026-12-07T17:50:36+00:00"
   },
   {
    "title": "Transcend 112S 512 Go SSD M.2 3D NAND NVMe PCIe 3.0",
@@ -450,6 +450,20 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Caméra de surveillance connectée TP-Link Tapo TC82 - Intérieur et extérieur, Blanc",
+   "price_raw": "49,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/camera-de-surveillance-connectee-tp-link-tapo-tc82-interieur-et-exterieur-blanc-3481002",
+   "posted_at": "2026-12-08T10:17:44+00:00"
+  },
+  {
+   "title": "Adaptateur Boîtier SSD M.2 NGFF B-Key vers SATA, compatible mSATA, noir",
+   "price_raw": "18.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820452876946?_skw=ssd&hash=itembf06cd6292:g:bc0AAeSwlBprF9zQ",
+   "posted_at": "2026-12-08T10:32:59+00:00"
+  },
   {
    "title": "Souris gaming filaire Lenovo M210 RGB - Capteur Optique 8000 DPI, 7 Boutons, 75g, Éclairage RGB 3 Zones",
    "price_raw": "8,99€",
@@ -531,15 +545,8 @@
    "title": "Samsung M425R2GA3EB0-CWM0D 16GB 1Rx8 PC5-5600B DDR5 SODIMM Laptop Memory RAM  b",
    "price_raw": "197.26 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267866692357?_skw=ddr5&hash=item3e5e195b05:g:ypwAAeSw9mhq1f-O",
+   "url": "https://www.ebay.fr/itm/267866692357?_skw=ddr5&hash=item3e5e195b05:g:FHsAAeSwq05rF9hX",
    "posted_at": "2026-12-08T06:38:05+00:00"
-  },
-  {
-   "title": "Samsung M425R2GA3BB0-CWW 16GB 1Rx8 PC5-5600B DDR5 SODIMM Laptop Memory RAM  b",
-   "price_raw": "197.26 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267866693129?_skw=ddr5&hash=item3e5e195e09:g:tYoAAeSw4Zdqp98J",
-   "posted_at": "2026-12-08T06:40:49+00:00"
   },
   {
    "title": "Ecran PC HKC - QHD IPS, HDMI (79,99€ pour les nouveaux clients)",
@@ -568,6 +575,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/cle-wifi-7-tp-link-be3600-usb-c-et-usb-a-archer-tbe230u-mlo-double-bande-3480815",
    "posted_at": "2026-12-08T05:30:20+00:00"
+  },
+  {
+   "title": "RAM 8 GB DDR4 2400MHz PC4-2400T SO-DIMM Laptop Mémoire - lot de  RAM",
+   "price_raw": "140.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336581493651?_skw=ddr4&hash=item4e5dd20393:g:CAQAAeSw~RxqBDym",
+   "posted_at": "2026-05-13T08:31:22+00:00"
   },
   {
    "title": "Écran PC Incurvé 49\" QD OLED Philips Evnia - 144Hz, 0.03ms",
@@ -619,6 +633,27 @@
    "posted_at": "2026-10-07T21:50:57+00:00"
   },
   {
+   "title": "Micron 8 Go DDR4 SDRAM PC4-3200AA SO-DIMM MTA4ATF1G64HZ-3G2E2",
+   "price_raw": "32.86 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327497413253?_skw=ddr4&hash=item4c405df285:g:jL8AAeSwBj9rFy2T",
+   "posted_at": "2026-12-07T22:06:10+00:00"
+  },
+  {
+   "title": "Micron 8 Go DDR4 SDRAM PC4-3200AA SO-DIMM MTA4ATF1G64HZ-3G2E2",
+   "price_raw": "32.86 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327497410553?_skw=ddr4&hash=item4c405de7f9:g:aeMAAeSwSkhrFy0s",
+   "posted_at": "2026-12-07T22:04:36+00:00"
+  },
+  {
+   "title": "ADATA 4 Go DDR4 SDRAM PC4-2400T SO-DIMM 1x4 Go AM1P24HC4U1-B9RS",
+   "price_raw": "22.48 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327497387599?_skw=ddr4&hash=item4c405d8e4f:g:PaYAAeSws0VrFyqB",
+   "posted_at": "2026-12-07T21:53:04+00:00"
+  },
+  {
    "title": "Carte graphique NVIDIA Quadro K2200 4 Go GDDR5 – 2 DisplayPort + DVI",
    "price_raw": "26.70 EUR",
    "source": "ebay",
@@ -633,27 +668,6 @@
    "posted_at": "2026-12-07T20:54:18+00:00"
   },
   {
-   "title": "RAM SAMSUNG 16GB DDR4 PC4 2400T RC1 ECC",
-   "price_raw": "52.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785732443?_skw=ddr4&hash=item43015dc95b:g:z6QAAeSwF0JrFxgb",
-   "posted_at": "2026-12-07T20:39:02+00:00"
-  },
-  {
-   "title": "2 X RAM 8GB PC4 DDR 2666V RD1",
-   "price_raw": "47.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785746340?_skw=ddr4&hash=item43015dffa4:g:DtkAAeSwFDxrFxx4",
-   "posted_at": "2026-12-07T20:54:03+00:00"
-  },
-  {
-   "title": "RAM SAMSUNG 16GB DDR4 PC4 2133P RA1",
-   "price_raw": "52.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785735682?_skw=ddr4&hash=item43015dd602:g:ofsAAeSwh2prFxoI",
-   "posted_at": "2026-12-07T20:42:25+00:00"
-  },
-  {
    "title": "Barre lumineuse pour moniteur Yeelight Aries",
    "price_raw": "19,99€",
    "source": "dealabs",
@@ -664,14 +678,14 @@
    "title": "SK hynix RAM DDR5 SDRAM 16Go SO-DIMM PC5-4800B 262p HMCG78MEBS A092N BA",
    "price_raw": "228.46 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227651429130?_skw=ddr5&hash=item350115230a:g:ys8AAeSwvm5rFw1t&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7ku8b4kqh5giAgMxIX43HrRTnpV3MSwyi3GCzZzVm3QRwCy9oCG9BBTqomomXpvINfV3N0%2BRF52lVc9GdHTkufHSqrqQ6CzMHL6QgLqvStRhSiaz5hnjxjr3fvpRLHdqMlfZDMUXs1r2oChxsL0uEopr5C3cbTQntwsV6XaQUhdWPMau%2FDPTcRCtpbe%2FFrIod9IySZvgE0XEUy4yLY5sUn4sH3EdQu8HBbpZMs7DtiXSG8oEmV16wPMDd8Aut7TaZ%2Fjf3Ico5t19oI6I%2Fb655l%2B0JImBtQFSn%2FuWxWkNUwspQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/227651429130?_skw=ddr5&hash=item350115230a:g:ys8AAeSwvm5rFw1t",
    "posted_at": "2026-12-07T19:48:56+00:00"
   },
   {
    "title": "Samsung RAM DDR5 SDRAM 16Go SO-DIMM PC5-5600B M425R2GA3EB0-CWM0L",
    "price_raw": "238.86 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227651425006?_skw=ddr5&hash=item35011512ee:g:jnQAAeSwaSRrFwyP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nNoEdN2uTQ5HzM2bK3b9NlsSXks8Ad3si6Zfmesgj%2BOqTEt2J3HbmXOSa8l5HmiABIqUomgsFPo8ZpXPM8LEmCn5tgcpMBJr3vDNOShc8tSmi%2FHXdVVrX3Um%2FL0xrWgF0gfZUePwK70jedq0S9uiFCD16%2F437IAFiZnzvImsKEdGsQ5f8DD21vNU8KbF3nko2Z9bg%2Ftqs0eKG7Br%2F2sZGbU0Aa4HAyhRopiKNrsbh5wKnAn1ditxSNu7Jdrw8WCMHwW9Rq80VJGnYvtPALrwJaVwjzTdqV3ybEBBKQCa1NCg%3D%3D",
+   "url": "https://www.ebay.fr/itm/227651425006?_skw=ddr5&hash=item35011512ee:g:jnQAAeSwaSRrFwyP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nNoEdN2uTQ5HzM2bK3b9NlsSXks8Ad3si6Zfmesgj%2BOqTEt2J3HbmXOSa8l5HmiABIqUomgsFPo8ZpXPM8LEmCn5tgcpMBJr3vDNOShc8tSmi%2FHXdVVrX3Um%2FL0xrWgF3nIvPTKTaH4WC%2BIucLnF%2FVhh4u14%2F2tMKEYlyk8bybwW7ybIg4LgMxqnSUsPQKNwnZE2F1kUN4MJeb9FTUARBLm4po7NArGeNtK%2BspJpNHgYyUPnpLNhZS51DsEX11oO8VcJD8OCbxrxFi4Rmoqgg3GV5WpF0wjpVnTuO3isxSKw%3D%3D",
    "posted_at": "2026-12-07T19:43:43+00:00"
   },
   {
@@ -694,13 +708,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pack-gaming-corsair-4-en-1-clavier-k55-souris-gaming-harpoon-rgb-pro-tapis-de-souris-mm100-casque-multiplateforme-hs35-3480582",
    "posted_at": "2026-12-07T19:22:22+00:00"
-  },
-  {
-   "title": "Ordinateur Portable 8Go RAM SK Hynix HMA81GS6CJR8N - VK SODIMM DDR4 PC4 -",
-   "price_raw": "56.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237233516726?_skw=ddr4&hash=item373c3830b6:g:wusAAeSwBj9rFulr&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nz4DONjjepXPUWhiKE4lq5%2FP8Byd8I9yJM%2FbQtJ4igYLboHy0JAffUjyUv80OjynVLtA%2BkhQzisjBcRAVnRTifyGtxIs0ZW3OGE44hpLWfGu3Tqw5XxeFqcw7Sw6HEgCKuAw7Cn6sqD8zifoBzCpQs30e3uLkDukT%2FkSRhR8voNig4RzDc6fB8GZlxmtsjFzzqWhHM51oaVqABgcM%2F3YrOtro0zMzH9GD4I%2F9lbqIyBiWjpnVb9eKrTuqGiWbMyJYkENZjxILbwlfImgnlpZ%2BN",
-   "posted_at": "2026-12-07T17:14:16+00:00"
   },
   {
    "title": "Drone DJI Neo 2, Décollage et atterrissage en palme, ActiveTrack, Imagerie 4K, Détection d'obstacles omnidirectionnelle, Garantie de 2 ans",
@@ -752,27 +759,6 @@
    "posted_at": "2026-12-07T16:30:43+00:00"
   },
   {
-   "title": "Kingston 8 Go DDR4 SO-DIMM 260 broches PC4-2400T 9995624-019.A00G",
-   "price_raw": "31.80 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753406668?_skw=ddr4&hash=item3023769ecc:g:jzEAAeSwxKprFtzt",
-   "posted_at": "2026-12-07T16:24:12+00:00"
-  },
-  {
-   "title": "Micron 8 Go DDR4 SO-DIMM 260 broches PC4-2666V MTA8ATF1G64HZ-2G6E1",
-   "price_raw": "31.37 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753419715?_skw=ddr4&hash=item302376d1c3:g:Y~8AAeSwkphrFt63",
-   "posted_at": "2026-12-07T16:29:37+00:00"
-  },
-  {
-   "title": "Samsung 8 Go DDR4 SO-DIMM 260 broches PC4-2400T M471A1K43BB1-CRC",
-   "price_raw": "32.37 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753413028?_skw=ddr4&hash=item302376b7a4:g:aLYAAeSw9~JrFt5w",
-   "posted_at": "2026-12-07T16:28:20+00:00"
-  },
-  {
    "title": "Console Portable 7'' MSI Claw 7 AI+ A2VM-021FR - Intel Core Ultra 7 258V - 32GB LPDDR5x - SSD 512GB",
    "price_raw": "691,82€",
    "source": "dealabs",
@@ -787,22 +773,36 @@
    "posted_at": "2026-12-07T15:47:42+00:00"
   },
   {
-   "title": "SK hynix 8 Go DDR4 SO-DIMM 260 broches PC4-2400T HMA81GS6AFR8N-UH",
-   "price_raw": "32.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753363391?_skw=ddr4&hash=item302375f5bf:g:xjEAAeSweZpq4wnp",
-   "posted_at": "2026-12-07T15:59:59+00:00"
-  },
-  {
    "title": "Carte graphique Msi GTX 1060 3 go OC",
    "price_raw": "47.45 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267866058199?_skw=carte+graphique&hash=item3e5e0fadd7:g:BPAAAeSws1BrFtFX",
    "posted_at": "2026-12-07T15:33:44+00:00"
+  },
+  {
+   "title": "Carte graphique MSI GeForce GT 730 N730K-2GD3H/LPV1",
+   "price_raw": "24.62 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/940151836534?_skw=carte+graphique&hash=itemdae56a8f76:g:VRIAAeSwiGZrFtB~",
+   "posted_at": "2026-12-07T15:30:26+00:00"
+  },
+  {
+   "title": "carte graphique Sapphire HD 7850 Dual-X",
+   "price_raw": "20.96 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267866039232?_skw=carte+graphique&hash=item3e5e0f63c0:g:MLYAAeSwpJRrFstB",
+   "posted_at": "2026-12-07T15:07:20+00:00"
+  },
+  {
+   "title": "Tablette 10,1\" Teclast P30T - 3 Go RAM + 13 Go virtuelle, 128 Go, Wi-Fi double bande, 6000 mAh (Via App & Coupon)",
+   "price_raw": "74,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/teclast-p30t-101-android-16-tablette-t7250-octa-core-16go-3go13go-virtuel128go-120hz-1280800-6000mah-5ghz-wifi-widevine-3480389",
+   "posted_at": "2026-12-07T14:57:59+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1715,
+  "listings_seen": 1717,
   "models_with_reference": 77
  }
 }
