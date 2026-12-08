@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T11:38:00Z",
+ "generated_at": "2026-12-08T12:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 332,
-   "last_ok": "2026-12-08T11:38:00.679883+00:00"
+   "last_ok": "2026-12-08T12:08:00.622704+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 380,
-   "last_ok": "2026-12-08T11:38:00.679883+00:00"
+   "items": 387,
+   "last_ok": "2026-12-08T12:08:00.622704+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 74,
-   "last_ok": "2026-12-08T11:38:00.679883+00:00"
+   "items": 0,
+   "last_ok": "2026-12-08T12:08:00.622704+00:00"
   }
  },
  "watchlist": [
@@ -143,6 +143,23 @@
    "posted_at": "2026-12-01T16:50:29+00:00"
   },
   {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 64.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 64.99,
+   "median_eur": 95.64,
+   "discount_pct": 32.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
    "title": "Mémoire PC RAM 16 Go (2x8Go) Netac Shadow 3 White - DDR4, 3200Mhz, CL16",
    "model": "RAM:DDR4-16Go-3200",
    "category": "RAM",
@@ -175,23 +192,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/366867903461?_skw=ddr4&hash=item556b07f3e5:g:zVwAAeSwoAtrF989",
    "posted_at": "2026-12-08T11:02:39+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 69.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 69.99,
-   "median_eur": 95.64,
-   "discount_pct": 26.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "Barrette mémoire RAM 16 Go DDR4 3200 MHz – Samsung / SK Hynix – SO-DIMM",
@@ -360,7 +360,7 @@
    "suspect": false,
    "merchant": "eBay · monsieurcyberman (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/143598474550?_skw=processeur&hash=item216f22d536:g:lC4AAeSwzrdrF5YU",
+   "url": "https://www.ebay.fr/itm/143598474550?_skw=processeur&hash=item216f22d536:g:N00AAeSwiLdrF-0~",
    "posted_at": "2020-05-07T15:58:10+00:00"
   },
   {
@@ -433,6 +433,27 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Ram Corsair Dominator Titanium RGB DDR5 48 Go (2x24 Go) 7200 MT/s CL36 Blanc",
+   "price_raw": "649.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960287185247?_skw=ddr5&hash=itemdf9593995f:g:LJYAAeSw-pBrF-3B",
+   "posted_at": "2026-12-08T11:50:48+00:00"
+  },
+  {
+   "title": "Thermalright AXP90-X47 ventirad CPU profil bas noir 90 mm 4 caloducs LGA1700 AM4",
+   "price_raw": "32.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407419401795?_skw=ventirad&hash=item5edc16b643:g:ViMAAeSwbfBrF~De",
+   "posted_at": "2026-12-08T11:58:35+00:00"
+  },
+  {
+   "title": "Rare Clavier ps/2 HEWLETT PACKARD C1405A ps/2 keyboard vintage for PC computer",
+   "price_raw": "39.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960287190263?_skw=clavier&hash=itemdf9593acf7:g:OyoAAeSwtKNrF-5O",
+   "posted_at": "2026-12-08T11:53:24+00:00"
+  },
   {
    "title": "Raspberry Pi® Boîtier pour ordinateur monocarte convient pour: Raspberry Pi® 5",
    "price_raw": "19.51 EUR",
@@ -616,11 +637,25 @@
    "posted_at": "2026-12-07T21:18:34+00:00"
   },
   {
+   "title": "RAM 8 GB DDR4 2400MHz PC4-2400T SO-DIMM Laptop Mémoire - lot de  RAM",
+   "price_raw": "80.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336581493651?_skw=ddr4&hash=item4e5dd20393:g:CAQAAeSw~RxqBDym",
+   "posted_at": "2026-05-13T08:31:22+00:00"
+  },
+  {
    "title": "Liseuse électronique Xteink X4 Classic",
    "price_raw": "48,83€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/xteink-x4-classic-liseuse-electronique-3480660",
    "posted_at": "2026-12-07T20:54:18+00:00"
+  },
+  {
+   "title": "RAM SAMSUNG 16GB DDR4 PC4 2400T RC1 ECC",
+   "price_raw": "52.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287785732443?_skw=ddr4&hash=item43015dc95b:g:z6QAAeSwF0JrFxgb",
+   "posted_at": "2026-12-07T20:39:02+00:00"
   },
   {
    "title": "Barre lumineuse pour moniteur Yeelight Aries",
@@ -633,14 +668,14 @@
    "title": "SK hynix RAM DDR5 SDRAM 16Go SO-DIMM PC5-4800B 262p HMCG78MEBS A092N BA",
    "price_raw": "228.46 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227651429130?_skw=ddr5&hash=item350115230a:g:ys8AAeSwvm5rFw1t",
+   "url": "https://www.ebay.fr/itm/227651429130?_skw=ddr5&hash=item350115230a:g:ys8AAeSwvm5rFw1t&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7ku8b4kqh5giAgMxIX43HrRTnpV3MSwyi3GCzZzVm3QRwCy9oCG9BBTqomomXpvINfV3N0%2BRF52lVc9GdHTkufHSqrqQ6CzMHL6QgLqvStRhSiaz5hnjxjr3fvpRLHdqMm4yvSFcl7LiiES5V3o9cPwA2LGQ5%2FXBS60b9jO5KaZAMbfL2kfXIf4LRLo8%2B7JjwoZp396uLKLaknaGvvvOSlLM4A5Cn78M0wrt%2BjORVfMjPhkGf%2FQpYDKXTfMj718LSKt4kq8mwY24FgMke4zq2ahgEpUTaEJPFX7LT2K9P5Djg%3D%3D",
    "posted_at": "2026-12-07T19:48:56+00:00"
   },
   {
    "title": "Samsung RAM DDR5 SDRAM 16Go SO-DIMM PC5-5600B M425R2GA3EB0-CWM0L",
    "price_raw": "238.86 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227651425006?_skw=ddr5&hash=item35011512ee:g:jnQAAeSwaSRrFwyP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nNoEdN2uTQ5HzM2bK3b9NlsSXks8Ad3si6Zfmesgj%2BOqTEt2J3HbmXOSa8l5HmiABIqUomgsFPo8ZpXPM8LEmCn5tgcpMBJr3vDNOShc8tSmi%2FHXdVVrX3Um%2FL0xrWgF0rlO0Ur%2FD4uxf%2F2WXdVbpFSJf5%2Bm8kqS5A8ByoNoebZcEQIuZ%2FbF7lm%2FHSeTATWtvz0asnNoio4HGL%2FbNxVJAgNvumYl03mPTrkWfXHCc4NjOuCxtcrxokeUqe%2B7%2B79K9k9eN7Usv4pK8IPxut29OAife9xiUgdW3qndvf%2BxaD1g%3D%3D",
+   "url": "https://www.ebay.fr/itm/227651425006?_skw=ddr5&hash=item35011512ee:g:jnQAAeSwaSRrFwyP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nNoEdN2uTQ5HzM2bK3b9NlsSXks8Ad3si6Zfmesgj%2BOqTEt2J3HbmXOSa8l5HmiABIqUomgsFPo8ZpXPM8LEmCn5tgcpMBJr3vDNOShc8tSmi%2FHXdVVrX3Um%2FL0xrWgF2NAjHMcBXUNQiJgNL%2B1aWKJ6Q1ZZx%2FEqeuBW031xvI6lHXlDVw07n1xnC2s6whlYj8ggTURVMKbgyBNLBsvRoYkQvxONvug6IGbEAq7UqUxR5%2BiBcDPBHd3QYNnLAuJCFPhAWestI6JMECtAg0QvwnVV0ANEs%2FMsvEXP1xdLEB5A%3D%3D",
    "posted_at": "2026-12-07T19:43:43+00:00"
   },
   {
@@ -714,6 +749,27 @@
    "posted_at": "2026-12-07T16:30:43+00:00"
   },
   {
+   "title": "Kingston 8 Go DDR4 SO-DIMM 260 broches PC4-2400T 9995624-019.A00G",
+   "price_raw": "31.80 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206753406668?_skw=ddr4&hash=item3023769ecc:g:jzEAAeSwxKprFtzt",
+   "posted_at": "2026-12-07T16:24:12+00:00"
+  },
+  {
+   "title": "Micron 8 Go DDR4 SO-DIMM 260 broches PC4-2666V MTA8ATF1G64HZ-2G6E1",
+   "price_raw": "31.37 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206753419715?_skw=ddr4&hash=item302376d1c3:g:Y~8AAeSwkphrFt63",
+   "posted_at": "2026-12-07T16:29:37+00:00"
+  },
+  {
+   "title": "Micron 8 Go DDR4 SDRAM SO-DIMM PC4-2400T MTA8ATF1G64HZ-2G3H1",
+   "price_raw": "29.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206753410429?_skw=ddr4&hash=item302376ad7d:g:xWsAAeSwcYNrFt4H",
+   "posted_at": "2026-12-07T16:27:09+00:00"
+  },
+  {
    "title": "Console Portable 7'' MSI Claw 7 AI+ A2VM-021FR - Intel Core Ultra 7 258V - 32GB LPDDR5x - SSD 512GB",
    "price_raw": "691,82€",
    "source": "dealabs",
@@ -726,66 +782,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-gamer-asus-tuf-16-f16-tuf610jh-tu014w-16-full-hd-144-hz-intel-core-i5-16-go-ram-512-go-ssd-nvidia-geforce-rtx-5050-3480451",
    "posted_at": "2026-12-07T15:47:42+00:00"
-  },
-  {
-   "title": "Carte graphique Msi GTX 1060 3 go OC",
-   "price_raw": "47.45 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267866058199?_skw=carte+graphique&hash=item3e5e0fadd7:g:BPAAAeSws1BrFtFX",
-   "posted_at": "2026-12-07T15:33:44+00:00"
-  },
-  {
-   "title": "Carte graphique MSI GeForce GT 730 N730K-2GD3H/LPV1",
-   "price_raw": "24.62 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/940151836534?_skw=carte+graphique&hash=itemdae56a8f76:g:VRIAAeSwiGZrFtB~",
-   "posted_at": "2026-12-07T15:30:26+00:00"
-  },
-  {
-   "title": "carte graphique Sapphire HD 7850 Dual-X",
-   "price_raw": "20.96 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267866039232?_skw=carte+graphique&hash=item3e5e0f63c0:g:MLYAAeSwpJRrFstB",
-   "posted_at": "2026-12-07T15:07:20+00:00"
-  },
-  {
-   "title": "Tablette 10,1\" Teclast P30T - 3 Go RAM + 13 Go virtuelle, 128 Go, Wi-Fi double bande, 6000 mAh (Via App & Coupon)",
-   "price_raw": "74,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/teclast-p30t-101-android-16-tablette-t7250-octa-core-16go-3go13go-virtuel128go-120hz-1280800-6000mah-5ghz-wifi-widevine-3480389",
-   "posted_at": "2026-12-07T14:57:59+00:00"
-  },
-  {
-   "title": "Chargeur USB-C UGREEN Zapix 45W + câble USB-C 5A 1.5 m - GaN II, PPS, charge Galaxy / iPhone / MacBook Air (vendeur tiers)",
-   "price_raw": "14,24€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/chargeur-usb-c-ugreen-zapix-45w-cable-usb-c-5a-15-m-gan-ii-pps-charge-galaxy-iphone-macbook-air-vendeur-tiers-3480416",
-   "posted_at": "2026-12-07T14:42:46+00:00"
-  },
-  {
-   "title": "Imprimante Etiquette Expedition 4x6 Bluetooth - 100mm/s 203DPI, Pour Colis 10x15cm (Vendeur Tiers)",
-   "price_raw": "37,95€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-etiquette-expedition-4x6-bluetooth-100mms-203dpi-pour-colis-10x15cm-3480397",
-   "posted_at": "2026-12-07T14:25:42+00:00"
-  },
-  {
-   "title": "Dynatron Q11P Ventirad Serveur 4U Intel LGA1700 LGA1851 195W 253W PWM 103mm",
-   "price_raw": "75.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137991687469?_skw=ventirad&hash=item2020f20d2d:g:m6MAAeSw9~JrFr9l",
-   "posted_at": "2026-12-07T14:16:10+00:00"
-  },
-  {
-   "title": "Adaptateur USB MSI AX1800 - Wi-Fi 6 Bi-Bande, WLAN, Jusqu'à 1800 MB/s, 5GHz, 2.4GHz, MU-MIMO, Beamforming, WPA3, avec Socle Filaire",
-   "price_raw": "29,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/msi-ax1800-adaptateur-usb-wifi-6-bi-bande-wlan-jusqua-1800-mbs-5ghz-24ghz-mu-mimo-beamforming-wpa3-socle-filaire-inclus-3480351",
-   "posted_at": "2026-12-07T13:43:24+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1717,
-  "models_with_reference": 77
+  "listings_seen": 1721,
+  "models_with_reference": 78
  }
 }
