@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T16:38:00Z",
+ "generated_at": "2026-12-08T17:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 333,
-   "last_ok": "2026-12-08T16:38:00.619156+00:00"
+   "items": 334,
+   "last_ok": "2026-12-08T17:08:00.673990+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 395,
-   "last_ok": "2026-12-08T16:38:00.619156+00:00"
+   "items": 398,
+   "last_ok": "2026-12-08T17:08:00.673990+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 46,
-   "last_ok": "2026-12-08T16:38:00.619156+00:00"
+   "items": 26,
+   "last_ok": "2026-12-08T17:08:00.673990+00:00"
   }
  },
  "watchlist": [
@@ -468,6 +468,13 @@
  ],
  "unclassified": [
   {
+   "title": "PC portable 14\" Lenovo Thinkpad P14s Gen 6 14 AMD Mobile Workstation - 16 Go RAM, 512 Go SSD",
+   "price_raw": "1 199€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-lenovo-thinkpad-p14s-gen-6-14-amd-mobile-workstation-16-go-ram-512-go-ssd-3481298",
+   "posted_at": "2026-12-08T16:45:34+00:00"
+  },
+  {
    "title": "Tablette 11\" Honor Pad X8a (NDL-W09) - 64Go, 4Go de Ram (via scalapay)",
    "price_raw": "91,83€",
    "source": "dealabs",
@@ -506,7 +513,7 @@
    "title": "Carte graphique ASUS ENGTX260 GL+ GeForce GTX 260 896 Mo PCIe double DVI",
    "price_raw": "23.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ",
+   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mPKtcGHzDoKhQZ7tZZcBiMDJpN6n%2BXkwvwDrnpoMK%2BktWbiQ1YPybIdIMg23tBlScapxsAg%2Fc5WEsbSC1oh6hobRsrH4V5EGE5JSZ%2BcOiI1K95C4qCIFu%2BfMy8OQ1p0tFsIgaVGf6yW58ezoCcdJmA%2FupX7Z35Kn3%2FkRRRB4%2Byw%2BgjBE5CUEoKrLQU6PmNhvsRsi7sj9LlHwIyc%2BMDloIfVP838VUJ%2BrcLfWEOq62TeFDV4HO8bX8UUn9TPUWjY3IwhdweCZ8NjCxcOm2br9qzUk%2F4LwTMlQY57faO%2FFg6sg%3D%3D",
    "posted_at": "2026-12-08T15:34:58+00:00"
   },
   {
@@ -515,13 +522,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287787297806?_skw=processeur&hash=item430175ac0e:g:evgAAeSwiwtpCePj",
    "posted_at": "2026-12-08T15:52:29+00:00"
-  },
-  {
-   "title": "PROCESSEUR INTEL PENTIUM G 630  2.7GHZ SOCKET  FCLGA1155",
-   "price_raw": "9.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787296800?_skw=processeur&hash=item430175a820:g:CEQAAOSwgMljSQ2Q",
-   "posted_at": "2026-12-08T15:51:21+00:00"
   },
   {
    "title": "Alimentation ATX AcBel PC9045-ZA1G 330 W 24 broches PC de bureau",
@@ -819,7 +819,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1751,
-  "models_with_reference": 82
+  "listings_seen": 1750,
+  "models_with_reference": 83
  }
 }
