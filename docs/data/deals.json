@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T04:38:00Z",
+ "generated_at": "2026-12-08T05:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 338,
-   "last_ok": "2026-12-08T04:38:00.659633+00:00"
+   "items": 337,
+   "last_ok": "2026-12-08T05:08:00.681300+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 400,
-   "last_ok": "2026-12-08T04:38:00.659633+00:00"
+   "items": 398,
+   "last_ok": "2026-12-08T05:08:00.681300+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-08T04:38:00.659633+00:00"
+   "items": 80,
+   "last_ok": "2026-12-08T05:08:00.681300+00:00"
   }
  },
  "watchlist": [
@@ -398,6 +398,23 @@
    "posted_at": "2026-11-23T22:10:33+00:00"
   },
   {
+   "title": "KIOXIA KBG40ZNS256G 256GB SSD interne M.2 NVMe PCIe HMB RoHS PC 0FWJTG",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 3.47,
+   "effective_eur": 24.97,
+   "median_eur": 29.48,
+   "discount_pct": 15.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · pomartinet (100,0 %, 74 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307303657590?_skw=ssd&hash=item478cb9b076:g:-qcAAeSw995rCLLb",
+   "posted_at": "2026-11-26T22:30:52+00:00"
+  },
+  {
    "title": "SSD Crucial BX500 240 Go – SATA 2.5\"",
    "model": "SSD:SATA-240Go",
    "category": "SSD",
@@ -434,11 +451,11 @@
  ],
  "unclassified": [
   {
-   "title": "ATI Rage 128 - Carte Graphique Vintage - AGP -   PN: 109-50500-00 - 16Mo",
-   "price_raw": "8.41 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/188461687383?_skw=carte+graphique&hash=item2be1312257:g:OW8AAeSwefZqIDbR",
-   "posted_at": "2026-06-03T14:16:34+00:00"
+   "title": "Écran incurvé QD OLED 49\"- Philips Evnia",
+   "price_raw": "687,69€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ecran-incurve-qd-oled-49-philips-evnia-3480810",
+   "posted_at": "2026-12-08T05:00:48+00:00"
   },
   {
    "title": "Pulsar Gaming Gears X2H v3 Souris Gaming Sans Fil, Mini, Blanc Ultra-légère 53 g, switchs optiques, 32000 DPI, 750 IPS, compatible 8K",
@@ -504,6 +521,13 @@
    "posted_at": "2026-12-07T21:18:34+00:00"
   },
   {
+   "title": "RAM 8 GB DDR4 2400MHz PC4-2400T SO-DIMM Laptop Mémoire - lot de  RAM",
+   "price_raw": "80.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336581493651?_skw=ddr4&hash=item4e5dd20393:g:CAQAAeSw~RxqBDym",
+   "posted_at": "2026-05-13T08:31:22+00:00"
+  },
+  {
    "title": "Liseuse électronique Xteink X4 Classic",
    "price_raw": "48,83€",
    "source": "dealabs",
@@ -549,7 +573,7 @@
    "title": "Samsung RAM DDR5 SDRAM 16Go SO-DIMM PC5-5600B M425R2GA3EB0-CWM0L",
    "price_raw": "238.86 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227651425006?_skw=ddr5&hash=item35011512ee:g:jnQAAeSwaSRrFwyP",
+   "url": "https://www.ebay.fr/itm/227651425006?_skw=ddr5&hash=item35011512ee:g:jnQAAeSwaSRrFwyP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nNoEdN2uTQ5HzM2bK3b9NlsSXks8Ad3si6Zfmesgj%2BOqTEt2J3HbmXOSa8l5HmiABIqUomgsFPo8ZpXPM8LEmCn5tgcpMBJr3vDNOShc8tSmi%2FHXdVVrX3Um%2FL0xrWgF2AUQR3E9oa0MVcWjISQ2hBIUNqlGm8kkvhJtncptvc%2BSjpuQrx6Q2SxvyBaKulGvf0DvGN3vzdWRlqw%2BUqhkaTgLMKH%2B4QocSOMrcR4IIwlaGOk26ufqAh6ZI41zq1KkKKpzwtKByIFuFBYDptXBQvQ7wGdFrO44TG5byR7xVVXA%3D%3D",
    "posted_at": "2026-12-07T19:43:43+00:00"
   },
   {
@@ -577,7 +601,7 @@
    "title": "Ordinateur Portable 8Go RAM SK Hynix HMA81GS6CJR8N - VK SODIMM DDR4 PC4 -",
    "price_raw": "56.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237233516726?_skw=ddr4&hash=item373c3830b6:g:wusAAeSwBj9rFulr&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nz4DONjjepXPUWhiKE4lq5%2FP8Byd8I9yJM%2FbQtJ4igYLboHy0JAffUjyUv80OjynVLtA%2BkhQzisjBcRAVnRTifyGtxIs0ZW3OGE44hpLWfGu3Tqw5XxeFqcw7Sw6HEgCK6dM4rCExbsg8KBHD1QsU8YEI5%2Bc5nyACtrtLnVc9oG0jEhF9Rjdg4aMbcdDMejgg%2F2m9Zdem1gKjzn3I9DKPnWdofiIKXtKgl79oxQH0EsRGWdp98jQ8Pmq17MK2%2FpgxLjI20n3tLt5jE5vr9eFu5",
+   "url": "https://www.ebay.fr/itm/237233516726?_skw=ddr4&hash=item373c3830b6:g:wusAAeSwBj9rFulr&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nz4DONjjepXPUWhiKE4lq5%2FP8Byd8I9yJM%2FbQtJ4igYLboHy0JAffUjyUv80OjynVLtA%2BkhQzisjBcRAVnRTifyGtxIs0ZW3OGE44hpLWfGu3Tqw5XxeFqcw7Sw6HEgCIqJCtHfajZ%2B%2B0JH0sTdV9fmpHay7woBk%2FpbZF3bpO99IDT6LjgepsvtxgWHpIVpG2gZX94ffLRTnhWQ5MV6fibxC4n%2Brs4ICOuKa84e85R4QTE8K2N3W1pkPSf6my2McCeWfBZ3to8XPTzS53Lt%2Bug",
    "posted_at": "2026-12-07T17:14:16+00:00"
   },
   {
@@ -707,20 +731,6 @@
    "posted_at": "2026-12-07T15:33:44+00:00"
   },
   {
-   "title": "Carte graphique MSI GeForce GT 730 N730K-2GD3H/LPV1",
-   "price_raw": "24.62 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/940151836534?_skw=carte+graphique&hash=itemdae56a8f76:g:VRIAAeSwiGZrFtB~",
-   "posted_at": "2026-12-07T15:30:26+00:00"
-  },
-  {
-   "title": "carte graphique Sapphire HD 7850 Dual-X",
-   "price_raw": "20.96 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267866039232?_skw=carte+graphique&hash=item3e5e0f63c0:g:MLYAAeSwpJRrFstB",
-   "posted_at": "2026-12-07T15:07:20+00:00"
-  },
-  {
    "title": "Intel E97379-003 Ventirad CPU 65W LGA1150 1151 1155 1156 Lot 1 à 50 Pièces",
    "price_raw": "755.81 EUR",
    "source": "ebay",
@@ -780,12 +790,19 @@
    "title": "Ramaxel RAM 4 Go DDR4 SDRAM DIMM PC4-2400T 1Rx8 288 broches 01AG804",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753017104?_skw=ddr4&hash=item302370ad10:g:UzMAAeSwh95rFq0a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kaUk2vTm%2F07dYy4J9hpmGEU4Sa4Vi7GCwRafeBJi3Q61iVO8E8Vkc8Mpz6VMaUITo9dXHuOC4hSnZb0EEhMS9j9wU6dHzYWECwqCHRKR%2BQbOahzqCFbwpcPZp1O0pZ1DNNE58YkpmDmdTDpi0Ep0B28Tutn25601DEQgTranb8fX0s%2BOaT%2F4lQarZlZjdrgvfb%2Ff5r2rPE%2FfGYgub3lL9o7Ux%2F19fgSe1BH5cK2WfNSJwCTrhWJSd4ejqS6awNhT4%2Fsi3Tem6pVSd0FEddaPQp",
+   "url": "https://www.ebay.fr/itm/206753017104?_skw=ddr4&hash=item302370ad10:g:UzMAAeSwh95rFq0a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kaUk2vTm%2F07dYy4J9hpmGEU4Sa4Vi7GCwRafeBJi3Q61iVO8E8Vkc8Mpz6VMaUITo9dXHuOC4hSnZb0EEhMS9j9wU6dHzYWECwqCHRKR%2BQbOahzqCFbwpcPZp1O0pZ1DO%2BRoc3xFpK1UT0Wxd0487Ge%2BYpd9ZZNUlb9hOPUFEQIte63fSgdxhb4cyLl7qb8gAvzW5wZ1iFN483Xi1a%2FM9psrnlBktDdZQAunr1W21t1dik1HR2FSeHpehKXyxsuzNZUYWC4xjXESiR6tt3z2Wi",
    "posted_at": "2026-12-07T12:58:58+00:00"
+  },
+  {
+   "title": "Carte Graphique Amd Radeon R5 430 2g",
+   "price_raw": "12.94 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/326551241742?_skw=carte+graphique&hash=item4c07f8840e:g:UgcAAOSwR-NoDK2W",
+   "posted_at": "2025-04-26T09:58:22+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1713,
-  "models_with_reference": 78
+  "listings_seen": 1709,
+  "models_with_reference": 76
  }
 }
