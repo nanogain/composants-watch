@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T21:08:00Z",
+ "generated_at": "2026-12-08T21:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 337,
-   "last_ok": "2026-12-08T21:08:00.660516+00:00"
+   "last_ok": "2026-12-08T21:38:00.675100+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 392,
-   "last_ok": "2026-12-08T21:08:00.660516+00:00"
+   "items": 394,
+   "last_ok": "2026-12-08T21:38:00.675100+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 6,
-   "last_ok": "2026-12-08T21:08:00.660516+00:00"
+   "items": 63,
+   "last_ok": "2026-12-08T21:38:00.675100+00:00"
   }
  },
  "watchlist": [
@@ -40,23 +40,6 @@
   }
  ],
  "opportunities": [
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 29.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 29.99,
-   "median_eur": 95.64,
-   "discount_pct": 68.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
-  },
   {
    "title": "Carte mère Gigabyte B860M E - Micro-ATX, Socket LGA 1851, Intel Core Ultra Série 2, DDR5 8800 MHz (OC), 2× M.2 PCIe 4.0",
    "model": "MB:B860",
@@ -90,6 +73,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-h810m-h-micro-atx-chipset-intel-h810-ddr4-3481142",
    "posted_at": "2026-12-08T13:12:17+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 43.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 43.99,
+   "median_eur": 95.64,
+   "discount_pct": 54.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "SSD interne Lexar NM620 256 Go M.2 2280 NVMe PCIe Gen3x4 (3500 Mo/s en lecture)",
@@ -222,7 +222,7 @@
    "discount_pct": 26.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 457 avis)",
+   "merchant": "eBay · sofinformatique (100,0 %, 458 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860216307705?_skw=ddr4&hash=itemc848e32ff9:g:jW0AAeSwgYprGGU2",
    "posted_at": "2026-12-08T20:16:42+00:00"
@@ -519,6 +519,34 @@
  ],
  "unclassified": [
   {
+   "title": "Ecran PC 26,5\" Asus Gaming Rog XG27AQWMG-R - 280 Hz, OLED",
+   "price_raw": "469,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-asus-rog-xg27aqwmg-r-265-280-hz-oled-3481490",
+   "posted_at": "2026-12-08T21:29:01+00:00"
+  },
+  {
+   "title": "Tablette PC 11.2\" Xiaomi Pad 8 - 128Go, 8Go de RAM",
+   "price_raw": "337,84€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-pc-originale-xiaomi-pad-8-3481488",
+   "posted_at": "2026-12-08T21:28:01+00:00"
+  },
+  {
+   "title": "Samsung 16Go DDR4 3200MHz SO-DIMM PC4-3200AA 2Rx8 RAM PC Portable",
+   "price_raw": "69.24 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860216293070?_skw=ddr4&hash=itemc848e2f6ce:g:KaUAAeSwpN9rGGNH",
+   "posted_at": "2026-12-08T20:07:18+00:00"
+  },
+  {
+   "title": "CRUA Écran PC Courbé 24,5 IPS LED 120Hz Full HD 1080p HDMI",
+   "price_raw": "194.38 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/128240861828?_skw=%C3%A9cran+pc&hash=item1ddbc04284:g:qIYAAeSwx8Vqy3Ms",
+   "posted_at": "2026-12-08T21:30:16+00:00"
+  },
+  {
    "title": "Imprimante photo portable Fujifilm Instax Link Wide – Bluetooth, Blanc",
    "price_raw": "99,99€",
    "source": "dealabs",
@@ -587,6 +615,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860216288159?_skw=ddr4&hash=itemc848e2e39f:g:kSkAAeSwOF1rDeeq",
    "posted_at": "2026-12-08T20:03:39+00:00"
+  },
+  {
+   "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
+   "price_raw": "167.10 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0Acz9so7kgtLU9WVGW1HYGAJ%2FTWrXIXaCPWBLwrV240u1MIIfMy2RabuR5eLQEWK5fE%2F8CIZRRtxx1EbZOW7I9za5fmWDtHyxnqcNTgOBSa2WKrnyS2UnnQShUnh90crvQOn9lvoDW%2FXCAOTbI%2B%2Bq3LQ98TWxIZsMPhErulH8XaRiggpMtpaAmhlg%2BHzxvxVx7xagB5tFCFjmMzO5sTc2dRWVNVT2OMMLZ3ALCYOoleve%2F1IvB36pSXEtJkqRyReB",
+   "posted_at": "2026-12-08T19:54:27+00:00"
   },
   {
    "title": "Tablette 11,5\" Bloc-Notes Numérique TCL Note A1 Nxtpaper 120 Hz + Stylet T-Pen Pro & Étui Flip - Écriture Papier, Outils IA",
@@ -678,13 +713,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267867052367?_skw=ddr5&hash=item3e5e1ed94f:g:JAsAAeSwG3JqwTke",
    "posted_at": "2026-12-08T16:21:14+00:00"
-  },
-  {
-   "title": "Processeur Intel Core i3-550 SLBUD LGA1156 3,20 GHz 2 cœurs",
-   "price_raw": "13.25 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787297806?_skw=processeur&hash=item430175ac0e:g:evgAAeSwiwtpCePj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2%2F9jNX%2FqaMoXylsUXrQVmrZtxRl05pgL9iufNxkoACUhxtjKiSnZSZaGS5rVP2fZGmH4ljcWVSskmdc7%2BU2WSeeh3yJXrt4q8zz2JHyWpKgtSNJdKVJ%2BCfzmAwYe6h81w4ZWnzbqlRtZD3Dd05x00l1YofoYxPpVJK%2BLlWGPSAvRnjMhfBlo0qOx%2BxsbHEiaUk9U9ATEENGNioXBsdVzCyPULAdcvh81lTYRIpXAiki7mfPfBtFgdBllw6eEIvmhxaPILcCsnUpO%2BEJ4ffBXsGf%2FqIjqRv%2FBHItJgGvduzw%3D%3D",
-   "posted_at": "2026-12-08T15:52:29+00:00"
   },
   {
    "title": "Alimentation ATX AcBel PC9045-ZA1G 330 W 24 broches PC de bureau",
@@ -839,38 +867,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336934001445?_skw=%C3%A9cran+pc&hash=item4e72d4db25:g:tGEAAeSwmKxrGEtS",
    "posted_at": "2026-12-08T12:20:50+00:00"
-  },
-  {
-   "title": "Écran PC Dell E1709WF 17\" 1440 x 900 occasion",
-   "price_raw": "48.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336933991966?_skw=%C3%A9cran+pc&hash=item4e72d4b61e:g:eegAAeSwKkJrGElE",
-   "posted_at": "2026-12-08T12:11:18+00:00"
-  },
-  {
-   "title": "Écran PC Iiyama E2202WSV 22\" 1680 x 1050 occasion",
-   "price_raw": "88.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001466?_skw=%C3%A9cran+pc&hash=item4e72d4db3a:g:jBwAAeSwpS5rGEtU",
-   "posted_at": "2026-12-08T12:20:50+00:00"
-  },
-  {
-   "title": "Écran PC Lenovo T2323PWA 23\" 1920 x 1080 occasion",
-   "price_raw": "100.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001463?_skw=%C3%A9cran+pc&hash=item4e72d4db37:g:gU0AAeSwckJrGEo3",
-   "posted_at": "2026-12-08T12:20:50+00:00"
-  },
-  {
-   "title": "Ram Corsair Dominator Titanium RGB DDR5 48 Go (2x24 Go) 7200 MT/s CL36 Blanc",
-   "price_raw": "649.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960287185247?_skw=ddr5&hash=itemdf9593995f:g:LJYAAeSw-pBrF-3B",
-   "posted_at": "2026-12-08T11:50:48+00:00"
   }
  ],
  "stats": {
   "listings_seen": 1762,
-  "models_with_reference": 84
+  "models_with_reference": 82
  }
 }
