@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T15:08:00Z",
+ "generated_at": "2026-12-08T15:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 331,
-   "last_ok": "2026-12-08T15:08:00.669654+00:00"
+   "items": 332,
+   "last_ok": "2026-12-08T15:38:00.659337+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 397,
-   "last_ok": "2026-12-08T15:08:00.669654+00:00"
+   "last_ok": "2026-12-08T15:38:00.659337+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 72,
-   "last_ok": "2026-12-08T15:08:00.669654+00:00"
+   "items": 80,
+   "last_ok": "2026-12-08T15:38:00.659337+00:00"
   }
  },
  "watchlist": [
@@ -398,23 +398,6 @@
    "posted_at": "2026-12-02T11:05:44+00:00"
   },
   {
-   "title": "Gigabyte B360M AORUS PRO",
-   "model": "MB:B360",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 99.0,
-   "shipping_eur": 8.99,
-   "effective_eur": 107.99,
-   "median_eur": 127.99,
-   "discount_pct": 15.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · celercards (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960236047485?_skw=carte+m%C3%A8re&hash=itemdf92874c7d:g:e~sAAeSwKMZrBK~6",
-   "posted_at": "2026-11-23T22:10:33+00:00"
-  },
-  {
    "title": "KIOXIA KBG40ZNS256G 256GB SSD interne M.2 NVMe PCIe HMB RoHS PC 0FWJTG",
    "model": "SSD:NVMe-256Go",
    "category": "SSD",
@@ -468,6 +451,34 @@
  ],
  "unclassified": [
   {
+   "title": "Coffret UHD 4K Scream - L'Intégrale 7",
+   "price_raw": "76,23€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/coffret-scream-lintegrale-7-films-4k-3481254",
+   "posted_at": "2026-12-08T15:34:03+00:00"
+  },
+  {
+   "title": "Tablette 12,3\" Honor MagicPad 4 version EU, batterie 10100 mAh,écran OLED 165 Hz, Snapdragon 8 Gen 5, BT6.0, 12/256 Go (via ScalaPay)",
+   "price_raw": "494€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/honor-magicpad-4-tablette-version-europeenne-batterie-10100-mahecran-oled-123-pouces-165-hz-snapdragon-8-gen-5-bt60-tablette-android-3481244",
+   "posted_at": "2026-12-08T15:25:23+00:00"
+  },
+  {
+   "title": "Ram So-dimm DDR4 - 4 à 8Go",
+   "price_raw": "16.15 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840194965592?_skw=ddr4&hash=itemc39f85c058:g:UR4AAeSww29rFEmd",
+   "posted_at": "2026-12-05T17:45:15+00:00"
+  },
+  {
+   "title": "Samsung RAM DDR5 SDRAM 16Go SO-DIMM PC5-5600B",
+   "price_raw": "197.26 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/920232450103?_skw=ddr5&hash=itemd64220d837:g:bOQAAeSwukZrGB3r",
+   "posted_at": "2026-12-08T15:17:04+00:00"
+  },
+  {
    "title": "Samsung 8 Go DDR4 SO-DIMM PC4-2666V Non-ECC 1Rx8 260 broches M471A1K43DB1-CTD",
    "price_raw": "26.70 EUR",
    "source": "ebay",
@@ -501,13 +512,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/imprimante-3d-anycubic-kobra-3-max-combo-vitesse-600-mms-impression-420-420-500-mm-3481135",
    "posted_at": "2026-12-08T13:06:31+00:00"
-  },
-  {
-   "title": "Carte Graphique",
-   "price_raw": "208.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/146393150733?_skw=carte+graphique&hash=item2215b6350d:g:kc8AAeSw4DRnsLmv",
-   "posted_at": "2025-02-15T16:03:12+00:00"
   },
   {
    "title": "PC Portable 14\" Apple MACBOOK Pro - M5, CPU 10 / GPU 10 coeurs, RAM 32Go, Stockage 1To SSD XDR Argent",
@@ -795,31 +799,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/dell-latitude-5420-3480734",
    "posted_at": "2026-12-07T22:43:05+00:00"
-  },
-  {
-   "title": "AOC 24B35HM2 – Écran PC 23,8 pouces Full HD VA 100 Hz",
-   "price_raw": "88.92 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307219969985?_skw=%C3%A9cran+pc&hash=item4787bcb7c1:g:7HIAAeSw8K5rDgHc",
-   "posted_at": "2026-10-07T21:50:57+00:00"
-  },
-  {
-   "title": "Carte graphique NVIDIA Quadro K2200 4 Go GDDR5 – 2 DisplayPort + DVI",
-   "price_raw": "26.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785793833?_skw=carte+graphique&hash=item43015eb929:g:HaAAAeSwLPRrFyKH",
-   "posted_at": "2026-12-07T21:18:34+00:00"
-  },
-  {
-   "title": "RAM 8 GB DDR4 2400MHz PC4-2400T SO-DIMM Laptop Mémoire - lot de  RAM",
-   "price_raw": "80.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336581493651?_skw=ddr4&hash=item4e5dd20393:g:CAQAAeSw~RxqBDym",
-   "posted_at": "2026-05-13T08:31:22+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1740,
-  "models_with_reference": 83
+  "listings_seen": 1741,
+  "models_with_reference": 84
  }
 }
