@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T14:38:00Z",
+ "generated_at": "2026-12-08T15:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 331,
-   "last_ok": "2026-12-08T14:38:00.672227+00:00"
+   "last_ok": "2026-12-08T15:08:00.669654+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 399,
-   "last_ok": "2026-12-08T14:38:00.672227+00:00"
+   "items": 397,
+   "last_ok": "2026-12-08T15:08:00.669654+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 3,
-   "last_ok": "2026-12-08T14:38:00.672227+00:00"
+   "items": 72,
+   "last_ok": "2026-12-08T15:08:00.669654+00:00"
   }
  },
  "watchlist": [
@@ -107,6 +107,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168871515443?_skw=carte+m%C3%A8re&hash=item275186d533:g:R2kAAeSwK3prCVKj",
    "posted_at": "2026-11-18T18:28:36+00:00"
+  },
+  {
+   "title": "Samsung 990 PRO 2TB PCIe NVMe 4.0 M.2 Disque dur interne SSD",
+   "model": "SSD:NVMe-2To",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 259.66,
+   "shipping_eur": 8.0,
+   "effective_eur": 267.66,
+   "median_eur": 458.98,
+   "discount_pct": 41.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · crocoretro (100,0 %, 1 017 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/920224331845?_skw=ssd&hash=itemd641a4f845:g:KNEAAeSwOrtrFTx6",
+   "posted_at": "2026-12-06T10:42:45+00:00"
   },
   {
    "title": "Écran PC 27\" Acer Nitro XF273UW2BMIIPRX - IPS, 16:9, 2560 x 1440 WQHD, 1 ms, 240 Hz, HDR, FreeSync, HDMI/DisplayPort",
@@ -222,7 +239,7 @@
    "discount_pct": 27.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 348 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 349 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168913412441?_skw=ddr4&hash=item2754062159:g:33IAAeSwCwlrGAy6",
    "posted_at": "2026-12-08T14:01:24+00:00"
@@ -311,23 +328,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
    "posted_at": "2026-11-23T23:43:58+00:00"
-  },
-  {
-   "title": "Samsung PM991 SSD interne 128 Go M.2 NVMe MZVLQ128HBHQ-000H1 HP L65186-002",
-   "model": "SSD:NVMe-128Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 12.2,
-   "shipping_eur": 3.9,
-   "effective_eur": 16.1,
-   "median_eur": 19.97,
-   "discount_pct": 19.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fastseller59 (99,7 %, 320 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206752945570?_skw=ssd&hash=item30236f95a2:g:1NMAAeSwSbxrFqKO",
-   "posted_at": "2026-12-07T12:21:27+00:00"
   },
   {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
@@ -468,6 +468,20 @@
  ],
  "unclassified": [
   {
+   "title": "Samsung 8 Go DDR4 SO-DIMM PC4-2666V Non-ECC 1Rx8 260 broches M471A1K43DB1-CTD",
+   "price_raw": "26.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227652676433?_skw=ddr4&hash=item3501282b51:g:ET8AAeSw8k9rGBY4",
+   "posted_at": "2026-12-08T14:38:56+00:00"
+  },
+  {
+   "title": "8Bitdo Clavier Mécanique Rétro Bluetooth / 2.4G / USB  - NEUF",
+   "price_raw": "94.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198854063705?_skw=clavier&hash=item2e4ca03659:g:Z4wAAeSw~DRpJdrB",
+   "posted_at": "2026-12-08T14:59:30+00:00"
+  },
+  {
    "title": "PC Portable 15.6\" Asus Vivobook 15 X1504MA-BQ611W - FHD (1920 x 1080), 60Hz, Intel Core 5 320",
    "price_raw": "429,99€",
    "source": "dealabs",
@@ -475,7 +489,7 @@
    "posted_at": "2026-12-08T14:22:02+00:00"
   },
   {
-   "title": "[Via Scalapay] Tablette 11.2\" Xiaomi Pad 8 Pro - 8/256 Go, Version globale (Entrepôt France)",
+   "title": "[Via Scalapay] Tablette 11.2\" Xiaomi Pad 8 Pro - 8/256 Go, Grise, Version globale (Entrepôt France)",
    "price_raw": "390,89€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/via-scalapay-tablette-112-xiaomi-pad-8-pro-8-256-go-version-globale-entrepot-france-3481188",
@@ -506,127 +520,120 @@
    "title": "Écran PC HP LA1951G 19\" 1280 x 1024 occasion",
    "price_raw": "54.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001449?_skw=%C3%A9cran+pc&hash=item4e72d4db29:g:nLkAAeSwrVJrGAAh",
+   "url": "https://www.ebay.fr/itm/336934001449?_skw=%C3%A9cran+pc&hash=item4e72d4db29:g:HnMAAeSwnMprGBd6",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Samsung S19C450BW 19\" 1440 x 900 occasion",
    "price_raw": "71.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001455?_skw=%C3%A9cran+pc&hash=item4e72d4db2f:g:kesAAeSwsKhrGAGS",
+   "url": "https://www.ebay.fr/itm/336934001455?_skw=%C3%A9cran+pc&hash=item4e72d4db2f:g:Jc8AAeSwMAFrGBle",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Dell P2412H 24\" 1920 x 1080 occasion",
    "price_raw": "100.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001464?_skw=%C3%A9cran+pc&hash=item4e72d4db38:g:ulQAAeSw~jprGAGS",
+   "url": "https://www.ebay.fr/itm/336934001464?_skw=%C3%A9cran+pc&hash=item4e72d4db38:g:ILkAAeSwCeNrGBg4",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Dell E2211H 21,5\" 1920 x 1080 occasion",
    "price_raw": "88.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001453?_skw=%C3%A9cran+pc&hash=item4e72d4db2d:g:tGUAAeSwkCFrGAEc",
+   "url": "https://www.ebay.fr/itm/336934001453?_skw=%C3%A9cran+pc&hash=item4e72d4db2d:g:S54AAeSwcC5rGBgg",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Dell P2412HB 24\" 1920 x 1200 occasion",
    "price_raw": "100.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001465?_skw=%C3%A9cran+pc&hash=item4e72d4db39:g:sNwAAeSwEItrGAEh",
+   "url": "https://www.ebay.fr/itm/336934001465?_skw=%C3%A9cran+pc&hash=item4e72d4db39:g:KYwAAeSwHPxrGBlZ",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Acer V173A 17\" 1280 x 1024 occasion",
    "price_raw": "48.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001467?_skw=%C3%A9cran+pc&hash=item4e72d4db3b:g:k8kAAeSwxB5rGAFG",
+   "url": "https://www.ebay.fr/itm/336934001467?_skw=%C3%A9cran+pc&hash=item4e72d4db3b:g:TTwAAeSwc9NrGBf2",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC HP LA1956X 19\" 1280 x 1024 occasion",
    "price_raw": "54.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001451?_skw=%C3%A9cran+pc&hash=item4e72d4db2b:g:nVMAAeSw~21rGAAm",
+   "url": "https://www.ebay.fr/itm/336934001451?_skw=%C3%A9cran+pc&hash=item4e72d4db2b:g:PlgAAeSwhEFrGBn8",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Dell E228WFPC 23\" 1920 x 1080 occasion",
    "price_raw": "88.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001458?_skw=%C3%A9cran+pc&hash=item4e72d4db32:g:oC4AAeSwLYhrGACt",
+   "url": "https://www.ebay.fr/itm/336934001458?_skw=%C3%A9cran+pc&hash=item4e72d4db32:g:Q78AAeSw6UZrGBeB",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Dell E2014HF 19,4\" 1600 x 900 occasion",
    "price_raw": "71.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001446?_skw=%C3%A9cran+pc&hash=item4e72d4db26:g:l1sAAeSwRQxrF~~y",
+   "url": "https://www.ebay.fr/itm/336934001446?_skw=%C3%A9cran+pc&hash=item4e72d4db26:g:O7AAAeSwQh9rGBlc",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Dell E248WFPB 24\" 1920 x 1200 occasion",
    "price_raw": "100.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001460?_skw=%C3%A9cran+pc&hash=item4e72d4db34:g:ii0AAeSw8JlrGAAp",
+   "url": "https://www.ebay.fr/itm/336934001460?_skw=%C3%A9cran+pc&hash=item4e72d4db34:g:7UgAAeSw1MNrGBko",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Lenovo L197WA 19\" 1440 x 900 occasion",
    "price_raw": "77.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001439?_skw=%C3%A9cran+pc&hash=item4e72d4db1f:g:mjIAAeSwCyRrGAAr",
+   "url": "https://www.ebay.fr/itm/336934001439?_skw=%C3%A9cran+pc&hash=item4e72d4db1f:g:Iw4AAeSw6wprGBg0",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Dell E2214HB 23\" 1920 x 1080 occasion",
    "price_raw": "88.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001456?_skw=%C3%A9cran+pc&hash=item4e72d4db30:g:seUAAeSwEHhrGAFY",
+   "url": "https://www.ebay.fr/itm/336934001456?_skw=%C3%A9cran+pc&hash=item4e72d4db30:g:OyUAAeSwddtrGBhv",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Dell E1911C 19\" 1440 x 900 occasion",
    "price_raw": "54.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001443?_skw=%C3%A9cran+pc&hash=item4e72d4db23:g:tNIAAeSwn6JrGAGX",
+   "url": "https://www.ebay.fr/itm/336934001443?_skw=%C3%A9cran+pc&hash=item4e72d4db23:g:NecAAeSw2GxrGBf2",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Samsung S19B220NW 19\" 1440 x 900 occasion",
    "price_raw": "71.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001445?_skw=%C3%A9cran+pc&hash=item4e72d4db25:g:nYAAAeSwKS5rGACj",
+   "url": "https://www.ebay.fr/itm/336934001445?_skw=%C3%A9cran+pc&hash=item4e72d4db25:g:TyoAAeSwnSNrGBhu",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Dell E1709WF 17\" 1440 x 900 occasion",
    "price_raw": "48.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336933991966?_skw=%C3%A9cran+pc&hash=item4e72d4b61e:g:j6cAAeSw~w5rGAEg",
+   "url": "https://www.ebay.fr/itm/336933991966?_skw=%C3%A9cran+pc&hash=item4e72d4b61e:g:PGUAAeSwlGFrGBjm",
    "posted_at": "2026-12-08T12:11:18+00:00"
   },
   {
    "title": "Écran PC Iiyama E2202WSV 22\" 1680 x 1050 occasion",
    "price_raw": "88.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001466?_skw=%C3%A9cran+pc&hash=item4e72d4db3a:g:r~sAAeSwpNVrGAEj",
+   "url": "https://www.ebay.fr/itm/336934001466?_skw=%C3%A9cran+pc&hash=item4e72d4db3a:g:USkAAeSw2OdrGBlX",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Lenovo T2323PWA 23\" 1920 x 1080 occasion",
    "price_raw": "100.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001463?_skw=%C3%A9cran+pc&hash=item4e72d4db37:g:p~UAAeSwrVJrGAG-",
+   "url": "https://www.ebay.fr/itm/336934001463?_skw=%C3%A9cran+pc&hash=item4e72d4db37:g:OmYAAeSw~zJrGBjl",
    "posted_at": "2026-12-08T12:20:50+00:00"
-  },
-  {
-   "title": "Logitech Combo Touch iPad Pro 11″ M4 – Clavier AZERTY et étui - Graphite",
-   "price_raw": "239.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198853779265?_skw=clavier&hash=item2e4c9bdf41:g:ST8AAeSw9CdrF~Hp",
-   "posted_at": "2026-12-08T12:09:36+00:00"
   },
   {
    "title": "Ram Corsair Dominator Titanium RGB DDR5 48 Go (2x24 Go) 7200 MT/s CL36 Blanc",
@@ -809,17 +816,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336581493651?_skw=ddr4&hash=item4e5dd20393:g:CAQAAeSw~RxqBDym",
    "posted_at": "2026-05-13T08:31:22+00:00"
-  },
-  {
-   "title": "Liseuse électronique Xteink X4 Classic",
-   "price_raw": "48,83€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/xteink-x4-classic-liseuse-electronique-3480660",
-   "posted_at": "2026-12-07T20:54:18+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1739,
-  "models_with_reference": 84
+  "listings_seen": 1740,
+  "models_with_reference": 83
  }
 }
