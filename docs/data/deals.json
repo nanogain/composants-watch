@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T13:38:00Z",
+ "generated_at": "2026-12-08T14:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 330,
-   "last_ok": "2026-12-08T13:38:00.676029+00:00"
+   "items": 329,
+   "last_ok": "2026-12-08T14:08:00.627684+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 396,
-   "last_ok": "2026-12-08T13:38:00.676029+00:00"
+   "items": 395,
+   "last_ok": "2026-12-08T14:08:00.627684+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 19,
-   "last_ok": "2026-12-08T13:38:00.676029+00:00"
+   "items": 6,
+   "last_ok": "2026-12-08T14:08:00.627684+00:00"
   }
  },
  "watchlist": [
@@ -211,6 +211,23 @@
    "posted_at": "2026-12-08T11:02:39+00:00"
   },
   {
+   "title": "OWC 64 Go (2x32 Go) SODIMM OWC2666DDR4S32G DDR4 2666 MHz barrette mémoire RAM",
+   "model": "RAM:DDR4-64Go-2666",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 312.7,
+   "shipping_eur": 2.9,
+   "effective_eur": 315.6,
+   "median_eur": 433.95,
+   "discount_pct": 27.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · neoretroshop (100,0 %, 348 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168913412441?_skw=ddr4&hash=item2754062159:g:33IAAeSwCwlrGAy6",
+   "posted_at": "2026-12-08T14:01:24+00:00"
+  },
+  {
    "title": "Barrette mémoire RAM 16 Go DDR4 3200 MHz – Samsung / SK Hynix – SO-DIMM",
    "model": "RAM:DDR4-16Go-3200",
    "category": "RAM",
@@ -218,8 +235,8 @@
    "price_eur": 67.26,
    "shipping_eur": 1.99,
    "effective_eur": 69.25,
-   "median_eur": 94.3,
-   "discount_pct": 26.6,
+   "median_eur": 94.65,
+   "discount_pct": 26.8,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · infotech-93 (99,5 %, 378 avis)",
@@ -724,13 +741,6 @@
    "posted_at": "2026-12-08T03:51:03+00:00"
   },
   {
-   "title": "Carte Graphique Fx5200 128bit 256mo Agp En Boîte ",
-   "price_raw": "21.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198472655989?_skw=carte+graphique&hash=item2e35e46475:g:vAUAAeSw6AZqR6vX",
-   "posted_at": "2026-07-03T12:31:13+00:00"
-  },
-  {
    "title": "Clé Wi-Fi 7 TP-Link Archer TBE230U - USB A ou C, MLO, Double Bande, Noir",
    "price_raw": "39,27€",
    "source": "dealabs",
@@ -799,10 +809,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/yeelight-aries-barre-lumineuse-pour-moniteur-3480628",
    "posted_at": "2026-12-07T20:19:36+00:00"
+  },
+  {
+   "title": "SK hynix RAM DDR5 SDRAM 16Go SO-DIMM PC5-4800B 262p HMCG78MEBS A092N BA",
+   "price_raw": "228.46 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227651429130?_skw=ddr5&hash=item350115230a:g:ys8AAeSwvm5rFw1t&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7ku8b4kqh5giAgMxIX43HrRTnpV3MSwyi3GCzZzVm3QRwCy9oCG9BBTqomomXpvINfV3N0%2BRF52lVc9GdHTkufHSqrqQ6CzMHL6QgLqvStRhSiaz5hnjxjr3fvpRLHdqMkCTp7b%2Fd4xBRK5eAwgQqiSWibuNOG7BHmubRIp%2FHcv8SAlBA3f559RftWAE9fPc7lDK0oRqjXZDL2pDHDRmF%2B3AlwVeeXW2lA9Cih4McqooLHakF%2B71fWP0R3AiXz5E1pdj174ChgrLNCrVm66mtuf0HVlJs1aGocSdNIQ8varXg%3D%3D",
+   "posted_at": "2026-12-07T19:48:56+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1727,
-  "models_with_reference": 79
+  "listings_seen": 1735,
+  "models_with_reference": 82
  }
 }
