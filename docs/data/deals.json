@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T07:08:00Z",
+ "generated_at": "2026-12-08T07:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 335,
-   "last_ok": "2026-12-08T07:08:00.668687+00:00"
+   "last_ok": "2026-12-08T07:38:00.621953+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 395,
-   "last_ok": "2026-12-08T07:08:00.668687+00:00"
+   "items": 390,
+   "last_ok": "2026-12-08T07:38:00.621953+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 16,
-   "last_ok": "2026-12-08T07:08:00.668687+00:00"
+   "items": 3,
+   "last_ok": "2026-12-08T07:38:00.621953+00:00"
   }
  },
  "watchlist": [
@@ -143,23 +143,6 @@
    "posted_at": "2026-12-01T16:50:29+00:00"
   },
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 64.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 64.99,
-   "median_eur": 95.64,
-   "discount_pct": 32.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
    "title": "Mémoire PC RAM 16 Go (2x8Go) Netac Shadow 3 White - DDR4, 3200Mhz, CL16",
    "model": "RAM:DDR4-16Go-3200",
    "category": "RAM",
@@ -205,7 +188,7 @@
    "discount_pct": 26.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · infotech-93 (99,6 %, 378 avis)",
+   "merchant": "eBay · infotech-93 (99,5 %, 378 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287780509346?_skw=ddr4&hash=item43010e16a2:g:4vAAAeSwPjFrE2l2",
    "posted_at": "2026-12-05T01:45:21+00:00"
@@ -294,6 +277,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
    "posted_at": "2026-09-12T22:24:41+00:00"
+  },
+  {
+   "title": "Samsung PM991 SSD interne 128 Go M.2 NVMe MZVLQ128HBHQ-000H1 HP L65186-002",
+   "model": "SSD:NVMe-128Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 12.2,
+   "shipping_eur": 3.9,
+   "effective_eur": 16.1,
+   "median_eur": 19.81,
+   "discount_pct": 18.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fastseller59 (99,7 %, 317 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206752945570?_skw=ssd&hash=item30236f95a2:g:1NMAAeSwSbxrFqKO",
+   "posted_at": "2026-12-07T12:21:27+00:00"
   },
   {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
@@ -398,6 +398,23 @@
    "posted_at": "2026-11-23T22:10:33+00:00"
   },
   {
+   "title": "KIOXIA KBG40ZNS256G 256GB SSD interne M.2 NVMe PCIe HMB RoHS PC 0FWJTG",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 3.47,
+   "effective_eur": 24.97,
+   "median_eur": 29.48,
+   "discount_pct": 15.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · pomartinet (100,0 %, 74 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307303657590?_skw=ssd&hash=item478cb9b076:g:-qcAAeSw995rCLLb",
+   "posted_at": "2026-11-26T22:30:52+00:00"
+  },
+  {
    "title": "SSD Crucial BX500 240 Go – SATA 2.5\"",
    "model": "SSD:SATA-240Go",
    "category": "SSD",
@@ -413,23 +430,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/366866273874?_skw=ssd&hash=item556aef1652:g:K5QAAeSwA8drFvCg",
    "posted_at": "2026-12-07T17:47:16+00:00"
-  },
-  {
-   "title": "SSD WD Green 240 Go – SATA 2.5\"",
-   "model": "SSD:SATA-240Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 24.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 24.99,
-   "median_eur": 29.43,
-   "discount_pct": 15.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · refectio (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366866278165?_skw=ssd&hash=item556aef2715:g:NIsAAeSwPztrFvFZ",
-   "posted_at": "2026-12-07T17:50:36+00:00"
   },
   {
    "title": "Transcend 112S 512 Go SSD M.2 3D NAND NVMe PCIe 3.0",
@@ -493,18 +493,11 @@
    "posted_at": "2026-07-03T12:31:13+00:00"
   },
   {
-   "title": "Clé WiFi 7 TP-Link BE3600 USB-C et USB-A, Archer TBE230U MLO, double bande",
+   "title": "Clé Wi-Fi 7 TP-Link Archer TBE230U - USB A ou C, MLO, Double Bande, Noir",
    "price_raw": "39,27€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/cle-wifi-7-tp-link-be3600-usb-c-et-usb-a-archer-tbe230u-mlo-double-bande-3480815",
    "posted_at": "2026-12-08T05:30:20+00:00"
-  },
-  {
-   "title": "RAM 8 GB DDR4 2400MHz PC4-2400T SO-DIMM Laptop Mémoire - lot de  RAM",
-   "price_raw": "140.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336581493651?_skw=ddr4&hash=item4e5dd20393:g:CAQAAeSw~RxqBDym",
-   "posted_at": "2026-05-13T08:31:22+00:00"
   },
   {
    "title": "Écran PC Incurvé 49\" QD OLED Philips Evnia - 144Hz, 0.03ms",
@@ -601,14 +594,14 @@
    "title": "SK hynix RAM DDR5 SDRAM 16Go SO-DIMM PC5-4800B 262p HMCG78MEBS A092N BA",
    "price_raw": "228.46 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227651429130?_skw=ddr5&hash=item350115230a:g:ys8AAeSwvm5rFw1t&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7ku8b4kqh5giAgMxIX43HrRTnpV3MSwyi3GCzZzVm3QRwCy9oCG9BBTqomomXpvINfV3N0%2BRF52lVc9GdHTkufHSqrqQ6CzMHL6QgLqvStRhSiaz5hnjxjr3fvpRLHdqMk0kTMlt2r2ioxRbcy4CbDI07MXiCYI2d4M3jq5K0j4AxtL6yk5YtzG42ccO39a6mS5nMYUF0tzFFYGVhxNCcLtfvfAmOwQ7ECoBzFicW5tlJhtYP2c8AEomCcLOEcH%2BHpwODdKgcqe1Yv2wN9Ty%2FzDU4kVQKclG0t3n3FBDhxCfQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/227651429130?_skw=ddr5&hash=item350115230a:g:ys8AAeSwvm5rFw1t",
    "posted_at": "2026-12-07T19:48:56+00:00"
   },
   {
    "title": "Samsung RAM DDR5 SDRAM 16Go SO-DIMM PC5-5600B M425R2GA3EB0-CWM0L",
    "price_raw": "238.86 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227651425006?_skw=ddr5&hash=item35011512ee:g:jnQAAeSwaSRrFwyP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nNoEdN2uTQ5HzM2bK3b9NlsSXks8Ad3si6Zfmesgj%2BOqTEt2J3HbmXOSa8l5HmiABIqUomgsFPo8ZpXPM8LEmCn5tgcpMBJr3vDNOShc8tSmi%2FHXdVVrX3Um%2FL0xrWgF0AWG%2BBQA05zz9WjXLQrqZq2iIO%2B%2BTMwCrdXR2sHcqagMBc29sOyKKyPrkiPDLimNY3B0ASQWBQXe9NQJwgSMgNrHfdifmywfvKm9Wxdhqr1HZvTnhfL1BLy6QkfNp9BIquEzvkjAAjK9%2FY8bfCXANRTgRZENTD%2BTNq2tYzcY62aw%3D%3D",
+   "url": "https://www.ebay.fr/itm/227651425006?_skw=ddr5&hash=item35011512ee:g:jnQAAeSwaSRrFwyP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nNoEdN2uTQ5HzM2bK3b9NlsSXks8Ad3si6Zfmesgj%2BOqTEt2J3HbmXOSa8l5HmiABIqUomgsFPo8ZpXPM8LEmCn5tgcpMBJr3vDNOShc8tSmi%2FHXdVVrX3Um%2FL0xrWgF1pylBLf1tmNsJNuoNjzZxSm0Hpo6vyqOla9zOSH5GoRjqofojsrhUgulI1cdguOEXD0F2P2cGNaffwUzw2Wm6tGniDVfXujFqE88MGXWfAEKi9orT8uD00v2f%2BJR9cST1d5q20e17flIjFrASVnte2uCFrABE6pOMYD3UwIqxtPQ%3D%3D",
    "posted_at": "2026-12-07T19:43:43+00:00"
   },
   {
@@ -731,6 +724,13 @@
    "posted_at": "2026-12-07T15:07:20+00:00"
   },
   {
+   "title": "Intel E97379-003 Ventirad CPU 65W LGA1150 1151 1155 1156 Lot 1 à 50 Pièces",
+   "price_raw": "755.81 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137991770202?_skw=ventirad&hash=item2020f3505a:g:JYYAAeSwrIFrFtBH",
+   "posted_at": "2026-12-07T15:30:39+00:00"
+  },
+  {
    "title": "Tablette 10,1\" Teclast P30T - 3 Go RAM + 13 Go virtuelle, 128 Go, Wi-Fi double bande, 6000 mAh (Via App & Coupon)",
    "price_raw": "74,99€",
    "source": "dealabs",
@@ -797,12 +797,12 @@
    "title": "MSI MPG GUNGNIR 110R Boîtier PC Gaming ATX Moyen-Tour Verre Trempé ARGB",
    "price_raw": "127.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785029385?_skw=boitier+pc&hash=item4301530f09:g:91cAAeSwGl5rFqOs&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kPacrw%2Bpgv0znQn2y0pebLjoc%2BzzlnlufAwMHfE0AwPOcj0P5dgDwCDM2DpBePhzn0jcC8uCd7%2BNJSgxzDdWw1ZAsU3CqxetrNzZnuUrG6JzmmlGCr9yve8hkN251E6096LB1NnBSi6x31AB3UIgRZ4ezSHjYbQCSKxVZ4ktF%2Fq%2BfY2GhJcSWaQlyw7e1aIKTb4%2Fz6KYuFqc7%2B%2FfCcIaGbNFnGDvsKVewUQfRc48ncUE4USqap8QJJk39rODl8mn4usz6LsmpZMZMVUP0Qs6q8glejMD5Cdv9cM2uEHsbK2A%3D%3D",
+   "url": "https://www.ebay.fr/itm/287785029385?_skw=boitier+pc&hash=item4301530f09:g:91cAAeSwGl5rFqOs&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kPacrw%2Bpgv0znQn2y0pebLjoc%2BzzlnlufAwMHfE0AwPOcj0P5dgDwCDM2DpBePhzn0jcC8uCd7%2BNJSgxzDdWw1ZAsU3CqxetrNzZnuUrG6JzmmlGCr9yve8hkN251E609%2F2U6sl%2BDAq%2F%2BwSdXbmv514eisabKpWZP7mSIlgZONmiq%2FZ%2F92I9dDh6CnG5tW1wJzGlnscJfkobmafHnMncvSAqclAhamt%2Fkc60pkzYtlvyaDOlRoUSrx9MitH7na8X7GuLVMByqZdnqq%2BMzNLcto9Rw0%2F8NqEde212vDgfTsjg%3D%3D",
    "posted_at": "2026-12-07T12:16:56+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1712,
-  "models_with_reference": 74
+  "listings_seen": 1714,
+  "models_with_reference": 78
  }
 }
