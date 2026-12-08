@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T13:08:00Z",
+ "generated_at": "2026-12-08T13:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 330,
-   "last_ok": "2026-12-08T13:08:00.676214+00:00"
+   "last_ok": "2026-12-08T13:38:00.676029+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 399,
-   "last_ok": "2026-12-08T13:08:00.676214+00:00"
+   "items": 396,
+   "last_ok": "2026-12-08T13:38:00.676029+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 43,
-   "last_ok": "2026-12-08T13:08:00.676214+00:00"
+   "items": 19,
+   "last_ok": "2026-12-08T13:38:00.676029+00:00"
   }
  },
  "watchlist": [
@@ -56,6 +56,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b860m-e-micro-atx-socket-lga-1851-intel-core-ultra-serie-2-ddr5-8800-mhz-oc-2-m2-pcie-40-3477640",
    "posted_at": "2026-12-03T09:47:57+00:00"
+  },
+  {
+   "title": "Carte mère Gigabyte H810M H - Micro-ATX, Chipset Intel H810, DDR4",
+   "model": "MB:H810",
+   "category": "MB",
+   "condition": "new",
+   "price_eur": 53.32,
+   "shipping_eur": null,
+   "effective_eur": 53.32,
+   "median_eur": 122.05,
+   "discount_pct": 56.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "JoyBuy",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-h810m-h-micro-atx-chipset-intel-h810-ddr4-3481142",
+   "posted_at": "2026-12-08T13:12:17+00:00"
   },
   {
    "title": "SSD interne Lexar NM620 256 Go M.2 2280 NVMe PCIe Gen3x4 (3500 Mo/s en lecture)",
@@ -141,6 +158,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
+  },
+  {
+   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 20.76,
+   "shipping_eur": 0.0,
+   "effective_eur": 20.76,
+   "median_eur": 29.48,
+   "discount_pct": 29.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · rajasud22 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
+   "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
    "title": "Mémoire PC RAM 16 Go (2x8Go) Netac Shadow 3 White - DDR4, 3200Mhz, CL16",
@@ -279,23 +313,6 @@
    "posted_at": "2026-11-23T23:43:58+00:00"
   },
   {
-   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 23.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 23.0,
-   "median_eur": 29.48,
-   "discount_pct": 22.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · rajasud22 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
-   "posted_at": "2026-09-12T22:24:41+00:00"
-  },
-  {
    "title": "Samsung PM991 SSD interne 128 Go M.2 NVMe MZVLQ128HBHQ-000H1 HP L65186-002",
    "model": "SSD:NVMe-128Go",
    "category": "SSD",
@@ -307,7 +324,7 @@
    "discount_pct": 19.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fastseller59 (99,7 %, 319 avis)",
+   "merchant": "eBay · fastseller59 (99,7 %, 320 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/206752945570?_skw=ssd&hash=item30236f95a2:g:1NMAAeSwSbxrFqKO",
    "posted_at": "2026-12-07T12:21:27+00:00"
@@ -411,7 +428,7 @@
    "suspect": true,
    "merchant": "eBay · tchillk (100,0 %, 449 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168913305508?_skw=RTX+4070+Super&hash=item2754047fa4:g:mQIAAeSwRqBqkEBX",
+   "url": "https://www.ebay.fr/itm/168913305508?_skw=RTX+4070+Super&hash=item2754047fa4:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-08T12:54:24+00:00"
   },
   {
@@ -448,13 +465,6 @@
    "posted_at": "2025-02-15T16:03:12+00:00"
   },
   {
-   "title": "Processeurs Intel nombreuses références disponibles",
-   "price_raw": "10.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/277315036703?_skw=processeur&hash=item409143a61f:g:Ut4AAeSwpTFolcj1",
-   "posted_at": "2025-08-08T15:07:34+00:00"
-  },
-  {
    "title": "PC Portable 14\" Apple MACBOOK Pro - M5, CPU 10 / GPU 10 coeurs, RAM 32Go, Stockage 1To SSD XDR Argent",
    "price_raw": "2 039€",
    "source": "dealabs",
@@ -472,35 +482,35 @@
    "title": "Écran PC Samsung S19C450BW 19\" 1440 x 900 occasion",
    "price_raw": "71.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001455?_skw=%C3%A9cran+pc&hash=item4e72d4db2f:i:336934001455",
+   "url": "https://www.ebay.fr/itm/336934001455?_skw=%C3%A9cran+pc&hash=item4e72d4db2f:g:kesAAeSwsKhrGAGS",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Dell P2412H 24\" 1920 x 1080 occasion",
    "price_raw": "100.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001464?_skw=%C3%A9cran+pc&hash=item4e72d4db38:i:336934001464",
+   "url": "https://www.ebay.fr/itm/336934001464?_skw=%C3%A9cran+pc&hash=item4e72d4db38:g:ulQAAeSw~jprGAGS",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Dell E2211H 21,5\" 1920 x 1080 occasion",
    "price_raw": "88.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001453?_skw=%C3%A9cran+pc&hash=item4e72d4db2d:i:336934001453",
+   "url": "https://www.ebay.fr/itm/336934001453?_skw=%C3%A9cran+pc&hash=item4e72d4db2d:g:tGUAAeSwkCFrGAEc",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Dell P2412HB 24\" 1920 x 1200 occasion",
    "price_raw": "100.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001465?_skw=%C3%A9cran+pc&hash=item4e72d4db39:i:336934001465",
+   "url": "https://www.ebay.fr/itm/336934001465?_skw=%C3%A9cran+pc&hash=item4e72d4db39:g:sNwAAeSwEItrGAEh",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Acer V173A 17\" 1280 x 1024 occasion",
    "price_raw": "48.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001467?_skw=%C3%A9cran+pc&hash=item4e72d4db3b:i:336934001467",
+   "url": "https://www.ebay.fr/itm/336934001467?_skw=%C3%A9cran+pc&hash=item4e72d4db3b:g:k8kAAeSwxB5rGAFG",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
@@ -542,14 +552,14 @@
    "title": "Écran PC Dell E2214HB 23\" 1920 x 1080 occasion",
    "price_raw": "88.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001456?_skw=%C3%A9cran+pc&hash=item4e72d4db30:i:336934001456",
+   "url": "https://www.ebay.fr/itm/336934001456?_skw=%C3%A9cran+pc&hash=item4e72d4db30:g:seUAAeSwEHhrGAFY",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Dell E1911C 19\" 1440 x 900 occasion",
    "price_raw": "54.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001443?_skw=%C3%A9cran+pc&hash=item4e72d4db23:i:336934001443",
+   "url": "https://www.ebay.fr/itm/336934001443?_skw=%C3%A9cran+pc&hash=item4e72d4db23:g:tNIAAeSwn6JrGAGX",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
@@ -563,21 +573,21 @@
    "title": "Écran PC Dell E1709WF 17\" 1440 x 900 occasion",
    "price_raw": "48.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336933991966?_skw=%C3%A9cran+pc&hash=item4e72d4b61e:i:336933991966",
+   "url": "https://www.ebay.fr/itm/336933991966?_skw=%C3%A9cran+pc&hash=item4e72d4b61e:g:j6cAAeSw~w5rGAEg",
    "posted_at": "2026-12-08T12:11:18+00:00"
   },
   {
    "title": "Écran PC Iiyama E2202WSV 22\" 1680 x 1050 occasion",
    "price_raw": "88.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001466?_skw=%C3%A9cran+pc&hash=item4e72d4db3a:i:336934001466",
+   "url": "https://www.ebay.fr/itm/336934001466?_skw=%C3%A9cran+pc&hash=item4e72d4db3a:g:r~sAAeSwpNVrGAEj",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Lenovo T2323PWA 23\" 1920 x 1080 occasion",
    "price_raw": "100.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001463?_skw=%C3%A9cran+pc&hash=item4e72d4db37:i:336934001463",
+   "url": "https://www.ebay.fr/itm/336934001463?_skw=%C3%A9cran+pc&hash=item4e72d4db37:g:p~UAAeSwrVJrGAG-",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
@@ -600,13 +610,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407419401795?_skw=ventirad&hash=item5edc16b643:g:ViMAAeSwbfBrF~De",
    "posted_at": "2026-12-08T11:58:35+00:00"
-  },
-  {
-   "title": "Rare Clavier ps/2 HEWLETT PACKARD C1405A ps/2 keyboard vintage for PC computer",
-   "price_raw": "39.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960287190263?_skw=clavier&hash=itemdf9593acf7:g:OyoAAeSwtKNrF-5O",
-   "posted_at": "2026-12-08T11:53:24+00:00"
   },
   {
    "title": "Raspberry Pi® Boîtier pour ordinateur monocarte convient pour: Raspberry Pi® 5",
@@ -777,15 +780,29 @@
    "posted_at": "2026-12-07T21:18:34+00:00"
   },
   {
+   "title": "RAM 8 GB DDR4 2400MHz PC4-2400T SO-DIMM Laptop Mémoire - lot de  RAM",
+   "price_raw": "80.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336581493651?_skw=ddr4&hash=item4e5dd20393:g:CAQAAeSw~RxqBDym",
+   "posted_at": "2026-05-13T08:31:22+00:00"
+  },
+  {
    "title": "Liseuse électronique Xteink X4 Classic",
    "price_raw": "48,83€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/xteink-x4-classic-liseuse-electronique-3480660",
    "posted_at": "2026-12-07T20:54:18+00:00"
+  },
+  {
+   "title": "Barre lumineuse pour moniteur Yeelight Aries",
+   "price_raw": "19,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/yeelight-aries-barre-lumineuse-pour-moniteur-3480628",
+   "posted_at": "2026-12-07T20:19:36+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1730,
+  "listings_seen": 1727,
   "models_with_reference": 79
  }
 }
