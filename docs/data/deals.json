@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T18:38:00Z",
+ "generated_at": "2026-12-08T19:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 334,
-   "last_ok": "2026-12-08T18:38:00.624558+00:00"
+   "items": 333,
+   "last_ok": "2026-12-08T19:08:00.623612+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 396,
-   "last_ok": "2026-12-08T18:38:00.624558+00:00"
+   "items": 398,
+   "last_ok": "2026-12-08T19:08:00.623612+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 67,
-   "last_ok": "2026-12-08T18:38:00.624558+00:00"
+   "items": 80,
+   "last_ok": "2026-12-08T19:08:00.623612+00:00"
   }
  },
  "watchlist": [
@@ -211,23 +211,6 @@
    "posted_at": "2026-12-07T07:07:58+00:00"
   },
   {
-   "title": "Samsung 32 Go (2x16 Go) SODIMM M471A2G43BB2 DDR4 3200 MHz barrette mémoire RAM",
-   "model": "RAM:DDR4-32Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 187.9,
-   "shipping_eur": 3.0,
-   "effective_eur": 190.9,
-   "median_eur": 263.66,
-   "discount_pct": 27.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · retrogames600 (99,1 %, 449 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366867903461?_skw=ddr4&hash=item556b07f3e5:g:zVwAAeSwoAtrF989",
-   "posted_at": "2026-12-08T11:02:39+00:00"
-  },
-  {
    "title": "Barrette mémoire RAM 16 Go DDR4 3200 MHz – Samsung / SK Hynix – SO-DIMM",
    "model": "RAM:DDR4-16Go-3200",
    "category": "RAM",
@@ -296,6 +279,23 @@
    "posted_at": "2026-12-06T17:57:59+00:00"
   },
   {
+   "title": "Samsung 870 EVO SSD interne 2,5\" SATA 250 Go V-NAND Noir",
+   "model": "SSD:SATA-250Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 27.74,
+   "shipping_eur": 2.78,
+   "effective_eur": 30.52,
+   "median_eur": 39.88,
+   "discount_pct": 23.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · poyepodomi (100,0 %, 411 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/128238173764?_skw=ssd&hash=item1ddb973e44:g:hegAAeSw8gFrFoRe",
+   "posted_at": "2026-12-07T10:04:39+00:00"
+  },
+  {
    "title": "MSI B360M MORTAR",
    "model": "MB:B360",
    "category": "MB",
@@ -328,23 +328,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-ti-twin-x2-8gb-3481264",
    "posted_at": "2026-12-08T15:45:35+00:00"
-  },
-  {
-   "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
-   "model": "RAM:DDR4-8Go-2400",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 26.7,
-   "shipping_eur": 2.78,
-   "effective_eur": 29.48,
-   "median_eur": 35.94,
-   "discount_pct": 18.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 132 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
-   "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
@@ -396,6 +379,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147709281024?_skw=alimentation+pc&hash=item226428c300:g:ArcAAeSwF0JrD~ic",
    "posted_at": "2026-12-02T11:05:44+00:00"
+  },
+  {
+   "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
+   "model": "RAM:DDR4-8Go-2400",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 26.7,
+   "shipping_eur": 2.78,
+   "effective_eur": 29.48,
+   "median_eur": 35.0,
+   "discount_pct": 15.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · letresup (100,0 %, 132 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
+   "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
    "title": "Gigabyte B360M AORUS PRO",
@@ -468,6 +468,27 @@
  ],
  "unclassified": [
   {
+   "title": "Boîtier PC tour moyenne Jonsbo TK-2 2.0, verre trempé Blanc",
+   "price_raw": "80,57€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/boitier-tour-moyenne-jonsbo-tk-2-20-verre-trempe-blanc-3481388",
+   "posted_at": "2026-12-08T18:38:54+00:00"
+  },
+  {
+   "title": "Samsung 16Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
+   "price_raw": "71.32 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860216127657?_skw=ddr4&hash=itemc848e070a9:g:oyQAAeSwnsNqlBeO",
+   "posted_at": "2026-12-08T19:02:31+00:00"
+  },
+  {
+   "title": "Kingston 8Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
+   "price_raw": "34.92 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860216074236?_skw=ddr4&hash=itemc848df9ffc:g:JbkAAeSwyUFrDepk",
+   "posted_at": "2026-12-08T18:38:51+00:00"
+  },
+  {
    "title": "Ventilateur PC Be Quiet Pure Wings 3 PWM high-speed 120 mm Noir",
    "price_raw": "9,99€",
    "source": "dealabs",
@@ -527,14 +548,14 @@
    "title": "Carte graphique ASUS ENGTX260 GL+ GeForce GTX 260 896 Mo PCIe double DVI",
    "price_raw": "23.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mPKtcGHzDoKhQZ7tZZcBiMDJpN6n%2BXkwvwDrnpoMK%2BktWbiQ1YPybIdIMg23tBlScapxsAg%2Fc5WEsbSC1oh6hobRsrH4V5EGE5JSZ%2BcOiI1K95C4qCIFu%2BfMy8OQ1p0tFZeQzTz%2FcE3XKQC7lLTAFNHbJvlHwHDcYYKFNC0upKMRHlubxTuSUzhL26%2BMOUpHRw7tKntIWSLXvo%2FV5Fne6doI77aFYl2YeFjeJGOG3LI4%2BonLq5ZnQH1i0JToJLjHPtaUtK5m2OPFX3PXcoU6pzVaKsGJ8OpujSNOX47Sn5Ag%3D%3D",
+   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mPKtcGHzDoKhQZ7tZZcBiMDJpN6n%2BXkwvwDrnpoMK%2BktWbiQ1YPybIdIMg23tBlScapxsAg%2Fc5WEsbSC1oh6hobRsrH4V5EGE5JSZ%2BcOiI1K95C4qCIFu%2BfMy8OQ1p0tEeM372wgwhlhPc2ZlAikyOTurnClBQ1EZgwriPH9On6W7s2wYQBeJvvxl5DGg3V72bkO%2BGcnPpdMzUBPukgKRsMczCbLAo3FkVSkMLRKjDgnPbQ5fiktoe%2BWiAb8PpHsOllzY8EPk%2B%2F9HBGSZib9Mut8etGHaI6PVZHGO47tnJaw%3D%3D",
    "posted_at": "2026-12-08T15:34:58+00:00"
   },
   {
    "title": "Processeur Intel Core i3-550 SLBUD LGA1156 3,20 GHz 2 cœurs",
    "price_raw": "13.25 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787297806?_skw=processeur&hash=item430175ac0e:g:evgAAeSwiwtpCePj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2%2F9jNX%2FqaMoXylsUXrQVmrZtxRl05pgL9iufNxkoACUhxtjKiSnZSZaGS5rVP2fZGmH4ljcWVSskmdc7%2BU2WSeeh3yJXrt4q8zz2JHyWpKgtSNJdKVJ%2BCfzmAwYe6h82%2BMTO2HL7X%2BFsXwTvV9DP4rAsJ7cdLplvW280kRTM%2FFjOcqoyMAy7nka0lqJWYXyDZjgoRt%2B94Ro280FBwceXGhKR2C%2FLfbXzm7A%2BBefR0S5OBrT%2Fgla6fktzUT%2Bchri7Ds5cYSAjMpgaf8F1OD2P%2B8HF%2BEsC%2B%2FqyxfQc7k5DkZw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287787297806?_skw=processeur&hash=item430175ac0e:g:evgAAeSwiwtpCePj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2%2F9jNX%2FqaMoXylsUXrQVmrZtxRl05pgL9iufNxkoACUhxtjKiSnZSZaGS5rVP2fZGmH4ljcWVSskmdc7%2BU2WSeeh3yJXrt4q8zz2JHyWpKgtSNJdKVJ%2BCfzmAwYe6h826PSVbxXZQMaasSavGsUGRrbGoFJ3J8bp%2FOl7t90I6951n93SBenJXdd5SqxYAS%2BNYEX2iBcm2x4yaDyxG%2ByILaInB9gPg8PCdjXZfRLCA%2Bn5PjP0xYIbzR3jo628CmpXosHeK58M968kbjf9I9gMg4gg6sxnFhdykbutDzDWUFQ%3D%3D",
    "posted_at": "2026-12-08T15:52:29+00:00"
   },
   {
@@ -795,31 +816,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/imprimante-thermique-a4-c80-portable-sans-encre-compatible-formats-a4-a5-b5-etletter-3480876",
    "posted_at": "2026-12-08T07:46:34+00:00"
-  },
-  {
-   "title": "Dynatron T17 Ventirad CPU Actif Serveur 2U AMD SP3 TR4 sTRX4 sWRX8 280W",
-   "price_raw": "57.75 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137991879052?_skw=ventirad&hash=item2020f4f98c:g:BXQAAeSwDVxrFtVm",
-   "posted_at": "2026-12-07T16:08:29+00:00"
-  },
-  {
-   "title": "Samsung M425R2GA3EB0-CWM0D 16GB 1Rx8 PC5-5600B DDR5 SODIMM Laptop Memory RAM  b",
-   "price_raw": "197.26 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267866692357?_skw=ddr5&hash=item3e5e195b05:g:FHsAAeSwq05rF9hX",
-   "posted_at": "2026-12-08T06:38:05+00:00"
-  },
-  {
-   "title": "Ecran PC HKC - QHD IPS, HDMI (79,99€ pour les nouveaux clients)",
-   "price_raw": "89,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-pc-hkc-qhd-ips-hdmi-7999eur-pour-les-nouveaux-clients-3480829",
-   "posted_at": "2026-12-08T06:13:00+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1748,
-  "models_with_reference": 82
+  "listings_seen": 1752,
+  "models_with_reference": 84
  }
 }
