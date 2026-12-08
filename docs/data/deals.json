@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T23:08:00Z",
+ "generated_at": "2026-12-08T23:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 339,
-   "last_ok": "2026-12-08T23:08:00.630803+00:00"
+   "last_ok": "2026-12-08T23:38:00.681940+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 393,
-   "last_ok": "2026-12-08T23:08:00.630803+00:00"
+   "items": 396,
+   "last_ok": "2026-12-08T23:38:00.681940+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 51,
-   "last_ok": "2026-12-08T23:08:00.630803+00:00"
+   "items": 3,
+   "last_ok": "2026-12-08T23:38:00.681940+00:00"
   }
  },
  "watchlist": [
@@ -90,6 +90,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-h810m-h-micro-atx-chipset-intel-h810-ddr4-3481142",
    "posted_at": "2026-12-08T13:12:17+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 43.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 43.99,
+   "median_eur": 95.64,
+   "discount_pct": 54.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "RAM Crucial Ballistix 32 Go (2 × 16 Go) DDR4 3200 MHz SO-DIMM",
@@ -409,7 +426,7 @@
    "discount_pct": 19.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fastseller59 (99,7 %, 320 avis)",
+   "merchant": "eBay · fastseller59 (99,7 %, 322 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/206752945570?_skw=ssd&hash=item30236f95a2:g:1NMAAeSwSbxrFqKO",
    "posted_at": "2026-12-07T12:21:27+00:00"
@@ -560,13 +577,6 @@
    "posted_at": "2026-12-08T22:38:55+00:00"
   },
   {
-   "title": "Boîtier PC Peacock BASE MT Tour Midi",
-   "price_raw": "83.64 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920153622276?_skw=boitier+pc&hash=itemd63d6e0704:g:KQIAAeSwivBq~Dn1",
-   "posted_at": "2026-11-17T19:29:19+00:00"
-  },
-  {
    "title": "Disque dur externe SSD Hikvision - 256 Go, USB 3.0",
    "price_raw": "44,99€",
    "source": "dealabs",
@@ -675,7 +685,7 @@
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "167.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0Acz9so7kgtLU9WVGW1HYGAJ%2FTWrXIXaCPWBLwrV240u1MIIfMy2RabuR5eLQEWK5fE%2F8CIZRRtxx1EbZOW7I9za5fmWDtHyxnqcNTgOBSa3miFWFpj%2BuJkLUmr47t8QoJ%2Fdujctfdn4wJrLU50EOYLDPBK0R9kO34vJwOClqkx4B0uLrCH%2BneIhKqIb3MYG9TqUYPiqkPNXf%2BVA1FHI%2FlYKtpA9UwFyRQADsxeW9SY3jOKxp1GfrHDQV4hScoVDx",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0Acz9so7kgtLU9WVGW1HYGAJ%2FTWrXIXaCPWBLwrV240u1MIIfMy2RabuR5eLQEWK5fE%2F8CIZRRtxx1EbZOW7I9za5fmWDtHyxnqcNTgOBSa2w%2BRUN40jh6rXa9s%2BH8j4BlOPnx0p6wG7acOwgnmyCt6S92ORIPcn5Z%2F%2BPUEmtSoZKwjNvXaoHsiuOM8aohAWYaUC6nFR3Cn0gQJo9Dn4ItE80%2BafRXeBFRocNaqbTJODEBAGDVwM3mCkhl4kaZDHy",
    "posted_at": "2026-12-08T19:54:27+00:00"
   },
   {
@@ -731,7 +741,7 @@
    "title": "Processeur CPU AMD A6-8500 Series AD857BAGM23AB 3.50Ghz Socket AM4 Double Core",
    "price_raw": "13.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147145270055?_skw=processeur&hash=item22428aa327:g:X7YAAeSw8dVrGD5N",
+   "url": "https://www.ebay.fr/itm/147145270055?_skw=processeur&hash=item22428aa327:m:m94IWC6aSRgPxVdj1cd9cmA",
    "posted_at": "2026-02-09T14:14:19+00:00"
   },
   {
@@ -901,10 +911,17 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336934001439?_skw=%C3%A9cran+pc&hash=item4e72d4db1f:g:tTMAAeSwd6lrGHsN",
    "posted_at": "2026-12-08T12:20:50+00:00"
+  },
+  {
+   "title": "Écran PC Dell E2214HB 23\" 1920 x 1080 occasion",
+   "price_raw": "88.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336934001456?_skw=%C3%A9cran+pc&hash=item4e72d4db30:g:6G4AAeSw7LtrGHyk",
+   "posted_at": "2026-12-08T12:20:50+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1767,
-  "models_with_reference": 80
+  "listings_seen": 1763,
+  "models_with_reference": 81
  }
 }
