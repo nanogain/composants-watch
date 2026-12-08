@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T22:08:00Z",
+ "generated_at": "2026-12-08T22:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 338,
-   "last_ok": "2026-12-08T22:08:00.679807+00:00"
+   "last_ok": "2026-12-08T22:38:00.651264+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 391,
-   "last_ok": "2026-12-08T22:08:00.679807+00:00"
+   "items": 393,
+   "last_ok": "2026-12-08T22:38:00.651264+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-08T22:08:00.679807+00:00"
+   "items": 3,
+   "last_ok": "2026-12-08T22:38:00.651264+00:00"
   }
  },
  "watchlist": [
@@ -92,6 +92,23 @@
    "posted_at": "2026-12-08T13:12:17+00:00"
   },
   {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 43.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 43.99,
+   "median_eur": 95.64,
+   "discount_pct": 54.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
+  },
+  {
    "title": "RAM Crucial Ballistix 32 Go (2 × 16 Go) DDR4 3200 MHz SO-DIMM",
    "model": "RAM:DDR4-32Go-3200",
    "category": "RAM",
@@ -141,6 +158,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168871515443?_skw=carte+m%C3%A8re&hash=item275186d533:g:R2kAAeSwK3prCVKj",
    "posted_at": "2026-11-18T18:28:36+00:00"
+  },
+  {
+   "title": "Samsung 990 PRO 2TB PCIe NVMe 4.0 M.2 Disque dur interne SSD",
+   "model": "SSD:NVMe-2To",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 259.66,
+   "shipping_eur": 8.0,
+   "effective_eur": 267.66,
+   "median_eur": 458.98,
+   "discount_pct": 41.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · crocoretro (100,0 %, 1 017 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/920224331845?_skw=ssd&hash=itemd641a4f845:g:KNEAAeSwOrtrFTx6",
+   "posted_at": "2026-12-06T10:42:45+00:00"
   },
   {
    "title": "Écran PC 27\" Acer Nitro XF273UW2BMIIPRX - IPS, 16:9, 2560 x 1440 WQHD, 1 ms, 240 Hz, HDR, FreeSync, HDMI/DisplayPort",
@@ -617,6 +651,13 @@
    "posted_at": "2026-12-08T20:03:39+00:00"
   },
   {
+   "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
+   "price_raw": "167.10 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0Acz9so7kgtLU9WVGW1HYGAJ%2FTWrXIXaCPWBLwrV240u1MIIfMy2RabuR5eLQEWK5fE%2F8CIZRRtxx1EbZOW7I9za5fmWDtHyxnqcNTgOBSa0JWnMeJLgKGLkI%2FXLQd8i0NCYE%2BfegtC%2FmbXkxES%2FloE1f6OJ%2FJY2r5FjtCueodxq7PQDbPEDkSJJKo4JzqU1qEKRl8pmZa2KU86igmlpPaX1Oy1RSFTA9vysp%2BSGbmSs3nPEiQQ1Fd1uE98lQx6Lr",
+   "posted_at": "2026-12-08T19:54:27+00:00"
+  },
+  {
    "title": "Tablette 11,5\" Bloc-Notes Numérique TCL Note A1 Nxtpaper 120 Hz + Stylet T-Pen Pro & Étui Flip - Écriture Papier, Outils IA",
    "price_raw": "427,99€",
    "source": "dealabs",
@@ -860,17 +901,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336934001445?_skw=%C3%A9cran+pc&hash=item4e72d4db25:g:FgUAAeSwfvtrGHys",
    "posted_at": "2026-12-08T12:20:50+00:00"
-  },
-  {
-   "title": "Écran PC Dell E1709WF 17\" 1440 x 900 occasion",
-   "price_raw": "48.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336933991966?_skw=%C3%A9cran+pc&hash=item4e72d4b61e:g:IcwAAeSwgYprGHzo",
-   "posted_at": "2026-12-08T12:11:18+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1765,
+  "listings_seen": 1767,
   "models_with_reference": 80
  }
 }
