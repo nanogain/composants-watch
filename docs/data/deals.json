@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T20:08:00Z",
+ "generated_at": "2026-12-08T20:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 335,
-   "last_ok": "2026-12-08T20:08:00.673331+00:00"
+   "items": 336,
+   "last_ok": "2026-12-08T20:38:00.681950+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 399,
-   "last_ok": "2026-12-08T20:08:00.673331+00:00"
+   "items": 394,
+   "last_ok": "2026-12-08T20:38:00.681950+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 3,
-   "last_ok": "2026-12-08T20:08:00.673331+00:00"
+   "items": 30,
+   "last_ok": "2026-12-08T20:38:00.681950+00:00"
   }
  },
  "watchlist": [
@@ -58,7 +58,7 @@
    "posted_at": "2026-12-03T09:47:57+00:00"
   },
   {
-   "title": "Carte mère Gigabyte H810M H - Micro-ATX, Chipset Intel H810, DDR4",
+   "title": "Carte mère Gigabyte H810M H - Micro-ATX, Chipset Intel H810, DDR5",
    "model": "MB:H810",
    "category": "MB",
    "condition": "new",
@@ -211,6 +211,23 @@
    "posted_at": "2026-12-07T07:07:58+00:00"
   },
   {
+   "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIN",
+   "model": "RAM:DDR4-16Go-3200",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 69.24,
+   "shipping_eur": 0.0,
+   "effective_eur": 69.24,
+   "median_eur": 94.3,
+   "discount_pct": 26.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · sofinformatique (100,0 %, 457 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860216307705?_skw=ddr4&hash=itemc848e32ff9:g:jW0AAeSwgYprGGU2",
+   "posted_at": "2026-12-08T20:16:42+00:00"
+  },
+  {
    "title": "Barrette mémoire RAM 16 Go DDR4 3200 MHz – Samsung / SK Hynix – SO-DIMM",
    "model": "RAM:DDR4-16Go-3200",
    "category": "RAM",
@@ -218,8 +235,8 @@
    "price_eur": 67.26,
    "shipping_eur": 1.99,
    "effective_eur": 69.25,
-   "median_eur": 94.65,
-   "discount_pct": 26.8,
+   "median_eur": 94.3,
+   "discount_pct": 26.6,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · infotech-93 (99,5 %, 378 avis)",
@@ -311,6 +328,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
    "posted_at": "2026-11-23T23:43:58+00:00"
+  },
+  {
+   "title": "SSD interne 2.5\" PNY CS900 - 500 Go",
+   "model": "SSD:NVMe-500Go",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 59.99,
+   "shipping_eur": null,
+   "effective_eur": 59.99,
+   "median_eur": 77.5,
+   "discount_pct": 22.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Amazon",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/disque-dur-pny-cs900-500go-ssd-interne-sata-iii-25-3481459",
+   "posted_at": "2026-12-08T20:37:19+00:00"
   },
   {
    "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
@@ -468,6 +502,34 @@
  ],
  "unclassified": [
   {
+   "title": "Routeur Asus TUF Gaming BE9400 - Wifi 7",
+   "price_raw": "119,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/routeur-asus-tuf-gaming-be9400-wifi-7-3481449",
+   "posted_at": "2026-12-08T20:18:25+00:00"
+  },
+  {
+   "title": "Boîtier PC MSI Mag Pano M100R PZ - Noir",
+   "price_raw": "64,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/boitier-pc-msi-mag-pano-m100r-pz-noir-3481448",
+   "posted_at": "2026-12-08T20:17:05+00:00"
+  },
+  {
+   "title": "Samsung 16Go DDR4 2666MHz SO-DIMM PC4-2666V 2Rx8 RAM PC Portable",
+   "price_raw": "69.24 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860216302218?_skw=ddr4&hash=itemc848e31a8a:g:c7AAAeSw00FrGGQB",
+   "posted_at": "2026-12-08T20:11:36+00:00"
+  },
+  {
+   "title": "Asus ROG Cronox Boîtier PC E-ATX Panoramique LCD Blanc",
+   "price_raw": "749.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/128053724761?_skw=boitier+pc&hash=item1dd098c659:g:K6oAAeSwGDJqmUv5",
+   "posted_at": "2026-08-31T13:07:13+00:00"
+  },
+  {
    "title": "Carte cadeau Kobo d'une valeur de 50€",
    "price_raw": "42,50€",
    "source": "dealabs",
@@ -492,7 +554,7 @@
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "167.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0Acz9so7kgtLU9WVGW1HYGAJ%2FTWrXIXaCPWBLwrV240u1MIIfMy2RabuR5eLQEWK5fE%2F8CIZRRtxx1EbZOW7I9za5fmWDtHyxnqcNTgOBSa13lYFnlKhgSMb5R9T2DZV6d5YT5frrJNvK%2BpYFcMviEk3Ua0TTEIAitjr0F1qjMHbL%2FaP%2FpwA8LdURh9TvtWH5Q2Mfe0HhNRe0HOlxlH4rROP8VZVYNkvK%2FULivPcyiYSF0r2E8PTCYGqhNK%2FiuVS5",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0Acz9so7kgtLU9WVGW1HYGAJ%2FTWrXIXaCPWBLwrV240u1MIIfMy2RabuR5eLQEWK5fE%2F8CIZRRtxx1EbZOW7I9za5fmWDtHyxnqcNTgOBSa1tZctYfRAZ2y7GZ%2BDnAAxbhT6kMjf3H3ohSsmYERI%2FZi6gZOaTe8nCczbuknWYpfNsnPpwrV%2F2DoqsFU0oqPeLlIbt6qEiwRiej3s9gDyT3hHqQDr%2FDsAJhA9WuMaO0c4iqjo%2Fc%2FkQhOxNB8DdbqfB",
    "posted_at": "2026-12-08T19:54:27+00:00"
   },
   {
@@ -590,7 +652,7 @@
    "title": "Processeur Intel Core i3-550 SLBUD LGA1156 3,20 GHz 2 cœurs",
    "price_raw": "13.25 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787297806?_skw=processeur&hash=item430175ac0e:g:evgAAeSwiwtpCePj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2%2F9jNX%2FqaMoXylsUXrQVmrZtxRl05pgL9iufNxkoACUhxtjKiSnZSZaGS5rVP2fZGmH4ljcWVSskmdc7%2BU2WSeeh3yJXrt4q8zz2JHyWpKgtSNJdKVJ%2BCfzmAwYe6h80SOmyVbDwDPDAZneDYJac6d40AXoI7bFtb%2FpQT7dl8vQOq%2BAK8SgX6srASkVEU3DzrpIPVEg61bEXixmcHyHmagPerYpDvOERxJ96xWMQuNUbSWE5tK%2FFfU%2FOm6pV0aK4vSMDXqO%2BibpAmFEnsEvrEt7SzHXUM7GnzWcfdqHiPuA%3D%3D",
+   "url": "https://www.ebay.fr/itm/287787297806?_skw=processeur&hash=item430175ac0e:g:evgAAeSwiwtpCePj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2%2F9jNX%2FqaMoXylsUXrQVmrZtxRl05pgL9iufNxkoACUhxtjKiSnZSZaGS5rVP2fZGmH4ljcWVSskmdc7%2BU2WSeeh3yJXrt4q8zz2JHyWpKgtSNJdKVJ%2BCfzmAwYe6h817GmEL2OPyVppK%2FxHDiPE8BawDS9YKiIOv5ph58txNi2RCaEHQMpxopQmjKgZ5PCdovoha0AhfQk7Lp1riSAx%2Fd9LMGo4QraNDE19O7xpMwhA0FBoEVn4rZDSFOLjwaLkQ1fvTknAESWSdNuVoCN18ZRk1Aq%2FigQuCPBBvcRm%2BUQ%3D%3D",
    "posted_at": "2026-12-08T15:52:29+00:00"
   },
   {
@@ -779,47 +841,19 @@
    "title": "Thermalright AXP90-X47 ventirad CPU profil bas noir 90 mm 4 caloducs LGA1700 AM4",
    "price_raw": "32.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407419401795?_skw=ventirad&hash=item5edc16b643:g:ViMAAeSwbfBrF~De",
+   "url": "https://www.ebay.fr/itm/407419401795?_skw=ventirad&hash=item5edc16b643:g:ViMAAeSwbfBrF~De&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nAvf2Vy0i4u5%2BRX8hjyFTxMEUdA0Nqrn7MkqCcwsk4HouMWnHG7ioHuUN3P4d2lcCJCxQFSROYcuOJSD7Mlxh7jTJmowuhdaIwfBDkEqr1kUao%2FcpgezdnNbT3E0llY7VjAT6n5qOvsfNSv%2FhTibrGbvEHGQyErhY4TtgUOTWpN6wa%2BExjetGFhcdZYl2hRQGDEbLwQhvNezQPGSBWb6PUtuDR974dZGYAp6RVMfWOU4T9%2FH6XY6y8EV3gcp0DXVrGCX7%2F72Nd36vXy5UQorWpyOx1dSW%2Fj5c%2Fw8jDqdxnLg%3D%3D",
    "posted_at": "2026-12-08T11:58:35+00:00"
   },
   {
-   "title": "Caméra de surveillance connectée TP-Link Tapo TC82 - Intérieur et extérieur, Blanc",
-   "price_raw": "49,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/camera-de-surveillance-connectee-tp-link-tapo-tc82-interieur-et-exterieur-blanc-3481002",
-   "posted_at": "2026-12-08T10:17:44+00:00"
-  },
-  {
-   "title": "Souris gaming filaire Lenovo M210 RGB - Capteur Optique 8000 DPI, 7 Boutons, 75g, Éclairage RGB 3 Zones",
-   "price_raw": "8,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-gaming-filaire-lenovo-m210-rgb-capteur-optique-8-000-dpi-7-boutons-75-g-eclairage-rgb-3-zones-3480986",
-   "posted_at": "2026-12-08T09:57:31+00:00"
-  },
-  {
-   "title": "Carte mère SOYO B850ITX - Mini-ITX AM5 Ryzen 7000/8000/9000, DDR5, PCIe 5.0 x16, M.2 PCIe 5.0 + 4.0, Wi-Fi 6, LAN 2.5G, ARGB",
-   "price_raw": "86,28€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/carte-mere-soyo-b850itx-mini-itx-am5-ryzen-700080009000-ddr5-pcie-50-x16-m2-pcie-50-40-wi-fi-6-lan-25g-argb-3480950",
-   "posted_at": "2026-12-08T09:10:14+00:00"
-  },
-  {
-   "title": "Lot de 4 prises connectées Zigbee SONOFF S60ZBTPF - 16A / 4000W, suivi de consommation, routeur Zigbee 64 appareils, Zigbee2MQTT / ZHA",
-   "price_raw": "38,39€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/lot-de-4-prises-connectees-zigbee-sonoff-s60zbtpf-16a-4000w-suivi-de-consommation-routeur-zigbee-64-appareils-zigbee2mqtt-zha-3480970",
-   "posted_at": "2026-12-08T09:32:26+00:00"
-  },
-  {
-   "title": "Écran PC 31.5\" - GIGABYTE MO32U2 QD-OLED, 3840 x 2160 pixels, 4K Ultra HD, QD-OLED, 0,03 ms, Noir",
-   "price_raw": "589€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/gigabyte-mo32u2-qd-oled-3480967",
-   "posted_at": "2026-12-08T09:28:49+00:00"
+   "title": "Rare Clavier ps/2 HEWLETT PACKARD C1405A ps/2 keyboard vintage for PC computer",
+   "price_raw": "39.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960287190263?_skw=clavier&hash=itemdf9593acf7:g:OyoAAeSwtKNrF-5O",
+   "posted_at": "2026-12-08T11:53:24+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1757,
-  "models_with_reference": 83
+  "listings_seen": 1759,
+  "models_with_reference": 81
  }
 }
