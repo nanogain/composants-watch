@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T09:08:00Z",
+ "generated_at": "2026-12-08T09:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 334,
-   "last_ok": "2026-12-08T09:08:00.682282+00:00"
+   "items": 331,
+   "last_ok": "2026-12-08T09:38:00.624829+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 390,
-   "last_ok": "2026-12-08T09:08:00.682282+00:00"
+   "items": 389,
+   "last_ok": "2026-12-08T09:38:00.624829+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-08T09:08:00.682282+00:00"
+   "items": 39,
+   "last_ok": "2026-12-08T09:38:00.624829+00:00"
   }
  },
  "watchlist": [
@@ -451,6 +451,48 @@
  ],
  "unclassified": [
   {
+   "title": "Carte mère SOYO B850ITX - Mini-ITX AM5 Ryzen 7000/8000/9000, DDR5, PCIe 5.0 x16, M.2 PCIe 5.0 + 4.0, Wi-Fi 6, LAN 2.5G, ARGB",
+   "price_raw": "86,28€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/carte-mere-soyo-b850itx-mini-itx-am5-ryzen-700080009000-ddr5-pcie-50-x16-m2-pcie-50-40-wi-fi-6-lan-25g-argb-3480950",
+   "posted_at": "2026-12-08T09:10:14+00:00"
+  },
+  {
+   "title": "Lot de 4 prises connectées Zigbee SONOFF S60ZBTPF - 16A / 4000W, suivi de consommation, routeur Zigbee 64 appareils, Zigbee2MQTT / ZHA",
+   "price_raw": "38,39€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/lot-de-4-prises-connectees-zigbee-sonoff-s60zbtpf-16a-4000w-suivi-de-consommation-routeur-zigbee-64-appareils-zigbee2mqtt-zha-3480970",
+   "posted_at": "2026-12-08T09:32:26+00:00"
+  },
+  {
+   "title": "Écran PC 31.5\" - GIGABYTE MO32U2 QD-OLED, 3840 x 2160 pixels, 4K Ultra HD, QD-OLED, 0,03 ms, Noir",
+   "price_raw": "589€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/gigabyte-mo32u2-qd-oled-3480967",
+   "posted_at": "2026-12-08T09:28:49+00:00"
+  },
+  {
+   "title": "Souris sans fil Logitech G G502 X Lightspeed - 8 boutons, 2.4 GHz (via 15€ d'ODR)",
+   "price_raw": "64,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-logitech-g-g502-x-lightspeed-8-boutons-24-ghz-via-odr-de-15eur-3480957",
+   "posted_at": "2026-12-08T09:16:06+00:00"
+  },
+  {
+   "title": "Alimentation modulaire SilverStone Triton 850Rz - 850 watt",
+   "price_raw": "89,90€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/alimentation-modulaire-silverstone-triton-850rz-850-watt-3480946",
+   "posted_at": "2026-12-08T09:08:00+00:00"
+  },
+  {
+   "title": "Tour midi BeQuiet Pure Base 600 Boîtier PC noir, orange isolé, fenêtre",
+   "price_raw": "136.98 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/237234914127?_skw=boitier+pc&hash=item373c4d834f:g:LAMAAeSwnJ1rF8zg",
+   "posted_at": "2026-12-08T09:24:45+00:00"
+  },
+  {
    "title": "PC Portable 16'' Alienware 16 Aurora WQXGA - Intel Core 7 240H, RTX 5060,120Hz, 16GB RAM, 1TB SSD, Windows 11 Home, AZERTY",
    "price_raw": "1 249€",
    "source": "dealabs",
@@ -505,13 +547,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ugreen-finecam-lite-4k-webcam-30fps-camera-usb-a-c-pc-autofocus-bleu-3480797",
    "posted_at": "2026-12-08T03:51:03+00:00"
-  },
-  {
-   "title": "Kit mémoire RAM 32 Go (2 x 16Go) LEXAR THOR 2ND GEN - DDR5, 6000 MT/S / PC5-48000 - CL38 - 1.35 V (Vendeur tiers)",
-   "price_raw": "391,28€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/lexar-thor-2nd-gen-ddr5-kit-32-go-2-x-16-go-6000-mts-pc5-48000-cl38-135-v-on-die-ecc-3480824",
-   "posted_at": "2026-12-08T05:57:28+00:00"
   },
   {
    "title": "Carte Graphique Fx5200 128bit 256mo Agp En Boîte ",
@@ -629,14 +664,14 @@
    "title": "SK hynix RAM DDR5 SDRAM 16Go SO-DIMM PC5-4800B 262p HMCG78MEBS A092N BA",
    "price_raw": "228.46 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227651429130?_skw=ddr5&hash=item350115230a:g:ys8AAeSwvm5rFw1t&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7ku8b4kqh5giAgMxIX43HrRTnpV3MSwyi3GCzZzVm3QRwCy9oCG9BBTqomomXpvINfV3N0%2BRF52lVc9GdHTkufHSqrqQ6CzMHL6QgLqvStRhSiaz5hnjxjr3fvpRLHdqMn41fJE4ysBYIJlR7OyIcLoCEIFXVbXoNm0HKlfyMwD0hSppEmLvKtkLY8AmGmwNxiamYW1Moq6PBcGLasvEr6%2FBhrDt5UZcTLIVNi05OKu9yelEbeZ7C8Z7xpEbbXn2Fn%2FBSjJIE5O2mcMpc02Fznxp3yqIFpHmQ2k%2Fi9hkw6gvA%3D%3D",
+   "url": "https://www.ebay.fr/itm/227651429130?_skw=ddr5&hash=item350115230a:g:ys8AAeSwvm5rFw1t&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7ku8b4kqh5giAgMxIX43HrRTnpV3MSwyi3GCzZzVm3QRwCy9oCG9BBTqomomXpvINfV3N0%2BRF52lVc9GdHTkufHSqrqQ6CzMHL6QgLqvStRhSiaz5hnjxjr3fvpRLHdqMlh4sLCcMJDNwcBcJw6pHebxDMwsmw9D03FIekIbgkz%2B5OciIvQpKBSBU3NDnZW9W2ioTsHbwfy88%2FFALJ13s9S8ja%2BBHDoEsTWQ8MBJSiaPwc3JY7keukGjDj%2FjMehZdaPuvHc10CblBxVtRdZrCYitAz0AjNUtnHkA53JvyHntw%3D%3D",
    "posted_at": "2026-12-07T19:48:56+00:00"
   },
   {
    "title": "Samsung RAM DDR5 SDRAM 16Go SO-DIMM PC5-5600B M425R2GA3EB0-CWM0L",
    "price_raw": "238.86 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227651425006?_skw=ddr5&hash=item35011512ee:g:jnQAAeSwaSRrFwyP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nNoEdN2uTQ5HzM2bK3b9NlsSXks8Ad3si6Zfmesgj%2BOqTEt2J3HbmXOSa8l5HmiABIqUomgsFPo8ZpXPM8LEmCn5tgcpMBJr3vDNOShc8tSmi%2FHXdVVrX3Um%2FL0xrWgF32YGo33j4uz8FJiK1etefLOOsB0e92uSWFlkQkHTxsGotpUNegp%2FoK%2FyOjwED4LJvtHPIHLEUmzTtQsME2HsFkA279nky0%2FI%2Bab%2F1FmR0Ftm0IjAXegiyhNSA97HpJZaxoST5aO0l5Vr50IUyE7vkG35BSkbFsFiWHR3NuNrM1Vw%3D%3D",
+   "url": "https://www.ebay.fr/itm/227651425006?_skw=ddr5&hash=item35011512ee:g:jnQAAeSwaSRrFwyP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nNoEdN2uTQ5HzM2bK3b9NlsSXks8Ad3si6Zfmesgj%2BOqTEt2J3HbmXOSa8l5HmiABIqUomgsFPo8ZpXPM8LEmCn5tgcpMBJr3vDNOShc8tSmi%2FHXdVVrX3Um%2FL0xrWgF1Yo3jrwtxBmN3QoDhg8m%2BBn0LYa9AAzYuOogZVCfYAjhLtkbsiHL8ChNTqaVt%2FoEXpxphznGndFtKU8t6ckvsxdwe5YCYh5TNrFvVbdfcuBSXE%2BvyHmnzrR1Sbi7tHm0QlGa5Rct%2Fkn%2BOPxIRFhOHr28NSRYuX8VbNG%2F36hu6G6g%3D%3D",
    "posted_at": "2026-12-07T19:43:43+00:00"
   },
   {
@@ -752,57 +787,22 @@
    "posted_at": "2026-12-07T15:07:20+00:00"
   },
   {
+   "title": "Intel E97379-003 Ventirad CPU 65W LGA1150 1151 1155 1156 Lot 1 à 50 Pièces",
+   "price_raw": "755.81 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137991770202?_skw=ventirad&hash=item2020f3505a:g:JYYAAeSwrIFrFtBH",
+   "posted_at": "2026-12-07T15:30:39+00:00"
+  },
+  {
    "title": "Tablette 10,1\" Teclast P30T - 3 Go RAM + 13 Go virtuelle, 128 Go, Wi-Fi double bande, 6000 mAh (Via App & Coupon)",
    "price_raw": "74,99€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/teclast-p30t-101-android-16-tablette-t7250-octa-core-16go-3go13go-virtuel128go-120hz-1280800-6000mah-5ghz-wifi-widevine-3480389",
    "posted_at": "2026-12-07T14:57:59+00:00"
-  },
-  {
-   "title": "Chargeur USB-C UGREEN Zapix 45W + câble USB-C 5A 1.5 m - GaN II, PPS, charge Galaxy / iPhone / MacBook Air (vendeur tiers)",
-   "price_raw": "14,24€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/chargeur-usb-c-ugreen-zapix-45w-cable-usb-c-5a-15-m-gan-ii-pps-charge-galaxy-iphone-macbook-air-vendeur-tiers-3480416",
-   "posted_at": "2026-12-07T14:42:46+00:00"
-  },
-  {
-   "title": "Imprimante Etiquette Expedition 4x6 Bluetooth - 100mm/s 203DPI, Pour Colis 10x15cm (Vendeur Tiers)",
-   "price_raw": "37,95€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-etiquette-expedition-4x6-bluetooth-100mms-203dpi-pour-colis-10x15cm-3480397",
-   "posted_at": "2026-12-07T14:25:42+00:00"
-  },
-  {
-   "title": "Dynatron Q11P Ventirad Serveur 4U Intel LGA1700 LGA1851 195W 253W PWM 103mm",
-   "price_raw": "75.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137991687469?_skw=ventirad&hash=item2020f20d2d:g:m6MAAeSw9~JrFr9l",
-   "posted_at": "2026-12-07T14:16:10+00:00"
-  },
-  {
-   "title": "Adaptateur USB MSI AX1800 - Wi-Fi 6 Bi-Bande, WLAN, Jusqu'à 1800 MB/s, 5GHz, 2.4GHz, MU-MIMO, Beamforming, WPA3, avec Socle Filaire",
-   "price_raw": "29,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/msi-ax1800-adaptateur-usb-wifi-6-bi-bande-wlan-jusqua-1800-mbs-5ghz-24ghz-mu-mimo-beamforming-wpa3-socle-filaire-inclus-3480351",
-   "posted_at": "2026-12-07T13:43:24+00:00"
-  },
-  {
-   "title": "Trust Ody II Clavier sans Fil AZERTY Français Silencieux RF 2.4 GHz Noir",
-   "price_raw": "26.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920228369439?_skw=clavier&hash=itemd641e2941f:g:SN8AAeSw0TtrFrkh",
-   "posted_at": "2026-12-07T13:49:10+00:00"
-  },
-  {
-   "title": "[Via Scalapay] Mini PC barebone CHUWI AuBox - Ryzen 7 8745HS, Radeon 780M, OCuLink + USB4, 2x DDR5, 2x M.2 PCIe 4.0, Wi-Fi 6 sans RAM/SSD/OS",
-   "price_raw": "198,93€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/via-scalapay-mini-pc-barebone-chuwi-aubox-ryzen-7-8745hs-radeon-780m-oculink-usb4-2x-ddr5-2x-m2-pcie-40-wi-fi-6-sans-ramssdos-3480329",
-   "posted_at": "2026-12-07T13:13:24+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1710,
-  "models_with_reference": 77
+  "listings_seen": 1717,
+  "models_with_reference": 78
  }
 }
