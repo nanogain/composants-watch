@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T04:08:00Z",
+ "generated_at": "2026-12-08T04:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 338,
-   "last_ok": "2026-12-08T04:08:00.682921+00:00"
+   "last_ok": "2026-12-08T04:38:00.659633+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 394,
-   "last_ok": "2026-12-08T04:08:00.682921+00:00"
+   "items": 400,
+   "last_ok": "2026-12-08T04:38:00.659633+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-08T04:08:00.682921+00:00"
+   "items": 0,
+   "last_ok": "2026-12-08T04:38:00.659633+00:00"
   }
  },
  "watchlist": [
@@ -141,23 +141,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
-  },
-  {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 64.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 64.99,
-   "median_eur": 95.64,
-   "discount_pct": 32.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
    "title": "Mémoire PC RAM 16 Go (2x8Go) Netac Shadow 3 White - DDR4, 3200Mhz, CL16",
@@ -296,6 +279,23 @@
    "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
+   "title": "Samsung PM991 SSD interne 128 Go M.2 NVMe MZVLQ128HBHQ-000H1 HP L65186-002",
+   "model": "SSD:NVMe-128Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 12.2,
+   "shipping_eur": 3.9,
+   "effective_eur": 16.1,
+   "median_eur": 19.81,
+   "discount_pct": 18.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fastseller59 (99,7 %, 316 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206752945570?_skw=ssd&hash=item30236f95a2:g:1NMAAeSwSbxrFqKO",
+   "posted_at": "2026-12-07T12:21:27+00:00"
+  },
+  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -415,23 +415,6 @@
    "posted_at": "2026-12-07T17:47:16+00:00"
   },
   {
-   "title": "SSD WD Green 240 Go – SATA 2.5\"",
-   "model": "SSD:SATA-240Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 24.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 24.99,
-   "median_eur": 29.43,
-   "discount_pct": 15.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · refectio (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366866278165?_skw=ssd&hash=item556aef2715:g:NIsAAeSwPztrFvFZ",
-   "posted_at": "2026-12-07T17:50:36+00:00"
-  },
-  {
    "title": "Transcend 112S 512 Go SSD M.2 3D NAND NVMe PCIe 3.0",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -451,18 +434,11 @@
  ],
  "unclassified": [
   {
-   "title": "MSI MPG SEKIRA 500P Boîtier PC Tour Moyen, Verre Trempé Noir",
-   "price_raw": "309.72 EUR",
+   "title": "ATI Rage 128 - Carte Graphique Vintage - AGP -   PN: 109-50500-00 - 16Mo",
+   "price_raw": "8.41 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327497786945?_skw=boitier+pc&hash=item4c4063a641:g:ujQAAeSwKK1rFvRz",
-   "posted_at": "2026-12-08T03:55:20+00:00"
-  },
-  {
-   "title": "MSI MPG SEKIRA 500G Boîtier PC Tour en Métal, Verre Trempé Noir",
-   "price_raw": "337.78 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327497786896?_skw=boitier+pc&hash=item4c4063a610:g:VzIAAeSwj4xrFvRL",
-   "posted_at": "2026-12-08T03:55:18+00:00"
+   "url": "https://www.ebay.fr/itm/188461687383?_skw=carte+graphique&hash=item2be1312257:g:OW8AAeSwefZqIDbR",
+   "posted_at": "2026-06-03T14:16:34+00:00"
   },
   {
    "title": "Pulsar Gaming Gears X2H v3 Souris Gaming Sans Fil, Mini, Blanc Ultra-légère 53 g, switchs optiques, 32000 DPI, 750 IPS, compatible 8K",
@@ -510,6 +486,13 @@
    "title": "Micron 8 Go DDR4 SDRAM PC4-3200AA SO-DIMM MTA4ATF1G64HZ-3G2E2",
    "price_raw": "32.86 EUR",
    "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327497413253?_skw=ddr4&hash=item4c405df285:g:jL8AAeSwBj9rFy2T",
+   "posted_at": "2026-12-07T22:06:10+00:00"
+  },
+  {
+   "title": "Micron 8 Go DDR4 SDRAM PC4-3200AA SO-DIMM MTA4ATF1G64HZ-3G2E2",
+   "price_raw": "32.86 EUR",
+   "source": "ebay",
    "url": "https://www.ebay.fr/itm/327497410553?_skw=ddr4&hash=item4c405de7f9:g:aeMAAeSwSkhrFy0s",
    "posted_at": "2026-12-07T22:04:36+00:00"
   },
@@ -519,13 +502,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287785793833?_skw=carte+graphique&hash=item43015eb929:g:HaAAAeSwLPRrFyKH",
    "posted_at": "2026-12-07T21:18:34+00:00"
-  },
-  {
-   "title": "RAM 8 GB DDR4 2400MHz PC4-2400T SO-DIMM Laptop Mémoire - lot de  RAM",
-   "price_raw": "80.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336581493651?_skw=ddr4&hash=item4e5dd20393:g:CAQAAeSw~RxqBDym",
-   "posted_at": "2026-05-13T08:31:22+00:00"
   },
   {
    "title": "Liseuse électronique Xteink X4 Classic",
@@ -601,7 +577,7 @@
    "title": "Ordinateur Portable 8Go RAM SK Hynix HMA81GS6CJR8N - VK SODIMM DDR4 PC4 -",
    "price_raw": "56.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237233516726?_skw=ddr4&hash=item373c3830b6:g:wusAAeSwBj9rFulr&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nz4DONjjepXPUWhiKE4lq5%2FP8Byd8I9yJM%2FbQtJ4igYLboHy0JAffUjyUv80OjynVLtA%2BkhQzisjBcRAVnRTifyGtxIs0ZW3OGE44hpLWfGu3Tqw5XxeFqcw7Sw6HEgCJhWcYdEW%2BNJ3uhip%2BMuqIMm1MsQ8JzFxMyGhsTKSLnRg6hfYUYJgFXJ%2FzCaAA4WrNsRqKbNJDZrAebHB3wLyxpmDkXR9ZK5BXnt83ANZvUtS7BMi%2F9B%2BLlCWhZ16PGOi1IZ8sh2YVPmljFxeC3xmBE",
+   "url": "https://www.ebay.fr/itm/237233516726?_skw=ddr4&hash=item373c3830b6:g:wusAAeSwBj9rFulr&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nz4DONjjepXPUWhiKE4lq5%2FP8Byd8I9yJM%2FbQtJ4igYLboHy0JAffUjyUv80OjynVLtA%2BkhQzisjBcRAVnRTifyGtxIs0ZW3OGE44hpLWfGu3Tqw5XxeFqcw7Sw6HEgCK6dM4rCExbsg8KBHD1QsU8YEI5%2Bc5nyACtrtLnVc9oG0jEhF9Rjdg4aMbcdDMejgg%2F2m9Zdem1gKjzn3I9DKPnWdofiIKXtKgl79oxQH0EsRGWdp98jQ8Pmq17MK2%2FpgxLjI20n3tLt5jE5vr9eFu5",
    "posted_at": "2026-12-07T17:14:16+00:00"
   },
   {
@@ -738,6 +714,13 @@
    "posted_at": "2026-12-07T15:30:26+00:00"
   },
   {
+   "title": "carte graphique Sapphire HD 7850 Dual-X",
+   "price_raw": "20.96 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267866039232?_skw=carte+graphique&hash=item3e5e0f63c0:g:MLYAAeSwpJRrFstB",
+   "posted_at": "2026-12-07T15:07:20+00:00"
+  },
+  {
    "title": "Intel E97379-003 Ventirad CPU 65W LGA1150 1151 1155 1156 Lot 1 à 50 Pièces",
    "price_raw": "755.81 EUR",
    "source": "ebay",
@@ -797,12 +780,12 @@
    "title": "Ramaxel RAM 4 Go DDR4 SDRAM DIMM PC4-2400T 1Rx8 288 broches 01AG804",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753017104?_skw=ddr4&hash=item302370ad10:g:UzMAAeSwh95rFq0a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kaUk2vTm%2F07dYy4J9hpmGEU4Sa4Vi7GCwRafeBJi3Q61iVO8E8Vkc8Mpz6VMaUITo9dXHuOC4hSnZb0EEhMS9j9wU6dHzYWECwqCHRKR%2BQbOahzqCFbwpcPZp1O0pZ1DPRwEUuVfhYhu4Kc3RaHwm9bDJFCLyakZd%2FaUGmee7HhXB9RGa%2BBmvAByCQbrnnoNbG5j2gJZXXlRfCJU4908%2Fy8gx3Wung1miYLqOj3jnRDgwMVCV1mhOAuHpxzIireoVWkgCRPkXe8RUap0nRxJZ9",
+   "url": "https://www.ebay.fr/itm/206753017104?_skw=ddr4&hash=item302370ad10:g:UzMAAeSwh95rFq0a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kaUk2vTm%2F07dYy4J9hpmGEU4Sa4Vi7GCwRafeBJi3Q61iVO8E8Vkc8Mpz6VMaUITo9dXHuOC4hSnZb0EEhMS9j9wU6dHzYWECwqCHRKR%2BQbOahzqCFbwpcPZp1O0pZ1DNNE58YkpmDmdTDpi0Ep0B28Tutn25601DEQgTranb8fX0s%2BOaT%2F4lQarZlZjdrgvfb%2Ff5r2rPE%2FfGYgub3lL9o7Ux%2F19fgSe1BH5cK2WfNSJwCTrhWJSd4ejqS6awNhT4%2Fsi3Tem6pVSd0FEddaPQp",
    "posted_at": "2026-12-07T12:58:58+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1711,
-  "models_with_reference": 74
+  "listings_seen": 1713,
+  "models_with_reference": 78
  }
 }
