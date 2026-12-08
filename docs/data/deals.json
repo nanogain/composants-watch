@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T19:38:00Z",
+ "generated_at": "2026-12-08T20:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 335,
-   "last_ok": "2026-12-08T19:38:00.668866+00:00"
+   "last_ok": "2026-12-08T20:08:00.673331+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 398,
-   "last_ok": "2026-12-08T19:38:00.668866+00:00"
+   "items": 399,
+   "last_ok": "2026-12-08T20:08:00.673331+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 50,
-   "last_ok": "2026-12-08T19:38:00.668866+00:00"
+   "items": 3,
+   "last_ok": "2026-12-08T20:08:00.673331+00:00"
   }
  },
  "watchlist": [
@@ -171,7 +171,7 @@
    "discount_pct": 34.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · tcorporationfr (98,7 %, 1 059 avis)",
+   "merchant": "eBay · tcorporationfr (98,7 %, 1 060 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
@@ -398,23 +398,6 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
-   "title": "Gigabyte B360M AORUS PRO",
-   "model": "MB:B360",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 99.0,
-   "shipping_eur": 8.99,
-   "effective_eur": 107.99,
-   "median_eur": 127.99,
-   "discount_pct": 15.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · celercards (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960236047485?_skw=carte+m%C3%A8re&hash=itemdf92874c7d:g:e~sAAeSwKMZrBK~6",
-   "posted_at": "2026-11-23T22:10:33+00:00"
-  },
-  {
    "title": "KIOXIA KBG40ZNS256G 256GB SSD interne M.2 NVMe PCIe HMB RoHS PC 0FWJTG",
    "model": "SSD:NVMe-256Go",
    "category": "SSD",
@@ -430,6 +413,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/307303657590?_skw=ssd&hash=item478cb9b076:g:-qcAAeSw995rCLLb",
    "posted_at": "2026-11-26T22:30:52+00:00"
+  },
+  {
+   "title": "SSD WD Green 240 Go – SATA 2.5\"",
+   "model": "SSD:SATA-240Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 24.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 24.99,
+   "median_eur": 29.43,
+   "discount_pct": 15.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · refectio (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366866278165?_skw=ssd&hash=item556aef2715:g:NIsAAeSwPztrFvFZ",
+   "posted_at": "2026-12-07T17:50:36+00:00"
   },
   {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
@@ -468,6 +468,34 @@
  ],
  "unclassified": [
   {
+   "title": "Carte cadeau Kobo d'une valeur de 50€",
+   "price_raw": "42,50€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/cartes-cadeaux-kobo-50eur-3481427",
+   "posted_at": "2026-12-08T19:47:02+00:00"
+  },
+  {
+   "title": "Tablette 12.2\" TCL Tab A1 Plus NXTPAPER - Android, 2.4K 120 Hz 3:2, 6 Go / 256 Go, Batterie 10 000 mAh, 4 HP, IA",
+   "price_raw": "299,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-android-tcl-tab-a1-plus-nxtpaper-ecran-122-24k-120-hz-32-6-go-256-go-batterie-10-000-mah-4-hp-ia-3481422",
+   "posted_at": "2026-12-08T19:37:22+00:00"
+  },
+  {
+   "title": "Micron 16Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
+   "price_raw": "69.24 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860216288159?_skw=ddr4&hash=itemc848e2e39f:g:kSkAAeSwOF1rDeeq",
+   "posted_at": "2026-12-08T20:03:39+00:00"
+  },
+  {
+   "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
+   "price_raw": "167.10 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0Acz9so7kgtLU9WVGW1HYGAJ%2FTWrXIXaCPWBLwrV240u1MIIfMy2RabuR5eLQEWK5fE%2F8CIZRRtxx1EbZOW7I9za5fmWDtHyxnqcNTgOBSa13lYFnlKhgSMb5R9T2DZV6d5YT5frrJNvK%2BpYFcMviEk3Ua0TTEIAitjr0F1qjMHbL%2FaP%2FpwA8LdURh9TvtWH5Q2Mfe0HhNRe0HOlxlH4rROP8VZVYNkvK%2FULivPcyiYSF0r2E8PTCYGqhNK%2FiuVS5",
+   "posted_at": "2026-12-08T19:54:27+00:00"
+  },
+  {
    "title": "Tablette 11,5\" Bloc-Notes Numérique TCL Note A1 Nxtpaper 120 Hz + Stylet T-Pen Pro & Étui Flip - Écriture Papier, Outils IA",
    "price_raw": "427,99€",
    "source": "dealabs",
@@ -480,13 +508,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/imprimante-multifonctions-jet-dencre-canon-ts7550i-3481412",
    "posted_at": "2026-12-08T19:23:09+00:00"
-  },
-  {
-   "title": "Pamięć RAM DDR4 16GB PC 3200 CL16 CORSAIR VENGEANCE LPX detaliczny Corsair",
-   "price_raw": "231.40 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920231228846?_skw=ddr4&hash=itemd6420e35ae:g:LB8AAeSwKrNrF8ID",
-   "posted_at": "2026-12-08T08:38:33+00:00"
   },
   {
    "title": "Boîtier PC tour moyenne Jonsbo TK-2 2.0, verre trempé Blanc",
@@ -569,7 +590,7 @@
    "title": "Processeur Intel Core i3-550 SLBUD LGA1156 3,20 GHz 2 cœurs",
    "price_raw": "13.25 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787297806?_skw=processeur&hash=item430175ac0e:g:evgAAeSwiwtpCePj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2%2F9jNX%2FqaMoXylsUXrQVmrZtxRl05pgL9iufNxkoACUhxtjKiSnZSZaGS5rVP2fZGmH4ljcWVSskmdc7%2BU2WSeeh3yJXrt4q8zz2JHyWpKgtSNJdKVJ%2BCfzmAwYe6h80oZ19AwnxTnvSySwX2eL4EneypDPoenxxEM3nQykxZ%2Be9Jecnbq3uEAvP64PXZUYJhJiKMlfHvwXHeHxBOgA5D5ArVahfdX87CfYqDvhDISpHVeIRsQ8BUx9tt%2BO02XNnnXZflFtWFTxCHOgGNHFcApC5DNXj%2F6yuvF%2FgazCi%2Btw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287787297806?_skw=processeur&hash=item430175ac0e:g:evgAAeSwiwtpCePj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2%2F9jNX%2FqaMoXylsUXrQVmrZtxRl05pgL9iufNxkoACUhxtjKiSnZSZaGS5rVP2fZGmH4ljcWVSskmdc7%2BU2WSeeh3yJXrt4q8zz2JHyWpKgtSNJdKVJ%2BCfzmAwYe6h80SOmyVbDwDPDAZneDYJac6d40AXoI7bFtb%2FpQT7dl8vQOq%2BAK8SgX6srASkVEU3DzrpIPVEg61bEXixmcHyHmagPerYpDvOERxJ96xWMQuNUbSWE5tK%2FFfU%2FOm6pV0aK4vSMDXqO%2BibpAmFEnsEvrEt7SzHXUM7GnzWcfdqHiPuA%3D%3D",
    "posted_at": "2026-12-08T15:52:29+00:00"
   },
   {
@@ -795,31 +816,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/gigabyte-mo32u2-qd-oled-3480967",
    "posted_at": "2026-12-08T09:28:49+00:00"
-  },
-  {
-   "title": "Souris sans fil Logitech G G502 X Lightspeed - 8 boutons, 2.4 GHz (via 15€ d'ODR)",
-   "price_raw": "64,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-logitech-g-g502-x-lightspeed-8-boutons-24-ghz-via-odr-de-15eur-3480957",
-   "posted_at": "2026-12-08T09:16:06+00:00"
-  },
-  {
-   "title": "Alimentation modulaire SilverStone Triton 850Rz - 850 watt",
-   "price_raw": "89,90€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/alimentation-modulaire-silverstone-triton-850rz-850-watt-3480946",
-   "posted_at": "2026-12-08T09:08:00+00:00"
-  },
-  {
-   "title": "PC Portable 16'' Alienware 16 Aurora WQXGA - Intel Core 7 240H, RTX 5060,120Hz, 16GB RAM, 1TB SSD, Windows 11 Home, AZERTY",
-   "price_raw": "1 249€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/alienware-16-aurora-intel-core-7-240h-rtx-5060-3480937",
-   "posted_at": "2026-12-08T09:01:03+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1753,
+  "listings_seen": 1757,
   "models_with_reference": 83
  }
 }
