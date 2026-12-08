@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T11:08:00Z",
+ "generated_at": "2026-12-08T11:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 332,
-   "last_ok": "2026-12-08T11:08:00.673311+00:00"
+   "last_ok": "2026-12-08T11:38:00.679883+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 387,
-   "last_ok": "2026-12-08T11:08:00.673311+00:00"
+   "items": 380,
+   "last_ok": "2026-12-08T11:38:00.679883+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-08T11:08:00.673311+00:00"
+   "items": 74,
+   "last_ok": "2026-12-08T11:38:00.679883+00:00"
   }
  },
  "watchlist": [
@@ -326,7 +326,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 132 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kjViZxRB15KEKshe5CPOsA4MexhHWhYrGP7k6%2BX8NNug%2F8jdo5bO25vRqRM%2BJKrnKrE7Nuz8DKlXeBhxHATFfv0tnSiYq09DGr8roYrAD84JnokimsL1t2jcl3eEDXVDzQM%2FufcuaqUnakncxgVyrn0WlpWTfGEEqkv1I3nwRTHipCOZdv5quCLH%2FczYB67Meqk2r7T0ZvdMZnSQfwH2yuj5MGomI2pS4QQ%2BS5hXVGHXAuJ179GkEh6zxeU%2FwAvR8bOSYb2UUVVsGeSj%2BSNApR",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
@@ -433,6 +433,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Raspberry Pi® Boîtier pour ordinateur monocarte convient pour: Raspberry Pi® 5",
+   "price_raw": "19.51 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267866847038?_skw=boitier+pc&hash=item3e5e1bb73e:g:cmwAAeSwgwFrF-pS",
+   "posted_at": "2026-12-08T11:30:24+00:00"
+  },
   {
    "title": "Caméra de surveillance connectée TP-Link Tapo TC82 - Intérieur et extérieur, Blanc",
    "price_raw": "49,99€",
@@ -616,27 +623,6 @@
    "posted_at": "2026-12-07T20:54:18+00:00"
   },
   {
-   "title": "RAM SAMSUNG 16GB DDR4 PC4 2400T RC1 ECC",
-   "price_raw": "52.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785732443?_skw=ddr4&hash=item43015dc95b:g:z6QAAeSwF0JrFxgb",
-   "posted_at": "2026-12-07T20:39:02+00:00"
-  },
-  {
-   "title": "2 X RAM 8GB PC4 DDR 2666V RD1",
-   "price_raw": "47.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785746340?_skw=ddr4&hash=item43015dffa4:g:DtkAAeSwFDxrFxx4",
-   "posted_at": "2026-12-07T20:54:03+00:00"
-  },
-  {
-   "title": "RAM SAMSUNG 16GB DDR4 PC4 2133P RA1",
-   "price_raw": "52.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287785735682?_skw=ddr4&hash=item43015dd602:g:ofsAAeSwh2prFxoI",
-   "posted_at": "2026-12-07T20:42:25+00:00"
-  },
-  {
    "title": "Barre lumineuse pour moniteur Yeelight Aries",
    "price_raw": "19,99€",
    "source": "dealabs",
@@ -647,14 +633,14 @@
    "title": "SK hynix RAM DDR5 SDRAM 16Go SO-DIMM PC5-4800B 262p HMCG78MEBS A092N BA",
    "price_raw": "228.46 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227651429130?_skw=ddr5&hash=item350115230a:g:ys8AAeSwvm5rFw1t&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7ku8b4kqh5giAgMxIX43HrRTnpV3MSwyi3GCzZzVm3QRwCy9oCG9BBTqomomXpvINfV3N0%2BRF52lVc9GdHTkufHSqrqQ6CzMHL6QgLqvStRhSiaz5hnjxjr3fvpRLHdqMkvYOt0q1zzpPJhmIjFQZXdVMmDfxAhj4bCoYZ5Td2E1nEKnbhbsx2r0KS1Nhj1yMKjNMtvfJfCypbS2u7FexuQ5I%2FtxDmYVK2AOv7%2Bm0lpQE2fnRaw%2Btir0PBcirl5Q4zrIIedcQ4L9x5vKe8tYZ%2F9DAJo5%2FoRSHfAdXYDQA2Rvw%3D%3D",
+   "url": "https://www.ebay.fr/itm/227651429130?_skw=ddr5&hash=item350115230a:g:ys8AAeSwvm5rFw1t",
    "posted_at": "2026-12-07T19:48:56+00:00"
   },
   {
    "title": "Samsung RAM DDR5 SDRAM 16Go SO-DIMM PC5-5600B M425R2GA3EB0-CWM0L",
    "price_raw": "238.86 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227651425006?_skw=ddr5&hash=item35011512ee:g:jnQAAeSwaSRrFwyP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nNoEdN2uTQ5HzM2bK3b9NlsSXks8Ad3si6Zfmesgj%2BOqTEt2J3HbmXOSa8l5HmiABIqUomgsFPo8ZpXPM8LEmCn5tgcpMBJr3vDNOShc8tSmi%2FHXdVVrX3Um%2FL0xrWgF1pVkvbooN9h1Q3g5KUa6YvwLG4G4zHOWLJgcEZLuNWy6TQETmIqCnkn8%2BOJ7UZAVrQNPPWpm6Wzd%2BNh1PA9EHpB1bTnf1SEYOMuwrE5Yk31UsrS%2B7I8h1RPAeazWFkljWrhpLVNuTxLEsoLHUvbtPrb0HKeFa4Zvk8Wisk5lqkXQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/227651425006?_skw=ddr5&hash=item35011512ee:g:jnQAAeSwaSRrFwyP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nNoEdN2uTQ5HzM2bK3b9NlsSXks8Ad3si6Zfmesgj%2BOqTEt2J3HbmXOSa8l5HmiABIqUomgsFPo8ZpXPM8LEmCn5tgcpMBJr3vDNOShc8tSmi%2FHXdVVrX3Um%2FL0xrWgF0rlO0Ur%2FD4uxf%2F2WXdVbpFSJf5%2Bm8kqS5A8ByoNoebZcEQIuZ%2FbF7lm%2FHSeTATWtvz0asnNoio4HGL%2FbNxVJAgNvumYl03mPTrkWfXHCc4NjOuCxtcrxokeUqe%2B7%2B79K9k9eN7Usv4pK8IPxut29OAife9xiUgdW3qndvf%2BxaD1g%3D%3D",
    "posted_at": "2026-12-07T19:43:43+00:00"
   },
   {
@@ -677,13 +663,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pack-gaming-corsair-4-en-1-clavier-k55-souris-gaming-harpoon-rgb-pro-tapis-de-souris-mm100-casque-multiplateforme-hs35-3480582",
    "posted_at": "2026-12-07T19:22:22+00:00"
-  },
-  {
-   "title": "Ordinateur Portable 8Go RAM SK Hynix HMA81GS6CJR8N - VK SODIMM DDR4 PC4 -",
-   "price_raw": "56.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237233516726?_skw=ddr4&hash=item373c3830b6:g:wusAAeSwBj9rFulr&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nz4DONjjepXPUWhiKE4lq5%2FP8Byd8I9yJM%2FbQtJ4igYLboHy0JAffUjyUv80OjynVLtA%2BkhQzisjBcRAVnRTifyGtxIs0ZW3OGE44hpLWfGu3Tqw5XxeFqcw7Sw6HEgCItT3O9qxQ0%2BqhW%2B8aJ8rpulRWefmePqDYWw7xPCBbGjTTPgWLjWZPBw%2FgTyQJFgjk2FBtFYr5pLdgczanowE2gt2UK9HMTieiRq90mDxQE3UNTu3H4jw7RgxbpG19W0SydiyqAD%2BnRF0a8zm3ys2NH",
-   "posted_at": "2026-12-07T17:14:16+00:00"
   },
   {
    "title": "Drone DJI Neo 2, Décollage et atterrissage en palme, ActiveTrack, Imagerie 4K, Détection d'obstacles omnidirectionnelle, Garantie de 2 ans",
@@ -735,27 +714,6 @@
    "posted_at": "2026-12-07T16:30:43+00:00"
   },
   {
-   "title": "Kingston 8 Go DDR4 SO-DIMM 260 broches PC4-2400T 9995624-019.A00G",
-   "price_raw": "31.80 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753406668?_skw=ddr4&hash=item3023769ecc:g:jzEAAeSwxKprFtzt",
-   "posted_at": "2026-12-07T16:24:12+00:00"
-  },
-  {
-   "title": "Micron 8 Go DDR4 SO-DIMM 260 broches PC4-2666V MTA8ATF1G64HZ-2G6E1",
-   "price_raw": "31.37 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753419715?_skw=ddr4&hash=item302376d1c3:g:Y~8AAeSwkphrFt63",
-   "posted_at": "2026-12-07T16:29:37+00:00"
-  },
-  {
-   "title": "Samsung 8 Go DDR4 SO-DIMM 260 broches PC4-2400T M471A1K43BB1-CRC",
-   "price_raw": "32.37 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753413028?_skw=ddr4&hash=item302376b7a4:g:aLYAAeSw9~JrFt5w",
-   "posted_at": "2026-12-07T16:28:20+00:00"
-  },
-  {
    "title": "Console Portable 7'' MSI Claw 7 AI+ A2VM-021FR - Intel Core Ultra 7 258V - 32GB LPDDR5x - SSD 512GB",
    "price_raw": "691,82€",
    "source": "dealabs",
@@ -770,22 +728,64 @@
    "posted_at": "2026-12-07T15:47:42+00:00"
   },
   {
-   "title": "SK hynix 8 Go DDR4 SO-DIMM 260 broches PC4-2400T HMA81GS6AFR8N-UH",
-   "price_raw": "32.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206753363391?_skw=ddr4&hash=item302375f5bf:g:xjEAAeSweZpq4wnp",
-   "posted_at": "2026-12-07T15:59:59+00:00"
-  },
-  {
    "title": "Carte graphique Msi GTX 1060 3 go OC",
    "price_raw": "47.45 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267866058199?_skw=carte+graphique&hash=item3e5e0fadd7:g:BPAAAeSws1BrFtFX",
    "posted_at": "2026-12-07T15:33:44+00:00"
+  },
+  {
+   "title": "Carte graphique MSI GeForce GT 730 N730K-2GD3H/LPV1",
+   "price_raw": "24.62 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/940151836534?_skw=carte+graphique&hash=itemdae56a8f76:g:VRIAAeSwiGZrFtB~",
+   "posted_at": "2026-12-07T15:30:26+00:00"
+  },
+  {
+   "title": "carte graphique Sapphire HD 7850 Dual-X",
+   "price_raw": "20.96 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267866039232?_skw=carte+graphique&hash=item3e5e0f63c0:g:MLYAAeSwpJRrFstB",
+   "posted_at": "2026-12-07T15:07:20+00:00"
+  },
+  {
+   "title": "Tablette 10,1\" Teclast P30T - 3 Go RAM + 13 Go virtuelle, 128 Go, Wi-Fi double bande, 6000 mAh (Via App & Coupon)",
+   "price_raw": "74,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/teclast-p30t-101-android-16-tablette-t7250-octa-core-16go-3go13go-virtuel128go-120hz-1280800-6000mah-5ghz-wifi-widevine-3480389",
+   "posted_at": "2026-12-07T14:57:59+00:00"
+  },
+  {
+   "title": "Chargeur USB-C UGREEN Zapix 45W + câble USB-C 5A 1.5 m - GaN II, PPS, charge Galaxy / iPhone / MacBook Air (vendeur tiers)",
+   "price_raw": "14,24€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/chargeur-usb-c-ugreen-zapix-45w-cable-usb-c-5a-15-m-gan-ii-pps-charge-galaxy-iphone-macbook-air-vendeur-tiers-3480416",
+   "posted_at": "2026-12-07T14:42:46+00:00"
+  },
+  {
+   "title": "Imprimante Etiquette Expedition 4x6 Bluetooth - 100mm/s 203DPI, Pour Colis 10x15cm (Vendeur Tiers)",
+   "price_raw": "37,95€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/imprimante-etiquette-expedition-4x6-bluetooth-100mms-203dpi-pour-colis-10x15cm-3480397",
+   "posted_at": "2026-12-07T14:25:42+00:00"
+  },
+  {
+   "title": "Dynatron Q11P Ventirad Serveur 4U Intel LGA1700 LGA1851 195W 253W PWM 103mm",
+   "price_raw": "75.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137991687469?_skw=ventirad&hash=item2020f20d2d:g:m6MAAeSw9~JrFr9l",
+   "posted_at": "2026-12-07T14:16:10+00:00"
+  },
+  {
+   "title": "Adaptateur USB MSI AX1800 - Wi-Fi 6 Bi-Bande, WLAN, Jusqu'à 1800 MB/s, 5GHz, 2.4GHz, MU-MIMO, Beamforming, WPA3, avec Socle Filaire",
+   "price_raw": "29,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/msi-ax1800-adaptateur-usb-wifi-6-bi-bande-wlan-jusqua-1800-mbs-5ghz-24ghz-mu-mimo-beamforming-wpa3-socle-filaire-inclus-3480351",
+   "posted_at": "2026-12-07T13:43:24+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1720,
-  "models_with_reference": 74
+  "listings_seen": 1717,
+  "models_with_reference": 77
  }
 }
