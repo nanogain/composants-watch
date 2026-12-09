@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T06:38:00Z",
+ "generated_at": "2026-12-09T07:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 338,
-   "last_ok": "2026-12-09T06:38:00.673326+00:00"
+   "items": 337,
+   "last_ok": "2026-12-09T07:08:00.689483+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 393,
-   "last_ok": "2026-12-09T06:38:00.673326+00:00"
+   "items": 394,
+   "last_ok": "2026-12-09T07:08:00.689483+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 4,
-   "last_ok": "2026-12-09T06:38:00.673326+00:00"
+   "items": 80,
+   "last_ok": "2026-12-09T07:08:00.689483+00:00"
   }
  },
  "watchlist": [
@@ -194,6 +194,23 @@
    "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
+   "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
+   "model": "SSD:NVMe-2To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 209.9,
+   "shipping_eur": null,
+   "effective_eur": 209.9,
+   "median_eur": 292.67,
+   "discount_pct": 28.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Alternate",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/disque-dur-nvme-patriot-p300-m2-2000-go-pci-express-30-3481656",
+   "posted_at": "2026-12-09T06:59:19+00:00"
+  },
+  {
    "title": "Mémoire PC RAM 16 Go (2x8Go) Netac Shadow 3 White - DDR4, 3200Mhz, CL16",
    "model": "RAM:DDR4-16Go-3200",
    "category": "RAM",
@@ -364,23 +381,6 @@
    "posted_at": "2026-12-08T15:45:35+00:00"
   },
   {
-   "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
-   "model": "MB:B450",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 53.24,
-   "shipping_eur": 0.0,
-   "effective_eur": 53.24,
-   "median_eur": 68.44,
-   "discount_pct": 22.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · alpha38 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960231379225?_skw=carte+m%C3%A8re&hash=itemdf92401119:g:WF0AAeSwxIZrF-au",
-   "posted_at": "2026-11-22T22:16:21+00:00"
-  },
-  {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
    "model": "MB:B550",
    "category": "MB",
@@ -519,7 +519,7 @@
  ],
  "unclassified": [
   {
-   "title": "Support pour ordinateur portable Amazon Basics - 25,4cm -43,9cm, Noir",
+   "title": "Support pour PC Portable Amazon Basics - 25,4x43,9cm, Noir",
    "price_raw": "15,59€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/support-pour-ordinateur-portable-amazon-basics-254cm-439cm-noir-3481645",
@@ -545,13 +545,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/394305616655?_skw=carte+graphique&hash=item5bce723b0f:g:A7UAAOSwPrxjWP~0",
    "posted_at": "2022-10-26T15:40:26+00:00"
-  },
-  {
-   "title": "Samsung 8Go DDR4 2666MHz SO-DIMM PC4-2666V 1Rx8 RAM PC Portable",
-   "price_raw": "34.92 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860216077075?_skw=ddr4&hash=itemc848dfab13:g:81kAAeSwL3VqlB72",
-   "posted_at": "2026-12-08T18:41:19+00:00"
   },
   {
    "title": "Imprimante Photo Portable - Xiaomi Portable Photo Printer Pro",
@@ -580,6 +573,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tablette-pc-originale-xiaomi-pad-8-3481488",
    "posted_at": "2026-12-08T21:28:01+00:00"
+  },
+  {
+   "title": "Samsung 16Go DDR4 3200MHz SO-DIMM PC4-3200AA 2Rx8 RAM PC Portable",
+   "price_raw": "69.24 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860216293070?_skw=ddr4&hash=itemc848e2f6ce:g:KaUAAeSwpN9rGGNH",
+   "posted_at": "2026-12-08T20:07:18+00:00"
   },
   {
    "title": "Imprimante photo portable Fujifilm Instax Link Wide – Bluetooth, Blanc",
@@ -655,7 +655,7 @@
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "167.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE3SagGsclWse4yLyNqgWGdsWUktm0vX4Y3KFgLPfkMhtRm3XGyu3Zf5wjwAQX56NyG2sNKwdnso9%2B40nl%2BdMhbWIxiBU1AOhTt5j8RgOcK1dRUNsclmrSo0VrEIKUNCvX4ovrOHRfkRwRz6JHc5VYEj",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE3HUoJ6S9dcx4dQ13Pno8jRJwM18sjb9mgxkzBy8RyQXNxBobxB3u4hjBWQN6oESpyaxAQiYWDeSJfWgWKbwubGgoEb7anF8mXd%2Fs3rPGamNHWcd5UKMTPt5scE5pD7YKzeBvVzFBHUEdEXjpPBMgCe",
    "posted_at": "2026-12-08T19:54:27+00:00"
   },
   {
@@ -743,25 +743,11 @@
    "posted_at": "2026-12-08T16:21:30+00:00"
   },
   {
-   "title": "Samsung 32Go DDR5 SDRAM SO-DIMM PC5-5600B 1 Module M425R4GA3EB0-CWM0L",
-   "price_raw": "338.20 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267867052367?_skw=ddr5&hash=item3e5e1ed94f:g:JAsAAeSwG3JqwTke",
-   "posted_at": "2026-12-08T16:21:14+00:00"
-  },
-  {
    "title": "Carte graphique ASUS ENGTX260 GL+ GeForce GTX 260 896 Mo PCIe double DVI",
    "price_raw": "23.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mPKtcGHzDoKhQZ7tZZcBiMDJpN6n%2BXkwvwDrnpoMK%2BktWbiQ1YPybIdIMg23tBlScapxsAg%2Fc5WEsbSC1oh6hobRsrH4V5EGE5JSZ%2BcOiI1K95C4qCIFu%2BfMy8OQ1p0tHNJT3Lbne%2Fwaep87%2FYM%2BNqX6ftjo8%2BZFcweRG4Vrb7bVV7pMDyanACy3XRjZFr0bZUaG94588kbaJgvMx1ujTOlzJNTfY9WShK%2FwbXLDIv7kfWDWJWnpdTV4M%2BV3b6zHzmtPt2hNYrdCe%2Bg%2FvIb6njlvCDiZsG6tHS%2FvE%2B8i8FWw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mPKtcGHzDoKhQZ7tZZcBiMDJpN6n%2BXkwvwDrnpoMK%2BktWbiQ1YPybIdIMg23tBlScapxsAg%2Fc5WEsbSC1oh6hobRsrH4V5EGE5JSZ%2BcOiI1K95C4qCIFu%2BfMy8OQ1p0tEJF6fQ75fPlutQAvRGhjY4Q3whTgSblUbFhD%2Bg7hlA2cQ22pfVjFcKGCGxKZgZzyqWIeA67U3wkpi1PIhNaX2pXWIG3z6TbkHuGC0Yg8Fyqb3vr7tHgYB58L%2Fw96vZMXDPvzpbmK0RyXROLn3BxmXRPa1qgIYL60QrSUxeFvm%2Buw%3D%3D",
    "posted_at": "2026-12-08T15:34:58+00:00"
-  },
-  {
-   "title": "Processeur Intel Core i3-550 SLBUD LGA1156 3,20 GHz 2 cœurs",
-   "price_raw": "13.25 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787297806?_skw=processeur&hash=item430175ac0e:g:evgAAeSwiwtpCePj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2%2F9jNX%2FqaMoXylsUXrQVmrZtxRl05pgL9iufNxkoACUhxtjKiSnZSZaGS5rVP2fZGmH4ljcWVSskmdc7%2BU2WSeeh3yJXrt4q8zz2JHyWpKgtSNJdKVJ%2BCfzmAwYe6h83VbXNgS0WmNvDzTYhdyeRfYbWKEnywUWlxEpPRQEvkOLyf%2Fd10olOde%2F5EHjtKsMSJeC9kkCyD4rLFHWeSbRrI0dmnoZHe%2FpXDWEbvON6KgL4wRs82OR29M0jyVxG3hsAXbcHC2jBphXeoiYzVbiiGuqKalKXFjorgRpHEkPIKig%3D%3D",
-   "posted_at": "2026-12-08T15:52:29+00:00"
   },
   {
    "title": "Alimentation ATX AcBel PC9045-ZA1G 330 W 24 broches PC de bureau",
@@ -790,6 +776,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/920232450103?_skw=ddr5&hash=itemd64220d837:g:bOQAAeSwukZrGB3r",
    "posted_at": "2026-12-08T15:17:04+00:00"
+  },
+  {
+   "title": "Samsung 8 Go DDR4 SO-DIMM PC4-2666V Non-ECC 1Rx8 260 broches M471A1K43DB1-CTD",
+   "price_raw": "26.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227652676433?_skw=ddr4&hash=item3501282b51:g:ET8AAeSw8k9rGBY4",
+   "posted_at": "2026-12-08T14:38:56+00:00"
   },
   {
    "title": "PC Portable 15.6\" Asus Vivobook 15 X1504MA-BQ611W - FHD (1920 x 1080), 60Hz, Intel Core 5 320",
@@ -867,10 +860,17 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336934001458?_skw=%C3%A9cran+pc&hash=item4e72d4db32:g:G3MAAeSwrPtrGNRg",
    "posted_at": "2026-12-08T12:20:50+00:00"
+  },
+  {
+   "title": "Écran PC Dell E2014HF 19,4\" 1600 x 900 occasion",
+   "price_raw": "71.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336934001446?_skw=%C3%A9cran+pc&hash=item4e72d4db26:g:4QwAAeSwatJrGNTb",
+   "posted_at": "2026-12-08T12:20:50+00:00"
   }
  ],
  "stats": {
   "listings_seen": 1736,
-  "models_with_reference": 76
+  "models_with_reference": 78
  }
 }
