@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T13:08:00Z",
+ "generated_at": "2026-12-09T13:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 337,
-   "last_ok": "2026-12-09T13:08:00.671839+00:00"
+   "items": 336,
+   "last_ok": "2026-12-09T13:38:00.651311+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 397,
-   "last_ok": "2026-12-09T13:08:00.671839+00:00"
+   "items": 394,
+   "last_ok": "2026-12-09T13:38:00.651311+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 7,
-   "last_ok": "2026-12-09T13:08:00.671839+00:00"
+   "items": 5,
+   "last_ok": "2026-12-09T13:38:00.651311+00:00"
   }
  },
  "watchlist": [
@@ -126,23 +126,6 @@
    "posted_at": "2026-11-18T18:28:36+00:00"
   },
   {
-   "title": "Écran PC 27\" Acer Nitro XF273UW2BMIIPRX - IPS, 16:9, 2560 x 1440 WQHD, 1 ms, 240 Hz, HDR, FreeSync, HDMI/DisplayPort",
-   "model": "MON:27-QHD-240Hz",
-   "category": "MON",
-   "condition": "new",
-   "price_eur": 179.95,
-   "shipping_eur": null,
-   "effective_eur": 179.95,
-   "median_eur": 299.99,
-   "discount_pct": 40.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Materiel.net",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/acer-nitro-xf273uw2bmiiprx-3477084",
-   "posted_at": "2026-12-02T13:26:18+00:00"
-  },
-  {
    "title": "Disc dur SSD SATA 2.5\" - 120 GB - PNY",
    "model": "SSD:SATA-120Go",
    "category": "SSD",
@@ -209,6 +192,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981",
    "posted_at": "2026-12-07T07:07:58+00:00"
+  },
+  {
+   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 20.76,
+   "shipping_eur": 0.0,
+   "effective_eur": 20.76,
+   "median_eur": 29.41,
+   "discount_pct": 29.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · rajasud22 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
+   "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
@@ -553,7 +553,7 @@
  ],
  "unclassified": [
   {
-   "title": "Ensemble Clavier Souris - Sans fil - Logitech - MK295 - AZERTY - Blanc",
+   "title": "Ensemble Clavier + Souris sans fil Logitech MK295 - AZERTY, Blanc",
    "price_raw": "19,99€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ensemble-clavier-souris-sans-fil-logitech-mk295-azerty-blanc-3481962",
@@ -637,7 +637,7 @@
    "posted_at": "2026-12-09T10:01:02+00:00"
   },
   {
-   "title": "Macropad Keychron K0 Max 27 - Brown ou Banana Switch, BT 5.3, 2.4GHz, USB C, pour Windows & Mac (Vendeur Tiers)",
+   "title": "Macropad Keychron K0 Max 27 - Banana Switch, BT 5.3, 2.4GHz, USB C, pour Windows & Mac (Vendeur Tiers)",
    "price_raw": "56,99€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/keychron-k0-max-27-macro-pad-bt-5324ghzusb-c-windowsmac-brownbanana-switch-3481796",
@@ -812,10 +812,17 @@
    "posted_at": "2026-12-08T19:37:22+00:00"
   },
   {
+   "title": "Micron 16Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
+   "price_raw": "69.24 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860216288159?_skw=ddr4&hash=itemc848e2e39f:g:kSkAAeSwOF1rDeeq",
+   "posted_at": "2026-12-08T20:03:39+00:00"
+  },
+  {
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "167.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE0wpXkzEUz2lSnwJe4ID0UibJGyp1EBgLwTdhRMaUzxUi3xAdCIRHkVuFpoZyTwHmlEPqR%2FS8XdO2eEZZZki4UTwEawExn%2FQ44iRw5ITo3H0Cnj0VLPqPn2g5Z5KiIBwIopiUI9%2BUn%2BeODajDwSU%2FCC",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE0rRchJNoer0uBeFdOr71Ylc1RbScE9IS7YNAuvBeBGXlxEBjk1E%2F88bIwTdjy0%2BrNeHKppfHDlrpGKJ0SAyKu1ncBMUzBt0J%2F2sHr2KP1wPoBEO9BYcveevcaQij%2FW9Gt2IHvdd4N5e8wFj9XiZain",
    "posted_at": "2026-12-08T19:54:27+00:00"
   },
   {
@@ -894,17 +901,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/cooler-master-masterframe-360-panorama-boitier-benchshow-3481286",
    "posted_at": "2026-12-08T16:24:36+00:00"
-  },
-  {
-   "title": "PC Portable 14\" Lenovo IdeaPad Slim 3 14AMN8 - AMD Ryzen 5 8 Go RAM 512 Go SSD Gris Arctique (Vendeur Tiers)",
-   "price_raw": "489,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/lenovo-ideapad-slim-3-14amn8-14-amd-ryzen-5-8-go-ram-512-go-ssd-gris-arctique-3481285",
-   "posted_at": "2026-12-08T16:21:30+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1758,
-  "models_with_reference": 78
+  "listings_seen": 1756,
+  "models_with_reference": 76
  }
 }
