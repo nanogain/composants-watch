@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T17:08:00Z",
+ "generated_at": "2026-12-09T17:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 341,
-   "last_ok": "2026-12-09T17:08:00.680106+00:00"
+   "items": 342,
+   "last_ok": "2026-12-09T17:38:00.619988+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 392,
-   "last_ok": "2026-12-09T17:08:00.680106+00:00"
+   "items": 393,
+   "last_ok": "2026-12-09T17:38:00.619988+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-09T17:08:00.680106+00:00"
+   "items": 1,
+   "last_ok": "2026-12-09T17:38:00.619988+00:00"
   }
  },
  "watchlist": [
@@ -184,8 +184,8 @@
    "price_eur": 20.76,
    "shipping_eur": 0.0,
    "effective_eur": 20.76,
-   "median_eur": 29.48,
-   "discount_pct": 29.6,
+   "median_eur": 29.2,
+   "discount_pct": 28.9,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · rajasud22 (pro)",
@@ -211,7 +211,7 @@
    "posted_at": "2026-12-09T06:59:19+00:00"
   },
   {
-   "title": "Disc dur SSD SATA 2.5\" - 512 GB - MICRON",
+   "title": "Disc dur SSD SATA 2.5\" - 512 GB - SP",
    "model": "SSD:SATA-512Go",
    "category": "SSD",
    "condition": "used",
@@ -224,8 +224,8 @@
    "suspect": false,
    "merchant": "eBay · recyclageinformatiquesologne (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960290828949?_skw=ssd&hash=itemdf95cb3295:g:ui0AAeSwc9NrGT8x",
-   "posted_at": "2026-12-09T11:45:42+00:00"
+   "url": "https://www.ebay.fr/itm/168915406575?_skw=ssd&hash=item2754248eef:g:s88AAeSwazdrGT7B",
+   "posted_at": "2026-12-09T11:44:34+00:00"
   },
   {
    "title": "Barrette mémoire RAM 16 Go DDR4 3200 MHz – Samsung / SK Hynix – SO-DIMM",
@@ -428,7 +428,7 @@
    "suspect": false,
    "merchant": "eBay · monsieurcyberman (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/143598474550?_skw=processeur&hash=item216f22d536:g:YwUAAeSwZ15rGTyt",
+   "url": "https://www.ebay.fr/itm/143598474550?_skw=processeur&hash=item216f22d536:g:FsoAAeSwDbtrGZFC",
    "posted_at": "2020-05-07T15:58:10+00:00"
   },
   {
@@ -450,6 +450,34 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Camera Exterieur sans fil TP-Link Tapo C660 KIT 4K - solaire 360°",
+   "price_raw": "111,66€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tp-link-tapo-c660-kit-4k-3482179",
+   "posted_at": "2026-12-09T17:11:04+00:00"
+  },
+  {
+   "title": "Carte graphique NVIDIA GeForce GTX 1070 8 Go GDDR5 HP OEM testée",
+   "price_raw": "99.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198856951113?_skw=carte+graphique&hash=item2e4ccc4549:g:NPwAAeSwk~9rGYq8",
+   "posted_at": "2026-12-09T17:08:59+00:00"
+  },
+  {
+   "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
+   "price_raw": "171.35 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ",
+   "posted_at": "2026-12-09T17:31:50+00:00"
+  },
+  {
+   "title": "TECURS Étui Clavier Magnétique iPad Air 11\" et Pro 11\" AZERTY Rétroéclairé",
+   "price_raw": "116.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/900158396713?_skw=clavier&hash=itemd1959f1929:g:p9wAAeSw2uxrGY5o",
+   "posted_at": "2026-12-09T17:23:48+00:00"
+  },
   {
    "title": "Ecran PC 26,5\" Msi MPG 271QR X50 - QD-OLED, WQHD",
    "price_raw": "533,54€",
@@ -566,15 +594,8 @@
    "title": "Intel Xeon E5520 SLBFD 2,26 GHz LGA1366 – Processeur 4 cœurs 8 Mo",
    "price_raw": "12.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287789355736?_skw=processeur&hash=item43019512d8:g:uGIAAeSwqPprGXQr&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n%2B9feVudCPbdmx%2FZeTNHpo6sO0TgUdrJhdcToOlseFWrmxvX70yBeMCrw%2FSiW7mnHb16plMuz3qa1AbyIjIT2TjIptfR7JCRyO907fjwYwo0TlEjcAuTdfLXstC0L%2Bn%2FDf9v09EVz0Ayufd%2BxMVcr9mAfXZSBgMAejm3rQhKQOMV39WIkzJVGM60tw3FtpZw92whiw%2BbK%2FDD%2FqEYCHHSLj09SeElGvtH2RKF5XmfxMaQvtbZjT08i0oECYfUrpK7d%2BH%2FrwgyzFpiv3JkqoqFffQr2l%2B1lyA7d9Rpkq1yLGPw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287789355736?_skw=processeur&hash=item43019512d8:g:uGIAAeSwqPprGXQr&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n%2B9feVudCPbdmx%2FZeTNHpo6sO0TgUdrJhdcToOlseFWrmxvX70yBeMCrw%2FSiW7mnHb16plMuz3qa1AbyIjIT2TjIptfR7JCRyO907fjwYwo0TlEjcAuTdfLXstC0L%2Bn%2FAb4nU8wz4OMP2bFu5gYWnvnYkuF5rfSON6utfxFh6LdNCoA5U%2BoQmRRLBSPEhgLudhWaOjCbrs1djhYmfEK4%2FOL%2BqYd37hSn%2FbRpdf0cTa46%2BMwJ%2FLSjkH%2FmLyLysraIpPMOSwE%2Bk4th1JRJ3oQXZ7iep8hS6U9g1S%2BBSiOodTYw%3D%3D",
    "posted_at": "2026-12-09T15:31:23+00:00"
-  },
-  {
-   "title": "Carte Mère HP 255 G6 LA-E841P 925258-601 AMD A6-9220 + Ventilateur + WiFi Testée",
-   "price_raw": "47.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801023396204?_skw=carte+m%C3%A8re&hash=itemba80b7096c:g:Z7cAAeSw2GxrGWtH",
-   "posted_at": "2026-12-09T15:07:46+00:00"
   },
   {
    "title": "Routeur Wi-FI 7 Voyage Bi-Bande GL.iNet GL-MT3600BE Beryl 7 (Vendeur tiers)",
@@ -778,31 +799,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/support-pour-ordinateur-portable-amazon-basics-254cm-439cm-noir-3481645",
    "posted_at": "2026-12-09T06:36:54+00:00"
-  },
-  {
-   "title": "Souris sans fil Logitech Lightspeed G G309 - Légère, à Pile AA, Noir",
-   "price_raw": "40€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/logitech-g-g309-lightspeed-souris-gaming-sans-fil-logitech-legere-3481615",
-   "posted_at": "2026-12-09T06:29:47+00:00"
-  },
-  {
-   "title": "PC de bureau Blackgold - Ryzen 7 7800X3D, 9070XT, 32Go RAM, 1To SSD",
-   "price_raw": "2 299,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-blackgold-r7-7800x3d9070xt32go1to-3481612",
-   "posted_at": "2026-12-09T05:32:31+00:00"
-  },
-  {
-   "title": "Carte graphique AMD Radeon R5 340 2Go GDDR3 DVI DisplayPort",
-   "price_raw": "22.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/394305616655?_skw=carte+graphique&hash=item5bce723b0f:g:A7UAAOSwPrxjWP~0",
-   "posted_at": "2022-10-26T15:40:26+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1773,
-  "models_with_reference": 78
+  "listings_seen": 1779,
+  "models_with_reference": 77
  }
 }
