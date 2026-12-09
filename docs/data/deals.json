@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T16:08:00Z",
+ "generated_at": "2026-12-09T16:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 339,
-   "last_ok": "2026-12-09T16:08:00.657788+00:00"
+   "items": 341,
+   "last_ok": "2026-12-09T16:38:00.680236+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 393,
-   "last_ok": "2026-12-09T16:08:00.657788+00:00"
+   "items": 392,
+   "last_ok": "2026-12-09T16:38:00.680236+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 6,
-   "last_ok": "2026-12-09T16:08:00.657788+00:00"
+   "items": 18,
+   "last_ok": "2026-12-09T16:38:00.680236+00:00"
   }
  },
  "watchlist": [
@@ -167,8 +167,8 @@
    "price_eur": 98.69,
    "shipping_eur": null,
    "effective_eur": 98.69,
-   "median_eur": 146.12,
-   "discount_pct": 32.5,
+   "median_eur": 150.13,
+   "discount_pct": 34.3,
    "target_hit": false,
    "suspect": false,
    "merchant": "AliExpress",
@@ -184,8 +184,8 @@
    "price_eur": 20.76,
    "shipping_eur": 0.0,
    "effective_eur": 20.76,
-   "median_eur": 28.91,
-   "discount_pct": 28.2,
+   "median_eur": 29.48,
+   "discount_pct": 29.6,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · rajasud22 (pro)",
@@ -226,23 +226,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960290828949?_skw=ssd&hash=itemdf95cb3295:g:ui0AAeSwc9NrGT8x",
    "posted_at": "2026-12-09T11:45:42+00:00"
-  },
-  {
-   "title": "Disc dur SSD SATA 2.5\" - 512 GB - SP",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 36.9,
-   "shipping_eur": 0.0,
-   "effective_eur": 36.9,
-   "median_eur": 50.49,
-   "discount_pct": 26.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · recyclageinformatiquesologne (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168915406575?_skw=ssd&hash=item2754248eef:g:s88AAeSwazdrGT7B",
-   "posted_at": "2026-12-09T11:44:34+00:00"
   },
   {
    "title": "Barrette mémoire RAM 16 Go DDR4 3200 MHz – Samsung / SK Hynix – SO-DIMM",
@@ -364,23 +347,6 @@
    "posted_at": "2026-12-08T15:45:35+00:00"
   },
   {
-   "title": "SSD 2To Netac M.2 NVME 7400Mo/s",
-   "model": "SSD:NVMe-2To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 228.0,
-   "shipping_eur": null,
-   "effective_eur": 228.0,
-   "median_eur": 289.99,
-   "discount_pct": 21.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "AliExpress",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ssd-2to-netac-m2-nvme-7400mos-3481964",
-   "posted_at": "2026-12-09T13:07:14+00:00"
-  },
-  {
    "title": "Samsung PM991 SSD interne 128 Go M.2 NVMe MZVLQ128HBHQ-000H1 HP L65186-002",
    "model": "SSD:NVMe-128Go",
    "category": "SSD",
@@ -485,6 +451,48 @@
  ],
  "unclassified": [
   {
+   "title": "Webcam Professionnelle Full HD Lenovo ThinkSmart Cam Noir - 1080p 30 ips, Connexion USB, Compacte & Légère 242 g",
+   "price_raw": "60€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/webcam-professionnelle-full-hd-lenovo-thinksmart-cam-noir-1080p-30-ips-connexion-usb-compacte-legere-242-g-3482144",
+   "posted_at": "2026-12-09T16:31:19+00:00"
+  },
+  {
+   "title": "Sélection de tablettes Amazon Alexa en promotion + 6 mois d'Amazon Music Unlimited inclus",
+   "price_raw": "",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/selection-de-tablettes-amazon-alexa-en-promotion-6-mois-damazon-music-unlimited-inclus-3482143",
+   "posted_at": "2026-12-09T16:30:10+00:00"
+  },
+  {
+   "title": "Écouteurs Sans Fil Intra-Auriculaires Lenovo Yoga TW ST - Bluetooth 5.0, Commandes Tactiles, Micro Intégré, IPX4, Étui",
+   "price_raw": "32,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-intra-auriculaires-lenovo-yoga-tw-st-bluetooth-50-commandes-tactiles-micro-integre-ipx4-etui-3482141",
+   "posted_at": "2026-12-09T16:28:36+00:00"
+  },
+  {
+   "title": "Souris Sans Fil Silencieuse Multi-Appareils Lenovo 700 Gris - Double Bluetooth 5.3 + USB 2,4 GHz, 3 Appareils, Autonomie 36 Mois",
+   "price_raw": "20,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-silencieuse-multi-appareils-lenovo-700-gris-double-bluetooth-53-usb-24-ghz-3-appareils-autonomie-36-mois-3482139",
+   "posted_at": "2026-12-09T16:25:54+00:00"
+  },
+  {
+   "title": "Tablette 12\" Amazon Alexa Pro - 8 Go de RAM, 128 Go, écran Nanomatte 2,8K",
+   "price_raw": "379,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/amazon-alexa-tablet-3482137",
+   "posted_at": "2026-12-09T16:23:56+00:00"
+  },
+  {
+   "title": "Coffre-fort en acier avec Serrure à clavier numérique Amazon Basics - 19.8L 43 cm (L) x 37 cm (P) x 18 cm (H)",
+   "price_raw": "56,76€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/coffre-fort-en-acier-avec-serrure-a-clavier-numerique-amazon-basics-198l-43-cm-l-x-37-cm-p-x-18-cm-h-3482125",
+   "posted_at": "2026-12-09T16:12:06+00:00"
+  },
+  {
    "title": "Bureau assis-debout sur roulettes réglable en hauteur Songmics LSD600W01 - Plateau 70 x 40 cm, 2 Porte-gobelets, Fente tablette",
    "price_raw": "46€",
    "source": "dealabs",
@@ -537,7 +545,7 @@
    "title": "Intel Xeon E5520 SLBFD 2,26 GHz LGA1366 – Processeur 4 cœurs 8 Mo",
    "price_raw": "12.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287789355736?_skw=processeur&hash=item43019512d8:g:uGIAAeSwqPprGXQr",
+   "url": "https://www.ebay.fr/itm/287789355736?_skw=processeur&hash=item43019512d8:g:uGIAAeSwqPprGXQr&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n%2B9feVudCPbdmx%2FZeTNHpo6sO0TgUdrJhdcToOlseFWrmxvX70yBeMCrw%2FSiW7mnHb16plMuz3qa1AbyIjIT2TjIptfR7JCRyO907fjwYwo0TlEjcAuTdfLXstC0L%2Bn%2FB5KkM1JXcofQlUH4n2qM%2B6BZA52UA6mW9zx5GY--4mTfNYBQ6tW16vEtLn9MiYePRnQv7lcYliBHBquCaI8LPRjNqrdhCCum%2Bfd%2F7cUKiSoO1lcppH6eXymhyFZH2oxBgQ327oKMha97mWVuLOVhV21VCj1RM0lrq7f8O8Cyf7jQ%3D%3D",
    "posted_at": "2026-12-09T15:31:23+00:00"
   },
   {
@@ -791,48 +799,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-asus-rog-xg27aqwmg-r-265-280-hz-oled-3481490",
    "posted_at": "2026-12-08T21:29:01+00:00"
-  },
-  {
-   "title": "Tablette PC 11.2\" Xiaomi Pad 8 - 128Go, 8Go de RAM",
-   "price_raw": "337,84€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-pc-originale-xiaomi-pad-8-3481488",
-   "posted_at": "2026-12-08T21:28:01+00:00"
-  },
-  {
-   "title": "Imprimante photo portable Fujifilm Instax Link Wide – Bluetooth, Blanc",
-   "price_raw": "99,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-photo-portable-fujifilm-instax-link-wide-bluetooth-blanc-3481465",
-   "posted_at": "2026-12-08T20:47:32+00:00"
-  },
-  {
-   "title": "Imprimante multifonction HP OfficeJet Pro 8134e + 6 mois d'abonnement HP Instant Ink offerts",
-   "price_raw": "99,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-multifonction-hp-officejet-pro-8134e-blanc-eligible-a-instant-ink-3481464",
-   "posted_at": "2026-12-08T20:45:51+00:00"
-  },
-  {
-   "title": "PC Portable 15.6\" Samsung Galaxy Book4 Edge SE - Snapdragon X, 8 Go RAM, 256 Go SSD, Wi-Fi 7",
-   "price_raw": "599,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-samsung-galaxy-book4-edge-se-156-full-hd-snapdragon-x-8-go-ram-256-go-ssd-wi-fi-7-3481462",
-   "posted_at": "2026-12-08T20:44:34+00:00"
-  },
-  {
-   "title": "Routeur Asus TUF Gaming BE9400 - Wifi 7",
-   "price_raw": "119,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/routeur-asus-tuf-gaming-be9400-wifi-7-3481449",
-   "posted_at": "2026-12-08T20:18:25+00:00"
-  },
-  {
-   "title": "Boîtier PC MSI Mag Pano M100R PZ - Noir",
-   "price_raw": "64,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/boitier-pc-msi-mag-pano-m100r-pz-noir-3481448",
-   "posted_at": "2026-12-08T20:17:05+00:00"
   }
  ],
  "stats": {
