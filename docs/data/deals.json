@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T00:08:00Z",
+ "generated_at": "2026-12-09T00:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 337,
-   "last_ok": "2026-12-09T00:08:00.678524+00:00"
+   "last_ok": "2026-12-09T00:38:00.664072+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 399,
-   "last_ok": "2026-12-09T00:08:00.678524+00:00"
+   "items": 397,
+   "last_ok": "2026-12-09T00:38:00.664072+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 36,
-   "last_ok": "2026-12-09T00:08:00.678524+00:00"
+   "items": 0,
+   "last_ok": "2026-12-09T00:38:00.664072+00:00"
   }
  },
  "watchlist": [
@@ -571,13 +571,6 @@
    "posted_at": "2026-12-08T20:07:18+00:00"
   },
   {
-   "title": "CRUA Écran PC Courbé 24,5 IPS LED 120Hz Full HD 1080p HDMI",
-   "price_raw": "194.38 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128240861828?_skw=%C3%A9cran+pc&hash=item1ddbc04284:g:qIYAAeSwx8Vqy3Ms",
-   "posted_at": "2026-12-08T21:30:16+00:00"
-  },
-  {
    "title": "Imprimante photo portable Fujifilm Instax Link Wide – Bluetooth, Blanc",
    "price_raw": "99,99€",
    "source": "dealabs",
@@ -651,7 +644,7 @@
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "167.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0Acz9so7kgtLU9WVGW1HYGAJ%2FTWrXIXaCPWBLwrV240u1MIIfMy2RabuR5eLQEWK5fE%2F8CIZRRtxx1EbZOW7I9za5fmWDtHyxnqcNTgOBSa0842rY6bMiWHrntyurzPdE3mMkm965BO5aw8y%2BRceKN9LYH8mRsI%2FKPPwDITg7Q%2FJGMVwsfAWBCoZtI1NnP3JORS4qrKGtALSZBkvdNUkECceADzxigM1WTrZ04j6swwWmQO6JiLdhdw0f4wnSlnC1",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0Acz9so7kgtLU9WVGW1HYGAJ%2FTWrXIXaCPWBLwrV240u1MIIfMy2RabuR5eLQEWK5fE%2F8CIZRRtxx1EbZOW7I9za5fmWDtHyxnqcNTgOBSa3X2zGKDT25LEyUmm7U9e0wBM8e8jPEoIvCp5B3h9K7X7kRcHdPA1OxbJ2B%2Fb%2BQb6AS0a29GYEiIKR%2BxIXSJgPBN6SaSNTbga1PhZcDAY%2Bry%2FT4aAevDzpsCXxzxYm7y2zpaQq1cAPWXVtnSQDjt3AB",
    "posted_at": "2026-12-08T19:54:27+00:00"
   },
   {
@@ -884,10 +877,17 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336934001456?_skw=%C3%A9cran+pc&hash=item4e72d4db30:g:6G4AAeSw7LtrGHyk",
    "posted_at": "2026-12-08T12:20:50+00:00"
+  },
+  {
+   "title": "Écran PC Dell E1911C 19\" 1440 x 900 occasion",
+   "price_raw": "54.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336934001443?_skw=%C3%A9cran+pc&hash=item4e72d4db23:g:vIcAAeSwG1lrGHuI",
+   "posted_at": "2026-12-08T12:20:50+00:00"
   }
  ],
  "stats": {
   "listings_seen": 1763,
-  "models_with_reference": 79
+  "models_with_reference": 78
  }
 }
