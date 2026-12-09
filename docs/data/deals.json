@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T04:38:00Z",
+ "generated_at": "2026-12-09T05:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 337,
-   "last_ok": "2026-12-09T04:38:00.657286+00:00"
+   "last_ok": "2026-12-09T05:08:00.788147+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 399,
-   "last_ok": "2026-12-09T04:38:00.657286+00:00"
+   "items": 400,
+   "last_ok": "2026-12-09T05:08:00.788147+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 78,
-   "last_ok": "2026-12-09T04:38:00.657286+00:00"
+   "items": 53,
+   "last_ok": "2026-12-09T05:08:00.788147+00:00"
   }
  },
  "watchlist": [
@@ -245,6 +245,23 @@
    "posted_at": "2026-12-05T01:45:21+00:00"
   },
   {
+   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
+   "model": "RAM:DDR5-32Go-6000",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 369.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 369.99,
+   "median_eur": 504.1,
+   "discount_pct": 26.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · dr.click_34 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
+   "posted_at": "2026-10-14T12:03:59+00:00"
+  },
+  {
    "title": "SSD interne 1 To Netac NV3000 - M.2 2280 NVMe PCIe 3.0 x4, jusqu'à 3100 Mo/s, dissipateur graphène",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -432,23 +449,6 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
-   "title": "KIOXIA KBG40ZNS256G 256GB SSD interne M.2 NVMe PCIe HMB RoHS PC 0FWJTG",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 21.5,
-   "shipping_eur": 3.47,
-   "effective_eur": 24.97,
-   "median_eur": 29.48,
-   "discount_pct": 15.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · pomartinet (100,0 %, 74 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307303657590?_skw=ssd&hash=item478cb9b076:g:-qcAAeSw995rCLLb",
-   "posted_at": "2026-11-26T22:30:52+00:00"
-  },
-  {
    "title": "SSD WD Green 240 Go – SATA 2.5\"",
    "model": "SSD:SATA-240Go",
    "category": "SSD",
@@ -536,13 +536,6 @@
  ],
  "unclassified": [
   {
-   "title": "Samsung 8Go DDR4 2666MHz SO-DIMM PC4-2666V 1Rx8 RAM PC Portable",
-   "price_raw": "34.92 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860216077075?_skw=ddr4&hash=itemc848dfab13:g:81kAAeSwL3VqlB72",
-   "posted_at": "2026-12-08T18:41:19+00:00"
-  },
-  {
    "title": "Imprimante Photo Portable - Xiaomi Portable Photo Printer Pro",
    "price_raw": "59,99€",
    "source": "dealabs",
@@ -569,6 +562,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tablette-pc-originale-xiaomi-pad-8-3481488",
    "posted_at": "2026-12-08T21:28:01+00:00"
+  },
+  {
+   "title": "Samsung 16Go DDR4 3200MHz SO-DIMM PC4-3200AA 2Rx8 RAM PC Portable",
+   "price_raw": "69.24 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860216293070?_skw=ddr4&hash=itemc848e2f6ce:g:KaUAAeSwpN9rGGNH",
+   "posted_at": "2026-12-08T20:07:18+00:00"
   },
   {
    "title": "Imprimante photo portable Fujifilm Instax Link Wide – Bluetooth, Blanc",
@@ -644,7 +644,7 @@
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "167.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE0qn5ABGSLRF30D42yceii8nIJni3z103tDZV9U3MRXlbI68Q1INES5zAgc2SyK41rDw8w7kqZzrEAGJYIp3w%2FBiPwzqjLe6gWbFz2y3OZjdyP2FsllUhO1IldxzNfV9SXAi7eUmYi8eCpjLQJVk78K",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE25ZJGi60os9YjuYzPxzJTKEtd1TA7mXBSStCZ0%2FDXOvXRTa279kNAsRTLCWvTZSmZ0%2BR4wonKQkxaeCvAwRzf%2Fy7q%2BHW5CahjDyBE62NeQoFK9VRkTL%2F4qJgoaU2QfT1j0gbrkgM%2F3DctJ6kvk7NZR",
    "posted_at": "2026-12-08T19:54:27+00:00"
   },
   {
@@ -739,13 +739,6 @@
    "posted_at": "2026-12-08T16:21:14+00:00"
   },
   {
-   "title": "Processeur Intel Core i3-550 SLBUD LGA1156 3,20 GHz 2 cœurs",
-   "price_raw": "13.25 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787297806?_skw=processeur&hash=item430175ac0e:g:evgAAeSwiwtpCePj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2%2F9jNX%2FqaMoXylsUXrQVmrZtxRl05pgL9iufNxkoACUhxtjKiSnZSZaGS5rVP2fZGmH4ljcWVSskmdc7%2BU2WSeeh3yJXrt4q8zz2JHyWpKgtSNJdKVJ%2BCfzmAwYe6h83AhUpj8fNeMrXcCUnI2DzUlTbNv%2B3tx%2FqKLZywEizlykEGFoCZuYQ1CVMvYfKEyW83xwvEfx23%2FUGIzLJ%2FabDx8SAA3sHzQSjpq6dOifRYJHfCsC%2FphSN6wm3vGxidnNEyL6ncREEtQVhOggJQvzBhDchwu4jmIDmCZonRWptQuA%3D%3D",
-   "posted_at": "2026-12-08T15:52:29+00:00"
-  },
-  {
    "title": "Alimentation ATX AcBel PC9045-ZA1G 330 W 24 broches PC de bureau",
    "price_raw": "19.90 EUR",
    "source": "ebay",
@@ -772,6 +765,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/920232450103?_skw=ddr5&hash=itemd64220d837:g:bOQAAeSwukZrGB3r",
    "posted_at": "2026-12-08T15:17:04+00:00"
+  },
+  {
+   "title": "Samsung 8 Go DDR4 SO-DIMM PC4-2666V Non-ECC 1Rx8 260 broches M471A1K43DB1-CTD",
+   "price_raw": "26.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227652676433?_skw=ddr4&hash=item3501282b51:g:ET8AAeSw8k9rGBY4",
+   "posted_at": "2026-12-08T14:38:56+00:00"
   },
   {
    "title": "PC Portable 15.6\" Asus Vivobook 15 X1504MA-BQ611W - FHD (1920 x 1080), 60Hz, Intel Core 5 320",
@@ -887,7 +887,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1744,
-  "models_with_reference": 77
+  "listings_seen": 1734,
+  "models_with_reference": 78
  }
 }
