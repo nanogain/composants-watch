@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T14:38:00Z",
+ "generated_at": "2026-12-09T15:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 339,
-   "last_ok": "2026-12-09T14:38:00.664981+00:00"
+   "last_ok": "2026-12-09T15:08:00.674097+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 395,
-   "last_ok": "2026-12-09T14:38:00.664981+00:00"
+   "items": 390,
+   "last_ok": "2026-12-09T15:08:00.674097+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-09T14:38:00.664981+00:00"
+   "items": 78,
+   "last_ok": "2026-12-09T15:08:00.674097+00:00"
   }
  },
  "watchlist": [
@@ -201,8 +201,8 @@
    "price_eur": 20.76,
    "shipping_eur": 0.0,
    "effective_eur": 20.76,
-   "median_eur": 29.2,
-   "discount_pct": 28.9,
+   "median_eur": 28.91,
+   "discount_pct": 28.2,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · rajasud22 (pro)",
@@ -269,8 +269,8 @@
    "price_eur": 67.26,
    "shipping_eur": 1.99,
    "effective_eur": 69.25,
-   "median_eur": 94.3,
-   "discount_pct": 26.6,
+   "median_eur": 94.65,
+   "discount_pct": 26.8,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · infotech-93 (99,5 %, 378 avis)",
@@ -328,23 +328,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-koorui-g2721e-27-dalle-ips-qhd-2560-x-1440-320-hz-1-ms-adaptive-sync-hdr-pied-reglable-en-hauteur-vendeur-darty-3479723",
    "posted_at": "2026-12-06T17:57:59+00:00"
-  },
-  {
-   "title": "Samsung 870 EVO SSD interne 2,5\" SATA 250 Go V-NAND Noir",
-   "model": "SSD:SATA-250Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 27.74,
-   "shipping_eur": 2.78,
-   "effective_eur": 30.52,
-   "median_eur": 39.88,
-   "discount_pct": 23.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · poyepodomi (100,0 %, 411 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128238173764?_skw=ssd&hash=item1ddb973e44:g:hegAAeSw8gFrFoRe",
-   "posted_at": "2026-12-07T10:04:39+00:00"
   },
   {
    "title": "MSI B360M MORTAR",
@@ -432,6 +415,23 @@
    "posted_at": "2026-12-07T12:21:27+00:00"
   },
   {
+   "title": "RAM SK hynix 8 Go DDR4 3200 MHz SO-DIMM PC4-25600 – HMA81GS6DJR8N-XN",
+   "model": "RAM:DDR4-8Go-3200",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 28.99,
+   "shipping_eur": 4.99,
+   "effective_eur": 33.98,
+   "median_eur": 41.45,
+   "discount_pct": 18.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · l.etre.elu (100,0 %, 537 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880192475940?_skw=ddr4&hash=itemccef8f5324:g:bSwAAeSwm~prGWxw",
+   "posted_at": "2026-12-09T14:58:53+00:00"
+  },
+  {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
    "model": "MB:B550",
    "category": "MB",
@@ -483,23 +483,6 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
-   "title": "Gigabyte B360M AORUS PRO",
-   "model": "MB:B360",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 99.0,
-   "shipping_eur": 8.99,
-   "effective_eur": 107.99,
-   "median_eur": 127.99,
-   "discount_pct": 15.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · celercards (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960236047485?_skw=carte+m%C3%A8re&hash=itemdf92874c7d:g:e~sAAeSwKMZrBK~6",
-   "posted_at": "2026-11-23T22:10:33+00:00"
-  },
-  {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
    "model": "GPU:RTX 4070 Super",
    "category": "GPU",
@@ -518,6 +501,20 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Routeur Wi-FI 7 Voyage Bi-Bande GL.iNet GL-MT3600BE Beryl 7 (Vendeur tiers)",
+   "price_raw": "100,49€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/routeur-wi-fi-7-voyage-bi-bande-glinet-gl-mt3600be-beryl-7-vendeur-tiers-3482057",
+   "posted_at": "2026-12-09T14:59:19+00:00"
+  },
+  {
+   "title": "Samsung F24T450FQR Écran PC 24\" IPS Full HD 75Hz HDMI DisplayPort Pivot",
+   "price_raw": "69.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227654296559?_skw=%C3%A9cran+pc&hash=item350140e3ef:g:nUwAAeSw1bRrGWcY",
+   "posted_at": "2026-12-09T14:40:06+00:00"
+  },
   {
    "title": "Application Souris · Clavier pour Mac ou PC gratuit sur iOS (Dématérialisé)",
    "price_raw": "",
@@ -587,13 +584,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-16-msi-gaming-raider-16hx-qhd-240-hz-ultra-7-251hx-32-go-ram-ddr5-5070-ti-1-to-ssd-3481955",
    "posted_at": "2026-12-09T12:59:08+00:00"
-  },
-  {
-   "title": "Micron 8Go DDR4 2400MHz SO-DIMM PC4-2400AA 1Rx8 RAM PC Portable",
-   "price_raw": "34.92 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860216091499?_skw=ddr4&hash=itemc848dfe36b:g:-UwAAeSwDnlrGFD9",
-   "posted_at": "2026-12-08T18:51:37+00:00"
   },
   {
    "title": "PC Portable 13.8” Microsoft Surface Laptop - X2 Elite 16go Ram 1to Ssd",
@@ -830,7 +820,7 @@
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "167.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE0QJe8X1L3MlEJ1GDyEsAmJxK6t%2FCkQ6fKrPh1bjJZ0qUksJTMAugVOiDgfFULFJemzAk%2FuiCSqu8V6AnZJ6dIoBbw75OxB0YJ%2Fk2%2BsVzxTNRVUXGrGLV65Nv0%2FuHIaVpylenCJ4fjpDUpNoAWioxEJ",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE0clRAy4OnCfv6S0u8cHC3FAP0r3j2ur%2BW5zVkjOcZ9WYHsgfbKUwqBAQXV28lDBlnaSsxyhLQErDCe41U2CpPThZvm3sJzZYFhiPR7%2BBukxv0X%2B5qvNI1InhA1TeRuCeH%2BkGMoTSa0xZHowxm1BMpx",
    "posted_at": "2026-12-08T19:54:27+00:00"
   },
   {
@@ -860,17 +850,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860216127657?_skw=ddr4&hash=itemc848e070a9:g:oyQAAeSwnsNqlBeO",
    "posted_at": "2026-12-08T19:02:31+00:00"
-  },
-  {
-   "title": "Kingston 8Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
-   "price_raw": "34.92 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860216074236?_skw=ddr4&hash=itemc848df9ffc:g:JbkAAeSwyUFrDepk",
-   "posted_at": "2026-12-08T18:38:51+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1763,
-  "models_with_reference": 78
+  "listings_seen": 1759,
+  "models_with_reference": 77
  }
 }
