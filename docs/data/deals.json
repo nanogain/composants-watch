@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T19:38:00Z",
+ "generated_at": "2026-12-09T20:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 342,
-   "last_ok": "2026-12-09T19:38:00.679222+00:00"
+   "last_ok": "2026-12-09T20:08:00.655075+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 388,
-   "last_ok": "2026-12-09T19:38:00.679222+00:00"
+   "items": 391,
+   "last_ok": "2026-12-09T20:08:00.655075+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-09T19:38:00.679222+00:00"
+   "items": 17,
+   "last_ok": "2026-12-09T20:08:00.655075+00:00"
   }
  },
  "watchlist": [
@@ -398,23 +398,6 @@
    "posted_at": "2026-12-09T17:50:28+00:00"
   },
   {
-   "title": "RAM SK hynix 8 Go DDR4 3200 MHz SO-DIMM PC4-25600 – HMA81GS6DJR8N-XN",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 28.99,
-   "shipping_eur": 4.99,
-   "effective_eur": 33.98,
-   "median_eur": 42.99,
-   "discount_pct": 21.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · l.etre.elu (100,0 %, 537 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880192475940?_skw=ddr4&hash=itemccef8f5324:g:bSwAAeSwm~prGWxw",
-   "posted_at": "2026-12-09T14:58:53+00:00"
-  },
-  {
    "title": "Samsung PM991 SSD interne 128 Go M.2 NVMe MZVLQ128HBHQ-000H1 HP L65186-002",
    "model": "SSD:NVMe-128Go",
    "category": "SSD",
@@ -483,23 +466,6 @@
    "posted_at": "2020-05-07T15:58:10+00:00"
   },
   {
-   "title": "Gigabyte B360M AORUS PRO",
-   "model": "MB:B360",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 99.0,
-   "shipping_eur": 8.99,
-   "effective_eur": 107.99,
-   "median_eur": 127.99,
-   "discount_pct": 15.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · celercards (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960236047485?_skw=carte+m%C3%A8re&hash=itemdf92874c7d:g:e~sAAeSwKMZrBK~6",
-   "posted_at": "2026-11-23T22:10:33+00:00"
-  },
-  {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
    "model": "GPU:RTX 4070 Super",
    "category": "GPU",
@@ -518,6 +484,27 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "#3 RAM Samsung 8GB DDR4 So-Dimm PC4-3200 Neuve",
+   "price_raw": "42.30 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307326930583?_skw=ddr4&hash=item478e1cce97:g:0aEAAeSwpdZq5PuC",
+   "posted_at": "2026-12-09T19:47:19+00:00"
+  },
+  {
+   "title": "#2 RAM Samsung 16GB (2x8GB) DDR4 So-Dimm PC4-3200 Neuves",
+   "price_raw": "78.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307326931243?_skw=ddr4&hash=item478e1cd12b:g:QckAAeSw3rBq5Pw0",
+   "posted_at": "2026-12-09T19:48:37+00:00"
+  },
+  {
+   "title": "SO DDR4 8GB PC 2400 CL16 G.Skill KIT (2x4GB) 8GRS G.SKILL",
+   "price_raw": "152.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/920233793578?_skw=ddr4&hash=itemd64235582a:g:yeQAAeSwwohrF6Rz",
+   "posted_at": "2026-12-09T00:12:48+00:00"
+  },
   {
    "title": "PERITEK T07-70 Clavier mécanique AZERTY beige modèle PERITEK T07-70",
    "price_raw": "70.00 EUR",
@@ -662,8 +649,15 @@
    "title": "Intel Xeon E5520 SLBFD 2,26 GHz LGA1366 – Processeur 4 cœurs 8 Mo",
    "price_raw": "12.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287789355736?_skw=processeur&hash=item43019512d8:g:uGIAAeSwqPprGXQr&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n%2B9feVudCPbdmx%2FZeTNHpo6sO0TgUdrJhdcToOlseFWrmxvX70yBeMCrw%2FSiW7mnHb16plMuz3qa1AbyIjIT2TjIptfR7JCRyO907fjwYwo0TlEjcAuTdfLXstC0L%2Bn%2FB9fXimqGVK%2BX7zxkX2Cz%2Bn3zzepEjdJiMQMDge4Np8g8potOCKale9GdlBWDeFj35fzkGWQQXlpuxJ0AoG1hjVu3%2FEELNLg%2FqADByTotsfLfnNIv1LM2RrOIg0oUm7lMGLFfWC7GkbsoOncvg1gXZ5eHhFUtW9ec%2BVLdSU9gRkrw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287789355736?_skw=processeur&hash=item43019512d8:g:uGIAAeSwqPprGXQr&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n%2B9feVudCPbdmx%2FZeTNHpo6sO0TgUdrJhdcToOlseFWrmxvX70yBeMCrw%2FSiW7mnHb16plMuz3qa1AbyIjIT2TjIptfR7JCRyO907fjwYwo0TlEjcAuTdfLXstC0L%2Bn%2FCWb30nSxdfSKPOx3u3gLscBcxzjNWCfXMkfTR7oEtgMVQu8GeHz1MxEuDLqVCY0D2clNKH6OUzSdqdPz4JuSX5sLF%2BFy6Ur2eMgXJZb1PGZwbXyyfwgMlqdpaSJQfGzTzI996UgwYoGS3CdA5QU70uMskspin1Cke45QicGEWGgQ%3D%3D",
    "posted_at": "2026-12-09T15:31:23+00:00"
+  },
+  {
+   "title": "Carte Mère HP 255 G6 LA-E841P 925258-601 AMD A6-9220 + Ventilateur + WiFi Testée",
+   "price_raw": "47.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801023396204?_skw=carte+m%C3%A8re&hash=itemba80b7096c:g:Z7cAAeSw2GxrGWtH",
+   "posted_at": "2026-12-09T15:07:46+00:00"
   },
   {
    "title": "Routeur Wi-FI 7 Voyage Bi-Bande GL.iNet GL-MT3600BE Beryl 7 (Vendeur tiers)",
@@ -839,38 +833,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/imprimante-3d-flashforge-creator-5-pro-4-tetes-corexy-boitier-ferme-256x256x256-mm-via-bon-de-70eur-3481742",
    "posted_at": "2026-12-09T08:49:57+00:00"
-  },
-  {
-   "title": "Lot de 5 Paquets de 31 Tablettes Fairy Platinum Plus Tout-en-1 Miracle 30 Minutes",
-   "price_raw": "44,70€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/lot-de-5-paquets-de-31-tablettes-fairy-platinum-plus-tout-en-1-miracle-30-minutes-3481725",
-   "posted_at": "2026-12-09T08:32:58+00:00"
-  },
-  {
-   "title": "PC Portable 16\" MSI Stealth 16 AI+ B3WI-080FRY - OLED, Intel Core Ultra 9 386H, 32 Go RAM DDR5, RTX 5080, SSD 1 To",
-   "price_raw": "3 999,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-gamer-msi-stealth-16-ai-b3wi-080fry-16-oled-intel-core-ultra-9-386h-32-go-ram-ddr5-rtx-5080-ssd-1-to-3481696",
-   "posted_at": "2026-12-09T07:56:17+00:00"
-  },
-  {
-   "title": "Support pour PC Portable Amazon Basics - 25,4x43,9cm, Noir",
-   "price_raw": "15,59€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/support-pour-ordinateur-portable-amazon-basics-254cm-439cm-noir-3481645",
-   "posted_at": "2026-12-09T06:36:54+00:00"
-  },
-  {
-   "title": "Souris sans fil Logitech Lightspeed G G309 - Légère, à Pile AA, Noir",
-   "price_raw": "40€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/logitech-g-g309-lightspeed-souris-gaming-sans-fil-logitech-legere-3481615",
-   "posted_at": "2026-12-09T06:29:47+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1761,
-  "models_with_reference": 78
+  "listings_seen": 1766,
+  "models_with_reference": 77
  }
 }
