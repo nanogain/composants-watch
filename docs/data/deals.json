@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T07:08:00Z",
+ "generated_at": "2026-12-09T07:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 337,
-   "last_ok": "2026-12-09T07:08:00.689483+00:00"
+   "last_ok": "2026-12-09T07:38:00.622551+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 394,
-   "last_ok": "2026-12-09T07:08:00.689483+00:00"
+   "items": 391,
+   "last_ok": "2026-12-09T07:38:00.622551+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-09T07:08:00.689483+00:00"
+   "items": 20,
+   "last_ok": "2026-12-09T07:38:00.622551+00:00"
   }
  },
  "watchlist": [
@@ -547,6 +547,13 @@
    "posted_at": "2022-10-26T15:40:26+00:00"
   },
   {
+   "title": "Samsung 8Go DDR4 2666MHz SO-DIMM PC4-2666V 1Rx8 RAM PC Portable",
+   "price_raw": "34.92 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860216077075?_skw=ddr4&hash=itemc848dfab13:g:81kAAeSwL3VqlB72",
+   "posted_at": "2026-12-08T18:41:19+00:00"
+  },
+  {
    "title": "Imprimante Photo Portable - Xiaomi Portable Photo Printer Pro",
    "price_raw": "59,99€",
    "source": "dealabs",
@@ -573,13 +580,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tablette-pc-originale-xiaomi-pad-8-3481488",
    "posted_at": "2026-12-08T21:28:01+00:00"
-  },
-  {
-   "title": "Samsung 16Go DDR4 3200MHz SO-DIMM PC4-3200AA 2Rx8 RAM PC Portable",
-   "price_raw": "69.24 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860216293070?_skw=ddr4&hash=itemc848e2f6ce:g:KaUAAeSwpN9rGGNH",
-   "posted_at": "2026-12-08T20:07:18+00:00"
   },
   {
    "title": "Imprimante photo portable Fujifilm Instax Link Wide – Bluetooth, Blanc",
@@ -655,7 +655,7 @@
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "167.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE3HUoJ6S9dcx4dQ13Pno8jRJwM18sjb9mgxkzBy8RyQXNxBobxB3u4hjBWQN6oESpyaxAQiYWDeSJfWgWKbwubGgoEb7anF8mXd%2Fs3rPGamNHWcd5UKMTPt5scE5pD7YKzeBvVzFBHUEdEXjpPBMgCe",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE3X%2FC3CkV0DurZUrOC4Dfd54kGTd%2FCeznYfLWxYRXDHQYWJAfeCERfFFZVutlTvLU8nNvWtXUMTKvkYgUXX2H3silmdvQMdJEcVvjUqIRWdZOEwL6%2B7qDJk2pG4J6hENlGSrTkcM%2BLlOuuqW5WfXp7q",
    "posted_at": "2026-12-08T19:54:27+00:00"
   },
   {
@@ -746,14 +746,14 @@
    "title": "Carte graphique ASUS ENGTX260 GL+ GeForce GTX 260 896 Mo PCIe double DVI",
    "price_raw": "23.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mPKtcGHzDoKhQZ7tZZcBiMDJpN6n%2BXkwvwDrnpoMK%2BktWbiQ1YPybIdIMg23tBlScapxsAg%2Fc5WEsbSC1oh6hobRsrH4V5EGE5JSZ%2BcOiI1K95C4qCIFu%2BfMy8OQ1p0tEJF6fQ75fPlutQAvRGhjY4Q3whTgSblUbFhD%2Bg7hlA2cQ22pfVjFcKGCGxKZgZzyqWIeA67U3wkpi1PIhNaX2pXWIG3z6TbkHuGC0Yg8Fyqb3vr7tHgYB58L%2Fw96vZMXDPvzpbmK0RyXROLn3BxmXRPa1qgIYL60QrSUxeFvm%2Buw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mPKtcGHzDoKhQZ7tZZcBiMDJpN6n%2BXkwvwDrnpoMK%2BktWbiQ1YPybIdIMg23tBlScapxsAg%2Fc5WEsbSC1oh6hobRsrH4V5EGE5JSZ%2BcOiI1K95C4qCIFu%2BfMy8OQ1p0tGTKABAY2ZEzALV7%2BaG7iFFDur3ugxRnWsFdrclKgjO7o4T5Okde6GWbomO4YntVCYvadXS3z5iohCxe87lwiqh1DaWLDwqzNmVYJ5zE8nQDwv2weWN5taDlJ81URK1CsZaWNg1sLla5KxeWmH9hbsJpRZ6xOeQUIuAkXasRHvtBA%3D%3D",
    "posted_at": "2026-12-08T15:34:58+00:00"
   },
   {
    "title": "Alimentation ATX AcBel PC9045-ZA1G 330 W 24 broches PC de bureau",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787300191?_skw=alimentation+pc&hash=item430175b55f:g:u0EAAeSwc9NrGChB",
+   "url": "https://www.ebay.fr/itm/287787300191?_skw=alimentation+pc&hash=item430175b55f:g:u0EAAeSwc9NrGChB&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lp%2Bo2o1t%2F4jvWCuEbeLOdMmcGvqwhfgn5%2B%2Fd0bcu4Rukep3%2FCIzjCJera9rlLpwVvCfN0XQF%2Fl05nag%2BJZrPJj%2F1ge43xO04Qv%2FAPaT0s3F9IlWnTkjMJEWf0vHf1StnGTEApZ%2FnDk%2FGoaACbIHBVOgVuxIhl%2Fk5toOqH1TIB4lqlBpes99lRh%2F28lu7FADuZV9%2FIT4ZIzEQE6evAIX5BssTmUyD6%2Fx3WbxGWTlvPEcZbX8rqS8XniHcq7fQd5sJX2nNQfMxxq3CmFj9GIhXy2ossJ8bq5kL4MXnr1KqHgiA%3D%3D",
    "posted_at": "2026-12-08T15:54:55+00:00"
   },
   {
@@ -776,13 +776,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/920232450103?_skw=ddr5&hash=itemd64220d837:g:bOQAAeSwukZrGB3r",
    "posted_at": "2026-12-08T15:17:04+00:00"
-  },
-  {
-   "title": "Samsung 8 Go DDR4 SO-DIMM PC4-2666V Non-ECC 1Rx8 260 broches M471A1K43DB1-CTD",
-   "price_raw": "26.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227652676433?_skw=ddr4&hash=item3501282b51:g:ET8AAeSw8k9rGBY4",
-   "posted_at": "2026-12-08T14:38:56+00:00"
   },
   {
    "title": "PC Portable 15.6\" Asus Vivobook 15 X1504MA-BQ611W - FHD (1920 x 1080), 60Hz, Intel Core 5 320",
@@ -867,10 +860,17 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336934001446?_skw=%C3%A9cran+pc&hash=item4e72d4db26:g:4QwAAeSwatJrGNTb",
    "posted_at": "2026-12-08T12:20:50+00:00"
+  },
+  {
+   "title": "Écran PC Dell E248WFPB 24\" 1920 x 1200 occasion",
+   "price_raw": "100.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336934001460?_skw=%C3%A9cran+pc&hash=item4e72d4db34:g:ZIEAAeSwZY5rGNXH",
+   "posted_at": "2026-12-08T12:20:50+00:00"
   }
  ],
  "stats": {
   "listings_seen": 1736,
-  "models_with_reference": 78
+  "models_with_reference": 77
  }
 }
