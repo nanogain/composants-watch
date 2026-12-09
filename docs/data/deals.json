@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T09:38:00Z",
+ "generated_at": "2026-12-09T10:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 336,
-   "last_ok": "2026-12-09T09:38:00.682281+00:00"
+   "items": 337,
+   "last_ok": "2026-12-09T10:08:00.682388+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 395,
-   "last_ok": "2026-12-09T09:38:00.682281+00:00"
+   "items": 391,
+   "last_ok": "2026-12-09T10:08:00.682388+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 4,
-   "last_ok": "2026-12-09T09:38:00.682281+00:00"
+   "items": 5,
+   "last_ok": "2026-12-09T10:08:00.682388+00:00"
   }
  },
  "watchlist": [
@@ -171,7 +171,7 @@
    "discount_pct": 34.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · tcorporationfr (98,7 %, 1 060 avis)",
+   "merchant": "eBay · tcorporationfr (98,7 %, 1 061 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
@@ -260,23 +260,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287780509346?_skw=ddr4&hash=item43010e16a2:g:4vAAAeSwPjFrE2l2",
    "posted_at": "2026-12-05T01:45:21+00:00"
-  },
-  {
-   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
-   "model": "RAM:DDR5-32Go-6000",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 369.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 369.99,
-   "median_eur": 504.1,
-   "discount_pct": 26.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · dr.click_34 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
-   "posted_at": "2026-10-14T12:03:59+00:00"
   },
   {
    "title": "SSD interne 1 To Netac NV3000 - M.2 2280 NVMe PCIe 3.0 x4, jusqu'à 3100 Mo/s, dissipateur graphène",
@@ -398,6 +381,23 @@
    "posted_at": "2026-12-08T15:45:35+00:00"
   },
   {
+   "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
+   "model": "MB:B450",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 53.24,
+   "shipping_eur": 0.0,
+   "effective_eur": 53.24,
+   "median_eur": 68.44,
+   "discount_pct": 22.2,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · alpha38 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960231379225?_skw=carte+m%C3%A8re&hash=itemdf92401119:g:WF0AAeSwxIZrF-au",
+   "posted_at": "2026-11-22T22:16:21+00:00"
+  },
+  {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
    "model": "MB:B550",
    "category": "MB",
@@ -466,6 +466,23 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
+   "title": "KIOXIA KBG40ZNS256G 256GB SSD interne M.2 NVMe PCIe HMB RoHS PC 0FWJTG",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 3.47,
+   "effective_eur": 24.97,
+   "median_eur": 29.48,
+   "discount_pct": 15.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · pomartinet (100,0 %, 74 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307303657590?_skw=ssd&hash=item478cb9b076:g:-qcAAeSw995rCLLb",
+   "posted_at": "2026-11-26T22:30:52+00:00"
+  },
+  {
    "title": "SSD WD Green 240 Go – SATA 2.5\"",
    "model": "SSD:SATA-240Go",
    "category": "SSD",
@@ -483,23 +500,6 @@
    "posted_at": "2026-12-07T17:50:36+00:00"
   },
   {
-   "title": "Samsung SSD interne M.2 256 Go noir interface M.2 MZ-JPV2560/0A3 655-1858D",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 22.26,
-   "shipping_eur": 2.78,
-   "effective_eur": 25.04,
-   "median_eur": 29.48,
-   "discount_pct": 15.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · boiteachiner (100,0 %, 241 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327454817829?_skw=ssd&hash=item4c3dd3fe25:g:cGYAAeSwX9pq94nW",
-   "posted_at": "2026-11-13T22:07:37+00:00"
-  },
-  {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
    "model": "GPU:RTX 4070 Super",
    "category": "GPU",
@@ -515,26 +515,30 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168913305508?_skw=RTX+4070+Super&hash=item2754047fa4:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-08T12:54:24+00:00"
-  },
-  {
-   "title": "Transcend 112S 512 Go SSD M.2 3D NAND NVMe PCIe 3.0",
-   "model": "SSD:NVMe-512Go",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 65.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 65.0,
-   "median_eur": 576.1,
-   "discount_pct": 88.7,
-   "target_hit": false,
-   "suspect": true,
-   "merchant": "eBay · jeanphif1 (100,0 %, 236 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327478846120?_skw=ssd&hash=item4c3f42a2a8:g:0MEAAeSw8-hrCHoy",
-   "posted_at": "2026-11-26T18:35:46+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "Routeur Huawei WiFi BE3 Pro - Wi-Fi 7, Double Bande 3,6 Gbit/s",
+   "price_raw": "54,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/huawei-repeteur-wifi-7-3481806",
+   "posted_at": "2026-12-09T10:01:02+00:00"
+  },
+  {
+   "title": "Macropad Keychron K0 Max 27 - Brown ou Banana Switch, BT 5.3, 2.4GHz, USB C, pour Windows & Mac (Vendeur Tiers)",
+   "price_raw": "56,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/keychron-k0-max-27-macro-pad-bt-5324ghzusb-c-windowsmac-brownbanana-switch-3481796",
+   "posted_at": "2026-12-09T09:51:40+00:00"
+  },
+  {
+   "title": "Mini PC Nipogi G2 Pro - AMD Ryzen 7 8845HS, RAM 24 Go LPDDR5 6400Mhz, SSD 512 Go, Wi-Fi 6E, Bluetooth 5.2, Windows 11 (nipogi.store)",
+   "price_raw": "599€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/nipogi-g2-pro-amd-ryzen-7-8845hs-mini-pc-24gb-lpddr5-ram-512gb-ssd-3481782",
+   "posted_at": "2026-12-09T09:40:50+00:00"
+  },
   {
    "title": "Dell P2217H Écran PC  22\" Full HD IPS – HDMI / Dp / VGA / USB – Pied Réglable A",
    "price_raw": "69.00 EUR",
@@ -604,20 +608,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-blackgold-r7-7800x3d9070xt32go1to-3481612",
    "posted_at": "2026-12-09T05:32:31+00:00"
-  },
-  {
-   "title": "Carte graphique AMD Radeon R5 340 2Go GDDR3 DVI DisplayPort",
-   "price_raw": "22.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/394305616655?_skw=carte+graphique&hash=item5bce723b0f:g:A7UAAOSwPrxjWP~0",
-   "posted_at": "2022-10-26T15:40:26+00:00"
-  },
-  {
-   "title": "Samsung 8Go DDR4 2666MHz SO-DIMM PC4-2666V 1Rx8 RAM PC Portable",
-   "price_raw": "34.92 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860216077075?_skw=ddr4&hash=itemc848dfab13:g:81kAAeSwL3VqlB72",
-   "posted_at": "2026-12-08T18:41:19+00:00"
   },
   {
    "title": "Disque dur externe SSD Hikvision - 256 Go, USB 3.0",
@@ -714,7 +704,7 @@
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "167.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE2n01VZb7tqiUM06cC48IgOtRwbqs9xPd2SHLCh%2B%2FOCBc4R7Qm20p9gxf4cMHz8HxAK6E8%2FOj7nDJMWuqbviX5KBbD34EIvOSQF%2FgJhMZ80sHMttUSx0auHj5eTcBHiZjGgVg6A%2B2Nzj7tqnOOKeuO0",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE0ka%2FklgAgsUSNzOuRDliJQPuNAvnRLwuvOEqNiQGWf3j3Nz22LgJ7%2FixCYku0ecpPphc1zjtG6p9PvZIaYKE%2BUj%2FWyUVcL7%2Bnzw8cQYkpvQMZu18V3noj22rfKualkMuWX2sjtKN7eoOiegHVQHZz3",
    "posted_at": "2026-12-08T19:54:27+00:00"
   },
   {
@@ -802,17 +792,10 @@
    "posted_at": "2026-12-08T16:21:30+00:00"
   },
   {
-   "title": "Carte graphique ASUS ENGTX260 GL+ GeForce GTX 260 896 Mo PCIe double DVI",
-   "price_raw": "23.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mPKtcGHzDoKhQZ7tZZcBiMDJpN6n%2BXkwvwDrnpoMK%2BktWbiQ1YPybIdIMg23tBlScapxsAg%2Fc5WEsbSC1oh6hobRsrH4V5EGE5JSZ%2BcOiI1K95C4qCIFu%2BfMy8OQ1p0tFq%2FKWOJvSnHeUNsjl1yx4o1slpn5Joxoz%2BrCKWzU9rJUwF2TpFCtl%2FLd9wK2j2dKKqgi%2B84kfiyLUf8aWAwUvDFczDRJ%2Fh2our7S%2BprULa0Vveqp0Hno%2BjGWsWkg0Rklr2i%2FtJ33DwgSZmuB8VCpvOYkUe4Mfewx5d6wWtwHpBTg%3D%3D",
-   "posted_at": "2026-12-08T15:34:58+00:00"
-  },
-  {
    "title": "Processeur Intel Core i3-550 SLBUD LGA1156 3,20 GHz 2 cœurs",
    "price_raw": "13.25 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787297806?_skw=processeur&hash=item430175ac0e:g:evgAAeSwiwtpCePj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2%2F9jNX%2FqaMoXylsUXrQVmrZtxRl05pgL9iufNxkoACUhxtjKiSnZSZaGS5rVP2fZGmH4ljcWVSskmdc7%2BU2WSeeh3yJXrt4q8zz2JHyWpKgtSNJdKVJ%2BCfzmAwYe6h830%2Bk%2FVIaij5LdFjsORz--S1t5q1Au2TSm7thV8CdqGqU7zY7clrU%2BsOzLyX0zJnigLrUQ6QCwYADt7xrOth71%2FOM3F68JoyNzwqdzbbUQeBigSaw%2B5H8UYUDYqIqNG1oZsKEVODhsKwP6fMPm0BJ6FGyeLCBEnWziUqAWry3%2FYaw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287787297806?_skw=processeur&hash=item430175ac0e:g:evgAAeSwiwtpCePj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2%2F9jNX%2FqaMoXylsUXrQVmrZtxRl05pgL9iufNxkoACUhxtjKiSnZSZaGS5rVP2fZGmH4ljcWVSskmdc7%2BU2WSeeh3yJXrt4q8zz2JHyWpKgtSNJdKVJ%2BCfzmAwYe6h83gMjj0YQ8D%2BkgIJcQ3%2BjaTcNJW46xJYnS6s1rkzikJpUv0nkfO4U6yQdWoPxreEBQu31jQjGoiIM36zv17hODkYxMq6Xxy%2FOadlvBZeFzDt0lmDI4wAOEax%2F17IEKODyhOP%2BjOsnb9Jh9XW9s9scEPbGfqiWFCa7sNRvEakNQMig%3D%3D",
    "posted_at": "2026-12-08T15:52:29+00:00"
   },
   {
@@ -887,7 +870,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1743,
+  "listings_seen": 1745,
   "models_with_reference": 75
  }
 }
