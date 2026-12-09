@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T12:38:00Z",
+ "generated_at": "2026-12-09T13:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 335,
-   "last_ok": "2026-12-09T12:38:00.677820+00:00"
+   "items": 337,
+   "last_ok": "2026-12-09T13:08:00.671839+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 395,
-   "last_ok": "2026-12-09T12:38:00.677820+00:00"
+   "items": 397,
+   "last_ok": "2026-12-09T13:08:00.671839+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 4,
-   "last_ok": "2026-12-09T12:38:00.677820+00:00"
+   "items": 7,
+   "last_ok": "2026-12-09T13:08:00.671839+00:00"
   }
  },
  "watchlist": [
@@ -211,23 +211,6 @@
    "posted_at": "2026-12-07T07:07:58+00:00"
   },
   {
-   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 20.76,
-   "shipping_eur": 0.0,
-   "effective_eur": 20.76,
-   "median_eur": 29.45,
-   "discount_pct": 29.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · rajasud22 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
-   "posted_at": "2026-09-12T22:24:41+00:00"
-  },
-  {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
    "model": "SSD:NVMe-2To",
    "category": "SSD",
@@ -235,8 +218,8 @@
    "price_eur": 209.9,
    "shipping_eur": null,
    "effective_eur": 209.9,
-   "median_eur": 292.67,
-   "discount_pct": 28.3,
+   "median_eur": 289.99,
+   "discount_pct": 27.6,
    "target_hit": false,
    "suspect": false,
    "merchant": "Alternate",
@@ -294,23 +277,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168915408725?_skw=ssd&hash=item2754249755:g:cxQAAeSwuU9rGT92",
    "posted_at": "2026-12-09T11:46:27+00:00"
-  },
-  {
-   "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIN",
-   "model": "RAM:DDR4-16Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 69.24,
-   "shipping_eur": 0.0,
-   "effective_eur": 69.24,
-   "median_eur": 94.3,
-   "discount_pct": 26.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 458 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860216307705?_skw=ddr4&hash=itemc848e32ff9:g:jW0AAeSwgYprGGU2",
-   "posted_at": "2026-12-08T20:16:42+00:00"
   },
   {
    "title": "Barrette mémoire RAM 16 Go DDR4 3200 MHz – Samsung / SK Hynix – SO-DIMM",
@@ -449,6 +415,23 @@
    "posted_at": "2026-12-08T15:45:35+00:00"
   },
   {
+   "title": "SSD 2To Netac M.2 NVME 7400Mo/s",
+   "model": "SSD:NVMe-2To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 228.0,
+   "shipping_eur": null,
+   "effective_eur": 228.0,
+   "median_eur": 289.99,
+   "discount_pct": 21.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "AliExpress",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ssd-2to-netac-m2-nvme-7400mos-3481964",
+   "posted_at": "2026-12-09T13:07:14+00:00"
+  },
+  {
    "title": "Samsung PM991 SSD interne 128 Go M.2 NVMe MZVLQ128HBHQ-000H1 HP L65186-002",
    "model": "SSD:NVMe-128Go",
    "category": "SSD",
@@ -534,6 +517,23 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
+   "title": "Gigabyte B360M AORUS PRO",
+   "model": "MB:B360",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 99.0,
+   "shipping_eur": 8.99,
+   "effective_eur": 107.99,
+   "median_eur": 127.99,
+   "discount_pct": 15.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · celercards (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960236047485?_skw=carte+m%C3%A8re&hash=itemdf92874c7d:g:e~sAAeSwKMZrBK~6",
+   "posted_at": "2026-11-23T22:10:33+00:00"
+  },
+  {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
    "model": "GPU:RTX 4070 Super",
    "category": "GPU",
@@ -552,6 +552,34 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Ensemble Clavier Souris - Sans fil - Logitech - MK295 - AZERTY - Blanc",
+   "price_raw": "19,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ensemble-clavier-souris-sans-fil-logitech-mk295-azerty-blanc-3481962",
+   "posted_at": "2026-12-09T13:06:54+00:00"
+  },
+  {
+   "title": "PC Portable 16\" Msi gaming raider 16HX - QHD+ 240 Hz, Ultra 7 251HX, 32 Go RAM DDR5, 5070 ti, 1 To SSD",
+   "price_raw": "2 299,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-16-msi-gaming-raider-16hx-qhd-240-hz-ultra-7-251hx-32-go-ram-ddr5-5070-ti-1-to-ssd-3481955",
+   "posted_at": "2026-12-09T12:59:08+00:00"
+  },
+  {
+   "title": "Micron 8Go DDR4 2400MHz SO-DIMM PC4-2400AA 1Rx8 RAM PC Portable",
+   "price_raw": "34.92 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860216091499?_skw=ddr4&hash=itemc848dfe36b:g:-UwAAeSwDnlrGFD9",
+   "posted_at": "2026-12-08T18:51:37+00:00"
+  },
+  {
+   "title": "Kingston Fury™ Beast RGB DDR5 - 32 Go (2 x 16 Go) - 6000 MT/s C36 - AMD EXPO - N",
+   "price_raw": "863.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336251755669?_skw=ddr5&hash=item4e4a2a9c95:g:jmQAAeSwzkZrGUX4",
+   "posted_at": "2025-10-25T10:27:22+00:00"
+  },
   {
    "title": "PC Portable 13.8” Microsoft Surface Laptop - X2 Elite 16go Ram 1to Ssd",
    "price_raw": "1 399€",
@@ -787,7 +815,7 @@
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "167.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE0YMjsTtC7tNvJ4R66RsNeB3NS1RGcZDCt3fEG8WZNHKUPavtPdHx4mmF4yTEb6QDYOYCbwkIfRIHNGmIOP8mvUy1iJFJr0bSoWqjwescZVDIDjoVMU7HMUG3gwnkBlUXC0j2juNq8YF93pWKXze%2Fp0",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE0wpXkzEUz2lSnwJe4ID0UibJGyp1EBgLwTdhRMaUzxUi3xAdCIRHkVuFpoZyTwHmlEPqR%2FS8XdO2eEZZZki4UTwEawExn%2FQ44iRw5ITo3H0Cnj0VLPqPn2g5Z5KiIBwIopiUI9%2BUn%2BeODajDwSU%2FCC",
    "posted_at": "2026-12-08T19:54:27+00:00"
   },
   {
@@ -873,38 +901,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/lenovo-ideapad-slim-3-14amn8-14-amd-ryzen-5-8-go-ram-512-go-ssd-gris-arctique-3481285",
    "posted_at": "2026-12-08T16:21:30+00:00"
-  },
-  {
-   "title": "Carte graphique ASUS ENGTX260 GL+ GeForce GTX 260 896 Mo PCIe double DVI",
-   "price_raw": "23.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mPKtcGHzDoKhQZ7tZZcBiMDJpN6n%2BXkwvwDrnpoMK%2BktWbiQ1YPybIdIMg23tBlScapxsAg%2Fc5WEsbSC1oh6hobRsrH4V5EGE5JSZ%2BcOiI1K95C4qCIFu%2BfMy8OQ1p0tEbGmLvXKYhs9ud3ZYnt1kcB%2F%2BcAH6q291hfrP2Y%2Fk7tEmxoSzeA%2F4h1LXfWw3vKWf2HdDnKI2lNwIbsmES7%2B9pVKx1LATf8qhil61DajUYINwfmgJDpMuyF0QQ59w98vu1MBanT2UyTKe1h%2B%2BedXbwulifK6l5ElOS3WPsjGO3Wg%3D%3D",
-   "posted_at": "2026-12-08T15:34:58+00:00"
-  },
-  {
-   "title": "Coffret UHD 4K Scream - L'Intégrale 7",
-   "price_raw": "76,23€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/coffret-scream-lintegrale-7-films-4k-3481254",
-   "posted_at": "2026-12-08T15:34:03+00:00"
-  },
-  {
-   "title": "Tablette 12,3\" Honor MagicPad 4 version EU, batterie 10100 mAh,écran OLED 165 Hz, Snapdragon 8 Gen 5, BT6.0, 12/256 Go (via ScalaPay)",
-   "price_raw": "494€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/honor-magicpad-4-tablette-version-europeenne-batterie-10100-mahecran-oled-123-pouces-165-hz-snapdragon-8-gen-5-bt60-tablette-android-3481244",
-   "posted_at": "2026-12-08T15:25:23+00:00"
-  },
-  {
-   "title": "Samsung RAM DDR5 SDRAM 16Go SO-DIMM PC5-5600B",
-   "price_raw": "197.26 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920232450103?_skw=ddr5&hash=itemd64220d837:g:bOQAAeSwukZrGB3r",
-   "posted_at": "2026-12-08T15:17:04+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1754,
+  "listings_seen": 1758,
   "models_with_reference": 78
  }
 }
