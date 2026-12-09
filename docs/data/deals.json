@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T03:38:00Z",
+ "generated_at": "2026-12-09T04:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 337,
-   "last_ok": "2026-12-09T03:38:00.681112+00:00"
+   "last_ok": "2026-12-09T04:08:00.660290+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 398,
-   "last_ok": "2026-12-09T03:38:00.681112+00:00"
+   "items": 395,
+   "last_ok": "2026-12-09T04:08:00.660290+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 36,
-   "last_ok": "2026-12-09T03:38:00.681112+00:00"
+   "items": 63,
+   "last_ok": "2026-12-09T04:08:00.660290+00:00"
   }
  },
  "watchlist": [
@@ -90,23 +90,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-h810m-h-micro-atx-chipset-intel-h810-ddr4-3481142",
    "posted_at": "2026-12-08T13:12:17+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 43.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 43.99,
-   "median_eur": 95.64,
-   "discount_pct": 54.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "SSD interne Lexar NM620 256 Go M.2 2280 NVMe PCIe Gen3x4 (3500 Mo/s en lecture)",
@@ -627,7 +610,7 @@
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "167.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE317p0uXCQglEN08Qh4l9pH0SqpdV5uOkV%2FCymh8SEhPzVbaHDzEDaPezOnSEZQUNjzY%2BYSiVVPcR2LkuP9DDBPCKm11EP5XEXXhvlnjhJ%2FDH6xvRhjFtcuIO33yQ4Z7hDTHRJ8%2B9CO5HIeFytAbSZ5",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE07AhAOVoV3qQr1SR09c%2B8nagvpknXTFKq3CLBGLgiBW6WtBomGmPvZKdQfSI9MzPoyTxkZoBmLNPj0M2vBYCL14qOArIxDHgMAvh0upnzgyQt5XRlq8KE%2B4ET5kVpvuatvh%2BGcMHW6v%2Fd2D0Wp1iIe",
    "posted_at": "2026-12-08T19:54:27+00:00"
   },
   {
@@ -871,6 +854,6 @@
  ],
  "stats": {
   "listings_seen": 1744,
-  "models_with_reference": 79
+  "models_with_reference": 78
  }
 }
