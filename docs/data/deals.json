@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T11:38:00Z",
+ "generated_at": "2026-12-09T12:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 336,
-   "last_ok": "2026-12-09T11:38:00.644571+00:00"
+   "last_ok": "2026-12-09T12:08:00.673868+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 397,
-   "last_ok": "2026-12-09T11:38:00.644571+00:00"
+   "last_ok": "2026-12-09T12:08:00.673868+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-09T11:38:00.644571+00:00"
+   "items": 58,
+   "last_ok": "2026-12-09T12:08:00.673868+00:00"
   }
  },
  "watchlist": [
@@ -143,6 +143,23 @@
    "posted_at": "2026-12-02T13:26:18+00:00"
   },
   {
+   "title": "Disc dur SSD SATA 2.5\" - 120 GB - PNY",
+   "model": "SSD:SATA-120Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 14.9,
+   "shipping_eur": 0.0,
+   "effective_eur": 14.9,
+   "median_eur": 24.55,
+   "discount_pct": 39.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · recyclageinformatiquesologne (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960290836855?_skw=ssd&hash=itemdf95cb5177:g:YBQAAeSwWhBrGUBe",
+   "posted_at": "2026-12-09T11:51:25+00:00"
+  },
+  {
    "title": "SSD Interne M.2 NVMe CUSU CV3500Q - 1 To (via scalapay)",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -194,23 +211,6 @@
    "posted_at": "2026-12-07T07:07:58+00:00"
   },
   {
-   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 20.76,
-   "shipping_eur": 0.0,
-   "effective_eur": 20.76,
-   "median_eur": 29.48,
-   "discount_pct": 29.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · rajasud22 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
-   "posted_at": "2026-09-12T22:24:41+00:00"
-  },
-  {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
    "model": "SSD:NVMe-2To",
    "category": "SSD",
@@ -226,6 +226,57 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/disque-dur-nvme-patriot-p300-m2-2000-go-pci-express-30-3481656",
    "posted_at": "2026-12-09T06:59:19+00:00"
+  },
+  {
+   "title": "Disc dur SSD SATA 2.5\" - 512 GB - MICRON",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 36.9,
+   "shipping_eur": 0.0,
+   "effective_eur": 36.9,
+   "median_eur": 50.49,
+   "discount_pct": 26.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · recyclageinformatiquesologne (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960290828949?_skw=ssd&hash=itemdf95cb3295:g:ui0AAeSwc9NrGT8x",
+   "posted_at": "2026-12-09T11:45:42+00:00"
+  },
+  {
+   "title": "Disc dur SSD SATA 2.5\" - 512 GB - SP",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 36.9,
+   "shipping_eur": 0.0,
+   "effective_eur": 36.9,
+   "median_eur": 50.49,
+   "discount_pct": 26.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · recyclageinformatiquesologne (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168915406575?_skw=ssd&hash=item2754248eef:g:s88AAeSwazdrGT7B",
+   "posted_at": "2026-12-09T11:44:34+00:00"
+  },
+  {
+   "title": "Disc dur SSD SATA 2.5\" - 500 GB - PNY",
+   "model": "SSD:SATA-500Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 36.9,
+   "shipping_eur": 0.0,
+   "effective_eur": 36.9,
+   "median_eur": 50.4,
+   "discount_pct": 26.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · recyclageinformatiquesologne (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168915408725?_skw=ssd&hash=item2754249755:g:cxQAAeSwuU9rGT92",
+   "posted_at": "2026-12-09T11:46:27+00:00"
   },
   {
    "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIN",
@@ -313,23 +364,6 @@
    "posted_at": "2026-12-06T17:57:59+00:00"
   },
   {
-   "title": "Samsung 870 EVO SSD interne 2,5\" SATA 250 Go V-NAND Noir",
-   "model": "SSD:SATA-250Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 27.74,
-   "shipping_eur": 2.78,
-   "effective_eur": 30.52,
-   "median_eur": 39.88,
-   "discount_pct": 23.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · poyepodomi (100,0 %, 411 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128238173764?_skw=ssd&hash=item1ddb973e44:g:hegAAeSw8gFrFoRe",
-   "posted_at": "2026-12-07T10:04:39+00:00"
-  },
-  {
    "title": "MSI B360M MORTAR",
    "model": "MB:B360",
    "category": "MB",
@@ -379,23 +413,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-ti-twin-x2-8gb-3481264",
    "posted_at": "2026-12-08T15:45:35+00:00"
-  },
-  {
-   "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
-   "model": "MB:B450",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 53.24,
-   "shipping_eur": 0.0,
-   "effective_eur": 53.24,
-   "median_eur": 68.44,
-   "discount_pct": 22.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · alpha38 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960231379225?_skw=carte+m%C3%A8re&hash=itemdf92401119:g:WF0AAeSwxIZrF-au",
-   "posted_at": "2026-11-22T22:16:21+00:00"
   },
   {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
@@ -466,55 +483,21 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
-   "title": "Disc dur SSD SATA 2.5\" - 240GB PNY",
-   "model": "SSD:SATA-240Go",
-   "category": "SSD",
+   "title": "Gigabyte B360M AORUS PRO",
+   "model": "MB:B360",
+   "category": "MB",
    "condition": "used",
-   "price_eur": 24.9,
-   "shipping_eur": 0.0,
-   "effective_eur": 24.9,
-   "median_eur": 29.41,
-   "discount_pct": 15.3,
+   "price_eur": 99.0,
+   "shipping_eur": 8.99,
+   "effective_eur": 107.99,
+   "median_eur": 127.99,
+   "discount_pct": 15.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · recyclageinformatiquesologne (pro)",
+   "merchant": "eBay · celercards (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960290810646?_skw=ssd&hash=itemdf95caeb16:g:tHwAAeSwbthrGTw9",
-   "posted_at": "2026-12-09T11:32:48+00:00"
-  },
-  {
-   "title": "Samsung SSD interne M.2 256 Go noir interface M.2 MZ-JPV2560/0A3 655-1858D",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 22.26,
-   "shipping_eur": 2.78,
-   "effective_eur": 25.04,
-   "median_eur": 29.48,
-   "discount_pct": 15.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · boiteachiner (100,0 %, 241 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327454817829?_skw=ssd&hash=item4c3dd3fe25:g:cGYAAeSwX9pq94nW",
-   "posted_at": "2026-11-13T22:07:37+00:00"
-  },
-  {
-   "title": "SSD WD Green 240 Go – SATA 2.5\"",
-   "model": "SSD:SATA-240Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 24.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 24.99,
-   "median_eur": 29.41,
-   "discount_pct": 15.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · refectio (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366866278165?_skw=ssd&hash=item556aef2715:g:NIsAAeSwPztrFvFZ",
-   "posted_at": "2026-12-07T17:50:36+00:00"
+   "url": "https://www.ebay.fr/itm/960236047485?_skw=carte+m%C3%A8re&hash=itemdf92874c7d:g:e~sAAeSwKMZrBK~6",
+   "posted_at": "2026-11-23T22:10:33+00:00"
   },
   {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
@@ -535,6 +518,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Mémoire Samsung 32GB DDR4 PC4-2400T ECC Registered RDIMM M393A4K40BB1-CRC0Q",
+   "price_raw": "89.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960290848930?_skw=ddr4&hash=itemdf95cb80a2:g:vXcAAeSwpJBrGUJ-",
+   "posted_at": "2026-12-09T12:00:30+00:00"
+  },
   {
    "title": "Tablette 8.7\" Samsung Galaxy Tab A11 Wi-Fi 4 + 64 Go - Helio G99, 90 Hz, 5100 mAh, microSD jusqu'à 2 To",
    "price_raw": "97,41€",
@@ -742,7 +732,7 @@
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "167.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE2lqRH231RC7frYxEY5paAWkqn0aOLN7wO%2FQR35D4JNIzbrVpi6SD6q2X0xn%2B8ITZ6QuWho4AegKFHP0aF5OF%2FXce7X%2Bta73Jgo2RzjZ9Tkb76M0HqsvmI%2FeMptyI1Jlvr7ZZb5oMcQmwxqkLQxAf0Z",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE2TOO4APYElnx5w3hiZ6rzluqGHKqs8aQPChac7vY9UPDhtC2c0rZrAkcLBh%2BUlAXZtXtMOGC90lilEfUicVUft4FcSS%2BMiTss3nyZevyaYUrDfdCJ7W9xOPWtaxTlzmutGPxSJWOr%2BCPsukXoZK0KH",
    "posted_at": "2026-12-08T19:54:27+00:00"
   },
   {
@@ -772,13 +762,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860216127657?_skw=ddr4&hash=itemc848e070a9:g:oyQAAeSwnsNqlBeO",
    "posted_at": "2026-12-08T19:02:31+00:00"
-  },
-  {
-   "title": "Kingston 8Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
-   "price_raw": "34.92 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860216074236?_skw=ddr4&hash=itemc848df9ffc:g:JbkAAeSwyUFrDepk",
-   "posted_at": "2026-12-08T18:38:51+00:00"
   },
   {
    "title": "Ventilateur PC Be Quiet Pure Wings 3 PWM high-speed 120 mm Noir",
@@ -833,22 +816,8 @@
    "title": "Carte graphique ASUS ENGTX260 GL+ GeForce GTX 260 896 Mo PCIe double DVI",
    "price_raw": "23.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mPKtcGHzDoKhQZ7tZZcBiMDJpN6n%2BXkwvwDrnpoMK%2BktWbiQ1YPybIdIMg23tBlScapxsAg%2Fc5WEsbSC1oh6hobRsrH4V5EGE5JSZ%2BcOiI1K95C4qCIFu%2BfMy8OQ1p0tF%2F4OYgAP%2FCnDUBqiDk7k4UGxJxbCwRwYfgx7BGsfpZUxVpFKqI%2F147vm9mf8wWDMWmL7WiQjNk0XRTQmUQaokVYCO0PT1ZyOKIZN9QFRVvTnB4UeNGao6buyQhRFUynC%2Fth5X1GcZA9XGk1QmJy9mim4gomNVmUNtwoh4MpnBKzw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mPKtcGHzDoKhQZ7tZZcBiMDJpN6n%2BXkwvwDrnpoMK%2BktWbiQ1YPybIdIMg23tBlScapxsAg%2Fc5WEsbSC1oh6hobRsrH4V5EGE5JSZ%2BcOiI1K95C4qCIFu%2BfMy8OQ1p0tEJF2c3aYoRRRRdYLJlu5xvKC8HHsFd%2B6FHieYgbzhLv0vlkoGPDPLEyU0Tmq%2BOEYoDZ%2FkpAP0Q%2BlZgNcSZu5CiiKwFN8Z%2BdGQzHBMsEuPYNHWL4V29gJYB7V28%2BQRWgybDZOaQYDHDt5dfkBL8yOtHACTNJSuF07KGyc%2FFcReboQ%3D%3D",
    "posted_at": "2026-12-08T15:34:58+00:00"
-  },
-  {
-   "title": "Processeur Intel Core i3-550 SLBUD LGA1156 3,20 GHz 2 cœurs",
-   "price_raw": "13.25 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787297806?_skw=processeur&hash=item430175ac0e:g:evgAAeSwiwtpCePj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2%2F9jNX%2FqaMoXylsUXrQVmrZtxRl05pgL9iufNxkoACUhxtjKiSnZSZaGS5rVP2fZGmH4ljcWVSskmdc7%2BU2WSeeh3yJXrt4q8zz2JHyWpKgtSNJdKVJ%2BCfzmAwYe6h81n%2Bq%2B2GiJtrXnb%2F6QMACpUlty%2BMf39pxfISsVu%2FxUXVBBKRmsls1JZdJCobAfSUmEY4CylJuL5XuS459lWevsrwTiG8POJ%2BE7DsczpOytFIBYPCuvOP%2FnAIdYY%2B6wdMz6Xh42Uf7KLz3mlpRoActELdtcP%2BagtlTJ29EJas9k8Hg%3D%3D",
-   "posted_at": "2026-12-08T15:52:29+00:00"
-  },
-  {
-   "title": "Alimentation ATX AcBel PC9045-ZA1G 330 W 24 broches PC de bureau",
-   "price_raw": "19.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787300191?_skw=alimentation+pc&hash=item430175b55f:g:u0EAAeSwc9NrGChB",
-   "posted_at": "2026-12-08T15:54:55+00:00"
   },
   {
    "title": "Coffret UHD 4K Scream - L'Intégrale 7",
@@ -884,10 +853,24 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/via-scalapay-tablette-112-xiaomi-pad-8-pro-8-256-go-version-globale-entrepot-france-3481188",
    "posted_at": "2026-12-08T14:18:03+00:00"
+  },
+  {
+   "title": "Imprimante 3D ANYCUBIC Kobra 3 Max Combo - Vitesse 600 mm/s, Impression 420 × 420 × 500 mm",
+   "price_raw": "369€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/imprimante-3d-anycubic-kobra-3-max-combo-vitesse-600-mms-impression-420-420-500-mm-3481135",
+   "posted_at": "2026-12-08T13:06:31+00:00"
+  },
+  {
+   "title": "Écran PC HP LA1951G 19\" 1280 x 1024 occasion",
+   "price_raw": "54.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336934001449?_skw=%C3%A9cran+pc&hash=item4e72d4db29:g:EVAAAeSweqRrGT21",
+   "posted_at": "2026-12-08T12:20:50+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1750,
-  "models_with_reference": 77
+  "listings_seen": 1754,
+  "models_with_reference": 76
  }
 }
