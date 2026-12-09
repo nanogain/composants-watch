@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T21:38:00Z",
+ "generated_at": "2026-12-09T22:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 341,
-   "last_ok": "2026-12-09T21:38:00.677607+00:00"
+   "last_ok": "2026-12-09T22:08:00.633383+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 393,
-   "last_ok": "2026-12-09T21:38:00.677607+00:00"
+   "items": 383,
+   "last_ok": "2026-12-09T22:08:00.633383+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
    "items": 80,
-   "last_ok": "2026-12-09T21:38:00.677607+00:00"
+   "last_ok": "2026-12-09T22:08:00.633383+00:00"
   }
  },
  "watchlist": [
@@ -143,23 +143,6 @@
    "posted_at": "2026-12-07T16:02:33+00:00"
   },
   {
-   "title": "Disc dur SSD SATA 2.5\" - 120 GB - KINGSTON",
-   "model": "SSD:SATA-120Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 14.9,
-   "shipping_eur": 0.0,
-   "effective_eur": 14.9,
-   "median_eur": 23.79,
-   "discount_pct": 37.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · recyclageinformatiquesologne (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960292278707?_skw=ssd&hash=itemdf95e151b3:g:Z0YAAeSwHaZrGbyQ",
-   "posted_at": "2026-12-09T20:40:10+00:00"
-  },
-  {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
    "model": "PSU:550W",
    "category": "PSU",
@@ -171,7 +154,7 @@
    "discount_pct": 34.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · tcorporationfr (98,7 %, 1 061 avis)",
+   "merchant": "eBay · tcorporationfr (98,8 %, 1 062 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
@@ -451,6 +434,13 @@
  ],
  "unclassified": [
   {
+   "title": "DISQUE DUR SSD INTERNE ORIGINE APPLE IMAC 2017 256GB (MZ-KPW2560/0A4)",
+   "price_raw": "41.26 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366871275195?_skw=ssd&hash=item556b3b66bb:g:SqQAAOSw-xdlCMDQ",
+   "posted_at": "2026-12-09T21:53:05+00:00"
+  },
+  {
    "title": "Microprocesseur SR048 Intel I5-2520M Socket G2 2,50GHz Cache 3MB Processeur CPU",
    "price_raw": "11.33 EUR",
    "source": "ebay",
@@ -636,7 +626,7 @@
    "title": "Intel Xeon E5520 SLBFD 2,26 GHz LGA1366 – Processeur 4 cœurs 8 Mo",
    "price_raw": "12.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287789355736?_skw=processeur&hash=item43019512d8:g:uGIAAeSwqPprGXQr&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n%2B9feVudCPbdmx%2FZeTNHpo6sO0TgUdrJhdcToOlseFWrmxvX70yBeMCrw%2FSiW7mnHb16plMuz3qa1AbyIjIT2TjIptfR7JCRyO907fjwYwo0TlEjcAuTdfLXstC0L%2Bn%2FBWuO9lp17usWoxSq1ub4e%2BmQP1r5gUTw2TyF2Mfrg4feZuPpgeGiTcoUT8XQAqrEKWPfzpUry0FpF1e8oB8GUmdOMedj7OgNJwbzmZ3lRPp8HQc%2FNm7Oc%2FEwi8xLCXYrNa6xNtwS%2BTVBIWOSmOHUdPnsiT1n1DuC0NbGj%2FtRrxvQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287789355736?_skw=processeur&hash=item43019512d8:g:uGIAAeSwqPprGXQr&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n%2B9feVudCPbdmx%2FZeTNHpo6sO0TgUdrJhdcToOlseFWrmxvX70yBeMCrw%2FSiW7mnHb16plMuz3qa1AbyIjIT2TjIptfR7JCRyO907fjwYwo0TlEjcAuTdfLXstC0L%2Bn%2FCW5KqPxavJr7hfgalIJu%2BT7JdDLBv3x0mBube5z%2FihWa9xY0o12BOk4Oeb0ZLsDojavjEBqbt2Lc1W9bIwcwjF9sr3pTrbtyUJf02OAFi6OApCDm72JEJf03bX2kS4%2BjPgWzrl3MOlIAyXjw8%2FWKvUfzLc1Lo9VOLg9NYH%2BBVtTA%3D%3D",
    "posted_at": "2026-12-09T15:31:23+00:00"
   },
   {
@@ -731,13 +721,6 @@
    "posted_at": "2026-12-09T12:59:08+00:00"
   },
   {
-   "title": "Micron 8Go DDR4 2400MHz SO-DIMM PC4-2400AA 1Rx8 RAM PC Portable",
-   "price_raw": "34.92 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860216091499?_skw=ddr4&hash=itemc848dfe36b:g:-UwAAeSwDnlrGFD9",
-   "posted_at": "2026-12-08T18:51:37+00:00"
-  },
-  {
    "title": "PC Portable 13.8” Microsoft Surface Laptop - X2 Elite 16go Ram 1to Ssd",
    "price_raw": "1 399€",
    "source": "dealabs",
@@ -802,7 +785,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1768,
-  "models_with_reference": 80
+  "listings_seen": 1769,
+  "models_with_reference": 78
  }
 }
