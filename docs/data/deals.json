@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T17:38:00Z",
+ "generated_at": "2026-12-09T18:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 342,
-   "last_ok": "2026-12-09T17:38:00.619988+00:00"
+   "items": 341,
+   "last_ok": "2026-12-09T18:08:00.680692+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 393,
-   "last_ok": "2026-12-09T17:38:00.619988+00:00"
+   "items": 388,
+   "last_ok": "2026-12-09T18:08:00.680692+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-09T17:38:00.619988+00:00"
+   "items": 80,
+   "last_ok": "2026-12-09T18:08:00.680692+00:00"
   }
  },
  "watchlist": [
@@ -211,23 +211,6 @@
    "posted_at": "2026-12-09T06:59:19+00:00"
   },
   {
-   "title": "Disc dur SSD SATA 2.5\" - 512 GB - SP",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 36.9,
-   "shipping_eur": 0.0,
-   "effective_eur": 36.9,
-   "median_eur": 50.49,
-   "discount_pct": 26.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · recyclageinformatiquesologne (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168915406575?_skw=ssd&hash=item2754248eef:g:s88AAeSwazdrGT7B",
-   "posted_at": "2026-12-09T11:44:34+00:00"
-  },
-  {
    "title": "Barrette mémoire RAM 16 Go DDR4 3200 MHz – Samsung / SK Hynix – SO-DIMM",
    "model": "RAM:DDR4-16Go-3200",
    "category": "RAM",
@@ -235,8 +218,8 @@
    "price_eur": 67.26,
    "shipping_eur": 1.99,
    "effective_eur": 69.25,
-   "median_eur": 94.65,
-   "discount_pct": 26.8,
+   "median_eur": 95.0,
+   "discount_pct": 27.1,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · infotech-93 (99,5 %, 378 avis)",
@@ -345,6 +328,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-ti-twin-x2-8gb-3481264",
    "posted_at": "2026-12-08T15:45:35+00:00"
+  },
+  {
+   "title": "Mémoire RAM Lexar DDR5 16Go (1x16Go) UDIMM 5600MHz CL46 (Vendeur Tiers)",
+   "model": "RAM:DDR5-16Go-5600",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 237.49,
+   "shipping_eur": null,
+   "effective_eur": 237.49,
+   "median_eur": 302.3,
+   "discount_pct": 21.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Amazon",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/lexar-ddr5-memoire-16go-1x16go-udimm-5600mhz-cl46-3482209",
+   "posted_at": "2026-12-09T17:50:28+00:00"
   },
   {
    "title": "Samsung PM991 SSD interne 128 Go M.2 NVMe MZVLQ128HBHQ-000H1 HP L65186-002",
@@ -468,7 +468,7 @@
    "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
    "price_raw": "171.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9zV9AwCkLIKOeSOEK4jXepS6pJYFgQE1NDvDoprLc5eA2JuMAR58mAoCn677mCxaS1Yl0C6pmhzW%2FIwCmtMzkpjHNjARrmarcyiyum82RujagyzRwLVGDS%2FTTn3%2BkDEjOkInjxW6LSYD4RjmuFBfG82QgZcZHEpJV3vn37Hq6Y5Cg%3D%3D",
    "posted_at": "2026-12-09T17:31:50+00:00"
   },
   {
@@ -594,7 +594,7 @@
    "title": "Intel Xeon E5520 SLBFD 2,26 GHz LGA1366 – Processeur 4 cœurs 8 Mo",
    "price_raw": "12.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287789355736?_skw=processeur&hash=item43019512d8:g:uGIAAeSwqPprGXQr&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n%2B9feVudCPbdmx%2FZeTNHpo6sO0TgUdrJhdcToOlseFWrmxvX70yBeMCrw%2FSiW7mnHb16plMuz3qa1AbyIjIT2TjIptfR7JCRyO907fjwYwo0TlEjcAuTdfLXstC0L%2Bn%2FAb4nU8wz4OMP2bFu5gYWnvnYkuF5rfSON6utfxFh6LdNCoA5U%2BoQmRRLBSPEhgLudhWaOjCbrs1djhYmfEK4%2FOL%2BqYd37hSn%2FbRpdf0cTa46%2BMwJ%2FLSjkH%2FmLyLysraIpPMOSwE%2Bk4th1JRJ3oQXZ7iep8hS6U9g1S%2BBSiOodTYw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287789355736?_skw=processeur&hash=item43019512d8:g:uGIAAeSwqPprGXQr&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n%2B9feVudCPbdmx%2FZeTNHpo6sO0TgUdrJhdcToOlseFWrmxvX70yBeMCrw%2FSiW7mnHb16plMuz3qa1AbyIjIT2TjIptfR7JCRyO907fjwYwo0TlEjcAuTdfLXstC0L%2Bn%2FADDFdh%2B2dIlCYaDiVC6PIxuDrVZPRb2ABqsOZrJ2MmTcpsil2wfnbjLEGMCRlW7QOZ7%2BMOeK%2FNr47XHuwKhV89dQRN%2B4%2FAM2SIpqjTc5mcY%2BYnVvYimtV%2Bs2A043QydRaW2Id1HKDTFpz%2BsBSznurV1ToycKxl5J41HitNYwUQgQ%3D%3D",
    "posted_at": "2026-12-09T15:31:23+00:00"
   },
   {
@@ -724,13 +724,6 @@
    "posted_at": "2026-12-09T10:09:44+00:00"
   },
   {
-   "title": "MSI NVIDIA GeForce GTX 1070 Ti Carte graphique PCIe double ventilateur",
-   "price_raw": "78.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900157490177?_skw=carte+graphique&hash=itemd195914401:g:OEMAAeSw54prGSo~",
-   "posted_at": "2026-12-09T10:16:30+00:00"
-  },
-  {
    "title": "Routeur Huawei WiFi BE3 Pro - Wi-Fi 7, Double Bande 3,6 Gbit/s",
    "price_raw": "54,99€",
    "source": "dealabs",
@@ -799,10 +792,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/support-pour-ordinateur-portable-amazon-basics-254cm-439cm-noir-3481645",
    "posted_at": "2026-12-09T06:36:54+00:00"
+  },
+  {
+   "title": "Souris sans fil Logitech Lightspeed G G309 - Légère, à Pile AA, Noir",
+   "price_raw": "40€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/logitech-g-g309-lightspeed-souris-gaming-sans-fil-logitech-legere-3481615",
+   "posted_at": "2026-12-09T06:29:47+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1779,
+  "listings_seen": 1777,
   "models_with_reference": 77
  }
 }
