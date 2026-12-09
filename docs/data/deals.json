@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T15:38:00Z",
+ "generated_at": "2026-12-09T16:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 340,
-   "last_ok": "2026-12-09T15:38:00.676880+00:00"
+   "items": 339,
+   "last_ok": "2026-12-09T16:08:00.657788+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 393,
-   "last_ok": "2026-12-09T15:38:00.676880+00:00"
+   "last_ok": "2026-12-09T16:08:00.657788+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 5,
-   "last_ok": "2026-12-09T15:38:00.676880+00:00"
+   "items": 6,
+   "last_ok": "2026-12-09T16:08:00.657788+00:00"
   }
  },
  "watchlist": [
@@ -124,23 +124,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168871515443?_skw=carte+m%C3%A8re&hash=item275186d533:g:R2kAAeSwK3prCVKj",
    "posted_at": "2026-11-18T18:28:36+00:00"
-  },
-  {
-   "title": "Disc dur SSD SATA 2.5\" - 120 GB - PNY",
-   "model": "SSD:SATA-120Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 14.9,
-   "shipping_eur": 0.0,
-   "effective_eur": 14.9,
-   "median_eur": 24.55,
-   "discount_pct": 39.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · recyclageinformatiquesologne (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960290836855?_skw=ssd&hash=itemdf95cb5177:g:YBQAAeSwWhBrGUBe",
-   "posted_at": "2026-12-09T11:51:25+00:00"
   },
   {
    "title": "SSD Interne M.2 NVMe CUSU CV3500Q - 1 To (via scalapay)",
@@ -502,6 +485,20 @@
  ],
  "unclassified": [
   {
+   "title": "Bureau assis-debout sur roulettes réglable en hauteur Songmics LSD600W01 - Plateau 70 x 40 cm, 2 Porte-gobelets, Fente tablette",
+   "price_raw": "46€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/bureau-assis-debout-sur-roulettes-reglable-en-hauteur-songmics-lsd600w01-plateau-70-x-40-cm-2-porte-gobelets-fente-tablette-3482105",
+   "posted_at": "2026-12-09T15:46:00+00:00"
+  },
+  {
+   "title": "Samsung 32Go DDR5 SDRAM SO-DIMM PC5-5600B 1 Module M425R4GA3EB0-CWM0L",
+   "price_raw": "338.20 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267868055317?_skw=ddr5&hash=item3e5e2e2715:g:JAsAAeSwG3JqwTke",
+   "posted_at": "2026-12-09T15:42:30+00:00"
+  },
+  {
    "title": "Kit Mémoire RAM Juhor DDR4 - 16Go",
    "price_raw": "88,30€",
    "source": "dealabs",
@@ -509,7 +506,7 @@
    "posted_at": "2026-12-09T15:24:03+00:00"
   },
   {
-   "title": "Ecran PC Asus Rog Strix XG27AQWMG-R - OLED, 2560 x 1440",
+   "title": "Ecran PC 26,5\" Asus Rog Strix XG27AQWMG-R - OLED, 2560 x 1440 (Darty)",
    "price_raw": "442,99€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-asus-rog-strix-xg27aqwmg-r-3482090",
@@ -836,24 +833,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/boitier-pc-msi-mag-pano-m100r-pz-noir-3481448",
    "posted_at": "2026-12-08T20:17:05+00:00"
-  },
-  {
-   "title": "Asus ROG Cronox Boîtier PC E-ATX Panoramique LCD Blanc",
-   "price_raw": "749.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128053724761?_skw=boitier+pc&hash=item1dd098c659:g:K6oAAeSwGDJqmUv5",
-   "posted_at": "2026-08-31T13:07:13+00:00"
-  },
-  {
-   "title": "Carte cadeau Kobo d'une valeur de 50€",
-   "price_raw": "42,50€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/cartes-cadeaux-kobo-50eur-3481427",
-   "posted_at": "2026-12-08T19:47:02+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1767,
-  "models_with_reference": 77
+  "listings_seen": 1768,
+  "models_with_reference": 75
  }
 }
