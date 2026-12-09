@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T11:08:00Z",
+ "generated_at": "2026-12-09T11:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 336,
-   "last_ok": "2026-12-09T11:08:00.658085+00:00"
+   "last_ok": "2026-12-09T11:38:00.644571+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 388,
-   "last_ok": "2026-12-09T11:08:00.658085+00:00"
+   "items": 397,
+   "last_ok": "2026-12-09T11:38:00.644571+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 17,
-   "last_ok": "2026-12-09T11:08:00.658085+00:00"
+   "items": 80,
+   "last_ok": "2026-12-09T11:38:00.644571+00:00"
   }
  },
  "watchlist": [
@@ -428,7 +428,7 @@
    "suspect": false,
    "merchant": "eBay · monsieurcyberman (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/143598474550?_skw=processeur&hash=item216f22d536:g:VLsAAeSwfr1rGOgV",
+   "url": "https://www.ebay.fr/itm/143598474550?_skw=processeur&hash=item216f22d536:g:YwUAAeSwZ15rGTyt",
    "posted_at": "2020-05-07T15:58:10+00:00"
   },
   {
@@ -466,21 +466,38 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
-   "title": "KIOXIA KBG40ZNS256G 256GB SSD interne M.2 NVMe PCIe HMB RoHS PC 0FWJTG",
-   "model": "SSD:NVMe-256Go",
+   "title": "Disc dur SSD SATA 2.5\" - 240GB PNY",
+   "model": "SSD:SATA-240Go",
    "category": "SSD",
    "condition": "used",
-   "price_eur": 21.5,
-   "shipping_eur": 3.47,
-   "effective_eur": 24.97,
-   "median_eur": 29.48,
+   "price_eur": 24.9,
+   "shipping_eur": 0.0,
+   "effective_eur": 24.9,
+   "median_eur": 29.41,
    "discount_pct": 15.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · pomartinet (100,0 %, 74 avis)",
+   "merchant": "eBay · recyclageinformatiquesologne (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307303657590?_skw=ssd&hash=item478cb9b076:g:-qcAAeSw995rCLLb",
-   "posted_at": "2026-11-26T22:30:52+00:00"
+   "url": "https://www.ebay.fr/itm/960290810646?_skw=ssd&hash=itemdf95caeb16:g:tHwAAeSwbthrGTw9",
+   "posted_at": "2026-12-09T11:32:48+00:00"
+  },
+  {
+   "title": "Samsung SSD interne M.2 256 Go noir interface M.2 MZ-JPV2560/0A3 655-1858D",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 22.26,
+   "shipping_eur": 2.78,
+   "effective_eur": 25.04,
+   "median_eur": 29.48,
+   "discount_pct": 15.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · boiteachiner (100,0 %, 241 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327454817829?_skw=ssd&hash=item4c3dd3fe25:g:cGYAAeSwX9pq94nW",
+   "posted_at": "2026-11-13T22:07:37+00:00"
   },
   {
    "title": "SSD WD Green 240 Go – SATA 2.5\"",
@@ -490,8 +507,8 @@
    "price_eur": 24.99,
    "shipping_eur": 0.0,
    "effective_eur": 24.99,
-   "median_eur": 29.43,
-   "discount_pct": 15.1,
+   "median_eur": 29.41,
+   "discount_pct": 15.0,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · refectio (pro)",
@@ -722,17 +739,10 @@
    "posted_at": "2026-12-08T19:37:22+00:00"
   },
   {
-   "title": "Micron 16Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
-   "price_raw": "69.24 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860216288159?_skw=ddr4&hash=itemc848e2e39f:g:kSkAAeSwOF1rDeeq",
-   "posted_at": "2026-12-08T20:03:39+00:00"
-  },
-  {
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "167.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE1KLEeXAUSLLZpwR9IlHqM%2Bd0tNWoJML7DsbWpLpq5M8yAI81erMQF3eyCGDloDBw9Vy34LzwW0DW8I2In9cl8WyL6vhwPYeChXnehE7cehFAdDRQ5CEdguY%2Flps4Nr5hEyHyyohxk2KDEjlFQDSJSw",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE2lqRH231RC7frYxEY5paAWkqn0aOLN7wO%2FQR35D4JNIzbrVpi6SD6q2X0xn%2B8ITZ6QuWho4AegKFHP0aF5OF%2FXce7X%2Bta73Jgo2RzjZ9Tkb76M0HqsvmI%2FeMptyI1Jlvr7ZZb5oMcQmwxqkLQxAf0Z",
    "posted_at": "2026-12-08T19:54:27+00:00"
   },
   {
@@ -788,7 +798,7 @@
    "title": "Processeur CPU AMD A6-8500 Series AD857BAGM23AB 3.50Ghz Socket AM4 Double Core",
    "price_raw": "13.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147145270055?_skw=processeur&hash=item22428aa327:g:wakAAeSwfV1rGOYe",
+   "url": "https://www.ebay.fr/itm/147145270055?_skw=processeur&hash=item22428aa327:g:o2UAAeSwogNrGTtV",
    "posted_at": "2026-02-09T14:14:19+00:00"
   },
   {
@@ -823,8 +833,15 @@
    "title": "Carte graphique ASUS ENGTX260 GL+ GeForce GTX 260 896 Mo PCIe double DVI",
    "price_raw": "23.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mPKtcGHzDoKhQZ7tZZcBiMDJpN6n%2BXkwvwDrnpoMK%2BktWbiQ1YPybIdIMg23tBlScapxsAg%2Fc5WEsbSC1oh6hobRsrH4V5EGE5JSZ%2BcOiI1K95C4qCIFu%2BfMy8OQ1p0tFyPI0gkzVFua2uQv9tKtKm6MjUdy4VwWpM5ahomw5IbV3xZwUxOhf6J8akKozczDGdcTMvjh5YKyFW2NnJYsmsmhGrts0uA4%2B1mkImhLCpf50P1M%2F8ktIOBKESMYHxliTjA%2B41YOUAt00zsEUv9xNaxYJYyQnO7T7xzrsUAm4yPw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mPKtcGHzDoKhQZ7tZZcBiMDJpN6n%2BXkwvwDrnpoMK%2BktWbiQ1YPybIdIMg23tBlScapxsAg%2Fc5WEsbSC1oh6hobRsrH4V5EGE5JSZ%2BcOiI1K95C4qCIFu%2BfMy8OQ1p0tF%2F4OYgAP%2FCnDUBqiDk7k4UGxJxbCwRwYfgx7BGsfpZUxVpFKqI%2F147vm9mf8wWDMWmL7WiQjNk0XRTQmUQaokVYCO0PT1ZyOKIZN9QFRVvTnB4UeNGao6buyQhRFUynC%2Fth5X1GcZA9XGk1QmJy9mim4gomNVmUNtwoh4MpnBKzw%3D%3D",
    "posted_at": "2026-12-08T15:34:58+00:00"
+  },
+  {
+   "title": "Processeur Intel Core i3-550 SLBUD LGA1156 3,20 GHz 2 cœurs",
+   "price_raw": "13.25 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287787297806?_skw=processeur&hash=item430175ac0e:g:evgAAeSwiwtpCePj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2%2F9jNX%2FqaMoXylsUXrQVmrZtxRl05pgL9iufNxkoACUhxtjKiSnZSZaGS5rVP2fZGmH4ljcWVSskmdc7%2BU2WSeeh3yJXrt4q8zz2JHyWpKgtSNJdKVJ%2BCfzmAwYe6h81n%2Bq%2B2GiJtrXnb%2F6QMACpUlty%2BMf39pxfISsVu%2FxUXVBBKRmsls1JZdJCobAfSUmEY4CylJuL5XuS459lWevsrwTiG8POJ%2BE7DsczpOytFIBYPCuvOP%2FnAIdYY%2B6wdMz6Xh42Uf7KLz3mlpRoActELdtcP%2BagtlTJ29EJas9k8Hg%3D%3D",
+   "posted_at": "2026-12-08T15:52:29+00:00"
   },
   {
    "title": "Alimentation ATX AcBel PC9045-ZA1G 330 W 24 broches PC de bureau",
@@ -870,7 +887,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1748,
-  "models_with_reference": 75
+  "listings_seen": 1750,
+  "models_with_reference": 77
  }
 }
