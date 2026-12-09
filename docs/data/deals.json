@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T10:38:00Z",
+ "generated_at": "2026-12-09T11:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 337,
-   "last_ok": "2026-12-09T10:38:00.656443+00:00"
+   "items": 336,
+   "last_ok": "2026-12-09T11:08:00.658085+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 394,
-   "last_ok": "2026-12-09T10:38:00.656443+00:00"
+   "items": 388,
+   "last_ok": "2026-12-09T11:08:00.658085+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-09T10:38:00.656443+00:00"
+   "items": 17,
+   "last_ok": "2026-12-09T11:08:00.658085+00:00"
   }
  },
  "watchlist": [
@@ -466,6 +466,23 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
+   "title": "KIOXIA KBG40ZNS256G 256GB SSD interne M.2 NVMe PCIe HMB RoHS PC 0FWJTG",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 3.47,
+   "effective_eur": 24.97,
+   "median_eur": 29.48,
+   "discount_pct": 15.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · pomartinet (100,0 %, 74 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307303657590?_skw=ssd&hash=item478cb9b076:g:-qcAAeSw995rCLLb",
+   "posted_at": "2026-11-26T22:30:52+00:00"
+  },
+  {
    "title": "SSD WD Green 240 Go – SATA 2.5\"",
    "model": "SSD:SATA-240Go",
    "category": "SSD",
@@ -481,23 +498,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/366866278165?_skw=ssd&hash=item556aef2715:g:NIsAAeSwPztrFvFZ",
    "posted_at": "2026-12-07T17:50:36+00:00"
-  },
-  {
-   "title": "Samsung SSD interne M.2 256 Go noir interface M.2 MZ-JPV2560/0A3 655-1858D",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 22.26,
-   "shipping_eur": 2.78,
-   "effective_eur": 25.04,
-   "median_eur": 29.48,
-   "discount_pct": 15.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · boiteachiner (100,0 %, 241 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327454817829?_skw=ssd&hash=item4c3dd3fe25:g:cGYAAeSwX9pq94nW",
-   "posted_at": "2026-11-13T22:07:37+00:00"
   },
   {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
@@ -603,13 +603,6 @@
    "posted_at": "2026-12-09T08:32:58+00:00"
   },
   {
-   "title": "Samsung 4Go DDR4 PC4-3200AA SO-DIMM 260 Pins PC portable M471A5244CB0-CWE",
-   "price_raw": "39.18 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307325850946?_skw=ddr4&hash=item478e0c5542:g:Y0MAAeSwy1drGRzZ&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mv82fmj1OSgNq9fSxWaPC8%2BJ4HITFkX5nZ0Ut8x8aiStxEvbwVo3AAOyVnQbfPwRAtVL3g%2BLmkyVdXxOdbwaWw6laFHlnVhQtTCtQlcrjsRFHaWz9ZzrYOdu%2B7uXtP9GHN6xFDDRysQRL7%2F5PT%2FSk1N31eBmLsLx9QXKYWmkRjROzwFXyUymy%2BcfdQ00obVlQGtxyV%2F9zdbQB339WS%2Bxz3nOLZsIxFyW1aT%2FRD50U7nmjV%2BqTlXvTYCnCZl4D4TCG9xzx3BjIcvN9IcquWEjnZ",
-   "posted_at": "2026-12-09T08:21:51+00:00"
-  },
-  {
    "title": "PC Portable 16\" MSI Stealth 16 AI+ B3WI-080FRY - OLED, Intel Core Ultra 9 386H, 32 Go RAM DDR5, RTX 5080, SSD 1 To",
    "price_raw": "3 999,99€",
    "source": "dealabs",
@@ -636,6 +629,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-blackgold-r7-7800x3d9070xt32go1to-3481612",
    "posted_at": "2026-12-09T05:32:31+00:00"
+  },
+  {
+   "title": "Carte graphique AMD Radeon R5 340 2Go GDDR3 DVI DisplayPort",
+   "price_raw": "22.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/394305616655?_skw=carte+graphique&hash=item5bce723b0f:g:A7UAAOSwPrxjWP~0",
+   "posted_at": "2022-10-26T15:40:26+00:00"
   },
   {
    "title": "Disque dur externe SSD Hikvision - 256 Go, USB 3.0",
@@ -722,10 +722,17 @@
    "posted_at": "2026-12-08T19:37:22+00:00"
   },
   {
+   "title": "Micron 16Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
+   "price_raw": "69.24 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860216288159?_skw=ddr4&hash=itemc848e2e39f:g:kSkAAeSwOF1rDeeq",
+   "posted_at": "2026-12-08T20:03:39+00:00"
+  },
+  {
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "167.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE13oLZkSOBMWwoGlztQC54yq%2Bu1Mrmrgovfv3wXStutZeIYJmSe3OVfpPiZfTUjuTBzShVIeRXjWnnyRz8nuEojPBYRPRY9fqYjb8Qe3c9GRTygeYYwDYFF7kS2TZHRiFzSPRQLJIqyyJC97qqeYkjE",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE1KLEeXAUSLLZpwR9IlHqM%2Bd0tNWoJML7DsbWpLpq5M8yAI81erMQF3eyCGDloDBw9Vy34LzwW0DW8I2In9cl8WyL6vhwPYeChXnehE7cehFAdDRQ5CEdguY%2Flps4Nr5hEyHyyohxk2KDEjlFQDSJSw",
    "posted_at": "2026-12-08T19:54:27+00:00"
   },
   {
@@ -816,7 +823,7 @@
    "title": "Carte graphique ASUS ENGTX260 GL+ GeForce GTX 260 896 Mo PCIe double DVI",
    "price_raw": "23.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mPKtcGHzDoKhQZ7tZZcBiMDJpN6n%2BXkwvwDrnpoMK%2BktWbiQ1YPybIdIMg23tBlScapxsAg%2Fc5WEsbSC1oh6hobRsrH4V5EGE5JSZ%2BcOiI1K95C4qCIFu%2BfMy8OQ1p0tHXbE%2FVfAOzh%2BLhRo2QzWep7KOoxjhHJEUo5Q4ERsKQKisGUxq32aku6Mx13RGJdaAHt%2FQxeY%2BTAw9wCW%2FUUj4xLhg%2FWNP%2FyLrQLvgK5lCpG1Me3N5R2oHWp%2BrfnwCC6XQX1iF2uTwCJPu89I6xJJrQUlQNewSwoylZ7hM7OtjZzg%3D%3D",
+   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mPKtcGHzDoKhQZ7tZZcBiMDJpN6n%2BXkwvwDrnpoMK%2BktWbiQ1YPybIdIMg23tBlScapxsAg%2Fc5WEsbSC1oh6hobRsrH4V5EGE5JSZ%2BcOiI1K95C4qCIFu%2BfMy8OQ1p0tFyPI0gkzVFua2uQv9tKtKm6MjUdy4VwWpM5ahomw5IbV3xZwUxOhf6J8akKozczDGdcTMvjh5YKyFW2NnJYsmsmhGrts0uA4%2B1mkImhLCpf50P1M%2F8ktIOBKESMYHxliTjA%2B41YOUAt00zsEUv9xNaxYJYyQnO7T7xzrsUAm4yPw%3D%3D",
    "posted_at": "2026-12-08T15:34:58+00:00"
   },
   {
@@ -860,17 +867,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/via-scalapay-tablette-112-xiaomi-pad-8-pro-8-256-go-version-globale-entrepot-france-3481188",
    "posted_at": "2026-12-08T14:18:03+00:00"
-  },
-  {
-   "title": "Imprimante 3D ANYCUBIC Kobra 3 Max Combo - Vitesse 600 mm/s, Impression 420 × 420 × 500 mm",
-   "price_raw": "369€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-3d-anycubic-kobra-3-max-combo-vitesse-600-mms-impression-420-420-500-mm-3481135",
-   "posted_at": "2026-12-08T13:06:31+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1749,
-  "models_with_reference": 76
+  "listings_seen": 1748,
+  "models_with_reference": 75
  }
 }
