@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T10:08:00Z",
+ "generated_at": "2026-12-09T10:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 337,
-   "last_ok": "2026-12-09T10:08:00.682388+00:00"
+   "last_ok": "2026-12-09T10:38:00.656443+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 391,
-   "last_ok": "2026-12-09T10:08:00.682388+00:00"
+   "items": 394,
+   "last_ok": "2026-12-09T10:38:00.656443+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 5,
-   "last_ok": "2026-12-09T10:08:00.682388+00:00"
+   "items": 80,
+   "last_ok": "2026-12-09T10:38:00.656443+00:00"
   }
  },
  "watchlist": [
@@ -466,23 +466,6 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
-   "title": "KIOXIA KBG40ZNS256G 256GB SSD interne M.2 NVMe PCIe HMB RoHS PC 0FWJTG",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 21.5,
-   "shipping_eur": 3.47,
-   "effective_eur": 24.97,
-   "median_eur": 29.48,
-   "discount_pct": 15.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · pomartinet (100,0 %, 74 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307303657590?_skw=ssd&hash=item478cb9b076:g:-qcAAeSw995rCLLb",
-   "posted_at": "2026-11-26T22:30:52+00:00"
-  },
-  {
    "title": "SSD WD Green 240 Go – SATA 2.5\"",
    "model": "SSD:SATA-240Go",
    "category": "SSD",
@@ -498,6 +481,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/366866278165?_skw=ssd&hash=item556aef2715:g:NIsAAeSwPztrFvFZ",
    "posted_at": "2026-12-07T17:50:36+00:00"
+  },
+  {
+   "title": "Samsung SSD interne M.2 256 Go noir interface M.2 MZ-JPV2560/0A3 655-1858D",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 22.26,
+   "shipping_eur": 2.78,
+   "effective_eur": 25.04,
+   "median_eur": 29.48,
+   "discount_pct": 15.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · boiteachiner (100,0 %, 241 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327454817829?_skw=ssd&hash=item4c3dd3fe25:g:cGYAAeSwX9pq94nW",
+   "posted_at": "2026-11-13T22:07:37+00:00"
   },
   {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
@@ -518,6 +518,34 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Tablette 8.7\" Samsung Galaxy Tab A11 Wi-Fi 4 + 64 Go - Helio G99, 90 Hz, 5100 mAh, microSD jusqu'à 2 To",
+   "price_raw": "97,41€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-87-samsung-galaxy-tab-a11-wi-fi-4-64-go-helio-g99-90-hz-5100-mah-microsd-jusqua-2-to-3481828",
+   "posted_at": "2026-12-09T10:30:18+00:00"
+  },
+  {
+   "title": "Souris gaming sans fil Razer Viper V3 Pro SE - 54 g, capteur 35K DPI, noire",
+   "price_raw": "66,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/souris-gaming-sans-fil-razer-viper-v3-pro-se-54-g-capteur-35k-dpi-noire-3481817",
+   "posted_at": "2026-12-09T10:22:20+00:00"
+  },
+  {
+   "title": "PC Portable 16\" Gigabyte Gaming A16 QHD+ 165 Hz - 2560 x 1600, Intel Core Ultra 9 185H, GeForce RTX 5070, 16 Go DDR5, SSD 1 To",
+   "price_raw": "1 599,95€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-gaming-gigabyte-gaming-a16-16-qhd-165-hz-2560-x-1600-intel-core-ultra-9-185h-geforce-rtx-5070-16-go-ddr5-ssd-1-to-3481808",
+   "posted_at": "2026-12-09T10:09:44+00:00"
+  },
+  {
+   "title": "MSI NVIDIA GeForce GTX 1070 Ti Carte graphique PCIe double ventilateur",
+   "price_raw": "78.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/900157490177?_skw=carte+graphique&hash=itemd195914401:g:OEMAAeSw54prGSo~",
+   "posted_at": "2026-12-09T10:16:30+00:00"
+  },
   {
    "title": "Routeur Huawei WiFi BE3 Pro - Wi-Fi 7, Double Bande 3,6 Gbit/s",
    "price_raw": "54,99€",
@@ -578,7 +606,7 @@
    "title": "Samsung 4Go DDR4 PC4-3200AA SO-DIMM 260 Pins PC portable M471A5244CB0-CWE",
    "price_raw": "39.18 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307325850946?_skw=ddr4&hash=item478e0c5542:g:Y0MAAeSwy1drGRzZ",
+   "url": "https://www.ebay.fr/itm/307325850946?_skw=ddr4&hash=item478e0c5542:g:Y0MAAeSwy1drGRzZ&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mv82fmj1OSgNq9fSxWaPC8%2BJ4HITFkX5nZ0Ut8x8aiStxEvbwVo3AAOyVnQbfPwRAtVL3g%2BLmkyVdXxOdbwaWw6laFHlnVhQtTCtQlcrjsRFHaWz9ZzrYOdu%2B7uXtP9GHN6xFDDRysQRL7%2F5PT%2FSk1N31eBmLsLx9QXKYWmkRjROzwFXyUymy%2BcfdQ00obVlQGtxyV%2F9zdbQB339WS%2Bxz3nOLZsIxFyW1aT%2FRD50U7nmjV%2BqTlXvTYCnCZl4D4TCG9xzx3BjIcvN9IcquWEjnZ",
    "posted_at": "2026-12-09T08:21:51+00:00"
   },
   {
@@ -694,17 +722,10 @@
    "posted_at": "2026-12-08T19:37:22+00:00"
   },
   {
-   "title": "Micron 16Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
-   "price_raw": "69.24 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860216288159?_skw=ddr4&hash=itemc848e2e39f:g:kSkAAeSwOF1rDeeq",
-   "posted_at": "2026-12-08T20:03:39+00:00"
-  },
-  {
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "167.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE0ka%2FklgAgsUSNzOuRDliJQPuNAvnRLwuvOEqNiQGWf3j3Nz22LgJ7%2FixCYku0ecpPphc1zjtG6p9PvZIaYKE%2BUj%2FWyUVcL7%2Bnzw8cQYkpvQMZu18V3noj22rfKualkMuWX2sjtKN7eoOiegHVQHZz3",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE13oLZkSOBMWwoGlztQC54yq%2Bu1Mrmrgovfv3wXStutZeIYJmSe3OVfpPiZfTUjuTBzShVIeRXjWnnyRz8nuEojPBYRPRY9fqYjb8Qe3c9GRTygeYYwDYFF7kS2TZHRiFzSPRQLJIqyyJC97qqeYkjE",
    "posted_at": "2026-12-08T19:54:27+00:00"
   },
   {
@@ -792,11 +813,11 @@
    "posted_at": "2026-12-08T16:21:30+00:00"
   },
   {
-   "title": "Processeur Intel Core i3-550 SLBUD LGA1156 3,20 GHz 2 cœurs",
-   "price_raw": "13.25 EUR",
+   "title": "Carte graphique ASUS ENGTX260 GL+ GeForce GTX 260 896 Mo PCIe double DVI",
+   "price_raw": "23.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787297806?_skw=processeur&hash=item430175ac0e:g:evgAAeSwiwtpCePj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2%2F9jNX%2FqaMoXylsUXrQVmrZtxRl05pgL9iufNxkoACUhxtjKiSnZSZaGS5rVP2fZGmH4ljcWVSskmdc7%2BU2WSeeh3yJXrt4q8zz2JHyWpKgtSNJdKVJ%2BCfzmAwYe6h83gMjj0YQ8D%2BkgIJcQ3%2BjaTcNJW46xJYnS6s1rkzikJpUv0nkfO4U6yQdWoPxreEBQu31jQjGoiIM36zv17hODkYxMq6Xxy%2FOadlvBZeFzDt0lmDI4wAOEax%2F17IEKODyhOP%2BjOsnb9Jh9XW9s9scEPbGfqiWFCa7sNRvEakNQMig%3D%3D",
-   "posted_at": "2026-12-08T15:52:29+00:00"
+   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mPKtcGHzDoKhQZ7tZZcBiMDJpN6n%2BXkwvwDrnpoMK%2BktWbiQ1YPybIdIMg23tBlScapxsAg%2Fc5WEsbSC1oh6hobRsrH4V5EGE5JSZ%2BcOiI1K95C4qCIFu%2BfMy8OQ1p0tHXbE%2FVfAOzh%2BLhRo2QzWep7KOoxjhHJEUo5Q4ERsKQKisGUxq32aku6Mx13RGJdaAHt%2FQxeY%2BTAw9wCW%2FUUj4xLhg%2FWNP%2FyLrQLvgK5lCpG1Me3N5R2oHWp%2BrfnwCC6XQX1iF2uTwCJPu89I6xJJrQUlQNewSwoylZ7hM7OtjZzg%3D%3D",
+   "posted_at": "2026-12-08T15:34:58+00:00"
   },
   {
    "title": "Alimentation ATX AcBel PC9045-ZA1G 330 W 24 broches PC de bureau",
@@ -846,31 +867,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/imprimante-3d-anycubic-kobra-3-max-combo-vitesse-600-mms-impression-420-420-500-mm-3481135",
    "posted_at": "2026-12-08T13:06:31+00:00"
-  },
-  {
-   "title": "Écran PC HP LA1951G 19\" 1280 x 1024 occasion",
-   "price_raw": "54.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001449?_skw=%C3%A9cran+pc&hash=item4e72d4db29:g:LKUAAeSw~RdrGQWM",
-   "posted_at": "2026-12-08T12:20:50+00:00"
-  },
-  {
-   "title": "Écran PC Samsung S19C450BW 19\" 1440 x 900 occasion",
-   "price_raw": "71.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001455?_skw=%C3%A9cran+pc&hash=item4e72d4db2f:g:hVsAAeSw5T5rGQXz",
-   "posted_at": "2026-12-08T12:20:50+00:00"
-  },
-  {
-   "title": "Écran PC Dell P2412H 24\" 1920 x 1080 occasion",
-   "price_raw": "100.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001464?_skw=%C3%A9cran+pc&hash=item4e72d4db38:g:984AAeSwhgtrGQeN",
-   "posted_at": "2026-12-08T12:20:50+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1745,
-  "models_with_reference": 75
+  "listings_seen": 1749,
+  "models_with_reference": 76
  }
 }
