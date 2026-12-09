@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T23:08:00Z",
+ "generated_at": "2026-12-09T23:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 338,
-   "last_ok": "2026-12-09T23:08:00.631897+00:00"
+   "last_ok": "2026-12-09T23:38:00.623904+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 378,
-   "last_ok": "2026-12-09T23:08:00.631897+00:00"
+   "items": 384,
+   "last_ok": "2026-12-09T23:38:00.623904+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-09T23:08:00.631897+00:00"
+   "items": 17,
+   "last_ok": "2026-12-09T23:38:00.623904+00:00"
   }
  },
  "watchlist": [
@@ -141,6 +141,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-interne-m2-nvme-cusu-cv3500q-1-to-via-scalapay-3480461?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=ssd-interne-m2-nvme-cusu-cv3500q-1-to-via-scalapay-3480461",
    "posted_at": "2026-12-07T16:02:33+00:00"
+  },
+  {
+   "title": "Disc dur SSD SATA 2.5\" - 120 GB - KINGSTON",
+   "model": "SSD:SATA-120Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 14.9,
+   "shipping_eur": 0.0,
+   "effective_eur": 14.9,
+   "median_eur": 23.79,
+   "discount_pct": 37.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · recyclageinformatiquesologne (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960292278707?_skw=ssd&hash=itemdf95e151b3:g:Z0YAAeSwHaZrGbyQ",
+   "posted_at": "2026-12-09T20:40:10+00:00"
   },
   {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
@@ -398,23 +415,6 @@
    "posted_at": "2026-11-20T13:57:09+00:00"
   },
   {
-   "title": "Processeur CPU Intel Core I3-4160 3.6Ghz 3Mo 5GT/s LGA1150 Dual Core SR1PK",
-   "model": "CPU:Core i3-4160",
-   "category": "CPU",
-   "condition": "used",
-   "price_eur": 14.95,
-   "shipping_eur": 0.0,
-   "effective_eur": 14.95,
-   "median_eur": 18.0,
-   "discount_pct": 16.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · monsieurcyberman (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/143598474550?_skw=processeur&hash=item216f22d536:g:FsoAAeSwDbtrGZFC",
-   "posted_at": "2020-05-07T15:58:10+00:00"
-  },
-  {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
    "model": "GPU:RTX 4070 Super",
    "category": "GPU",
@@ -433,6 +433,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Lot 2x8 Go (16 Go) RAM DDR4 3200 SODIMM portable – Micron + Samsung",
+   "price_raw": "57.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a",
+   "posted_at": "2026-12-09T23:08:24+00:00"
+  },
   {
    "title": "Visiophone filaire Ezviz CP7 - 2K, Interphone Video, Moniteur tactile 7\" (Vendeurs Tiers)",
    "price_raw": "199,99€",
@@ -775,17 +782,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/imprimante-3d-multicolore-anycubic-kobra-x-combo-avec-ace-2-pro-4-couleurs-jusqua-19-600-mms-260x260x260-mm-3481746",
    "posted_at": "2026-12-09T08:54:40+00:00"
-  },
-  {
-   "title": "Imprimante 3D Flashforge Creator 5 Pro - 4 Têtes, CoreXY, Boîtier Fermé, 256x256x256mm (Via Coupon)",
-   "price_raw": "629€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-3d-flashforge-creator-5-pro-4-tetes-corexy-boitier-ferme-256x256x256-mm-via-bon-de-70eur-3481742",
-   "posted_at": "2026-12-09T08:49:57+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1766,
+  "listings_seen": 1763,
   "models_with_reference": 80
  }
 }
