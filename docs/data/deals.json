@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T01:08:00Z",
+ "generated_at": "2026-12-09T01:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 337,
-   "last_ok": "2026-12-09T01:08:00.628157+00:00"
+   "last_ok": "2026-12-09T01:38:00.629282+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 397,
-   "last_ok": "2026-12-09T01:08:00.628157+00:00"
+   "items": 396,
+   "last_ok": "2026-12-09T01:38:00.629282+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 63,
-   "last_ok": "2026-12-09T01:08:00.628157+00:00"
+   "items": 79,
+   "last_ok": "2026-12-09T01:38:00.629282+00:00"
   }
  },
  "watchlist": [
@@ -40,6 +40,23 @@
   }
  ],
  "opportunities": [
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 29.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 29.99,
+   "median_eur": 95.64,
+   "discount_pct": 68.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
+  },
   {
    "title": "Carte mère Gigabyte B860M E - Micro-ATX, Socket LGA 1851, Intel Core Ultra Série 2, DDR5 8800 MHz (OC), 2× M.2 PCIe 4.0",
    "model": "MB:B860",
@@ -644,7 +661,7 @@
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "167.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE0rqvFTfqioNsCDoFdz8PJ%2Bc2LGpK1cytgP38KgOywzmKqPKF6lmkcxOpIC8QC2hrwxMVnxgZS%2BnV99noJTfoLmECLFzjcAqfQ%2FAXEB606clFizTndhSrZFdSSi3ol7mYhaj7jkV5ITb84Urd4lc0UP",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE0%2BLMemfObkQVj5Bieuen%2FMF0YJ%2FFL7Z04irlSBueqI3mb3fTVznNaUBbU7cxQxkdzgjJe6iMm%2FUqa76bZ0TFauLap2XJscIJgRzkQYDMO581b44k25pFVwzLYVOyrhn3ri0Sewu73LjZzv7IqrRw4B",
    "posted_at": "2026-12-08T19:54:27+00:00"
   },
   {
@@ -840,14 +857,14 @@
    "title": "Écran PC HP LA1956X 19\" 1280 x 1024 occasion",
    "price_raw": "54.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001451?_skw=%C3%A9cran+pc&hash=item4e72d4db2b:i:336934001451",
+   "url": "https://www.ebay.fr/itm/336934001451?_skw=%C3%A9cran+pc&hash=item4e72d4db2b:g:yFMAAeSw9PBrGKoi",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
    "title": "Écran PC Dell E228WFPC 23\" 1920 x 1080 occasion",
    "price_raw": "88.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001458?_skw=%C3%A9cran+pc&hash=item4e72d4db32:i:336934001458",
+   "url": "https://www.ebay.fr/itm/336934001458?_skw=%C3%A9cran+pc&hash=item4e72d4db32:g:~tIAAeSwNjFrGKng",
    "posted_at": "2026-12-08T12:20:50+00:00"
   },
   {
@@ -887,7 +904,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1758,
-  "models_with_reference": 78
+  "listings_seen": 1757,
+  "models_with_reference": 79
  }
 }
