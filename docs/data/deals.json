@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T15:08:00Z",
+ "generated_at": "2026-12-09T15:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 339,
-   "last_ok": "2026-12-09T15:08:00.674097+00:00"
+   "items": 340,
+   "last_ok": "2026-12-09T15:38:00.676880+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 390,
-   "last_ok": "2026-12-09T15:08:00.674097+00:00"
+   "items": 393,
+   "last_ok": "2026-12-09T15:38:00.676880+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 78,
-   "last_ok": "2026-12-09T15:08:00.674097+00:00"
+   "items": 5,
+   "last_ok": "2026-12-09T15:38:00.676880+00:00"
   }
  },
  "watchlist": [
@@ -449,6 +449,23 @@
    "posted_at": "2026-11-20T13:57:09+00:00"
   },
   {
+   "title": "RAM ADATA – 8 Go DDR4 2400 MHz",
+   "model": "RAM:DDR4-8Go-2400",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 22.99,
+   "shipping_eur": 4.99,
+   "effective_eur": 27.98,
+   "median_eur": 33.92,
+   "discount_pct": 17.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · l.etre.elu (100,0 %, 537 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880192516683?_skw=ddr4&hash=itemccef8ff24b:g:l0MAAeSwJ2prGXF4",
+   "posted_at": "2026-12-09T15:20:04+00:00"
+  },
+  {
    "title": "Processeur CPU Intel Core I3-4160 3.6Ghz 3Mo 5GT/s LGA1150 Dual Core SR1PK",
    "model": "CPU:Core i3-4160",
    "category": "CPU",
@@ -464,23 +481,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/143598474550?_skw=processeur&hash=item216f22d536:g:YwUAAeSwZ15rGTyt",
    "posted_at": "2020-05-07T15:58:10+00:00"
-  },
-  {
-   "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
-   "model": "RAM:DDR4-8Go-2400",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 26.7,
-   "shipping_eur": 2.78,
-   "effective_eur": 29.48,
-   "median_eur": 35.0,
-   "discount_pct": 15.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 132 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
-   "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
@@ -501,6 +501,55 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Kit Mémoire RAM Juhor DDR4 - 16Go",
+   "price_raw": "88,30€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/memoire-ram-juhor-16-go-1-16-go-ddr4-ddr5-selon-variante-3482093",
+   "posted_at": "2026-12-09T15:24:03+00:00"
+  },
+  {
+   "title": "Ecran PC Asus Rog Strix XG27AQWMG-R - OLED, 2560 x 1440",
+   "price_raw": "442,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ecran-asus-rog-strix-xg27aqwmg-r-3482090",
+   "posted_at": "2026-12-09T15:22:27+00:00"
+  },
+  {
+   "title": "Routeur GL.iNet GL-BE9300 Flint 3 - Wi-FI 7 Tri-Bande, 5 x 2,5G, OpenVPN (Vendeur Tiers)",
+   "price_raw": "167,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/routeur-glinet-gl-be9300-flint-3-wi-fi-7-tri-bande-5-x-25g-openvpn-vendeur-tiers-3482078",
+   "posted_at": "2026-12-09T15:16:46+00:00"
+  },
+  {
+   "title": "PC fixe Apple Mac Mini 2026 - Puce M6, CPU 12cœurs, GPU 12cœurs, 16 Go Ram, 256 Go SSD",
+   "price_raw": "864€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-fixe-apple-mac-mini-2026-puce-m6-cpu-12coeursgpu-12coeurs-16-go-ram-256-go-ssd-3482077",
+   "posted_at": "2026-12-09T15:15:43+00:00"
+  },
+  {
+   "title": "Routeur de voyage GL.iNet GL-BE3600 - Wi-Fi 7, OpenVPN (Vendeur Tiers)",
+   "price_raw": "125,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/routeur-de-voyage-glinet-gl-be3600-wi-fi-7-openvpn-vendeur-tiers-3482063",
+   "posted_at": "2026-12-09T15:06:27+00:00"
+  },
+  {
+   "title": "Intel Xeon E5520 SLBFD 2,26 GHz LGA1366 – Processeur 4 cœurs 8 Mo",
+   "price_raw": "12.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287789355736?_skw=processeur&hash=item43019512d8:g:uGIAAeSwqPprGXQr",
+   "posted_at": "2026-12-09T15:31:23+00:00"
+  },
+  {
+   "title": "Carte Mère HP 255 G6 LA-E841P 925258-601 AMD A6-9220 + Ventilateur + WiFi Testée",
+   "price_raw": "47.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801023396204?_skw=carte+m%C3%A8re&hash=itemba80b7096c:g:Z7cAAeSw2GxrGWtH",
+   "posted_at": "2026-12-09T15:07:46+00:00"
+  },
   {
    "title": "Routeur Wi-FI 7 Voyage Bi-Bande GL.iNet GL-MT3600BE Beryl 7 (Vendeur tiers)",
    "price_raw": "100,49€",
@@ -789,13 +838,6 @@
    "posted_at": "2026-12-08T20:17:05+00:00"
   },
   {
-   "title": "Samsung 16Go DDR4 2666MHz SO-DIMM PC4-2666V 2Rx8 RAM PC Portable",
-   "price_raw": "69.24 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860216302218?_skw=ddr4&hash=itemc848e31a8a:g:c7AAAeSw00FrGGQB",
-   "posted_at": "2026-12-08T20:11:36+00:00"
-  },
-  {
    "title": "Asus ROG Cronox Boîtier PC E-ATX Panoramique LCD Blanc",
    "price_raw": "749.00 EUR",
    "source": "ebay",
@@ -808,52 +850,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/cartes-cadeaux-kobo-50eur-3481427",
    "posted_at": "2026-12-08T19:47:02+00:00"
-  },
-  {
-   "title": "Tablette 12.2\" TCL Tab A1 Plus NXTPAPER - Android, 2.4K 120 Hz 3:2, 6 Go / 256 Go, Batterie 10 000 mAh, 4 HP, IA",
-   "price_raw": "299,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-android-tcl-tab-a1-plus-nxtpaper-ecran-122-24k-120-hz-32-6-go-256-go-batterie-10-000-mah-4-hp-ia-3481422",
-   "posted_at": "2026-12-08T19:37:22+00:00"
-  },
-  {
-   "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
-   "price_raw": "167.10 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE0clRAy4OnCfv6S0u8cHC3FAP0r3j2ur%2BW5zVkjOcZ9WYHsgfbKUwqBAQXV28lDBlnaSsxyhLQErDCe41U2CpPThZvm3sJzZYFhiPR7%2BBukxv0X%2B5qvNI1InhA1TeRuCeH%2BkGMoTSa0xZHowxm1BMpx",
-   "posted_at": "2026-12-08T19:54:27+00:00"
-  },
-  {
-   "title": "Tablette 11,5\" Bloc-Notes Numérique TCL Note A1 Nxtpaper 120 Hz + Stylet T-Pen Pro & Étui Flip - Écriture Papier, Outils IA",
-   "price_raw": "427,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-bloc-notes-numerique-tcl-note-a1-115-nxtpaper-120-hz-stylet-t-pen-pro-etui-flip-ecriture-papier-outils-ia-3481419",
-   "posted_at": "2026-12-08T19:31:29+00:00"
-  },
-  {
-   "title": "Imprimante multifonctions jet d'encre Canon TS7550i",
-   "price_raw": "64,90€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-multifonctions-jet-dencre-canon-ts7550i-3481412",
-   "posted_at": "2026-12-08T19:23:09+00:00"
-  },
-  {
-   "title": "Boîtier PC tour moyenne Jonsbo TK-2 2.0, verre trempé Blanc",
-   "price_raw": "80,57€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/boitier-tour-moyenne-jonsbo-tk-2-20-verre-trempe-blanc-3481388",
-   "posted_at": "2026-12-08T18:38:54+00:00"
-  },
-  {
-   "title": "Samsung 16Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
-   "price_raw": "71.32 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860216127657?_skw=ddr4&hash=itemc848e070a9:g:oyQAAeSwnsNqlBeO",
-   "posted_at": "2026-12-08T19:02:31+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1759,
+  "listings_seen": 1767,
   "models_with_reference": 77
  }
 }
