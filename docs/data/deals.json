@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T09:08:00Z",
+ "generated_at": "2026-12-09T09:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 336,
-   "last_ok": "2026-12-09T09:08:00.654653+00:00"
+   "last_ok": "2026-12-09T09:38:00.682281+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 395,
-   "last_ok": "2026-12-09T09:08:00.654653+00:00"
+   "last_ok": "2026-12-09T09:38:00.682281+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 5,
-   "last_ok": "2026-12-09T09:08:00.654653+00:00"
+   "items": 4,
+   "last_ok": "2026-12-09T09:38:00.682281+00:00"
   }
  },
  "watchlist": [
@@ -262,6 +262,23 @@
    "posted_at": "2026-12-05T01:45:21+00:00"
   },
   {
+   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
+   "model": "RAM:DDR5-32Go-6000",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 369.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 369.99,
+   "median_eur": 504.1,
+   "discount_pct": 26.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · dr.click_34 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
+   "posted_at": "2026-10-14T12:03:59+00:00"
+  },
+  {
    "title": "SSD interne 1 To Netac NV3000 - M.2 2280 NVMe PCIe 3.0 x4, jusqu'à 3100 Mo/s, dissipateur graphène",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -381,23 +398,6 @@
    "posted_at": "2026-12-08T15:45:35+00:00"
   },
   {
-   "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
-   "model": "MB:B450",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 53.24,
-   "shipping_eur": 0.0,
-   "effective_eur": 53.24,
-   "median_eur": 68.44,
-   "discount_pct": 22.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · alpha38 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960231379225?_skw=carte+m%C3%A8re&hash=itemdf92401119:g:WF0AAeSwxIZrF-au",
-   "posted_at": "2026-11-22T22:16:21+00:00"
-  },
-  {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
    "model": "MB:B550",
    "category": "MB",
@@ -483,23 +483,6 @@
    "posted_at": "2026-12-07T17:50:36+00:00"
   },
   {
-   "title": "SSD Kingston SA400S37/ 240 Go – SATA 2.5\"",
-   "model": "SSD:SATA-240Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 24.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 24.99,
-   "median_eur": 29.43,
-   "discount_pct": 15.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · refectio (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366866267967?_skw=ssd&hash=item556aeeff3f:g:th0AAeSwdHFrFu-L",
-   "posted_at": "2026-12-07T17:44:07+00:00"
-  },
-  {
    "title": "Samsung SSD interne M.2 256 Go noir interface M.2 MZ-JPV2560/0A3 655-1858D",
    "model": "SSD:NVMe-256Go",
    "category": "SSD",
@@ -553,6 +536,20 @@
  ],
  "unclassified": [
   {
+   "title": "Dell P2217H Écran PC  22\" Full HD IPS – HDMI / Dp / VGA / USB – Pied Réglable A",
+   "price_raw": "69.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287788893382?_skw=%C3%A9cran+pc&hash=item43018e04c6:g:EvcAAeSw3mlqZ2I-",
+   "posted_at": "2026-12-09T09:14:13+00:00"
+  },
+  {
+   "title": "Rii RT518 Mini clavier AZERTY rétroéclairé sans fil avec pavé tactile noir",
+   "price_raw": "11.19 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860217928984?_skw=clavier&hash=itemc848fbed18:g:dDAAAeSw~w5rGR6D",
+   "posted_at": "2026-12-09T09:27:26+00:00"
+  },
+  {
    "title": "Imprimante 3D Multicolore Anycubic Kobra X Combo - avec Ace 2 Pro, 4 Couleurs, 600mm/s, 260x260x260mm",
    "price_raw": "399€",
    "source": "dealabs",
@@ -575,9 +572,9 @@
   },
   {
    "title": "Samsung 4Go DDR4 PC4-3200AA SO-DIMM 260 Pins PC portable M471A5244CB0-CWE",
-   "price_raw": "54.33 EUR",
+   "price_raw": "39.18 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307325850946?_skw=ddr4&hash=item478e0c5542:g:KpQAAeSwuyBrGQ-K",
+   "url": "https://www.ebay.fr/itm/307325850946?_skw=ddr4&hash=item478e0c5542:g:Y0MAAeSwy1drGRzZ",
    "posted_at": "2026-12-09T08:21:51+00:00"
   },
   {
@@ -717,7 +714,7 @@
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "167.10 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE2sZXQ8GXC841QkEOdHCxvpYayb%2BCnN%2Bgc0loGcAN2GV7LuwfjBj2kjivipzuLEyVJbS5Ud7aBxgOOrhgWrh5lW%2FvJbXD%2Ft1NE0s2NT%2B2eepXgL6bUADcRpVUzS4x9LIGLsVfWH8C80Nu6ycQ0gd7k3",
+   "url": "https://www.ebay.fr/itm/287787691924?_skw=ddr4&hash=item43017baf94:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kxVfSIavhOS7U9fEHF4Hz0M2K2boDF9r7WuzDo1432Ah5plmAnxKIaX9z2UXe41Ue6XhALwfQg9%2F4Hj%2FAbzobqEehNM1AoHvcDhySNI1f0u%2FQQO0Qvx20RPEckYkEZ%2BE2n01VZb7tqiUM06cC48IgOtRwbqs9xPd2SHLCh%2B%2FOCBc4R7Qm20p9gxf4cMHz8HxAK6E8%2FOj7nDJMWuqbviX5KBbD34EIvOSQF%2FgJhMZ80sHMttUSx0auHj5eTcBHiZjGgVg6A%2B2Nzj7tqnOOKeuO0",
    "posted_at": "2026-12-08T19:54:27+00:00"
   },
   {
@@ -808,14 +805,14 @@
    "title": "Carte graphique ASUS ENGTX260 GL+ GeForce GTX 260 896 Mo PCIe double DVI",
    "price_raw": "23.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mPKtcGHzDoKhQZ7tZZcBiMDJpN6n%2BXkwvwDrnpoMK%2BktWbiQ1YPybIdIMg23tBlScapxsAg%2Fc5WEsbSC1oh6hobRsrH4V5EGE5JSZ%2BcOiI1K95C4qCIFu%2BfMy8OQ1p0tFufGwCZdbTpRsLwdzfxHEJKFpSzQOfNzI%2FgolEMwAo%2BfpOJkI17DREf9F3BeW0jkvkxAmpNSdN9U3WdGFZ9myLyD%2BbIneEABZ%2Bb9Hkk5xCnx%2B%2FQuvAWfQDSXJi6u4WxBRuBkzKp1TVd4fga1caeh%2BuPjKdRlz52h23kth4Uy1t1g%3D%3D",
+   "url": "https://www.ebay.fr/itm/287787277846?_skw=carte+graphique&hash=item4301755e16:g:gTkAAeSwMSdrGCOQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mPKtcGHzDoKhQZ7tZZcBiMDJpN6n%2BXkwvwDrnpoMK%2BktWbiQ1YPybIdIMg23tBlScapxsAg%2Fc5WEsbSC1oh6hobRsrH4V5EGE5JSZ%2BcOiI1K95C4qCIFu%2BfMy8OQ1p0tFq%2FKWOJvSnHeUNsjl1yx4o1slpn5Joxoz%2BrCKWzU9rJUwF2TpFCtl%2FLd9wK2j2dKKqgi%2B84kfiyLUf8aWAwUvDFczDRJ%2Fh2our7S%2BprULa0Vveqp0Hno%2BjGWsWkg0Rklr2i%2FtJ33DwgSZmuB8VCpvOYkUe4Mfewx5d6wWtwHpBTg%3D%3D",
    "posted_at": "2026-12-08T15:34:58+00:00"
   },
   {
    "title": "Processeur Intel Core i3-550 SLBUD LGA1156 3,20 GHz 2 cœurs",
    "price_raw": "13.25 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287787297806?_skw=processeur&hash=item430175ac0e:g:evgAAeSwiwtpCePj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2%2F9jNX%2FqaMoXylsUXrQVmrZtxRl05pgL9iufNxkoACUhxtjKiSnZSZaGS5rVP2fZGmH4ljcWVSskmdc7%2BU2WSeeh3yJXrt4q8zz2JHyWpKgtSNJdKVJ%2BCfzmAwYe6h82RJFMyQrnKvRTLPIN%2BL%2B0QRsiK8leTNTD7NXSJvlcJtov%2BZ3T%2BbDeyWZ4MTosS%2Fs4%2FT4bgu4GCWPqJ7j4mVnf8GI7AJKzQ9ZYxAx%2F8miyfu1fhWqR9YO3Z8IbVD9eYQpQS5ZNjitsSrHW7092mDLpFBIBtlRp4%2FhbZ34idXhNbfg%3D%3D",
+   "url": "https://www.ebay.fr/itm/287787297806?_skw=processeur&hash=item430175ac0e:g:evgAAeSwiwtpCePj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2%2F9jNX%2FqaMoXylsUXrQVmrZtxRl05pgL9iufNxkoACUhxtjKiSnZSZaGS5rVP2fZGmH4ljcWVSskmdc7%2BU2WSeeh3yJXrt4q8zz2JHyWpKgtSNJdKVJ%2BCfzmAwYe6h830%2Bk%2FVIaij5LdFjsORz--S1t5q1Au2TSm7thV8CdqGqU7zY7clrU%2BsOzLyX0zJnigLrUQ6QCwYADt7xrOth71%2FOM3F68JoyNzwqdzbbUQeBigSaw%2B5H8UYUDYqIqNG1oZsKEVODhsKwP6fMPm0BJ6FGyeLCBEnWziUqAWry3%2FYaw%3D%3D",
    "posted_at": "2026-12-08T15:52:29+00:00"
   },
   {
@@ -887,24 +884,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336934001464?_skw=%C3%A9cran+pc&hash=item4e72d4db38:g:984AAeSwhgtrGQeN",
    "posted_at": "2026-12-08T12:20:50+00:00"
-  },
-  {
-   "title": "Écran PC Dell E2211H 21,5\" 1920 x 1080 occasion",
-   "price_raw": "88.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001453?_skw=%C3%A9cran+pc&hash=item4e72d4db2d:g:9MgAAeSw9aVrGQd6",
-   "posted_at": "2026-12-08T12:20:50+00:00"
-  },
-  {
-   "title": "Écran PC Dell P2412HB 24\" 1920 x 1200 occasion",
-   "price_raw": "100.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336934001465?_skw=%C3%A9cran+pc&hash=item4e72d4db39:g:OQAAAeSwRRtrGQa0",
-   "posted_at": "2026-12-08T12:20:50+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1741,
+  "listings_seen": 1743,
   "models_with_reference": 75
  }
 }
