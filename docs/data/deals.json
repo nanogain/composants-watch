@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T18:08:00Z",
+ "generated_at": "2026-12-09T18:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 341,
-   "last_ok": "2026-12-09T18:08:00.680692+00:00"
+   "items": 342,
+   "last_ok": "2026-12-09T18:38:00.632089+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 388,
-   "last_ok": "2026-12-09T18:08:00.680692+00:00"
+   "last_ok": "2026-12-09T18:38:00.632089+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-09T18:08:00.680692+00:00"
+   "items": 79,
+   "last_ok": "2026-12-09T18:38:00.632089+00:00"
   }
  },
  "watchlist": [
@@ -226,6 +226,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287780509346?_skw=ddr4&hash=item43010e16a2:g:4vAAAeSwPjFrE2l2",
    "posted_at": "2026-12-05T01:45:21+00:00"
+  },
+  {
+   "title": "Disc dur SSD SATA 2.5\" - 500 GB - PNY",
+   "model": "SSD:SATA-500Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 36.9,
+   "shipping_eur": 0.0,
+   "effective_eur": 36.9,
+   "median_eur": 50.4,
+   "discount_pct": 26.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · recyclageinformatiquesologne (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168915408725?_skw=ssd&hash=item2754249755:g:cxQAAeSwuU9rGT92",
+   "posted_at": "2026-12-09T11:46:27+00:00"
   },
   {
    "title": "SSD interne 1 To Netac NV3000 - M.2 2280 NVMe PCIe 3.0 x4, jusqu'à 3100 Mo/s, dissipateur graphène",
@@ -451,6 +468,20 @@
  ],
  "unclassified": [
   {
+   "title": "PC Portable 16\" MSI Modern 16S - Intel Core 5 320, 16 Go RAM, 512 Go SSD",
+   "price_raw": "899€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-16-msi-modern-16s-intel-core-5-320-16-go-ram-512-go-ssd-3482223",
+   "posted_at": "2026-12-09T18:10:35+00:00"
+  },
+  {
+   "title": "OMOTON Clavier sans Fil AZERTY Français Rétroéclairé 2,4 GHz Silencieux",
+   "price_raw": "56.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/128242529812?_skw=clavier&hash=item1ddbd9b614:g:OecAAeSwcbZrGZkY",
+   "posted_at": "2026-12-09T18:08:36+00:00"
+  },
+  {
    "title": "Camera Exterieur sans fil TP-Link Tapo C660 KIT 4K - solaire 360°",
    "price_raw": "111,66€",
    "source": "dealabs",
@@ -468,7 +499,7 @@
    "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
    "price_raw": "171.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9zV9AwCkLIKOeSOEK4jXepS6pJYFgQE1NDvDoprLc5eA2JuMAR58mAoCn677mCxaS1Yl0C6pmhzW%2FIwCmtMzkpjHNjARrmarcyiyum82RujagyzRwLVGDS%2FTTn3%2BkDEjOkInjxW6LSYD4RjmuFBfG82QgZcZHEpJV3vn37Hq6Y5Cg%3D%3D",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9yaOOmi2lwXu5LAECb2dMJPKBkBhyM0V6PXB8YAhfyDI%2FeKpxGceq0xpZz2wVYMB3BxUHTNd%2Fxu3%2BoxoxxxhP4RHg4m9mbjk8D751WcEiXaoEzOacXGjJ7efkf%2B0OTHatmldJPWxsDJGHXSNdW6ZL5VJrQx7TRAP05o7YBTLu4Dzw%3D%3D",
    "posted_at": "2026-12-09T17:31:50+00:00"
   },
   {
@@ -594,7 +625,7 @@
    "title": "Intel Xeon E5520 SLBFD 2,26 GHz LGA1366 – Processeur 4 cœurs 8 Mo",
    "price_raw": "12.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287789355736?_skw=processeur&hash=item43019512d8:g:uGIAAeSwqPprGXQr&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n%2B9feVudCPbdmx%2FZeTNHpo6sO0TgUdrJhdcToOlseFWrmxvX70yBeMCrw%2FSiW7mnHb16plMuz3qa1AbyIjIT2TjIptfR7JCRyO907fjwYwo0TlEjcAuTdfLXstC0L%2Bn%2FADDFdh%2B2dIlCYaDiVC6PIxuDrVZPRb2ABqsOZrJ2MmTcpsil2wfnbjLEGMCRlW7QOZ7%2BMOeK%2FNr47XHuwKhV89dQRN%2B4%2FAM2SIpqjTc5mcY%2BYnVvYimtV%2Bs2A043QydRaW2Id1HKDTFpz%2BsBSznurV1ToycKxl5J41HitNYwUQgQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287789355736?_skw=processeur&hash=item43019512d8:g:uGIAAeSwqPprGXQr&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n%2B9feVudCPbdmx%2FZeTNHpo6sO0TgUdrJhdcToOlseFWrmxvX70yBeMCrw%2FSiW7mnHb16plMuz3qa1AbyIjIT2TjIptfR7JCRyO907fjwYwo0TlEjcAuTdfLXstC0L%2Bn%2FBkQAZnE1qXiWnsS9Fo54hTGeB2ngiWjfio%2FP5JiALU5ZHI4C%2F33GNR6Solttb%2F7sTQ%2BXHoMvjo9V5KoCe0G5%2Fs12PyIgkU28P6U2KBLFiLBzuxGJ9QbrZ7L09VxZswN6YPOUjeNR%2BMgnRyg4bElvGQNzZQfzFZhqDaT3NsrQU7eQ%3D%3D",
    "posted_at": "2026-12-09T15:31:23+00:00"
   },
   {
@@ -785,24 +816,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-gamer-msi-stealth-16-ai-b3wi-080fry-16-oled-intel-core-ultra-9-386h-32-go-ram-ddr5-rtx-5080-ssd-1-to-3481696",
    "posted_at": "2026-12-09T07:56:17+00:00"
-  },
-  {
-   "title": "Support pour PC Portable Amazon Basics - 25,4x43,9cm, Noir",
-   "price_raw": "15,59€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/support-pour-ordinateur-portable-amazon-basics-254cm-439cm-noir-3481645",
-   "posted_at": "2026-12-09T06:36:54+00:00"
-  },
-  {
-   "title": "Souris sans fil Logitech Lightspeed G G309 - Légère, à Pile AA, Noir",
-   "price_raw": "40€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/logitech-g-g309-lightspeed-souris-gaming-sans-fil-logitech-legere-3481615",
-   "posted_at": "2026-12-09T06:29:47+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1777,
-  "models_with_reference": 77
+  "listings_seen": 1771,
+  "models_with_reference": 76
  }
 }
