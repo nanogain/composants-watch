@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T19:08:00Z",
+ "generated_at": "2026-12-10T19:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 342,
-   "last_ok": "2026-12-10T19:08:00.670339+00:00"
+   "last_ok": "2026-12-10T19:38:00.679960+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 375,
-   "last_ok": "2026-12-10T19:08:00.670339+00:00"
+   "items": 372,
+   "last_ok": "2026-12-10T19:38:00.679960+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-10T19:08:00.670339+00:00"
+   "items": 22,
+   "last_ok": "2026-12-10T19:38:00.679960+00:00"
   }
  },
  "watchlist": [
@@ -536,6 +536,20 @@
  ],
  "unclassified": [
   {
+   "title": "Micromodule commutateur double EnOcean Nodon SIN-2-2-01",
+   "price_raw": "48,37€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/micromodule-commutateur-double-enocean-nodon-sin-2-2-01-3483150?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=micromodule-commutateur-double-enocean-nodon-sin-2-2-01-3483150",
+   "posted_at": "2026-12-10T19:20:23+00:00"
+  },
+  {
+   "title": "Boîtier pour Raspberry Pi 4 (Noir/Gris)",
+   "price_raw": "3,69€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/raspberry-pi-boitier-pour-raspberry-pi-4-noirgris-3483147?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=raspberry-pi-boitier-pour-raspberry-pi-4-noirgris-3483147",
+   "posted_at": "2026-12-10T19:18:09+00:00"
+  },
+  {
    "title": "Corsair AX750 Alimentation Pc Professional Series Gold AX 750 Power Supply Alim",
    "price_raw": "39.99 EUR",
    "source": "ebay",
@@ -551,14 +565,14 @@
   },
   {
    "title": "KOORUI Écran PC Gamer 27 Pouces Incurvé FHD 180Hz 1500R HDR10",
-   "price_raw": "321.99 EUR",
+   "price_raw": "333.99 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287791429862?_skw=%C3%A9cran+pc&hash=item4301b4b8e6:g:vpkAAeSwCE9rGuMs",
    "posted_at": "2026-12-10T17:37:36+00:00"
   },
   {
    "title": "KOORUI Écran PC Incurvé 24 Pouces 100Hz Full HD VA 3000:1 24N5CA",
-   "price_raw": "159.99 EUR",
+   "price_raw": "164.99 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287791429800?_skw=%C3%A9cran+pc&hash=item4301b4b8a8:g:0G8AAeSwoqxrGuMl",
    "posted_at": "2026-12-10T17:37:28+00:00"
@@ -588,22 +602,8 @@
    "title": "Intel Xeon E5530 SLBF7 2.40GHz 4 Cœurs 8Mo LGA1366 Processeur Serveur CPU",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257893064625?_skw=processeur&hash=item3c0b9fdfb1:g:Ok0AAeSwX7ZrGs9x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lgES%2F75eKaoTYzMNLB5s05kKXTg7gV1qc3ZIMRMlX7YnjNcnhNFRILDg9Nd5tll%2Bp%2Fgc%2Bx5Ku9pl17kHqkdxgSvWz2gT1PUajAiN20Yxyzz0zqRetyRu%2FHvL%2BBIqZnWHVRNuQvjD0R1K%2Fq6Hy9FiMxwdseN70EMse7cwIILMGg8O0TWYGS1FQmeEGSGxBVwR15VgQmHclJRGNZwp4cz9aK3FPoUNLTHoiZ2pflyNB%2FTjWq2EOETEvtm3utPL19LyFaCjJCGtFNNVhqxR4m3HWh1OBzVAt74q1B2BhGPYZ2LA%3D%3D",
+   "url": "https://www.ebay.fr/itm/257893064625?_skw=processeur&hash=item3c0b9fdfb1:g:Ok0AAeSwX7ZrGs9x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lgES%2F75eKaoTYzMNLB5s05kKXTg7gV1qc3ZIMRMlX7YnjNcnhNFRILDg9Nd5tll%2Bp%2Fgc%2Bx5Ku9pl17kHqkdxgSvWz2gT1PUajAiN20Yxyzz0zqRetyRu%2FHvL%2BBIqZnWHUeZVHd9iQIeTLq02uYP1mNnm3cCuXmlR%2FhcAtK5F0tFcEhRavdklaWF%2Blx4PnmnBp2revungH7sywjMnjWOgFj49V89pINyZsF%2BBZ2e%2FTKJZTEOStoKqKi7ehNRdDg8jSNosmecWq9iowqNIIWRbFr7CGK6QtFBmn65EjrAY%2BWVw%3D%3D",
    "posted_at": "2026-12-10T16:15:03+00:00"
-  },
-  {
-   "title": "Barrette mémoire PC portable DDR4 8GO CRUCIAL CT8G4SFS824A",
-   "price_raw": "29.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168918242830?_skw=ddr4&hash=item27544fd60e:g:QCUAAeSwX7ZrGtBa&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nORYq9TBXuB497GAhswUV6Scy75QzbhLFCBOdi9VHKymleMFXQdCQuLYlkw4ZP1zfynqq6N4%2BLQCBEjn4Q3Um8RsuuEgfeF89AP71PBIiPlO7xwJdg3DQqtPHpXrIL2WE6xdYZ07e2LX99CUDJ60kmdMNxy0AGe1MyvXtTd730ODM3Ax4yHAiy7HHxpmmQR%2BUT0cxDZdeMr5mjuaz%2Fj2QIfxvaeKXG%2BOiNZXI2eAVbpbLJMC06ZKpX9Zl2bpg3TwaESMtNY5biEgV6tWSDoVXB",
-   "posted_at": "2026-12-10T16:16:35+00:00"
-  },
-  {
-   "title": "Barrette mémoire PC portable DDR4 4Go RAM SKhynix DDR4-2666V HMA851S6CJR6N",
-   "price_raw": "14.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168918227953?_skw=ddr4&hash=item27544f9bf1:g:Tw0AAeSwm8prGs5u&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lyWWVoYFr2Gl6FDl4HYsctcZxWD%2FkpOycw1MV3CHWJyrnUpxQMvMtCQBBliII%2B2%2FPt3VfvGi2NAw37xU3Ofp2BhvqFgURgRqbGSOwxuNjRg2qM7YrjBMEMx2aruuRnDyk9YJFxL%2BXQFW5O%2FmXVCg4tOuNRdwW9nwQJtuXtoO5pcsuyp6HEAMy8qHHVYFprO%2FE6Em%2B%2Bj8QJqvq1BSOK5hCGfbTUHZvg7L%2FFpLEOxXy8g3o8xXq7U1GNUer4j8q1A4URfxKEpaccyYLQnKLf2Uuq",
-   "posted_at": "2026-12-10T16:09:33+00:00"
   },
   {
    "title": "[Adhérents] 10% de remise immédiate sur tous les PC portable et tablettes Android (hors Apple/PC Gaming)",
@@ -611,20 +611,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/adherents-one-fnac-10-de-remise-immediate-sur-tous-les-pc-portable-et-tablettes-android-hors-applepc-gaming-3482869?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=adherents-one-fnac-10-de-remise-immediate-sur-tous-les-pc-portable-et-tablettes-android-hors-applepc-gaming-3482869",
    "posted_at": "2026-12-10T16:00:01+00:00"
-  },
-  {
-   "title": "Barrette mémoire PC portable DDR4 4Go RAM SKhynix DDR4-2133P HMA451S6AFR8N",
-   "price_raw": "14.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168918212686?_skw=ddr4&hash=item27544f604e:g:OVMAAeSwirRrGsxw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lmXOjQWshM038zQFUrLURMfu9mgSQvKNXvBOBMHb5R%2FJRkLNIOT1Q6zKzSbJhHDYjj0hyWhG32RsKaoITL98bYhoox3BU74WB1qZMxk75Xq7K3w8Y%2B%2F3X01Z4ON7D%2FYOSu7Sxf%2FPYcB3RHaLJ0YKROfxZJTBlbluRr%2FVPkvZuDg3cRRlAg4xsapECWCh1K%2FHJRkidZrvbgcuwJWJC9LZ8vqGbN9avX9mtUw5FzlG1XfQgsbqR3FHZlsY7DpqwwLkOF1Q32iMyok1IckLWsJf2T",
-   "posted_at": "2026-12-10T16:01:12+00:00"
-  },
-  {
-   "title": "Barrette mémoire PC portable DDR4 4Go RAM Samsung DDR4-2133P M471A5143EB0-CPB",
-   "price_raw": "14.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168918208717?_skw=ddr4&hash=item27544f50cd:g:H58AAeSwryJrGswd&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lF4vRtHjMkxOW4Bbw2ySS1Qy2dVqgtV5cJmrlT9W%2BwBMq6eTaqnpJtGe3kvmOnLEEQoLaRRAUwA6CQsHuzcKBOmfWdFJq%2FQZDvFKa7amLBwUKgCHPsGtKLnNFXF%2F%2BwfQ5FnqfmdeBDtphi4igiaTPvRtNpfmn15Cu5TFDwJsqftf6mDJwsExUg8AnpWGmXFoJJb%2BQgU1EMyTKiCCnlYRpTuLxlp1efB9SMxY9anJoB5HXZ2mx44nArCtrIea6qUq6gTV4d2E4%2FRopyd7H0XQIG",
-   "posted_at": "2026-12-10T15:58:37+00:00"
   },
   {
    "title": "Imprimante 3D Centauri Carbon 2 Combo All-in-One Bundle",
@@ -763,7 +749,7 @@
    "title": "PROCESSEUR   AMD A4-8300 SERIES (AD835BYBI23JC)",
    "price_raw": "12.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCtakokCPgzFiWPPVH8JaUHIaZyjYSgFEd1NyCBLTuSJNS9pqenxPAivRnSAioYqVEfq8Qr76km%2B3xdgNFQXzOIQ6xa7RTunhYSPjOB1rNtQG6s2dBbp6GNkot7pzs2ElDFa0h4DPjWx3Om1BObb5Uv9ploA3PIUBhWBDXBk0mM3Xw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCvVaKNexBhbQmFxnVAssUbR7EuCkUMLHCHNk%2FL4J9EjFSMgfFwO2eO6nqOwXIx9%2F1psBBDS6lMNmWWzuG%2BpwZz2pO0wUis%2Bvz%2BLutONJse9IYIhaMHVmQpQEHJMsO736x9ylndsgGs%2FYCNA%2BsAz3BPB4E%2FzBbc%2Ff3263Z9Mv9sH7g%3D%3D",
    "posted_at": "2026-12-10T11:29:02+00:00"
   },
   {
@@ -884,10 +870,24 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tp-link-tapo-c660-kit-4k-3482179?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tp-link-tapo-c660-kit-4k-3482179",
    "posted_at": "2026-12-09T17:11:04+00:00"
+  },
+  {
+   "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
+   "price_raw": "171.35 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9zlMKFhFZzNgdVZKUdBCmzLV5artwIyPLvytLIGOQ1x1RS1u5IOjpVC0S8Vo7NxRRaI05kQADosfxH9Ierple7N6bTRGKQ1ZQmEHnfMSXCjfLbIUVWAg11QcPFy5kPlYmCLxTbfj1LT%2FZIXDOyOhWm7XWL8p9hAL%2FEfK1qyGp8ltw%3D%3D",
+   "posted_at": "2026-12-09T17:31:50+00:00"
+  },
+  {
+   "title": "Ecran PC 26,5\" Msi MPG 271QR X50 - QD-OLED, WQHD",
+   "price_raw": "533,54€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/msi-mpg-271qr-qd-oled-x50-ecran-gaming-265-wqhd-3482175?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=msi-mpg-271qr-qd-oled-x50-ecran-gaming-265-wqhd-3482175",
+   "posted_at": "2026-12-09T17:00:39+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1737,
+  "listings_seen": 1736,
   "models_with_reference": 74
  }
 }
