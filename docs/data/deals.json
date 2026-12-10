@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T14:08:00Z",
+ "generated_at": "2026-12-10T14:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 340,
-   "last_ok": "2026-12-10T14:08:00.643031+00:00"
+   "items": 343,
+   "last_ok": "2026-12-10T14:38:00.671572+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 381,
-   "last_ok": "2026-12-10T14:08:00.643031+00:00"
+   "items": 385,
+   "last_ok": "2026-12-10T14:38:00.671572+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 20,
-   "last_ok": "2026-12-10T14:08:00.643031+00:00"
+   "items": 80,
+   "last_ok": "2026-12-10T14:38:00.671572+00:00"
   }
  },
  "watchlist": [
@@ -432,6 +432,23 @@
    "posted_at": "2026-11-20T13:57:09+00:00"
   },
   {
+   "title": "EMTEC SSD POWER PLUS 3D NAND SSD interne 2,5\" SATA III 480 Go ECSSD480GX150",
+   "model": "SSD:SATA-480Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 44.99,
+   "shipping_eur": 2.78,
+   "effective_eur": 47.77,
+   "median_eur": 58.0,
+   "discount_pct": 17.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · hexatresors (99,6 %, 510 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960295051003?_skw=ssd&hash=itemdf960b9efb:g:i1cAAeSwvElrGrHX",
+   "posted_at": "2026-12-10T14:06:31+00:00"
+  },
+  {
    "title": "Processeur CPU Intel Core I3-4160 3.6Ghz 3Mo 5GT/s LGA1150 Dual Core SR1PK",
    "model": "CPU:Core i3-4160",
    "category": "CPU",
@@ -447,6 +464,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/143598474550?_skw=processeur&hash=item216f22d536:g:r7QAAeSwKMtrGpAz",
    "posted_at": "2020-05-07T15:58:10+00:00"
+  },
+  {
+   "title": "Intenso Top 1 To SSD interne 2,5\" SATA III 550/500 Mo/s 6 Gbps SMART TRIM",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 83.9,
+   "shipping_eur": 2.78,
+   "effective_eur": 86.68,
+   "median_eur": 103.29,
+   "discount_pct": 16.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · sophie56550 (100,0 %, 63 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/920214369842?_skw=ssd&hash=itemd6410cf632:g:9yIAAeSwyDxrEZTa",
+   "posted_at": "2026-12-03T16:13:29+00:00"
   },
   {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
@@ -501,6 +535,41 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Souris sans fil Logitech M185 - 2.4 GHz, avec Mini Récepteur USB, 1000 PPP",
+   "price_raw": "9,29€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-logitech-m185-24-ghz-avec-mini-recepteur-usb-1000-ppp-3482945?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-logitech-m185-24-ghz-avec-mini-recepteur-usb-1000-ppp-3482945",
+   "posted_at": "2026-12-10T14:33:48+00:00"
+  },
+  {
+   "title": "PC Portable 16\" Gaming A16 CVHI3FR894SH - FHD+ 165Hz i7-13620H RTX 5060 16Go 1To W11",
+   "price_raw": "1 199,90€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/gaming-a16-cvhi3fr894sh-16-fhd-165hz-i7-13620h-rtx-5060-16go-1to-w11-3482937?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=gaming-a16-cvhi3fr894sh-16-fhd-165hz-i7-13620h-rtx-5060-16go-1to-w11-3482937",
+   "posted_at": "2026-12-10T14:25:46+00:00"
+  },
+  {
+   "title": "PC Portable 14'' Acer Googlebook CP714-2HN-54Z3 - Tactile, OLED 2,8K, 16 GO RAM, 256 GO + 12 mois Google AI Pro offert",
+   "price_raw": "949,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-14-acer-googlebook-14-tactile-oled-28k-16-go-ram-256-go-12-mois-google-ai-pro-offert-3482930?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-14-acer-googlebook-14-tactile-oled-28k-16-go-ram-256-go-12-mois-google-ai-pro-offert-3482930",
+   "posted_at": "2026-12-10T14:18:37+00:00"
+  },
+  {
+   "title": "SAMSUNG 2GB DDR4 1RX16 PC4-2133P-SC0-11 M471A5644EB0-CPB",
+   "price_raw": "14.81 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960295077095?_skw=ddr4&hash=itemdf960c04e7:g:mWkAAeSwk-9rGrPp",
+   "posted_at": "2026-12-10T14:17:57+00:00"
+  },
+  {
+   "title": "Lite-On Switching Power Supply alimentation PC argentée",
+   "price_raw": "69.34 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307328340869?_skw=alimentation+pc&hash=item478e325385:g:oqEAAeSwUNNrGrZo",
+   "posted_at": "2026-12-10T14:27:49+00:00"
+  },
   {
    "title": "Routeur Gaming tri-Bande MSI Radix AXE6600 WiFi 6E (vendeur tiers)",
    "price_raw": "125€",
@@ -589,7 +658,7 @@
    "title": "PROCESSEUR   AMD A4-8300 SERIES (AD835BYBI23JC)",
    "price_raw": "12.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCvv5kUb0gzH%2F4BBDGSjObFfzY28F0kDnoE3tf60vrFv7GbyIRi7Iw1HGSCoLE1hedOgUemlAOGAjD%2Fsb5vHdm1lPjg3%2Bo78tQntY5YBV68kdX3Q12KOSt%2Bl6MwbcCkN25WX6imP5e8TdhYcagSC86qBCmml65fgdhfbmQK8Dd80kQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCvzKLx5eE1kTGbMjVG2mPX482bBKyK%2Fw0Xqvp%2BeXTDXy1hBST8fQCbuuyj6AFlJQJSkRLV4AvYbiVVkBL3NkH4kr3POnT3BO6%2FQsJrtkVLeWJuRTUWzmjxvW3MfsRWWP56CFEwh3o5mhd71GGSxRZBlsXvtoiHEbGCmQHmHzQl5Zw%3D%3D",
    "posted_at": "2026-12-10T11:29:02+00:00"
   },
   {
@@ -605,13 +674,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860220990979?_skw=ddr4&hash=itemc8492aa603:g:PPkAAeSwLbRrGniV",
    "posted_at": "2026-12-10T10:04:50+00:00"
-  },
-  {
-   "title": "GeeekPi Boîtier Aluminium CNC pour Raspberry Pi 4B, Refroidissement Passif",
-   "price_raw": "24.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820461444858?_skw=boitier+pc&hash=itembf07501efa:g:ZJ4AAeSwbaFrGn~~",
-   "posted_at": "2026-12-10T10:33:49+00:00"
   },
   {
    "title": "Imprimante 3D FDM Qidi Q2 CoreXY",
@@ -705,13 +767,6 @@
    "posted_at": "2026-12-10T00:21:18+00:00"
   },
   {
-   "title": "Lot 2x8 Go (16 Go) RAM DDR4 3200 SODIMM portable – Micron + Samsung",
-   "price_raw": "57.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLXNUO7FwX2aVYwiH1NqLa8Mc4RQ4zYpaGz%2Fx%2BYQtVt%2F0OBlNfjLwbYRXeieNO%2FGvUfAAKXz7Pcx9NuLGFPR3ByWVyXqRkeVOlu6ONXW8dLmJAuDK%2BcsleGrSZo%2F%2BNzfmy9sw0YTy2NxugNvkmR3o%2FLy",
-   "posted_at": "2026-12-09T23:08:24+00:00"
-  },
-  {
    "title": "Visiophone filaire Ezviz CP7 - 2K, Interphone Video, Moniteur tactile 7\" (Vendeurs Tiers)",
    "price_raw": "199,99€",
    "source": "dealabs",
@@ -724,13 +779,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/acer-aspire-go-14-ag14-72p-53kd-14-wuxga-60-hz-intel-core-5-16-go-ram-512-go-ssd-argent-3482294?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=acer-aspire-go-14-ag14-72p-53kd-14-wuxga-60-hz-intel-core-5-16-go-ram-512-go-ssd-argent-3482294",
    "posted_at": "2026-12-09T20:19:48+00:00"
-  },
-  {
-   "title": "Creative NVIDIA GeForce2 Ultra 64 Mo DDR AGP carte graphique VGA GB0040",
-   "price_raw": "238.86 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227654698168?_skw=carte+graphique&hash=item35014704b8:g:7WIAAeSwvLlrGbhE",
-   "posted_at": "2026-12-09T20:24:53+00:00"
   },
   {
    "title": "PERITEK T07-70 Clavier mécanique AZERTY beige modèle PERITEK T07-70",
@@ -764,7 +812,7 @@
    "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
    "price_raw": "171.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9wCeZF1Lvwpyy78XJVY%2Fty7UfxAyo5DnYzBNde19pbkf4ZDxSmCl%2BmcqpqWpsSYcTyN9emUB2%2BWMuBAqmexO86HP7Zje%2Fh9Ppwauq6N07zWFdbJOzrpGYP1BmCTFxIGVYMQipN2dxH1t%2FnJrraykkitwRdRIcB7Ys8GwPbnPp1KNg%3D%3D",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9xfRyuy%2FAhtUwh%2BTk7uCKy8iEH2NwUC47DgSaJdHXpEXi0Tbp1vWK7h%2BTQRnzXdS1voLp29XS%2BJzymC8FwX7XM4SdpntBJiiIb6pORgDfANHdnOhkHC6tqsat6AfbOE8ieiOSYBOD5IwEfcb9a84n5wP00PGIi545BXFQHMe6j19A%3D%3D",
    "posted_at": "2026-12-09T17:31:50+00:00"
   },
   {
@@ -836,24 +884,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/bureau-assis-debout-sur-roulettes-reglable-en-hauteur-songmics-lsd600w01-plateau-70-x-40-cm-2-porte-gobelets-fente-tablette-3482105?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=bureau-assis-debout-sur-roulettes-reglable-en-hauteur-songmics-lsd600w01-plateau-70-x-40-cm-2-porte-gobelets-fente-tablette-3482105",
    "posted_at": "2026-12-09T15:46:00+00:00"
-  },
-  {
-   "title": "Samsung 32Go DDR5 SDRAM SO-DIMM PC5-5600B 1 Module M425R4GA3EB0-CWM0L",
-   "price_raw": "338.20 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267868055317?_skw=ddr5&hash=item3e5e2e2715:g:JAsAAeSwG3JqwTke",
-   "posted_at": "2026-12-09T15:42:30+00:00"
-  },
-  {
-   "title": "Kit Mémoire RAM Juhor DDR4 - 16Go",
-   "price_raw": "88,30€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/memoire-ram-juhor-16-go-1-16-go-ddr4-ddr5-selon-variante-3482093?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=memoire-ram-juhor-16-go-1-16-go-ddr4-ddr5-selon-variante-3482093",
-   "posted_at": "2026-12-09T15:24:03+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1737,
-  "models_with_reference": 76
+  "listings_seen": 1745,
+  "models_with_reference": 77
  }
 }
