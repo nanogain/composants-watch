@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T08:38:00Z",
+ "generated_at": "2026-12-10T09:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 337,
-   "last_ok": "2026-12-10T08:38:00.622984+00:00"
+   "items": 338,
+   "last_ok": "2026-12-10T09:08:00.665838+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 380,
-   "last_ok": "2026-12-10T08:38:00.622984+00:00"
+   "items": 377,
+   "last_ok": "2026-12-10T09:08:00.665838+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 79,
-   "last_ok": "2026-12-10T08:38:00.622984+00:00"
+   "items": 13,
+   "last_ok": "2026-12-10T09:08:00.665838+00:00"
   }
  },
  "watchlist": [
@@ -167,8 +167,8 @@
    "price_eur": 98.69,
    "shipping_eur": null,
    "effective_eur": 98.69,
-   "median_eur": 150.13,
-   "discount_pct": 34.3,
+   "median_eur": 146.12,
+   "discount_pct": 32.5,
    "target_hit": false,
    "suspect": false,
    "merchant": "AliExpress",
@@ -192,6 +192,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860216307705?_skw=ddr4&hash=itemc848e32ff9:g:jW0AAeSwgYprGGU2",
    "posted_at": "2026-12-08T20:16:42+00:00"
+  },
+  {
+   "title": "KINGSTON 16 Go DDR4 3200 MHz SODIMM KCP432SD8/16 neuve",
+   "model": "RAM:DDR4-16Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 94.3,
+   "shipping_eur": 8.0,
+   "effective_eur": 102.3,
+   "median_eur": 146.12,
+   "discount_pct": 30.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · cedcan-82 (99,0 %, 232 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336936628962?_skw=ddr4&hash=item4e72fcf2e2:g:xpUAAeSwGUlrGmh6",
+   "posted_at": "2026-12-10T08:54:25+00:00"
   },
   {
    "title": "[Via Scalapay] SSD interne 1 To CUSU CV3500Q - M.2 2280 NVMe PCIe 3.0 x4",
@@ -277,23 +294,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168915408725?_skw=ssd&hash=item2754249755:g:cxQAAeSwuU9rGT92",
    "posted_at": "2026-12-09T11:46:27+00:00"
-  },
-  {
-   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
-   "model": "RAM:DDR5-32Go-6000",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 369.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 369.99,
-   "median_eur": 504.5,
-   "discount_pct": 26.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · dr.click_34 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
-   "posted_at": "2026-10-14T12:03:59+00:00"
   },
   {
    "title": "CARTE MERE µATX TERRA ASUS PRO B760M-C LGA 1700 12 13 14 TH GEN DDR5 OK + I/O",
@@ -443,7 +443,7 @@
    "discount_pct": 19.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fastseller59 (99,7 %, 324 avis)",
+   "merchant": "eBay · fastseller59 (99,7 %, 326 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/206752945570?_skw=ssd&hash=item30236f95a2:g:1NMAAeSwSbxrFqKO",
    "posted_at": "2026-12-07T12:21:27+00:00"
@@ -519,6 +519,13 @@
  ],
  "unclassified": [
   {
+   "title": "PC Portable 13\" Apple Macbook NeoLiquid Retina A18 Pro - CPU 6 coeurs / GPU 5 coeurs 8 Go RAM SSD 256 Go Indigo, Sans chargeur",
+   "price_raw": "749€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ordinateur-apple-macbook-neo-13-liquid-retina-a18-pro-cpu-6-coeurs-gpu-5-coeurs-8-go-ram-ssd-256-go-indigo-3482637?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ordinateur-apple-macbook-neo-13-liquid-retina-a18-pro-cpu-6-coeurs-gpu-5-coeurs-8-go-ram-ssd-256-go-indigo-3482637",
+   "posted_at": "2026-12-10T08:49:35+00:00"
+  },
+  {
    "title": "Processeur Intel Core i5-3360M 2.80GHz 2C/4T 3Mo Socket G2 SR0MV Garantie :...",
    "price_raw": "18.00 EUR",
    "source": "ebay",
@@ -547,13 +554,6 @@
    "posted_at": "2026-12-10T08:05:19+00:00"
   },
   {
-   "title": "Processeur Intel Core i5-2520M 2.50GHz 2C/4T 3Mo Socket G2 SR048 Garantie :...",
-   "price_raw": "18.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801026169138?_skw=processeur&hash=itemba80e15932:g:hAMAAeSwjh9rGl09",
-   "posted_at": "2026-12-10T08:05:08+00:00"
-  },
-  {
    "title": "Reconditionné : PC portable hybride 13\" HP EliteBook X360 1030 G7 - FHD tactile, i7-10610U @ 1,8 GHz, 16 Go RAM, 256 Go SSD, W.11 (Correct)",
    "price_raw": "369€",
    "source": "dealabs",
@@ -571,7 +571,7 @@
    "title": "Processeur Intel Core i5-4340M 2.90GHz 2C/4T 3Mo Socket G3 SR1L0 Garantie :...",
    "price_raw": "20.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801026066302?_skw=processeur&hash=itemba80dfc77e:g:O-IAAeSwTbRrGlMB&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lQvYl4AgQreolG4VQdMNHLHwYtr5JcEeuzQgwKHPx6x9cERadvmWPbOWQTLdM1%2FKe1B4%2Fp9JkQQsFEwx1RajtmGTYa6W4DYhZiuAnLeAOMIDJxkzuJbiLDGPKsmpuxljdvPFyHoEbhtvauWjBYsUThsoMFq2VYT6IedaRZXjw9W%2BoFTlLkBsbmijAC1R70vxXBjVXt5INFUOmPCs7%2F8VZGOZe7BodTNwwJWLyYk78XSn9sBWGB66LANrQiJLWr7Z6FzFwpspTwxHz3YKVvL1UT",
+   "url": "https://www.ebay.fr/itm/801026066302?_skw=processeur&hash=itemba80dfc77e:g:O-IAAeSwTbRrGlMB&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lQvYl4AgQreolG4VQdMNHLHwYtr5JcEeuzQgwKHPx6x9cERadvmWPbOWQTLdM1%2FKe1B4%2Fp9JkQQsFEwx1RajtmGTYa6W4DYhZiuAnLeAOMIDJxkzuJbiLDGPKsmpuxljfIcKlV%2B59I15uXIw8iMHCAe61baqtNqd%2FbfnlNRUUyw%2BaFWigr2LpbqWoqr2nvMhTrW7o5UZM3FPHjUcM2DC7zcxW1aeX9%2FC%2BpqP2WLAiDdJnij7mCJE1Co8rdljDrEgVW36O6Jq0XP5udOdslSNLc",
    "posted_at": "2026-12-10T07:21:35+00:00"
   },
   {
@@ -587,13 +587,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ordinateur-portable-ninkear-a15-156-pouces-ecran-fhd-ips-amd-ryzen-5-5500u-16go-ram-512go-ssd-via-scalapay-3482515?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ordinateur-portable-ninkear-a15-156-pouces-ecran-fhd-ips-amd-ryzen-5-5500u-16go-ram-512go-ssd-via-scalapay-3482515",
    "posted_at": "2026-12-10T06:41:42+00:00"
-  },
-  {
-   "title": "Samsung M425R2GA3EB0-CWM0D 16GB 1Rx8 PC5-5600B DDR5 SODIMM Laptop Memory RAM  c",
-   "price_raw": "176.46 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267868648089?_skw=ddr5&hash=item3e5e373299:g:FHsAAeSwq05rF9hX",
-   "posted_at": "2026-12-10T06:49:48+00:00"
   },
   {
    "title": "Ventilateur NZXT F120 RGB Core - RGB de 120 mm",
@@ -627,7 +620,7 @@
    "title": "Lot 2x8 Go (16 Go) RAM DDR4 3200 SODIMM portable – Micron + Samsung",
    "price_raw": "57.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLUspHyvaCS14n%2FhOowRX%2BmLRaEW6Fg2JF0gugzXStA1dy7cpxeolZQtqpuBAHDH8gWFvy3T4QOyEHeMwtIezlAvLPYpqLSVKrFIrTarp30uQtipo7lHsFOa1IvqysRhS758uL12rs4tWUb0lfAy3slM",
+   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLXsIP4Be%2FAPNe7b0kyWfN1yaMNcNmm4%2BDbXnxqy4rdK19kH7VFNgvbg8fmQkk%2BdoEMI6kvYm6kKYrzfCwkqxTGrk2AYbt9iBXkFWsGiTQQyFRGriBbSRqb%2FZIDzTTP5G7eVoDDm%2BaTDyVT2fZou21un",
    "posted_at": "2026-12-09T23:08:24+00:00"
   },
   {
@@ -683,7 +676,7 @@
    "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
    "price_raw": "171.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9zvTpa4WNbRgKW3wRo97kBpgqbGUQv1HMl%2FLnq%2FREZuYs4SVBDhar5tQrrLcd9FBuid0Y5joZf07KTg0zZGuzR7i7jR4xdRE827IypA3trT2zapMb6r0l%2FewXzUWwYham4cUv777y7%2FmtMkjS64MJfJZ63tPyp6SLH1H6wQYPHHEQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9wAXANY9oTqM4onzzUu3uAjX%2BMZx5Kv6Tj4oR1wJuftw9DeByIcUesx41kfUQBuV6cQJdbPnMrT3Glv%2FLjIlIvlZxivsI9JH4x5vNrayFxOvTYByNT6aoyXUfC86I3i91VDILZYrW5Ncpuf78OFsfZr7q21cNLBzLfXp1tGMP2FEA%3D%3D",
    "posted_at": "2026-12-09T17:31:50+00:00"
   },
   {
@@ -867,10 +860,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-16-msi-gaming-raider-16hx-qhd-240-hz-ultra-7-251hx-32-go-ram-ddr5-5070-ti-1-to-ssd-3481955?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-16-msi-gaming-raider-16hx-qhd-240-hz-ultra-7-251hx-32-go-ram-ddr5-5070-ti-1-to-ssd-3481955",
    "posted_at": "2026-12-09T12:59:08+00:00"
+  },
+  {
+   "title": "PC Portable 13.8” Microsoft Surface Laptop - X2 Elite 16go Ram 1to Ssd",
+   "price_raw": "1 399€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/microsoft-surface-laptop-x2-elite-16go-ram-1to-ssd-3481923",
+   "posted_at": "2026-12-09T12:23:27+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1728,
-  "models_with_reference": 80
+  "listings_seen": 1732,
+  "models_with_reference": 77
  }
 }
