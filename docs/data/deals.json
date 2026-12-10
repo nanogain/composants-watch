@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T14:38:00Z",
+ "generated_at": "2026-12-10T15:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 343,
-   "last_ok": "2026-12-10T14:38:00.671572+00:00"
+   "last_ok": "2026-12-10T15:08:00.631585+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 385,
-   "last_ok": "2026-12-10T14:38:00.671572+00:00"
+   "items": 382,
+   "last_ok": "2026-12-10T15:08:00.631585+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-10T14:38:00.671572+00:00"
+   "items": 5,
+   "last_ok": "2026-12-10T15:08:00.631585+00:00"
   }
  },
  "watchlist": [
@@ -75,6 +75,23 @@
    "posted_at": "2026-12-08T13:12:17+00:00"
   },
   {
+   "title": "RAM Crucial Ballistix 32 Go (2 × 16 Go) DDR4 3200 MHz SO-DIMM",
+   "model": "RAM:DDR4-32Go-3200",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 125.5,
+   "shipping_eur": 2.78,
+   "effective_eur": 128.28,
+   "median_eur": 248.56,
+   "discount_pct": 48.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · mroaky (100,0 %, 510 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880195210112?_skw=ddr4&hash=itemccefb90b80:g:87YAAeSwZ3JrGHf1",
+   "posted_at": "2026-12-10T14:51:26+00:00"
+  },
+  {
    "title": "SSD interne Lexar NM620 256 Go M.2 2280 NVMe PCIe Gen3x4 (3500 Mo/s en lecture)",
    "model": "SSD:NVMe-256Go",
    "category": "SSD",
@@ -120,7 +137,7 @@
    "discount_pct": 34.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · tcorporationfr (98,8 %, 1 063 avis)",
+   "merchant": "eBay · tcorporationfr (98,8 %, 1 064 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
@@ -296,23 +313,6 @@
    "posted_at": "2026-12-09T11:46:27+00:00"
   },
   {
-   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
-   "model": "RAM:DDR5-32Go-6000",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 369.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 369.99,
-   "median_eur": 504.5,
-   "discount_pct": 26.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · dr.click_34 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
-   "posted_at": "2026-10-14T12:03:59+00:00"
-  },
-  {
    "title": "SSD interne 1 To Netac NV3000 - M.2 2280 NVMe PCIe 3.0 x4, jusqu'à 3100 Mo/s, dissipateur graphène",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -432,23 +432,6 @@
    "posted_at": "2026-11-20T13:57:09+00:00"
   },
   {
-   "title": "EMTEC SSD POWER PLUS 3D NAND SSD interne 2,5\" SATA III 480 Go ECSSD480GX150",
-   "model": "SSD:SATA-480Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 44.99,
-   "shipping_eur": 2.78,
-   "effective_eur": 47.77,
-   "median_eur": 58.0,
-   "discount_pct": 17.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · hexatresors (99,6 %, 510 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960295051003?_skw=ssd&hash=itemdf960b9efb:g:i1cAAeSwvElrGrHX",
-   "posted_at": "2026-12-10T14:06:31+00:00"
-  },
-  {
    "title": "Processeur CPU Intel Core I3-4160 3.6Ghz 3Mo 5GT/s LGA1150 Dual Core SR1PK",
    "model": "CPU:Core i3-4160",
    "category": "CPU",
@@ -536,6 +519,34 @@
  ],
  "unclassified": [
   {
+   "title": "Boitier PC SilverStone FLP02",
+   "price_raw": "115,90€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/boitier-pc-silverstone-flp02-3482969?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=boitier-pc-silverstone-flp02-3482969",
+   "posted_at": "2026-12-10T15:05:29+00:00"
+  },
+  {
+   "title": "PC portable 14\" Samsung Galaxy Book6 - WUXGA, Intel Core 5 315, 8 Go RAM, 256 Go SSD, Windows 11 (via code)",
+   "price_raw": "574€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-14-samsung-galaxy-book6-wuxga-intel-core-5-315-8-go-ram-256-go-ssd-windows-11-via-code-3482952?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-14-samsung-galaxy-book6-wuxga-intel-core-5-315-8-go-ram-256-go-ssd-windows-11-via-code-3482952",
+   "posted_at": "2026-12-10T14:46:10+00:00"
+  },
+  {
+   "title": "DDR4 Corsair Dominator Platinum Special Edition Torque 32GB (4x4Gb) 3200c14",
+   "price_raw": "332.08 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137998281191?_skw=ddr4&hash=item202156a9e7:g:rtEAAeSw7-xrGrfV",
+   "posted_at": "2026-12-10T14:41:36+00:00"
+  },
+  {
+   "title": "Modulo mémoire desktop DDR5 16 Go Transcend JM5600ALE-16G",
+   "price_raw": "235.30 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198859498725?_skw=ddr5&hash=item2e4cf324e5:g:qk0AAeSwX81rGrtw",
+   "posted_at": "2026-12-10T14:47:26+00:00"
+  },
+  {
    "title": "Souris sans fil Logitech M185 - 2.4 GHz, avec Mini Récepteur USB, 1000 PPP",
    "price_raw": "9,29€",
    "source": "dealabs",
@@ -576,13 +587,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/routeur-gaming-tri-bande-msi-radix-axe6600-wifi-6e-3482890?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=routeur-gaming-tri-bande-msi-radix-axe6600-wifi-6e-3482890",
    "posted_at": "2026-12-10T13:39:07+00:00"
-  },
-  {
-   "title": "AMD Duron 800 MHz D800AUT1B Socket A 462 processeur rétro",
-   "price_raw": "14.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257892955658?_skw=processeur&hash=item3c0b9e360a:g:h50AAeSwLbRrGrFj",
-   "posted_at": "2026-12-10T14:04:53+00:00"
   },
   {
    "title": "carte mere pc",
@@ -658,7 +662,7 @@
    "title": "PROCESSEUR   AMD A4-8300 SERIES (AD835BYBI23JC)",
    "price_raw": "12.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCvzKLx5eE1kTGbMjVG2mPX482bBKyK%2Fw0Xqvp%2BeXTDXy1hBST8fQCbuuyj6AFlJQJSkRLV4AvYbiVVkBL3NkH4kr3POnT3BO6%2FQsJrtkVLeWJuRTUWzmjxvW3MfsRWWP56CFEwh3o5mhd71GGSxRZBlsXvtoiHEbGCmQHmHzQl5Zw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCuDYjL59RyZD4p8s3m34JbVp7l2UCQW2HUd78Qz6VTx%2BCbHWwtaJMA7zd2KAI3oTu%2F1wefMm%2FK9MAVNdyW9yBwnkuYbwxBFx2IKOquNBhb%2F0FY1qm3WlYmOuA4SaL%2B6alaQ7eAH2WGv5l%2FhpFVjMSXu0czTq9fMXIuFm0rPE5oEmg%3D%3D",
    "posted_at": "2026-12-10T11:29:02+00:00"
   },
   {
@@ -770,7 +774,7 @@
    "title": "Visiophone filaire Ezviz CP7 - 2K, Interphone Video, Moniteur tactile 7\" (Vendeurs Tiers)",
    "price_raw": "199,99€",
    "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/visiophone-filaire-ezviz-cp7-2k-interphone-video-moniteur-tactile-7-vendeurs-tiers-3482383?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=visiophone-filaire-ezviz-cp7-2k-interphone-video-moniteur-tactile-7-vendeurs-tiers-3482383",
+   "url": "https://www.dealabs.com/bons-plans/visiophone-filaire-ezviz-cp7-2k-interphone-video-moniteur-tactile-7-vendeurs-tiers-3482383?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=visiophone-filaire-ezviz-cp7-2k-interphone-video-moniteur-tactile-7-vendeurs-tiers-3482383",
    "posted_at": "2026-12-09T22:31:10+00:00"
   },
   {
@@ -779,13 +783,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/acer-aspire-go-14-ag14-72p-53kd-14-wuxga-60-hz-intel-core-5-16-go-ram-512-go-ssd-argent-3482294?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=acer-aspire-go-14-ag14-72p-53kd-14-wuxga-60-hz-intel-core-5-16-go-ram-512-go-ssd-argent-3482294",
    "posted_at": "2026-12-09T20:19:48+00:00"
-  },
-  {
-   "title": "PERITEK T07-70 Clavier mécanique AZERTY beige modèle PERITEK T07-70",
-   "price_raw": "70.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128242629801?_skw=clavier&hash=item1ddbdb3ca9:g:iUQAAeSw9PBrGaV5",
-   "posted_at": "2026-12-09T19:08:26+00:00"
   },
   {
    "title": "PC Portable 16\" MSI Modern 16S - Intel Core 5 320, 16 Go RAM, 512 Go SSD",
@@ -812,7 +809,7 @@
    "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
    "price_raw": "171.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9xfRyuy%2FAhtUwh%2BTk7uCKy8iEH2NwUC47DgSaJdHXpEXi0Tbp1vWK7h%2BTQRnzXdS1voLp29XS%2BJzymC8FwX7XM4SdpntBJiiIb6pORgDfANHdnOhkHC6tqsat6AfbOE8ieiOSYBOD5IwEfcb9a84n5wP00PGIi545BXFQHMe6j19A%3D%3D",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9xYNLNnK4juND%2FVlMkBOEp801JEbPGBJBtzS6cOpE2K8GFgbpvPUuXzwjx15VylB%2BU3ibo69UcDzUkrWx%2FS0JTR73sKcjfoiZxrSVYVy%2F85gU0if2o70Gn15fOrWB0V1r%2FIMOFFwUhlEcjdzfLeMuU%2Bbls8BZJuc%2BIXssK9Mk5csA%3D%3D",
    "posted_at": "2026-12-09T17:31:50+00:00"
   },
   {
@@ -870,24 +867,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/amazon-alexa-tablet-3482137?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=amazon-alexa-tablet-3482137",
    "posted_at": "2026-12-09T16:23:56+00:00"
-  },
-  {
-   "title": "Coffre-fort en acier avec Serrure à clavier numérique Amazon Basics - 19.8L 43 cm (L) x 37 cm (P) x 18 cm (H)",
-   "price_raw": "56,76€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/coffre-fort-en-acier-avec-serrure-a-clavier-numerique-amazon-basics-198l-43-cm-l-x-37-cm-p-x-18-cm-h-3482125?utm_source=rss&utm_medium=rss&utm_campaign=group-claviers&utm_content=coffre-fort-en-acier-avec-serrure-a-clavier-numerique-amazon-basics-198l-43-cm-l-x-37-cm-p-x-18-cm-h-3482125",
-   "posted_at": "2026-12-09T16:12:06+00:00"
-  },
-  {
-   "title": "Bureau assis-debout sur roulettes réglable en hauteur Songmics LSD600W01 - Plateau 70 x 40 cm, 2 Porte-gobelets, Fente tablette",
-   "price_raw": "46€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/bureau-assis-debout-sur-roulettes-reglable-en-hauteur-songmics-lsd600w01-plateau-70-x-40-cm-2-porte-gobelets-fente-tablette-3482105?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=bureau-assis-debout-sur-roulettes-reglable-en-hauteur-songmics-lsd600w01-plateau-70-x-40-cm-2-porte-gobelets-fente-tablette-3482105",
-   "posted_at": "2026-12-09T15:46:00+00:00"
   }
  ],
  "stats": {
   "listings_seen": 1745,
-  "models_with_reference": 77
+  "models_with_reference": 74
  }
 }
