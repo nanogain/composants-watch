@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T11:38:00Z",
+ "generated_at": "2026-12-10T12:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-10T11:38:00.666380+00:00"
+   "last_ok": "2026-12-10T12:08:00.674773+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 368,
-   "last_ok": "2026-12-10T11:38:00.666380+00:00"
+   "items": 369,
+   "last_ok": "2026-12-10T12:08:00.674773+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-10T11:38:00.666380+00:00"
+   "items": 19,
+   "last_ok": "2026-12-10T12:08:00.674773+00:00"
   }
  },
  "watchlist": [
@@ -188,7 +188,7 @@
    "discount_pct": 30.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · cedcan-82 (99,0 %, 232 avis)",
+   "merchant": "eBay · cedcan-82 (99,0 %, 230 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336936628962?_skw=ddr4&hash=item4e72fcf2e2:g:xpUAAeSwGUlrGmh6",
    "posted_at": "2026-12-10T08:54:25+00:00"
@@ -245,6 +245,23 @@
    "posted_at": "2026-12-09T11:44:34+00:00"
   },
   {
+   "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
+   "model": "GPU:RTX 5060 Ti",
+   "category": "GPU",
+   "condition": "new",
+   "price_eur": 539.0,
+   "shipping_eur": null,
+   "effective_eur": 539.0,
+   "median_eur": 739.02,
+   "discount_pct": 27.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Alternate",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-ti-twin-x2-8gb-3481264?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-graphiques&utm_content=carte-graphique-inno3d-geforce-rtx-5060-ti-twin-x2-8gb-3481264",
+   "posted_at": "2026-12-08T15:45:35+00:00"
+  },
+  {
    "title": "Barrette mémoire RAM 16 Go DDR4 3200 MHz – Samsung / SK Hynix – SO-DIMM",
    "model": "RAM:DDR4-16Go-3200",
    "category": "RAM",
@@ -277,6 +294,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168915408725?_skw=ssd&hash=item2754249755:g:cxQAAeSwuU9rGT92",
    "posted_at": "2026-12-09T11:46:27+00:00"
+  },
+  {
+   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
+   "model": "RAM:DDR5-32Go-6000",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 369.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 369.99,
+   "median_eur": 504.5,
+   "discount_pct": 26.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · dr.click_34 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
+   "posted_at": "2026-10-14T12:03:59+00:00"
   },
   {
    "title": "SSD interne 1 To Netac NV3000 - M.2 2280 NVMe PCIe 3.0 x4, jusqu'à 3100 Mo/s, dissipateur graphène",
@@ -364,23 +398,6 @@
    "posted_at": "2026-12-08T20:37:19+00:00"
   },
   {
-   "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
-   "model": "GPU:RTX 5060 Ti",
-   "category": "GPU",
-   "condition": "new",
-   "price_eur": 539.0,
-   "shipping_eur": null,
-   "effective_eur": 539.0,
-   "median_eur": 694.01,
-   "discount_pct": 22.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Alternate",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-ti-twin-x2-8gb-3481264?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-graphiques&utm_content=carte-graphique-inno3d-geforce-rtx-5060-ti-twin-x2-8gb-3481264",
-   "posted_at": "2026-12-08T15:45:35+00:00"
-  },
-  {
    "title": "Mémoire RAM Lexar DDR5 16Go (1x16Go) UDIMM 5600MHz CL46 (Vendeur Tiers)",
    "model": "RAM:DDR5-16Go-5600",
    "category": "RAM",
@@ -430,6 +447,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
+  },
+  {
+   "title": "Processeur CPU Intel Core I3-4160 3.6Ghz 3Mo 5GT/s LGA1150 Dual Core SR1PK",
+   "model": "CPU:Core i3-4160",
+   "category": "CPU",
+   "condition": "used",
+   "price_eur": 14.95,
+   "shipping_eur": 0.0,
+   "effective_eur": 14.95,
+   "median_eur": 18.0,
+   "discount_pct": 16.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · monsieurcyberman (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/143598474550?_skw=processeur&hash=item216f22d536:g:r7QAAeSwKMtrGpAz",
+   "posted_at": "2020-05-07T15:58:10+00:00"
   },
   {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
@@ -484,6 +518,20 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Liseuse numérique 6\" Kobo by Fnac Clara BW - 16 Go, Noir",
+   "price_raw": "149,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/liseuse-numerique-kobo-by-fnac-clara-bw-6-16-go-noir-3482816?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=liseuse-numerique-kobo-by-fnac-clara-bw-6-16-go-noir-3482816",
+   "posted_at": "2026-12-10T12:05:06+00:00"
+  },
+  {
+   "title": "Mini PC Soyo S5 Air - AMD Ryzen 5 7535HS, RAM 16 Go, SSD 512Go",
+   "price_raw": "284,56€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/mini-pc-soyo-s5-air-amd-ryzen-5-7535hs-ram-16-go-ssd-512go-3482810?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=mini-pc-soyo-s5-air-amd-ryzen-5-7535hs-ram-16-go-ssd-512go-3482810",
+   "posted_at": "2026-12-10T11:51:37+00:00"
+  },
   {
    "title": "Séchoir à Filament pour Imprimante 3D Creality Space Pi V2 (vendeur tiers)",
    "price_raw": "54€",
@@ -583,6 +631,13 @@
    "posted_at": "2026-12-10T07:59:47+00:00"
   },
   {
+   "title": "Processeur Intel Core i5-3380M 2.90GHz 2C/4T 3Mo Socket G2 SR0X7 Garantie :...",
+   "price_raw": "19.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801026169941?_skw=processeur&hash=itemba80e15c55:g:XhkAAeSwBWJrGl1C&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7ldeVAzU45IqBgRjMCHP4XYNMjMlVFZY8xEv8hLHXCcxKg9CHUUX8VERKIo3GUcDq%2Fsol0zftpESMaDPvFr8OGLsAg6Ue2d98HCJEugjq%2FIkypNx9ybvVzq%2BcxpVyhyqdPB0oxGE88MtBO3cnRYba8SrMrQ%2BYriM8zh65TzrJZesca7YvHfmVx5BrfqcOMEXXeO0IN%2BbqFiDinsRTmQNhsQCKYAkCZSkmkOnR9FJv89MioGKt9hnw27G%2FhhCdJBBS%2Bv6CJ1lwQx9i2GwjvCGbVbS5kwyGN5L7UNtryefgZUNg%3D%3D",
+   "posted_at": "2026-12-10T08:05:19+00:00"
+  },
+  {
    "title": "Reconditionné : PC portable hybride 13\" HP EliteBook X360 1030 G7 - FHD tactile, i7-10610U @ 1,8 GHz, 16 Go RAM, 256 Go SSD, W.11 (Correct)",
    "price_raw": "369€",
    "source": "dealabs",
@@ -611,13 +666,6 @@
    "posted_at": "2026-12-10T05:27:16+00:00"
   },
   {
-   "title": "Memory DDR5 Vengeance 16GB/5200 (2*8GB) CL40 Intel XMP Corsair",
-   "price_raw": "339.47 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/178450470553?_skw=ddr5&hash=item298c7a1699:g:BRkAAeSw2npqkvNe",
-   "posted_at": "2026-08-29T14:57:36+00:00"
-  },
-  {
    "title": "PC Portable 14\" Chromebook Lenovo 14M9610 - MediaTek Kompanio Ultra, 12 Go RAM, 128 Go, SSD Beige",
    "price_raw": "499,99€",
    "source": "dealabs",
@@ -628,7 +676,7 @@
    "title": "Lot 2x8 Go (16 Go) RAM DDR4 3200 SODIMM portable – Micron + Samsung",
    "price_raw": "57.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLXAnb4n2vShpCPQ%2F%2Bb8uXTsA%2B5a4mQI12HSKWf5SbwQojEsIrAi9J8r6DwZD3z5%2BMccMHYNFfE%2F8%2F8tRyTYxVWCv6dQhToBk0s2VoMta%2FyMgmslkSjSfXn81HGUvxJqMxjaTXwAQ%2FRBVyoMDpL5o1o7",
+   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLUMb7p3c65G728FsXxbwsheW3RLM6RCImFfqvM4YMJgnlijhmW7RoiiDvgNENp1gg6dNoQGCHiHc1R7Wc7ISprScRqkPvyN%2BiVEQnuILNrgj8PjjMcTB0kgL9WV4e1R3uzSO3SmZkJtdXM83K%2FM0kVN",
    "posted_at": "2026-12-09T23:08:24+00:00"
   },
   {
@@ -637,13 +685,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/visiophone-filaire-ezviz-cp7-2k-interphone-video-moniteur-tactile-7-vendeurs-tiers-3482383?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=visiophone-filaire-ezviz-cp7-2k-interphone-video-moniteur-tactile-7-vendeurs-tiers-3482383",
    "posted_at": "2026-12-09T22:31:10+00:00"
-  },
-  {
-   "title": "Microprocesseur SR048 Intel I5-2520M Socket G2 2,50GHz Cache 3MB Processeur CPU",
-   "price_raw": "11.33 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377593620765?_skw=processeur&hash=item57ea55691d:g:D74AAOSwxtFly5Rw",
-   "posted_at": "2026-10-24T03:03:53+00:00"
   },
   {
    "title": "PC Portable 14\" Acer Aspire GO 14 AG14-72P-53KD - WUXGA, 60 HZ, Intel Core 5, 16 GO RAM, 512 GO SSD",
@@ -684,7 +725,7 @@
    "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
    "price_raw": "171.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9yEaRIWmZR9JGVfCh1i8ZliSKPuVvfi3K8h1fgNdIUXUmxeRFCirF1syEvy9mcssb%2BawFhfKBxN8%2B3ukvSMdaMBt6j96bTcVlE3XwiWmk5fbjzFV3GGrqn5R9KaaETvFGchCfmHfAbeQS8VEjgxlHP%2FBYLUfihWovY%2F0zOTswM21Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9ww4SWJp8eGztGTShAhP9CxUnX7%2F4iIxrHq1sktmLbyDyDSwdvWfJgiiQlE%2BlhaCaswaB5aA6IzI5emQ00QswedgXmiH%2Fx5G3wFS%2BLW471t5kUc3oqbFMlg1A9tKbQt5PW9dHlDN1m8rmU0hCuWXK0%2B94dDvwgIqzbIRMPybiai0Q%3D%3D",
    "posted_at": "2026-12-09T17:31:50+00:00"
   },
   {
@@ -826,17 +867,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/routeur-wi-fi-7-tri-bande-glinet-flint-4-gl-be14000-maison-vpn-soho-3482012?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=routeur-wi-fi-7-tri-bande-glinet-flint-4-gl-be14000-maison-vpn-soho-3482012",
    "posted_at": "2026-12-09T14:09:33+00:00"
-  },
-  {
-   "title": "Tablette OnePlus Pad 4 - WIFI, Snapdragon 8 Elite Gen 5",
-   "price_raw": "422,88€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-oneplus-pad-4-3482008?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-oneplus-pad-4-3482008",
-   "posted_at": "2026-12-09T14:05:54+00:00"
   }
  ],
  "stats": {
   "listings_seen": 1731,
-  "models_with_reference": 75
+  "models_with_reference": 78
  }
 }
