@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T15:08:00Z",
+ "generated_at": "2026-12-10T15:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 343,
-   "last_ok": "2026-12-10T15:08:00.631585+00:00"
+   "items": 344,
+   "last_ok": "2026-12-10T15:38:00.688626+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 382,
-   "last_ok": "2026-12-10T15:08:00.631585+00:00"
+   "items": 377,
+   "last_ok": "2026-12-10T15:38:00.688626+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 5,
-   "last_ok": "2026-12-10T15:08:00.631585+00:00"
+   "items": 22,
+   "last_ok": "2026-12-10T15:38:00.688626+00:00"
   }
  },
  "watchlist": [
@@ -177,6 +177,23 @@
    "posted_at": "2026-12-09T20:40:10+00:00"
   },
   {
+   "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
+   "model": "GPU:RTX 5060 Ti",
+   "category": "GPU",
+   "condition": "new",
+   "price_eur": 539.0,
+   "shipping_eur": null,
+   "effective_eur": 539.0,
+   "median_eur": 774.99,
+   "discount_pct": 30.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Alternate",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-ti-twin-x2-8gb-3481264?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-graphiques&utm_content=carte-graphique-inno3d-geforce-rtx-5060-ti-twin-x2-8gb-3481264",
+   "posted_at": "2026-12-08T15:45:35+00:00"
+  },
+  {
    "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIN",
    "model": "RAM:DDR4-16Go-3200",
    "category": "RAM",
@@ -228,21 +245,21 @@
    "posted_at": "2026-12-07T10:04:39+00:00"
   },
   {
-   "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
-   "model": "GPU:RTX 5060 Ti",
-   "category": "GPU",
-   "condition": "new",
-   "price_eur": 539.0,
-   "shipping_eur": null,
-   "effective_eur": 539.0,
-   "median_eur": 757.0,
-   "discount_pct": 28.8,
+   "title": "SSD Interne FORESEE 128 Go M.2 2280 SATA III - S326F128G / FSGGCSC-128G - Testé",
+   "model": "SSD:SATA-128Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 11.94,
+   "shipping_eur": 0.0,
+   "effective_eur": 11.94,
+   "median_eur": 16.8,
+   "discount_pct": 28.9,
    "target_hit": false,
    "suspect": false,
-   "merchant": "Alternate",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-ti-twin-x2-8gb-3481264?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-graphiques&utm_content=carte-graphique-inno3d-geforce-rtx-5060-ti-twin-x2-8gb-3481264",
-   "posted_at": "2026-12-08T15:45:35+00:00"
+   "merchant": "eBay · newtech-shop-france (100,0 %, 108 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/900160668149?_skw=ssd&hash=itemd195c1c1f5:g:DjAAAeSwD5RrGsUT",
+   "posted_at": "2026-12-10T15:28:33+00:00"
   },
   {
    "title": "Disc dur SSD SATA 2.5\" - 512 GB - SP",
@@ -415,6 +432,23 @@
    "posted_at": "2026-12-09T17:50:28+00:00"
   },
   {
+   "title": "Samsung PM991 SSD interne 128 Go M.2 NVMe MZVLQ128HBHQ-000H1 HP L65186-002",
+   "model": "SSD:NVMe-128Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 12.2,
+   "shipping_eur": 3.9,
+   "effective_eur": 16.1,
+   "median_eur": 19.81,
+   "discount_pct": 18.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fastseller59 (99,7 %, 325 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206752945570?_skw=ssd&hash=item30236f95a2:g:1NMAAeSwSbxrFqKO",
+   "posted_at": "2026-12-07T12:21:27+00:00"
+  },
+  {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
    "model": "MB:B550",
    "category": "MB",
@@ -483,6 +517,23 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
+   "title": "KIOXIA KBG40ZNS256G 256GB SSD interne M.2 NVMe PCIe HMB RoHS PC 0FWJTG",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 3.47,
+   "effective_eur": 24.97,
+   "median_eur": 29.48,
+   "discount_pct": 15.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · pomartinet (100,0 %, 74 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307303657590?_skw=ssd&hash=item478cb9b076:g:-qcAAeSw995rCLLb",
+   "posted_at": "2026-11-26T22:30:52+00:00"
+  },
+  {
    "title": "PC Tout-en-un 23.8\" Asus V400 AiO V440VA-WPC0540 - Intel Core 5 210H 8Go DDR5 512Go SSD Graphics Free DOS Blanc",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -519,7 +570,14 @@
  ],
  "unclassified": [
   {
-   "title": "Boitier PC SilverStone FLP02",
+   "title": "Imprimante 3D Centauri Carbon 2 Combo All-in-One Bundle",
+   "price_raw": "479,93€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/centauri-carbon-2-combo-all-in-one-bundle-3482972?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=centauri-carbon-2-combo-all-in-one-bundle-3482972",
+   "posted_at": "2026-12-10T15:10:53+00:00"
+  },
+  {
+   "title": "Boitier PC SilverStone FLP03",
    "price_raw": "115,90€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/boitier-pc-silverstone-flp02-3482969?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=boitier-pc-silverstone-flp02-3482969",
@@ -662,7 +720,7 @@
    "title": "PROCESSEUR   AMD A4-8300 SERIES (AD835BYBI23JC)",
    "price_raw": "12.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCuDYjL59RyZD4p8s3m34JbVp7l2UCQW2HUd78Qz6VTx%2BCbHWwtaJMA7zd2KAI3oTu%2F1wefMm%2FK9MAVNdyW9yBwnkuYbwxBFx2IKOquNBhb%2F0FY1qm3WlYmOuA4SaL%2B6alaQ7eAH2WGv5l%2FhpFVjMSXu0czTq9fMXIuFm0rPE5oEmg%3D%3D",
+   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCvPEVjslbTxyllf9V8y73PEpMSaFk2gAWSMk1b6ahPc1QlfvfSnbri%2FbQkMh7IPlcimj0PM4NrE8IkhfRvlkntqfi%2F28XO%2F8Vcle9Az7KWPwZD%2FBacBDblS%2FnD6GWkFtVRq2%2FpYk0sJsn7Mx1xVEz3GE1ggBQNKi1SlymPpsxRJSA%3D%3D",
    "posted_at": "2026-12-10T11:29:02+00:00"
   },
   {
@@ -671,13 +729,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tp-link-routeur-5g-archer-nx600-wifi-6-ax3600mbps-25g-port-ethernet-3482715?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tp-link-routeur-5g-archer-nx600-wifi-6-ax3600mbps-25g-port-ethernet-3482715",
    "posted_at": "2026-12-10T10:09:54+00:00"
-  },
-  {
-   "title": "Crucial ddr4 ram 1 x 32gb 3200 UDIMM",
-   "price_raw": "260.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860220990979?_skw=ddr4&hash=itemc8492aa603:g:PPkAAeSwLbRrGniV",
-   "posted_at": "2026-12-10T10:04:50+00:00"
   },
   {
    "title": "Imprimante 3D FDM Qidi Q2 CoreXY",
@@ -760,7 +811,7 @@
    "title": "Ventilateur NZXT F120 RGB Core - RGB de 120 mm",
    "price_raw": "9,99€",
    "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ventilateur-nzxt-f120-rgb-core-rgb-de-120-mm-3482485?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ventilateur-nzxt-f120-rgb-core-rgb-de-120-mm-3482485",
+   "url": "https://www.dealabs.com/bons-plans/ventilateur-nzxt-f120-rgb-core-rgb-de-120-mm-3482485?utm_source=rss&utm_medium=rss&utm_campaign=group-watercooling&utm_content=ventilateur-nzxt-f120-rgb-core-rgb-de-120-mm-3482485",
    "posted_at": "2026-12-10T05:27:16+00:00"
   },
   {
@@ -809,7 +860,7 @@
    "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
    "price_raw": "171.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9xYNLNnK4juND%2FVlMkBOEp801JEbPGBJBtzS6cOpE2K8GFgbpvPUuXzwjx15VylB%2BU3ibo69UcDzUkrWx%2FS0JTR73sKcjfoiZxrSVYVy%2F85gU0if2o70Gn15fOrWB0V1r%2FIMOFFwUhlEcjdzfLeMuU%2Bbls8BZJuc%2BIXssK9Mk5csA%3D%3D",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9yspIcUtSkWHpU9Dc%2B9%2Bz3o5CZzT5wz%2B5N%2Fx3n1HPIKIIxf3ZEw24%2FjNi08O8P3pKRm%2BdvRb6yv4JV7ACJdHubzcTzE%2Fd8S8wqA0Ib2c6OJy3U2cks2%2FKzcbkVGfmeS4hCYTY0jPXFjI%2FhtFw0SWE3mJckXd3om8MMSUF1PoEGoOA%3D%3D",
    "posted_at": "2026-12-09T17:31:50+00:00"
   },
   {
@@ -870,7 +921,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1745,
-  "models_with_reference": 74
+  "listings_seen": 1739,
+  "models_with_reference": 75
  }
 }
