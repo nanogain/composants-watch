@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T05:08:00Z",
+ "generated_at": "2026-12-10T05:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 338,
-   "last_ok": "2026-12-10T05:08:00.682067+00:00"
+   "last_ok": "2026-12-10T05:38:00.675724+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 376,
-   "last_ok": "2026-12-10T05:08:00.682067+00:00"
+   "items": 377,
+   "last_ok": "2026-12-10T05:38:00.675724+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-10T05:08:00.682067+00:00"
+   "items": 12,
+   "last_ok": "2026-12-10T05:38:00.675724+00:00"
   }
  },
  "watchlist": [
@@ -432,6 +432,23 @@
    "posted_at": "2026-11-20T13:57:09+00:00"
   },
   {
+   "title": "Processeur CPU Intel Core I3-4160 3.6Ghz 3Mo 5GT/s LGA1150 Dual Core SR1PK",
+   "model": "CPU:Core i3-4160",
+   "category": "CPU",
+   "condition": "used",
+   "price_eur": 14.95,
+   "shipping_eur": 0.0,
+   "effective_eur": 14.95,
+   "median_eur": 18.0,
+   "discount_pct": 16.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · monsieurcyberman (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/143598474550?_skw=processeur&hash=item216f22d536:g:tH8AAeSw9WdrGjmr",
+   "posted_at": "2020-05-07T15:58:10+00:00"
+  },
+  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -475,13 +492,6 @@
    "posted_at": "2026-08-12T10:38:53+00:00"
   },
   {
-   "title": "16Go RAM DDR4 PC4-21300R KTH-PL426/16G DIMM Mémoire Serveur ECC REG MonsieurCybe",
-   "price_raw": "98.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147421120415?_skw=ddr4&hash=item2252fbc79f:g:XLgAAeSwelFrGeVH&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lfvyxSEy35uPODwCeal0XDR%2Btf6WZvOKr1R5Mr29jTwBA%2Fh9AYWHQ3Kuo6RmPvKvZCcT4WS%2FU8IBtlMvxgQ52mtrKtDSkIBeTbQt5mpU5QBYnOCIXDFl%2FdCVvltotiVsrjLFVyObpUAJ4jF9aMugNdnsYllse7A%2BCFWPQ3CN3NjHSI8jZ6M5YK%2Bo9%2FjwB6TylkoGd%2FMEIy1yDSoh0FWIMZxYWDodsyN1y0QMkUuF7lnn6%2BLvQQ%2Br5hBa317EPfMtY0DeLsVTSgFdsP8Zq4ZO9E",
-   "posted_at": "2026-07-06T23:33:58+00:00"
-  },
-  {
    "title": "Intel E97379-003 Ventirad CPU 65W LGA1150 1151 1155 1156 Lot 1 à 50 Pièces",
    "price_raw": "24.26 EUR",
    "source": "ebay",
@@ -496,13 +506,6 @@
    "posted_at": "2026-08-29T14:57:36+00:00"
   },
   {
-   "title": "Ecran PC 27\" AOC 27B31H FullHD LCD TFT IPS 16:9 HDMI VGA NEUF",
-   "price_raw": "128.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307004115310?_skw=%C3%A9cran+pc&hash=item477adf096e:g:6vIAAeSwJ1prGeVE",
-   "posted_at": "2026-06-15T17:40:28+00:00"
-  },
-  {
    "title": "PC Portable 14\" Chromebook Lenovo 14M9610 - MediaTek Kompanio Ultra, 12 Go RAM, 128 Go, SSD Beige",
    "price_raw": "499,99€",
    "source": "dealabs",
@@ -513,7 +516,7 @@
    "title": "Lot 2x8 Go (16 Go) RAM DDR4 3200 SODIMM portable – Micron + Samsung",
    "price_raw": "57.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLUcCWQkzB5TcudCiKjdnvR1uDJnnVdCe4r9TmsFXEALG1%2FaQ2kBws9GsMM%2FbQ3VkbGI%2By45kkbQdzL5XICfjaHi9%2B3fjbIdoGDStO3Zwflc8ldW3O8R7thwMlaS5CldB3Te91cToVPdIJlB31Ma08fM",
+   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLWuQkFeLjl6gQSWjVM8RF8iobIWQDmcFlolB9WaesB0h9Plr8AKudACvfzYw0u%2BmUp1G63WGXMRowCyH%2BauXMY7shMML0wdAEZ9aW5Aa%2B%2BOMYsfDfZS%2FLHUyLUIEhezC9kPvBDHHw435xs%2BaIaHj0E2",
    "posted_at": "2026-12-09T23:08:24+00:00"
   },
   {
@@ -536,13 +539,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/acer-aspire-go-14-ag14-72p-53kd-14-wuxga-60-hz-intel-core-5-16-go-ram-512-go-ssd-argent-3482294?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=acer-aspire-go-14-ag14-72p-53kd-14-wuxga-60-hz-intel-core-5-16-go-ram-512-go-ssd-argent-3482294",
    "posted_at": "2026-12-09T20:19:48+00:00"
-  },
-  {
-   "title": "Creative NVIDIA GeForce2 Ultra 64 Mo DDR AGP carte graphique VGA GB0040",
-   "price_raw": "238.86 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227654698168?_skw=carte+graphique&hash=item35014704b8:g:7WIAAeSwvLlrGbhE",
-   "posted_at": "2026-12-09T20:24:53+00:00"
   },
   {
    "title": "PERITEK T07-70 Clavier mécanique AZERTY beige modèle PERITEK T07-70",
@@ -576,7 +572,7 @@
    "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
    "price_raw": "171.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9xrubXD2hVhyi9sYWbZUtPcuVJc7hqv9vG2EW%2Fxi3pCO9aPZK%2Feg4x1wvtmzEvpe%2FfFwrguLpfbRBeVs9cIZGW0pYO7dkwg8H5h9RZh%2BfT3gX%2F26h70pyEuujg7J0IiHNlhIMvIkZxh0I3pkDUbyTAN3JuycoRaySEak8FWBzWY0Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9zKWfjbN8%2FsSst0C5FrYO9pGP2wIHoXnzdLP%2BSGMAi434kQJfqR2P3Wr2d1GrOFpRxpWLBPMUKkiGNqVHS9unwSNjuuvQvJJoJGR9c4XVDPvmAH5BCosTN%2FaAXV0XdVO3bYoeZwD4aJGp0sIm0iLCHegRkgcfJBNY%2FNoPp5qPkrEQ%3D%3D",
    "posted_at": "2026-12-09T17:31:50+00:00"
   },
   {
@@ -816,10 +812,31 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/nipogi-g2-pro-amd-ryzen-7-8845hs-mini-pc-24gb-lpddr5-ram-512gb-ssd-3481782",
    "posted_at": "2026-12-09T09:40:50+00:00"
+  },
+  {
+   "title": "Dell P2217H Écran PC  22\" Full HD IPS – HDMI / Dp / VGA / USB – Pied Réglable A",
+   "price_raw": "69.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287788893382?_skw=%C3%A9cran+pc&hash=item43018e04c6:g:EvcAAeSw3mlqZ2I-",
+   "posted_at": "2026-12-09T09:14:13+00:00"
+  },
+  {
+   "title": "Rii RT518 Mini clavier AZERTY rétroéclairé sans fil avec pavé tactile noir",
+   "price_raw": "11.19 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860217928984?_skw=clavier&hash=itemc848fbed18:g:dDAAAeSw~w5rGR6D",
+   "posted_at": "2026-12-09T09:27:26+00:00"
+  },
+  {
+   "title": "Imprimante 3D Multicolore Anycubic Kobra X Combo - avec Ace 2 Pro, 4 Couleurs, 600mm/s, 260x260x260mm",
+   "price_raw": "399€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/imprimante-3d-multicolore-anycubic-kobra-x-combo-avec-ace-2-pro-4-couleurs-jusqua-19-600-mms-260x260x260-mm-3481746",
+   "posted_at": "2026-12-09T08:54:40+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1726,
-  "models_with_reference": 77
+  "listings_seen": 1725,
+  "models_with_reference": 78
  }
 }
