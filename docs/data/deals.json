@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T23:38:00Z",
+ "generated_at": "2026-12-10T00:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 338,
-   "last_ok": "2026-12-09T23:38:00.623904+00:00"
+   "last_ok": "2026-12-10T00:08:00.673267+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 384,
-   "last_ok": "2026-12-09T23:38:00.623904+00:00"
+   "items": 383,
+   "last_ok": "2026-12-10T00:08:00.673267+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 17,
-   "last_ok": "2026-12-09T23:38:00.623904+00:00"
+   "items": 80,
+   "last_ok": "2026-12-10T00:08:00.673267+00:00"
   }
  },
  "watchlist": [
@@ -99,8 +99,8 @@
    "price_eur": 42.99,
    "shipping_eur": null,
    "effective_eur": 42.99,
-   "median_eur": 76.46,
-   "discount_pct": 43.8,
+   "median_eur": 80.84,
+   "discount_pct": 46.8,
    "target_hit": false,
    "suspect": false,
    "merchant": "Amazon",
@@ -434,10 +434,17 @@
  ],
  "unclassified": [
   {
+   "title": "Carte mère A2780 2023 pour MacBook Pro 16\" M2 | 16 Go | SSD 512 Go...",
+   "price_raw": "499.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820459636782?_skw=carte+m%C3%A8re&hash=itembf0734882e:g:-vIAAeSwMG5rGexz",
+   "posted_at": "2026-12-10T00:04:02+00:00"
+  },
+  {
    "title": "Lot 2x8 Go (16 Go) RAM DDR4 3200 SODIMM portable – Micron + Samsung",
    "price_raw": "57.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a",
+   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLUMznWulb1onbR%2B%2BMngUoatlLriZQfEpX4ObzUePqUdhkiJyKSZfxoxjbeFj3d1LxweLkp03tj9ih5aJn4Mi%2BQpsp1LhDvqEZHdXA4U6v4qPNIGT8MOI5DlUPu6VznaSf5320nqZg4nJ5kV%2BTDEsEjV",
    "posted_at": "2026-12-09T23:08:24+00:00"
   },
   {
@@ -507,7 +514,7 @@
    "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
    "price_raw": "171.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9yp2dohXlDkjNxsmjKfw13I0Jk0UjWevcWH9uGxmhOxmpSTVIVQW9fCyP4TmZ5Uk60Ni%2FzpIdhlKFaGR1tyXyqx%2FRF73ElTEr3rtJHYTZQR7QyuJ%2FiMlhH0h16b8GIEWYzwlDQiEOdIG462nw4NHWAIijh%2BEyalolqLkLuiJXHzyg%3D%3D",
    "posted_at": "2026-12-09T17:31:50+00:00"
   },
   {
@@ -616,6 +623,13 @@
    "posted_at": "2026-12-09T15:06:27+00:00"
   },
   {
+   "title": "Intel Xeon E5520 SLBFD 2,26 GHz LGA1366 – Processeur 4 cœurs 8 Mo",
+   "price_raw": "12.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287789355736?_skw=processeur&hash=item43019512d8:g:uGIAAeSwqPprGXQr&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n%2B9feVudCPbdmx%2FZeTNHpo6sO0TgUdrJhdcToOlseFWrmxvX70yBeMCrw%2FSiW7mnHb16plMuz3qa1AbyIjIT2TjIptfR7JCRyO907fjwYwo0TlEjcAuTdfLXstC0L%2Bn%2FDIZbBtjcsiPh1juimJQAeZb1r9QRiik0zpA8KVVZvOWvjgctKcDdjoWS4%2Bny6Hj%2FNSOdNU6WozymXSppc3W%2F53H1EhKYCw0gZjtOC9lr0%2BMkOr4UYHZNTNGEMjRuQZZt8GxTyKyeTPRET5bsXga7spEdmo8Waofymh%2B8QGZOBsig%3D%3D",
+   "posted_at": "2026-12-09T15:31:23+00:00"
+  },
+  {
    "title": "Carte Mère HP 255 G6 LA-E841P 925258-601 AMD A6-9220 + Ventilateur + WiFi Testée",
    "price_raw": "47.50 EUR",
    "source": "ebay",
@@ -707,6 +721,13 @@
    "posted_at": "2026-12-09T12:59:08+00:00"
   },
   {
+   "title": "Micron 8Go DDR4 2400MHz SO-DIMM PC4-2400AA 1Rx8 RAM PC Portable",
+   "price_raw": "34.92 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860216091499?_skw=ddr4&hash=itemc848dfe36b:g:-UwAAeSwDnlrGFD9",
+   "posted_at": "2026-12-08T18:51:37+00:00"
+  },
+  {
    "title": "PC Portable 13.8” Microsoft Surface Laptop - X2 Elite 16go Ram 1to Ssd",
    "price_raw": "1 399€",
    "source": "dealabs",
@@ -761,31 +782,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/nipogi-g2-pro-amd-ryzen-7-8845hs-mini-pc-24gb-lpddr5-ram-512gb-ssd-3481782",
    "posted_at": "2026-12-09T09:40:50+00:00"
-  },
-  {
-   "title": "Dell P2217H Écran PC  22\" Full HD IPS – HDMI / Dp / VGA / USB – Pied Réglable A",
-   "price_raw": "69.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287788893382?_skw=%C3%A9cran+pc&hash=item43018e04c6:g:EvcAAeSw3mlqZ2I-",
-   "posted_at": "2026-12-09T09:14:13+00:00"
-  },
-  {
-   "title": "Rii RT518 Mini clavier AZERTY rétroéclairé sans fil avec pavé tactile noir",
-   "price_raw": "11.19 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860217928984?_skw=clavier&hash=itemc848fbed18:g:dDAAAeSw~w5rGR6D",
-   "posted_at": "2026-12-09T09:27:26+00:00"
-  },
-  {
-   "title": "Imprimante 3D Multicolore Anycubic Kobra X Combo - avec Ace 2 Pro, 4 Couleurs, 600mm/s, 260x260x260mm",
-   "price_raw": "399€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-3d-multicolore-anycubic-kobra-x-combo-avec-ace-2-pro-4-couleurs-jusqua-19-600-mms-260x260x260-mm-3481746",
-   "posted_at": "2026-12-09T08:54:40+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1763,
-  "models_with_reference": 80
+  "listings_seen": 1756,
+  "models_with_reference": 79
  }
 }
