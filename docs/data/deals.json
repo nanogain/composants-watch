@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T19:38:00Z",
+ "generated_at": "2026-12-10T20:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 342,
-   "last_ok": "2026-12-10T19:38:00.679960+00:00"
+   "last_ok": "2026-12-10T20:08:00.677332+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 372,
-   "last_ok": "2026-12-10T19:38:00.679960+00:00"
+   "items": 375,
+   "last_ok": "2026-12-10T20:08:00.677332+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 22,
-   "last_ok": "2026-12-10T19:38:00.679960+00:00"
+   "items": 1,
+   "last_ok": "2026-12-10T20:08:00.677332+00:00"
   }
  },
  "watchlist": [
@@ -209,6 +209,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860216307705?_skw=ddr4&hash=itemc848e32ff9:g:jW0AAeSwgYprGGU2",
    "posted_at": "2026-12-08T20:16:42+00:00"
+  },
+  {
+   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 20.76,
+   "shipping_eur": 0.0,
+   "effective_eur": 20.76,
+   "median_eur": 29.48,
+   "discount_pct": 29.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · rajasud22 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
+   "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
    "title": "[Via Scalapay] SSD interne 1 To CUSU CV3500Q - M.2 2280 NVMe PCIe 3.0 x4",
@@ -536,6 +553,20 @@
  ],
  "unclassified": [
   {
+   "title": "Netac SSD externe 250 Go USB 3.2 Gen 2 Type-C aluminium 550 Mo/s",
+   "price_raw": "179.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407398068999?_skw=ssd&hash=item5edad13307:g:G2AAAeSwpH5rDKTf&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nsRp8js6EOu7NQ5BumB78WxEvoIqGbbPnB3rxqniPaxTfk5n80b%2Bb0PWOMFDyNNyiGPM4lm9xY2qj8ZMA82xUaLYheyjdOsrZdiTqKxYtt1Qs7H%2Fqo%2BLO8MA0yzL41QGczulcOa%2BqcPATERyPzRTrHe45Ir1GUjEC1h5QHCUQ9ljsh9qzFXVEd3cNjtri5S4uMvunZLCu%2BIKVR%2FqHEeOISe7YYq9VBO8Y831tC%2FkJlpClyqXnptHQEkHZHihMewTcH%2BnlrCm6kRGMMONdhmpap",
+   "posted_at": "2026-11-29T22:20:04+00:00"
+  },
+  {
+   "title": "HEWLETT PACKARD - Cordon Alimentation PC - HP Desktop 90W  Kit EURO 90 W - Neuf",
+   "price_raw": "19.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B2PHMc14vSSupQsD8O9LMcCKB0HPTF0RSH3DE6A8zaWFLLkAYoxiCMAwSw6r%2BX%2FjpTO0RP6mcJ3gd3h%2BjJXHRr1xkpk6Bzn7ijApjO2bvjS0qNniEqNyFr0AZdOgVe4yVq9e%2BCA%2FXDB1y3hG9k3YxsWZRLgFeN5p%2BioQ3SrQF%2Fb0w%3D%3D",
+   "posted_at": "2026-12-10T19:42:22+00:00"
+  },
+  {
    "title": "Micromodule commutateur double EnOcean Nodon SIN-2-2-01",
    "price_raw": "48,37€",
    "source": "dealabs",
@@ -602,7 +633,7 @@
    "title": "Intel Xeon E5530 SLBF7 2.40GHz 4 Cœurs 8Mo LGA1366 Processeur Serveur CPU",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257893064625?_skw=processeur&hash=item3c0b9fdfb1:g:Ok0AAeSwX7ZrGs9x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lgES%2F75eKaoTYzMNLB5s05kKXTg7gV1qc3ZIMRMlX7YnjNcnhNFRILDg9Nd5tll%2Bp%2Fgc%2Bx5Ku9pl17kHqkdxgSvWz2gT1PUajAiN20Yxyzz0zqRetyRu%2FHvL%2BBIqZnWHUeZVHd9iQIeTLq02uYP1mNnm3cCuXmlR%2FhcAtK5F0tFcEhRavdklaWF%2Blx4PnmnBp2revungH7sywjMnjWOgFj49V89pINyZsF%2BBZ2e%2FTKJZTEOStoKqKi7ehNRdDg8jSNosmecWq9iowqNIIWRbFr7CGK6QtFBmn65EjrAY%2BWVw%3D%3D",
+   "url": "https://www.ebay.fr/itm/257893064625?_skw=processeur&hash=item3c0b9fdfb1:g:Ok0AAeSwX7ZrGs9x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lgES%2F75eKaoTYzMNLB5s05kKXTg7gV1qc3ZIMRMlX7YnjNcnhNFRILDg9Nd5tll%2Bp%2Fgc%2Bx5Ku9pl17kHqkdxgSvWz2gT1PUajAiN20Yxyzz0zqRetyRu%2FHvL%2BBIqZnWHUuZa%2F92gn90iLnx4jKRvf0YULKrV1TslXQm2c4JKOUwDTN3EXjYMllUyys6SauXzNVKqpDcWQpzoZlc%2FRep8zmIVcN%2BJi2moQ%2BnoPJKoCMHU7RJ0Uw5pWMfqd3Lxa2VM%2FNO0ypqpCF25Kqs07fKV6aUiIOfk4KuqoW%2F1e0l%2BQDmQ%3D%3D",
    "posted_at": "2026-12-10T16:15:03+00:00"
   },
   {
@@ -749,7 +780,7 @@
    "title": "PROCESSEUR   AMD A4-8300 SERIES (AD835BYBI23JC)",
    "price_raw": "12.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCvVaKNexBhbQmFxnVAssUbR7EuCkUMLHCHNk%2FL4J9EjFSMgfFwO2eO6nqOwXIx9%2F1psBBDS6lMNmWWzuG%2BpwZz2pO0wUis%2Bvz%2BLutONJse9IYIhaMHVmQpQEHJMsO736x9ylndsgGs%2FYCNA%2BsAz3BPB4E%2FzBbc%2Ff3263Z9Mv9sH7g%3D%3D",
+   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCsJu5S%2Bh9ugxpl3RvJR1xLJX%2Bu9OHYNY4TWJvtOT71nGs6tf1PBHUMe9gA1UJKxHtE3ixsaMfaPKbFA0oAGd%2FdC2DyHT4D%2BCZ7VnZuHDzEYkFKqRwfLBpoAMQVBI1LiovmOtCuKF1hQ%2BJv2HlVxtUv6UvdG%2Br%2BX%2FSYVG2M5Q%2BfpSQ%3D%3D",
    "posted_at": "2026-12-10T11:29:02+00:00"
   },
   {
@@ -870,24 +901,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tp-link-tapo-c660-kit-4k-3482179?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tp-link-tapo-c660-kit-4k-3482179",
    "posted_at": "2026-12-09T17:11:04+00:00"
-  },
-  {
-   "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
-   "price_raw": "171.35 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9zlMKFhFZzNgdVZKUdBCmzLV5artwIyPLvytLIGOQ1x1RS1u5IOjpVC0S8Vo7NxRRaI05kQADosfxH9Ierple7N6bTRGKQ1ZQmEHnfMSXCjfLbIUVWAg11QcPFy5kPlYmCLxTbfj1LT%2FZIXDOyOhWm7XWL8p9hAL%2FEfK1qyGp8ltw%3D%3D",
-   "posted_at": "2026-12-09T17:31:50+00:00"
-  },
-  {
-   "title": "Ecran PC 26,5\" Msi MPG 271QR X50 - QD-OLED, WQHD",
-   "price_raw": "533,54€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/msi-mpg-271qr-qd-oled-x50-ecran-gaming-265-wqhd-3482175?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=msi-mpg-271qr-qd-oled-x50-ecran-gaming-265-wqhd-3482175",
-   "posted_at": "2026-12-09T17:00:39+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1736,
+  "listings_seen": 1739,
   "models_with_reference": 74
  }
 }
