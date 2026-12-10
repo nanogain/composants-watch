@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T09:38:00Z",
+ "generated_at": "2026-12-10T10:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 339,
-   "last_ok": "2026-12-10T09:38:00.679441+00:00"
+   "items": 340,
+   "last_ok": "2026-12-10T10:08:00.673583+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 381,
-   "last_ok": "2026-12-10T09:38:00.679441+00:00"
+   "items": 378,
+   "last_ok": "2026-12-10T10:08:00.673583+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-10T09:38:00.679441+00:00"
+   "items": 18,
+   "last_ok": "2026-12-10T10:08:00.673583+00:00"
   }
  },
  "watchlist": [
@@ -40,23 +40,6 @@
   }
  ],
  "opportunities": [
-  {
-   "title": "Carte mère Gigabyte B860M E - Micro-ATX, Socket LGA 1851, Intel Core Ultra Série 2, DDR5 8800 MHz (OC), 2× M.2 PCIe 4.0",
-   "model": "MB:B860",
-   "category": "MB",
-   "condition": "new",
-   "price_eur": 66.47,
-   "shipping_eur": null,
-   "effective_eur": 66.47,
-   "median_eur": 192.53,
-   "discount_pct": 65.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon.es",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b860m-e-micro-atx-socket-lga-1851-intel-core-ultra-serie-2-ddr5-8800-mhz-oc-2-m2-pcie-40-3477640?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=carte-mere-gigabyte-b860m-e-micro-atx-socket-lga-1851-intel-core-ultra-serie-2-ddr5-8800-mhz-oc-2-m2-pcie-40-3477640",
-   "posted_at": "2026-12-03T09:47:57+00:00"
-  },
   {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
    "model": "MON:27-QHD-240Hz",
@@ -113,16 +96,16 @@
    "model": "MB:B150",
    "category": "MB",
    "condition": "used",
-   "price_eur": 44.63,
+   "price_eur": 47.82,
    "shipping_eur": 0.0,
-   "effective_eur": 44.63,
+   "effective_eur": 47.82,
    "median_eur": 77.99,
-   "discount_pct": 42.8,
+   "discount_pct": 38.7,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · alpha38 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168871515443?_skw=carte+m%C3%A8re&hash=item275186d533:g:R2kAAeSwK3prCVKj",
+   "url": "https://www.ebay.fr/itm/168871515443?_skw=carte+m%C3%A8re&hash=item275186d533:g:mD0AAeSwGs5rGm0B",
    "posted_at": "2026-11-18T18:28:36+00:00"
   },
   {
@@ -188,7 +171,7 @@
    "discount_pct": 30.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 460 avis)",
+   "merchant": "eBay · sofinformatique (100,0 %, 461 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860216307705?_skw=ddr4&hash=itemc848e32ff9:g:jW0AAeSwgYprGGU2",
    "posted_at": "2026-12-08T20:16:42+00:00"
@@ -205,7 +188,7 @@
    "discount_pct": 30.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · cedcan-82 (99,0 %, 230 avis)",
+   "merchant": "eBay · cedcan-82 (99,0 %, 232 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336936628962?_skw=ddr4&hash=item4e72fcf2e2:g:xpUAAeSwGUlrGmh6",
    "posted_at": "2026-12-10T08:54:25+00:00"
@@ -553,6 +536,20 @@
  ],
  "unclassified": [
   {
+   "title": "Imprimante 3D FDM Qidi Q2 CoreXY",
+   "price_raw": "379€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/imprimante-3d-fdm-qidi-q2-corexy-3482699?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-3d-fdm-qidi-q2-corexy-3482699",
+   "posted_at": "2026-12-10T09:38:44+00:00"
+  },
+  {
+   "title": "Samsung 16 Go RAM DDR4",
+   "price_raw": "57.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307327934813?_skw=ddr4&hash=item478e2c215d:g:-p4AAeSwfFBrGnMI",
+   "posted_at": "2026-12-10T09:59:17+00:00"
+  },
+  {
    "title": "Lot de 8 bobines de Filaments pour imprimante 3D PLA+ Bio (Via Coupon)",
    "price_raw": "31,94€",
    "source": "dealabs",
@@ -602,13 +599,6 @@
    "posted_at": "2026-12-10T07:59:47+00:00"
   },
   {
-   "title": "Processeur Intel Core i5-3380M 2.90GHz 2C/4T 3Mo Socket G2 SR0X7 Garantie :...",
-   "price_raw": "19.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801026169941?_skw=processeur&hash=itemba80e15c55:g:XhkAAeSwBWJrGl1C",
-   "posted_at": "2026-12-10T08:05:19+00:00"
-  },
-  {
    "title": "Reconditionné : PC portable hybride 13\" HP EliteBook X360 1030 G7 - FHD tactile, i7-10610U @ 1,8 GHz, 16 Go RAM, 256 Go SSD, W.11 (Correct)",
    "price_raw": "369€",
    "source": "dealabs",
@@ -621,20 +611,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/801026071208?_skw=processeur&hash=itemba80dfdaa8:g:L8EAAeSwFf5rGlOs",
    "posted_at": "2026-12-10T07:24:26+00:00"
-  },
-  {
-   "title": "Processeur Intel Core i5-4340M 2.90GHz 2C/4T 3Mo Socket G3 SR1L0 Garantie :...",
-   "price_raw": "20.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801026066302?_skw=processeur&hash=itemba80dfc77e:g:O-IAAeSwTbRrGlMB&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lQvYl4AgQreolG4VQdMNHLHwYtr5JcEeuzQgwKHPx6x9cERadvmWPbOWQTLdM1%2FKe1B4%2Fp9JkQQsFEwx1RajtmGTYa6W4DYhZiuAnLeAOMIDJxkzuJbiLDGPKsmpuxljdR83P4%2FAtjR%2Fc3k13oQWbrJGzNMtoFDtXmRbO6EzNdbcbvty0X1qvp5ms6ifZwM01TLjNmr2iMStS30Qxwn8DQco8QxA%2B8aL%2B4wuZcNAZVGOk9oL9CjFuklQK6TPaBB9bcagm9qmMuwJiTnsH9bbFg",
-   "posted_at": "2026-12-10T07:21:35+00:00"
-  },
-  {
-   "title": "Processeur Intel Core i7-3720QM 2.60GHz 4C/8T 6Mo Socket G2 SR0ML Garantie...",
-   "price_raw": "47.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801026066227?_skw=processeur&hash=itemba80dfc733:g:OykAAeSwZuhrGlMA",
-   "posted_at": "2026-12-10T07:21:34+00:00"
   },
   {
    "title": "Souris sans fil Razer Viper V3 Pro - E-Sports, Ultralégère 54g",
@@ -658,13 +634,6 @@
    "posted_at": "2026-12-10T05:27:16+00:00"
   },
   {
-   "title": "Intel E97379-003 Ventirad CPU 65W LGA1150 1151 1155 1156 Lot 1 à 50 Pièces",
-   "price_raw": "24.26 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137991770202?_skw=ventirad&hash=item2020f3505a:g:JYYAAeSwrIFrFtBH",
-   "posted_at": "2026-12-07T15:30:39+00:00"
-  },
-  {
    "title": "Memory DDR5 Vengeance 16GB/5200 (2*8GB) CL40 Intel XMP Corsair",
    "price_raw": "339.47 EUR",
    "source": "ebay",
@@ -682,7 +651,7 @@
    "title": "Lot 2x8 Go (16 Go) RAM DDR4 3200 SODIMM portable – Micron + Samsung",
    "price_raw": "57.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLW05FMY4zWGfNq%2BqFjn041AA5trygN2CMQLmQwaz70zUns5oGOGJTz7ulvuC44dqMC06afDmdCicKOL%2BujJWGy8VorNn8CSSil5YYXblJLhAvcDZbOQ%2FpeT%2FZpoiL1W5pMWcYFM0cGmOJ8tacVw%2FpTg",
+   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLWSDR%2FW8BOdkfwCn7Qipsuz4fj3SHmJZktuHCu758VrONC0WPoEysIzKEQ1L0c34uYgZoTdaF8oCYBGUrEs6FeD%2FS%2Frqg0LnWD915ASjfg2yIy0l9Hd2W8njjd7uec23LavDDhHwDdU9k7XIPUcs%2BUf",
    "posted_at": "2026-12-09T23:08:24+00:00"
   },
   {
@@ -738,7 +707,7 @@
    "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
    "price_raw": "171.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9yArthuldZEFavtFhn3vg0hbei0SQMMPr6AIFN230Igv%2BGFTmBuJPJcjURv9LsVSlvq9ZRASlSwON%2FSppX4B7p7lg6aGB9bRMoVMNSBNI75%2FAo9pc0pGIWc%2BHXrfchERG70MEstF2RyrQ6j8B%2F9IQHsf8XNNMLC9pD0LNpjHgK3BA%3D%3D",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9yYhfP1Etp0TQEtF1IAfvB2DX6d5QmrXqIizCwJd0SwFXD9sitUFdtEdZ71BCNt9k%2FMCKHQYhiC7FMjyXjMx%2Ffi44eWHRDXxxbTZ%2Btc%2BurdOj3EN%2BID8HiCg1hYRLY1TBSsRr7iDJx5HUkq1f%2FOG85Lq12ZaSkQparApLx5Vlm2Pw%3D%3D",
    "posted_at": "2026-12-09T17:31:50+00:00"
   },
   {
@@ -901,6 +870,20 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/routeur-de-voyage-5g-glinet-gl-e5800-eu-mudi-7-wi-fi-7-tri-bande-avec-esim-3481994?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=routeur-de-voyage-5g-glinet-gl-e5800-eu-mudi-7-wi-fi-7-tri-bande-avec-esim-3481994",
    "posted_at": "2026-12-09T13:54:51+00:00"
+  },
+  {
+   "title": "Cooler Master ventirad pour CPU Hyper 212 Black Edition en boite avec notice",
+   "price_raw": "20.43 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/128242155002?_skw=ventirad&hash=item1ddbd3fdfa:g:R3kAAeSwpNVrGVyt",
+   "posted_at": "2026-12-09T13:52:12+00:00"
+  },
+  {
+   "title": "Ensemble Clavier + Souris sans fil Logitech MK295 - AZERTY, Blanc",
+   "price_raw": "19,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ensemble-clavier-souris-sans-fil-logitech-mk295-azerty-blanc-3481962?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ensemble-clavier-souris-sans-fil-logitech-mk295-azerty-blanc-3481962",
+   "posted_at": "2026-12-09T13:06:54+00:00"
   }
  ],
  "stats": {
