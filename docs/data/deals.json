@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T08:08:00Z",
+ "generated_at": "2026-12-10T08:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 337,
-   "last_ok": "2026-12-10T08:08:00.671526+00:00"
+   "last_ok": "2026-12-10T08:38:00.622984+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 376,
-   "last_ok": "2026-12-10T08:08:00.671526+00:00"
+   "items": 380,
+   "last_ok": "2026-12-10T08:38:00.622984+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 4,
-   "last_ok": "2026-12-10T08:08:00.671526+00:00"
+   "items": 79,
+   "last_ok": "2026-12-10T08:38:00.622984+00:00"
   }
  },
  "watchlist": [
@@ -194,6 +194,23 @@
    "posted_at": "2026-12-08T20:16:42+00:00"
   },
   {
+   "title": "[Via Scalapay] SSD interne 1 To CUSU CV3500Q - M.2 2280 NVMe PCIe 3.0 x4",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 105.69,
+   "shipping_eur": null,
+   "effective_eur": 105.69,
+   "median_eur": 149.99,
+   "discount_pct": 29.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "AliExpress",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/via-scalapay-ssd-interne-1-to-cusu-cv3500q-m2-2280-nvme-pcie-30-x4-3480001?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=via-scalapay-ssd-interne-1-to-cusu-cv3500q-m2-2280-nvme-pcie-30-x4-3480001",
+   "posted_at": "2026-12-07T07:29:46+00:00"
+  },
+  {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
    "model": "SSD:NVMe-2To",
    "category": "SSD",
@@ -262,6 +279,23 @@
    "posted_at": "2026-12-09T11:46:27+00:00"
   },
   {
+   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
+   "model": "RAM:DDR5-32Go-6000",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 369.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 369.99,
+   "median_eur": 504.5,
+   "discount_pct": 26.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · dr.click_34 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
+   "posted_at": "2026-10-14T12:03:59+00:00"
+  },
+  {
    "title": "CARTE MERE µATX TERRA ASUS PRO B760M-C LGA 1700 12 13 14 TH GEN DDR5 OK + I/O",
    "model": "MB:B760",
    "category": "MB",
@@ -294,23 +328,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-interne-1-to-netac-nv3000-m2-2280-nvme-pcie-30-x4-jusqua-3100-mos-dissipateur-graphene-3480160?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=ssd-interne-1-to-netac-nv3000-m2-2280-nvme-pcie-30-x4-jusqua-3100-mos-dissipateur-graphene-3480160",
    "posted_at": "2026-12-07T09:52:59+00:00"
-  },
-  {
-   "title": "[Via Scalapay] SSD interne 1 To CUSU CV3500Q - M.2 2280 NVMe PCIe 3.0 x4",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 113.7,
-   "shipping_eur": null,
-   "effective_eur": 113.7,
-   "median_eur": 149.99,
-   "discount_pct": 24.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "AliExpress",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/via-scalapay-ssd-interne-1-to-cusu-cv3500q-m2-2280-nvme-pcie-30-x4-3480001?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=via-scalapay-ssd-interne-1-to-cusu-cv3500q-m2-2280-nvme-pcie-30-x4-3480001",
-   "posted_at": "2026-12-07T07:29:46+00:00"
   },
   {
    "title": "Écran PC Gaming Koorui G2721E 27\" - Dalle IPS QHD 2560 x 1440, 320 Hz, 1 ms, Adaptive-Sync, HDR, Pied Réglable en Hauteur (Vendeur tiers)",
@@ -502,6 +519,13 @@
  ],
  "unclassified": [
   {
+   "title": "Processeur Intel Core i5-3360M 2.80GHz 2C/4T 3Mo Socket G2 SR0MV Garantie :...",
+   "price_raw": "18.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801026170447?_skw=processeur&hash=itemba80e15e4f:g:YW0AAeSw9QtrGl1Q",
+   "posted_at": "2026-12-10T08:05:33+00:00"
+  },
+  {
    "title": "Liseuse 6\" Kobo Clara BW - 16 Go, Noir",
    "price_raw": "149,95€",
    "source": "dealabs",
@@ -547,22 +571,8 @@
    "title": "Processeur Intel Core i5-4340M 2.90GHz 2C/4T 3Mo Socket G3 SR1L0 Garantie :...",
    "price_raw": "20.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801026066302?_skw=processeur&hash=itemba80dfc77e:g:O-IAAeSwTbRrGlMB",
+   "url": "https://www.ebay.fr/itm/801026066302?_skw=processeur&hash=itemba80dfc77e:g:O-IAAeSwTbRrGlMB&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lQvYl4AgQreolG4VQdMNHLHwYtr5JcEeuzQgwKHPx6x9cERadvmWPbOWQTLdM1%2FKe1B4%2Fp9JkQQsFEwx1RajtmGTYa6W4DYhZiuAnLeAOMIDJxkzuJbiLDGPKsmpuxljdvPFyHoEbhtvauWjBYsUThsoMFq2VYT6IedaRZXjw9W%2BoFTlLkBsbmijAC1R70vxXBjVXt5INFUOmPCs7%2F8VZGOZe7BodTNwwJWLyYk78XSn9sBWGB66LANrQiJLWr7Z6FzFwpspTwxHz3YKVvL1UT",
    "posted_at": "2026-12-10T07:21:35+00:00"
-  },
-  {
-   "title": "Processeur Intel Core i7-3720QM 2.60GHz 4C/8T 6Mo Socket G2 SR0ML Garantie...",
-   "price_raw": "47.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801026066227?_skw=processeur&hash=itemba80dfc733:g:OykAAeSwZuhrGlMA",
-   "posted_at": "2026-12-10T07:21:34+00:00"
-  },
-  {
-   "title": "Processeur Intel Core i7-2720QM 2.20GHz 4C/8T 6Mo Socket G2 SR014 Garantie...",
-   "price_raw": "38.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801026066234?_skw=processeur&hash=itemba80dfc73a:g:JhsAAeSwkD1rGlMA",
-   "posted_at": "2026-12-10T07:21:34+00:00"
   },
   {
    "title": "Souris sans fil Razer Viper V3 Pro - E-Sports, Ultralégère 54g",
@@ -593,6 +603,13 @@
    "posted_at": "2026-12-10T05:27:16+00:00"
   },
   {
+   "title": "Intel E97379-003 Ventirad CPU 65W LGA1150 1151 1155 1156 Lot 1 à 50 Pièces",
+   "price_raw": "24.26 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137991770202?_skw=ventirad&hash=item2020f3505a:g:JYYAAeSwrIFrFtBH",
+   "posted_at": "2026-12-07T15:30:39+00:00"
+  },
+  {
    "title": "Memory DDR5 Vengeance 16GB/5200 (2*8GB) CL40 Intel XMP Corsair",
    "price_raw": "339.47 EUR",
    "source": "ebay",
@@ -610,7 +627,7 @@
    "title": "Lot 2x8 Go (16 Go) RAM DDR4 3200 SODIMM portable – Micron + Samsung",
    "price_raw": "57.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLV%2B0nionSDoVkoZQR3HnfgMcYSOnMjlzqmXuibX3GXly252ywjl1iWdc%2FzEprFyHfGXCUu6tw7yBY24lUp2pX9lD%2FxV7tHDi13j2iOvchhyX0S52yppTjYecRXzeTSU4Tgl77xoK9SiwylDJ3if0kZg",
+   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLUspHyvaCS14n%2FhOowRX%2BmLRaEW6Fg2JF0gugzXStA1dy7cpxeolZQtqpuBAHDH8gWFvy3T4QOyEHeMwtIezlAvLPYpqLSVKrFIrTarp30uQtipo7lHsFOa1IvqysRhS758uL12rs4tWUb0lfAy3slM",
    "posted_at": "2026-12-09T23:08:24+00:00"
   },
   {
@@ -666,7 +683,7 @@
    "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
    "price_raw": "171.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9wWlH%2BDod8VjFtrWEakycq%2F58ETVVlC61bN3M1PuOIUwtOTJCK9yPY9ihNnem3xIA5I4S14A1m5YkH3imIcxG0Tollt7lOYsqNOWpbZ7YX8TCvnx39SDSwjS%2BnjmFlZwqf6JZ9qjEm6rL096pqqGGCoyLsAm2FrVAQy1CqtyIw2Kw%3D%3D",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9zvTpa4WNbRgKW3wRo97kBpgqbGUQv1HMl%2FLnq%2FREZuYs4SVBDhar5tQrrLcd9FBuid0Y5joZf07KTg0zZGuzR7i7jR4xdRE827IypA3trT2zapMb6r0l%2FewXzUWwYham4cUv777y7%2FmtMkjS64MJfJZ63tPyp6SLH1H6wQYPHHEQ%3D%3D",
    "posted_at": "2026-12-09T17:31:50+00:00"
   },
   {
@@ -854,6 +871,6 @@
  ],
  "stats": {
   "listings_seen": 1728,
-  "models_with_reference": 79
+  "models_with_reference": 80
  }
 }
