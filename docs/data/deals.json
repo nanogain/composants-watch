@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T04:08:00Z",
+ "generated_at": "2026-12-10T04:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 338,
-   "last_ok": "2026-12-10T04:08:00.686924+00:00"
+   "last_ok": "2026-12-10T04:38:00.662368+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 382,
-   "last_ok": "2026-12-10T04:08:00.686924+00:00"
+   "items": 374,
+   "last_ok": "2026-12-10T04:38:00.662368+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-10T04:08:00.686924+00:00"
+   "items": 0,
+   "last_ok": "2026-12-10T04:38:00.662368+00:00"
   }
  },
  "watchlist": [
@@ -194,6 +194,23 @@
    "posted_at": "2026-12-07T07:07:58+00:00"
   },
   {
+   "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIN",
+   "model": "RAM:DDR4-16Go-3200",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 66.12,
+   "shipping_eur": 0.0,
+   "effective_eur": 66.12,
+   "median_eur": 95.0,
+   "discount_pct": 30.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · sofinformatique (100,0 %, 459 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860216307705?_skw=ddr4&hash=itemc848e32ff9:g:jW0AAeSwgYprGGU2",
+   "posted_at": "2026-12-08T20:16:42+00:00"
+  },
+  {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
    "model": "SSD:NVMe-2To",
    "category": "SSD",
@@ -313,6 +330,23 @@
    "posted_at": "2026-12-06T17:57:59+00:00"
   },
   {
+   "title": "Samsung 870 EVO SSD interne 2,5\" SATA 250 Go V-NAND Noir",
+   "model": "SSD:SATA-250Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 27.74,
+   "shipping_eur": 2.78,
+   "effective_eur": 30.52,
+   "median_eur": 39.88,
+   "discount_pct": 23.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · poyepodomi (100,0 %, 411 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/128238173764?_skw=ssd&hash=item1ddb973e44:g:hegAAeSw8gFrFoRe",
+   "posted_at": "2026-12-07T10:04:39+00:00"
+  },
+  {
    "title": "MSI B360M MORTAR",
    "model": "MB:B360",
    "category": "MB",
@@ -415,6 +449,23 @@
    "posted_at": "2026-11-20T13:57:09+00:00"
   },
   {
+   "title": "Processeur CPU Intel Core I3-4160 3.6Ghz 3Mo 5GT/s LGA1150 Dual Core SR1PK",
+   "model": "CPU:Core i3-4160",
+   "category": "CPU",
+   "condition": "used",
+   "price_eur": 14.95,
+   "shipping_eur": 0.0,
+   "effective_eur": 14.95,
+   "median_eur": 18.0,
+   "discount_pct": 16.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · monsieurcyberman (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/143598474550?_skw=processeur&hash=item216f22d536:g:PPwAAeSwc5xrGeVQ",
+   "posted_at": "2020-05-07T15:58:10+00:00"
+  },
+  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -451,6 +502,20 @@
  ],
  "unclassified": [
   {
+   "title": "Memory DDR5 Vengeance 16GB/5200 (2*8GB) CL40 Intel XMP Corsair",
+   "price_raw": "339.47 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/178450470553?_skw=ddr5&hash=item298c7a1699:g:BRkAAeSw2npqkvNe",
+   "posted_at": "2026-08-29T14:57:36+00:00"
+  },
+  {
+   "title": "Ecran PC 27\" AOC 27B31H FullHD LCD TFT IPS 16:9 HDMI VGA NEUF",
+   "price_raw": "128.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307004115310?_skw=%C3%A9cran+pc&hash=item477adf096e:g:6vIAAeSwJ1prGeVE",
+   "posted_at": "2026-06-15T17:40:28+00:00"
+  },
+  {
    "title": "PC Portable 14\" Chromebook Lenovo 14M9610 - MediaTek Kompanio Ultra, 12 Go RAM, 128 Go, SSD Beige",
    "price_raw": "499,99€",
    "source": "dealabs",
@@ -461,7 +526,7 @@
    "title": "Lot 2x8 Go (16 Go) RAM DDR4 3200 SODIMM portable – Micron + Samsung",
    "price_raw": "57.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLUqdqw%2Fn5t6KXm3tb0qEgolMAexhJVJJSjccNFtShWPTQHxfZxC5UpDG2OrSVCTGUUP4IaxMscRFzDXqOUOWcqD2jkGb4waxPza%2BFe%2FYYqumC1gQHamizfX3r6s6TKN7v43dscWkQEQ92gsGf5dHqSY",
+   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLWisUKecLPwKyVwXVDDCGvZpeOOYCYAoAaTNj4wmTBkqkBb7pLazfrpwFk51Kp%2BuNtoaBg6aYTCTXvfhyvLIPhwmR%2FmNMwnWU3cqmA8EecUmSGKKF%2BWPEXcGkxjkqFDVgcTkkOKxHiMSHWljuF9Wy03",
    "posted_at": "2026-12-09T23:08:24+00:00"
   },
   {
@@ -524,7 +589,7 @@
    "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
    "price_raw": "171.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9z3XSPkRoWwsM7hsScwfAitTPCwDwAla%2FYKLubciLvrGg1Uh5beH7bmHG1Jq8ZLQe0lG3fjccK8F%2Fw5zppUjJKpGHz8u3xwy4kndoQXFhnIiPMmGMSJv21KyBMD0ep50OGMMdcLOcYma47ERV8P%2BfWMTKSfmOiv5acWFJnR%2FVEhkg%3D%3D",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9zGoZFCqcAvB8v%2BoLLejoxbbfEjjMkuALfpAiPIPPRXrh6AiCcT5hi%2F4JPJAbOdkq6K%2BHpgbODHbrFF9wuz1i2%2BC%2F4nyS2iJIkxO5bDyK%2F0BQUHIr20m1lN3wnSlofdR7v6Zv9sJqrJ43KmHHBruAFmnZtgq3ZDf%2F44JFYtM9%2BhjA%3D%3D",
    "posted_at": "2026-12-09T17:31:50+00:00"
   },
   {
@@ -633,13 +698,6 @@
    "posted_at": "2026-12-09T15:06:27+00:00"
   },
   {
-   "title": "Carte Mère HP 255 G6 LA-E841P 925258-601 AMD A6-9220 + Ventilateur + WiFi Testée",
-   "price_raw": "47.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801023396204?_skw=carte+m%C3%A8re&hash=itemba80b7096c:g:Z7cAAeSw2GxrGWtH",
-   "posted_at": "2026-12-09T15:07:46+00:00"
-  },
-  {
    "title": "Routeur Wi-FI 7 Voyage Bi-Bande GL.iNet GL-MT3600BE Beryl 7 (Vendeur tiers)",
    "price_raw": "100,49€",
    "source": "dealabs",
@@ -715,13 +773,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-16-msi-gaming-raider-16hx-qhd-240-hz-ultra-7-251hx-32-go-ram-ddr5-5070-ti-1-to-ssd-3481955?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-16-msi-gaming-raider-16hx-qhd-240-hz-ultra-7-251hx-32-go-ram-ddr5-5070-ti-1-to-ssd-3481955",
    "posted_at": "2026-12-09T12:59:08+00:00"
-  },
-  {
-   "title": "Micron 8Go DDR4 2400MHz SO-DIMM PC4-2400AA 1Rx8 RAM PC Portable",
-   "price_raw": "34.92 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860216091499?_skw=ddr4&hash=itemc848dfe36b:g:-UwAAeSwDnlrGFD9",
-   "posted_at": "2026-12-08T18:51:37+00:00"
   },
   {
    "title": "PC Portable 13.8” Microsoft Surface Laptop - X2 Elite 16go Ram 1to Ssd",
@@ -802,7 +853,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1730,
+  "listings_seen": 1725,
   "models_with_reference": 79
  }
 }
