@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T07:38:00Z",
+ "generated_at": "2026-12-10T08:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 337,
-   "last_ok": "2026-12-10T07:38:00.635387+00:00"
+   "last_ok": "2026-12-10T08:08:00.671526+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 378,
-   "last_ok": "2026-12-10T07:38:00.635387+00:00"
+   "items": 376,
+   "last_ok": "2026-12-10T08:08:00.671526+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-10T07:38:00.635387+00:00"
+   "items": 4,
+   "last_ok": "2026-12-10T08:08:00.671526+00:00"
   }
  },
  "watchlist": [
@@ -188,7 +188,7 @@
    "discount_pct": 30.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 459 avis)",
+   "merchant": "eBay · sofinformatique (100,0 %, 460 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860216307705?_skw=ddr4&hash=itemc848e32ff9:g:jW0AAeSwgYprGGU2",
    "posted_at": "2026-12-08T20:16:42+00:00"
@@ -260,23 +260,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168915408725?_skw=ssd&hash=item2754249755:g:cxQAAeSwuU9rGT92",
    "posted_at": "2026-12-09T11:46:27+00:00"
-  },
-  {
-   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
-   "model": "RAM:DDR5-32Go-6000",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 369.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 369.99,
-   "median_eur": 504.5,
-   "discount_pct": 26.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · dr.click_34 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
-   "posted_at": "2026-10-14T12:03:59+00:00"
   },
   {
    "title": "CARTE MERE µATX TERRA ASUS PRO B760M-C LGA 1700 12 13 14 TH GEN DDR5 OK + I/O",
@@ -519,6 +502,34 @@
  ],
  "unclassified": [
   {
+   "title": "Liseuse 6\" Kobo Clara BW - 16 Go, Noir",
+   "price_raw": "149,95€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/liseuse-kobo-clara-bw-6-3482584?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=liseuse-kobo-clara-bw-6-3482584",
+   "posted_at": "2026-12-10T08:03:29+00:00"
+  },
+  {
+   "title": "Souris Sans Fil Ergonomique Ugreen - Silencieuse, 4000 DPI Réglables, 2,4 GHz Noir (vendeur tiers)",
+   "price_raw": "12,61€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/prime-souris-sans-fil-ergonomique-ugreen-silencieuse-4000-dpi-reglables-24-ghz-noir-3482582?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=prime-souris-sans-fil-ergonomique-ugreen-silencieuse-4000-dpi-reglables-24-ghz-noir-3482582",
+   "posted_at": "2026-12-10T07:59:47+00:00"
+  },
+  {
+   "title": "Processeur Intel Core i5-3380M 2.90GHz 2C/4T 3Mo Socket G2 SR0X7 Garantie :...",
+   "price_raw": "19.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801026169941?_skw=processeur&hash=itemba80e15c55:g:XhkAAeSwBWJrGl1C",
+   "posted_at": "2026-12-10T08:05:19+00:00"
+  },
+  {
+   "title": "Processeur Intel Core i5-2520M 2.50GHz 2C/4T 3Mo Socket G2 SR048 Garantie :...",
+   "price_raw": "18.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801026169138?_skw=processeur&hash=itemba80e15932:g:hAMAAeSwjh9rGl09",
+   "posted_at": "2026-12-10T08:05:08+00:00"
+  },
+  {
    "title": "Reconditionné : PC portable hybride 13\" HP EliteBook X360 1030 G7 - FHD tactile, i7-10610U @ 1,8 GHz, 16 Go RAM, 256 Go SSD, W.11 (Correct)",
    "price_raw": "369€",
    "source": "dealabs",
@@ -599,7 +610,7 @@
    "title": "Lot 2x8 Go (16 Go) RAM DDR4 3200 SODIMM portable – Micron + Samsung",
    "price_raw": "57.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLWtdpF4YXNcXMQv5khCcuw7X2E8s7H6eMKRem20QJyHh8%2B%2FyivdzEeJ2Yf8%2FlB5Ao83Oyb91QeG1oQoeoa4frdvI8HZuI3NPPnbp9GRx05YVPYWk5mbDJ2dB4mfQOTmAqgR0kLTZfPx2O3kCua8IX48",
+   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLV%2B0nionSDoVkoZQR3HnfgMcYSOnMjlzqmXuibX3GXly252ywjl1iWdc%2FzEprFyHfGXCUu6tw7yBY24lUp2pX9lD%2FxV7tHDi13j2iOvchhyX0S52yppTjYecRXzeTSU4Tgl77xoK9SiwylDJ3if0kZg",
    "posted_at": "2026-12-09T23:08:24+00:00"
   },
   {
@@ -655,7 +666,7 @@
    "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
    "price_raw": "171.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9zXw7PqeAr6Gr0a3HXB5U%2BYlCOLlDlckh3VTDR9DQX%2Bj7v%2B%2FYE0Wml4PYMOZ9orK88qNpkEB6mOtiwKeshcaBjfKF8mYxvIsAKsYOi2qEcG%2FCdxkAf2G2vgmrOVcM2Se7yptkZQ2rwmr%2BKILBWIEL%2FojMdS755Q9k7CpUGF1%2BLPVw%3D%3D",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9wWlH%2BDod8VjFtrWEakycq%2F58ETVVlC61bN3M1PuOIUwtOTJCK9yPY9ihNnem3xIA5I4S14A1m5YkH3imIcxG0Tollt7lOYsqNOWpbZ7YX8TCvnx39SDSwjS%2BnjmFlZwqf6JZ9qjEm6rL096pqqGGCoyLsAm2FrVAQy1CqtyIw2Kw%3D%3D",
    "posted_at": "2026-12-09T17:31:50+00:00"
   },
   {
@@ -839,38 +850,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-16-msi-gaming-raider-16hx-qhd-240-hz-ultra-7-251hx-32-go-ram-ddr5-5070-ti-1-to-ssd-3481955?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-16-msi-gaming-raider-16hx-qhd-240-hz-ultra-7-251hx-32-go-ram-ddr5-5070-ti-1-to-ssd-3481955",
    "posted_at": "2026-12-09T12:59:08+00:00"
-  },
-  {
-   "title": "PC Portable 13.8” Microsoft Surface Laptop - X2 Elite 16go Ram 1to Ssd",
-   "price_raw": "1 399€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/microsoft-surface-laptop-x2-elite-16go-ram-1to-ssd-3481923",
-   "posted_at": "2026-12-09T12:23:27+00:00"
-  },
-  {
-   "title": "Répéteur WiFi TP-Link RE330, Amplificateur WiFi AC1200 jusqu'à 120m²",
-   "price_raw": "23,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/repeteur-tp-link-re330-bi-bande-3481920",
-   "posted_at": "2026-12-09T12:19:46+00:00"
-  },
-  {
-   "title": "Tablette 8.7\" Samsung Galaxy Tab A11 Wi-Fi 4 + 64 Go - Helio G99, 90 Hz, 5100 mAh, microSD jusqu'à 2 To",
-   "price_raw": "97,41€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-87-samsung-galaxy-tab-a11-wi-fi-4-64-go-helio-g99-90-hz-5100-mah-microsd-jusqua-2-to-3481828",
-   "posted_at": "2026-12-09T10:30:18+00:00"
-  },
-  {
-   "title": "Souris gaming sans fil Razer Viper V3 Pro SE - 54 g, capteur 35K DPI, noire",
-   "price_raw": "66,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-gaming-sans-fil-razer-viper-v3-pro-se-54-g-capteur-35k-dpi-noire-3481817",
-   "posted_at": "2026-12-09T10:22:20+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1726,
+  "listings_seen": 1728,
   "models_with_reference": 79
  }
 }
