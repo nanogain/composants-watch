@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T18:38:00Z",
+ "generated_at": "2026-12-10T19:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 342,
-   "last_ok": "2026-12-10T18:38:00.631036+00:00"
+   "last_ok": "2026-12-10T19:08:00.670339+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 374,
-   "last_ok": "2026-12-10T18:38:00.631036+00:00"
+   "items": 375,
+   "last_ok": "2026-12-10T19:08:00.670339+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 5,
-   "last_ok": "2026-12-10T18:38:00.631036+00:00"
+   "items": 80,
+   "last_ok": "2026-12-10T19:08:00.670339+00:00"
   }
  },
  "watchlist": [
@@ -330,23 +330,6 @@
    "posted_at": "2026-12-07T09:52:59+00:00"
   },
   {
-   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
-   "model": "RAM:DDR5-32Go-6000",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 369.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 369.99,
-   "median_eur": 499.99,
-   "discount_pct": 26.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · dr.click_34 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
-   "posted_at": "2026-10-14T12:03:59+00:00"
-  },
-  {
    "title": "Écran PC Gaming Koorui G2721E 27\" - Dalle IPS QHD 2560 x 1440, 320 Hz, 1 ms, Adaptive-Sync, HDR, Pied Réglable en Hauteur (Vendeur tiers)",
    "model": "MON:27-QHD-320Hz",
    "category": "MON",
@@ -430,23 +413,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/lexar-ddr5-memoire-16go-1x16go-udimm-5600mhz-cl46-3482209?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=lexar-ddr5-memoire-16go-1x16go-udimm-5600mhz-cl46-3482209",
    "posted_at": "2026-12-09T17:50:28+00:00"
-  },
-  {
-   "title": "Samsung PM991 SSD interne 128 Go M.2 NVMe MZVLQ128HBHQ-000H1 HP L65186-002",
-   "model": "SSD:NVMe-128Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 12.2,
-   "shipping_eur": 3.9,
-   "effective_eur": 16.1,
-   "median_eur": 19.81,
-   "discount_pct": 18.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fastseller59 (99,7 %, 325 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206752945570?_skw=ssd&hash=item30236f95a2:g:1NMAAeSwSbxrFqKO",
-   "posted_at": "2026-12-07T12:21:27+00:00"
   },
   {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
@@ -570,6 +536,13 @@
  ],
  "unclassified": [
   {
+   "title": "Corsair AX750 Alimentation Pc Professional Series Gold AX 750 Power Supply Alim",
+   "price_raw": "39.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407425005594?_skw=alimentation+pc&hash=item5edc6c381a:g:GRYAAeSwc5JrGvCd",
+   "posted_at": "2026-12-10T18:36:09+00:00"
+  },
+  {
    "title": "PC Portable 16\" Lenovo IdeaPad Slim 5 16IMH10 - Intel core Ultra 9 185h, 32 Go DDR5, 1 To SSD",
    "price_raw": "1 139,99€",
    "source": "dealabs",
@@ -615,21 +588,21 @@
    "title": "Intel Xeon E5530 SLBF7 2.40GHz 4 Cœurs 8Mo LGA1366 Processeur Serveur CPU",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257893064625?_skw=processeur&hash=item3c0b9fdfb1:g:Ok0AAeSwX7ZrGs9x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lgES%2F75eKaoTYzMNLB5s05kKXTg7gV1qc3ZIMRMlX7YnjNcnhNFRILDg9Nd5tll%2Bp%2Fgc%2Bx5Ku9pl17kHqkdxgSvWz2gT1PUajAiN20Yxyzz0zqRetyRu%2FHvL%2BBIqZnWHVSuShspcT77g4rfBIzudhq5c5K5A4G7BucdJyFtugaSKs0vjXa9Uy7MM4%2FgDt8mbq27OXUzdCd0YhLHCWiC7H2h6zRePVyaVV4T1GuXD1UhUG6a9gx99IW%2FQsTbwQPuXCg42OkKecVJnDePbMG0n55pidyO9JIkcRb%2FKKERZJwZw%3D%3D",
+   "url": "https://www.ebay.fr/itm/257893064625?_skw=processeur&hash=item3c0b9fdfb1:g:Ok0AAeSwX7ZrGs9x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lgES%2F75eKaoTYzMNLB5s05kKXTg7gV1qc3ZIMRMlX7YnjNcnhNFRILDg9Nd5tll%2Bp%2Fgc%2Bx5Ku9pl17kHqkdxgSvWz2gT1PUajAiN20Yxyzz0zqRetyRu%2FHvL%2BBIqZnWHVRNuQvjD0R1K%2Fq6Hy9FiMxwdseN70EMse7cwIILMGg8O0TWYGS1FQmeEGSGxBVwR15VgQmHclJRGNZwp4cz9aK3FPoUNLTHoiZ2pflyNB%2FTjWq2EOETEvtm3utPL19LyFaCjJCGtFNNVhqxR4m3HWh1OBzVAt74q1B2BhGPYZ2LA%3D%3D",
    "posted_at": "2026-12-10T16:15:03+00:00"
   },
   {
    "title": "Barrette mémoire PC portable DDR4 8GO CRUCIAL CT8G4SFS824A",
    "price_raw": "29.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168918242830?_skw=ddr4&hash=item27544fd60e:g:QCUAAeSwX7ZrGtBa&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nORYq9TBXuB497GAhswUV6Scy75QzbhLFCBOdi9VHKymleMFXQdCQuLYlkw4ZP1zfynqq6N4%2BLQCBEjn4Q3Um8RsuuEgfeF89AP71PBIiPlO7xwJdg3DQqtPHpXrIL2WGO5JyAWJLE9rYgrzOT4xJO8R3Ct9MD6NcB%2Fru7keirGRktCA5cUlNVsKa7KoJKLK4S8Kfb8jJ6io1UP%2FAgnq9VMK82e0F5Trj%2FWBn0OwJr1jqacUdPJRKFoFfUBy6lej9v9GyHfQLOscAR8FUUSVIg",
+   "url": "https://www.ebay.fr/itm/168918242830?_skw=ddr4&hash=item27544fd60e:g:QCUAAeSwX7ZrGtBa&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nORYq9TBXuB497GAhswUV6Scy75QzbhLFCBOdi9VHKymleMFXQdCQuLYlkw4ZP1zfynqq6N4%2BLQCBEjn4Q3Um8RsuuEgfeF89AP71PBIiPlO7xwJdg3DQqtPHpXrIL2WE6xdYZ07e2LX99CUDJ60kmdMNxy0AGe1MyvXtTd730ODM3Ax4yHAiy7HHxpmmQR%2BUT0cxDZdeMr5mjuaz%2Fj2QIfxvaeKXG%2BOiNZXI2eAVbpbLJMC06ZKpX9Zl2bpg3TwaESMtNY5biEgV6tWSDoVXB",
    "posted_at": "2026-12-10T16:16:35+00:00"
   },
   {
    "title": "Barrette mémoire PC portable DDR4 4Go RAM SKhynix DDR4-2666V HMA851S6CJR6N",
    "price_raw": "14.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168918227953?_skw=ddr4&hash=item27544f9bf1:g:Tw0AAeSwm8prGs5u&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lyWWVoYFr2Gl6FDl4HYsctcZxWD%2FkpOycw1MV3CHWJyrnUpxQMvMtCQBBliII%2B2%2FPt3VfvGi2NAw37xU3Ofp2BhvqFgURgRqbGSOwxuNjRg2qM7YrjBMEMx2aruuRnDykzU4k%2FzvZ4QYvwoq6ep8WfPgX%2FEKVHv%2BoZ6SFZtaQtNIBKdL30b4CygoO8WcwObPK0wjTgUVM8FaCxZsJX%2Bn02cYEI61ibY4A3rEB9XvT4ZT%2BI9oOHDN4MMg%2FGob4%2FQAdIxbO%2FiOgVXvmocG2zAnZo",
+   "url": "https://www.ebay.fr/itm/168918227953?_skw=ddr4&hash=item27544f9bf1:g:Tw0AAeSwm8prGs5u&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lyWWVoYFr2Gl6FDl4HYsctcZxWD%2FkpOycw1MV3CHWJyrnUpxQMvMtCQBBliII%2B2%2FPt3VfvGi2NAw37xU3Ofp2BhvqFgURgRqbGSOwxuNjRg2qM7YrjBMEMx2aruuRnDyk9YJFxL%2BXQFW5O%2FmXVCg4tOuNRdwW9nwQJtuXtoO5pcsuyp6HEAMy8qHHVYFprO%2FE6Em%2B%2Bj8QJqvq1BSOK5hCGfbTUHZvg7L%2FFpLEOxXy8g3o8xXq7U1GNUer4j8q1A4URfxKEpaccyYLQnKLf2Uuq",
    "posted_at": "2026-12-10T16:09:33+00:00"
   },
   {
@@ -643,14 +616,14 @@
    "title": "Barrette mémoire PC portable DDR4 4Go RAM SKhynix DDR4-2133P HMA451S6AFR8N",
    "price_raw": "14.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168918212686?_skw=ddr4&hash=item27544f604e:g:OVMAAeSwirRrGsxw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lmXOjQWshM038zQFUrLURMfu9mgSQvKNXvBOBMHb5R%2FJRkLNIOT1Q6zKzSbJhHDYjj0hyWhG32RsKaoITL98bYhoox3BU74WB1qZMxk75Xq7K3w8Y%2B%2F3X01Z4ON7D%2FYOQEGMtFAgCcWMj%2FZwXuoFvIgAobPbXw9RcrwYIVFuSCiWYGJ9WJZditJ0D8j0WaTptOZ9k2K4XbRMnd4LferKNRlYpdbIXfN4Qvw3jXDWTx8ZMpVfWsFhSclIjR%2BsTuLsUvaPJSwGPD6p88G6WkL2jY",
+   "url": "https://www.ebay.fr/itm/168918212686?_skw=ddr4&hash=item27544f604e:g:OVMAAeSwirRrGsxw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lmXOjQWshM038zQFUrLURMfu9mgSQvKNXvBOBMHb5R%2FJRkLNIOT1Q6zKzSbJhHDYjj0hyWhG32RsKaoITL98bYhoox3BU74WB1qZMxk75Xq7K3w8Y%2B%2F3X01Z4ON7D%2FYOSu7Sxf%2FPYcB3RHaLJ0YKROfxZJTBlbluRr%2FVPkvZuDg3cRRlAg4xsapECWCh1K%2FHJRkidZrvbgcuwJWJC9LZ8vqGbN9avX9mtUw5FzlG1XfQgsbqR3FHZlsY7DpqwwLkOF1Q32iMyok1IckLWsJf2T",
    "posted_at": "2026-12-10T16:01:12+00:00"
   },
   {
    "title": "Barrette mémoire PC portable DDR4 4Go RAM Samsung DDR4-2133P M471A5143EB0-CPB",
    "price_raw": "14.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168918208717?_skw=ddr4&hash=item27544f50cd:g:H58AAeSwryJrGswd&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lF4vRtHjMkxOW4Bbw2ySS1Qy2dVqgtV5cJmrlT9W%2BwBMq6eTaqnpJtGe3kvmOnLEEQoLaRRAUwA6CQsHuzcKBOmfWdFJq%2FQZDvFKa7amLBwUKgCHPsGtKLnNFXF%2F%2BwfQ6rT9uKdIwjjG8MQ4pmK7mW3nv0iE3GQ8ibCTZEkgLU49pTOsPnlAFnt%2BMy5EAOe7iBR%2FShjbdAIwNW3Fjua4kDcM%2BMEnQZYxjsUpfxNVEtqJ7OMv5xXEMFGGFqC93HPhhUvHSArwsuP7Rcwq9t5SeE",
+   "url": "https://www.ebay.fr/itm/168918208717?_skw=ddr4&hash=item27544f50cd:g:H58AAeSwryJrGswd&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lF4vRtHjMkxOW4Bbw2ySS1Qy2dVqgtV5cJmrlT9W%2BwBMq6eTaqnpJtGe3kvmOnLEEQoLaRRAUwA6CQsHuzcKBOmfWdFJq%2FQZDvFKa7amLBwUKgCHPsGtKLnNFXF%2F%2BwfQ5FnqfmdeBDtphi4igiaTPvRtNpfmn15Cu5TFDwJsqftf6mDJwsExUg8AnpWGmXFoJJb%2BQgU1EMyTKiCCnlYRpTuLxlp1efB9SMxY9anJoB5HXZ2mx44nArCtrIea6qUq6gTV4d2E4%2FRopyd7H0XQIG",
    "posted_at": "2026-12-10T15:58:37+00:00"
   },
   {
@@ -790,7 +763,7 @@
    "title": "PROCESSEUR   AMD A4-8300 SERIES (AD835BYBI23JC)",
    "price_raw": "12.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCs7wTTiflJegjxQBPUtQ45hLtisN%2FC7K5E2R20dutn0eM7UHyxcwtbPxrS2nFm2XYvgfwTGSNXBjXVaMYtZZKrFLEbTQpysVuab%2BinfCF%2BqaW12xGD1PChaoyQD1%2B1BQkHTLfM3g9HqpyxmlCffEqkIwF6Xk0NO6urMvT4Ix4lSxQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCtakokCPgzFiWPPVH8JaUHIaZyjYSgFEd1NyCBLTuSJNS9pqenxPAivRnSAioYqVEfq8Qr76km%2B3xdgNFQXzOIQ6xa7RTunhYSPjOB1rNtQG6s2dBbp6GNkot7pzs2ElDFa0h4DPjWx3Om1BObb5Uv9ploA3PIUBhWBDXBk0mM3Xw%3D%3D",
    "posted_at": "2026-12-10T11:29:02+00:00"
   },
   {
@@ -911,17 +884,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tp-link-tapo-c660-kit-4k-3482179?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tp-link-tapo-c660-kit-4k-3482179",
    "posted_at": "2026-12-09T17:11:04+00:00"
-  },
-  {
-   "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
-   "price_raw": "171.35 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9yvnfycTZ8gVECp4d9O0e4qbsPm1AJcNvkXF%2FmpPoIY1XM8ZIrGMQfe%2BvZH7Jwdigod9otx7Wg9xDOTd1yUz9Je6yAAv%2BbBfhn9F949LAZwpACWgluN2yWjqLHCOxfVP5FDgvTZIfsuW3%2B%2FgQ0DHU4BKqVDx5CIdJ7y4OHNdEnrVQ%3D%3D",
-   "posted_at": "2026-12-09T17:31:50+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1742,
-  "models_with_reference": 76
+  "listings_seen": 1737,
+  "models_with_reference": 74
  }
 }
