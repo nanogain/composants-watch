@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T13:38:00Z",
+ "generated_at": "2026-12-10T14:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 341,
-   "last_ok": "2026-12-10T13:38:00.689220+00:00"
+   "items": 340,
+   "last_ok": "2026-12-10T14:08:00.643031+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 375,
-   "last_ok": "2026-12-10T13:38:00.689220+00:00"
+   "items": 381,
+   "last_ok": "2026-12-10T14:08:00.643031+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-10T13:38:00.689220+00:00"
+   "items": 20,
+   "last_ok": "2026-12-10T14:08:00.643031+00:00"
   }
  },
  "watchlist": [
@@ -194,6 +194,23 @@
    "posted_at": "2026-12-07T07:29:46+00:00"
   },
   {
+   "title": "Samsung 870 EVO SSD interne 2,5\" SATA 250 Go V-NAND Noir",
+   "model": "SSD:SATA-250Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 27.74,
+   "shipping_eur": 2.78,
+   "effective_eur": 30.52,
+   "median_eur": 43.0,
+   "discount_pct": 29.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · poyepodomi (100,0 %, 411 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/128238173764?_skw=ssd&hash=item1ddb973e44:g:hegAAeSw8gFrFoRe",
+   "posted_at": "2026-12-07T10:04:39+00:00"
+  },
+  {
    "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
    "model": "GPU:RTX 5060 Ti",
    "category": "GPU",
@@ -211,6 +228,23 @@
    "posted_at": "2026-12-08T15:45:35+00:00"
   },
   {
+   "title": "Disc dur SSD SATA 2.5\" - 512 GB - SP",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 36.9,
+   "shipping_eur": 0.0,
+   "effective_eur": 36.9,
+   "median_eur": 50.97,
+   "discount_pct": 27.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · recyclageinformatiquesologne (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168915406575?_skw=ssd&hash=item2754248eef:g:s88AAeSwazdrGT7B",
+   "posted_at": "2026-12-09T11:44:34+00:00"
+  },
+  {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
    "model": "SSD:NVMe-2To",
    "category": "SSD",
@@ -226,23 +260,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/disque-dur-nvme-patriot-p300-m2-2000-go-pci-express-30-3481656?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=disque-dur-nvme-patriot-p300-m2-2000-go-pci-express-30-3481656",
    "posted_at": "2026-12-09T06:59:19+00:00"
-  },
-  {
-   "title": "Disc dur SSD SATA 2.5\" - 512 GB - SP",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 36.9,
-   "shipping_eur": 0.0,
-   "effective_eur": 36.9,
-   "median_eur": 50.73,
-   "discount_pct": 27.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · recyclageinformatiquesologne (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168915406575?_skw=ssd&hash=item2754248eef:g:s88AAeSwazdrGT7B",
-   "posted_at": "2026-12-09T11:44:34+00:00"
   },
   {
    "title": "Barrette mémoire RAM 16 Go DDR4 3200 MHz – Samsung / SK Hynix – SO-DIMM",
@@ -330,23 +347,6 @@
    "posted_at": "2026-12-06T17:57:59+00:00"
   },
   {
-   "title": "Samsung 870 EVO SSD interne 2,5\" SATA 250 Go V-NAND Noir",
-   "model": "SSD:SATA-250Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 27.74,
-   "shipping_eur": 2.78,
-   "effective_eur": 30.52,
-   "median_eur": 39.88,
-   "discount_pct": 23.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · poyepodomi (100,0 %, 411 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128238173764?_skw=ssd&hash=item1ddb973e44:g:hegAAeSw8gFrFoRe",
-   "posted_at": "2026-12-07T10:04:39+00:00"
-  },
-  {
    "title": "MSI B360M MORTAR",
    "model": "MB:B360",
    "category": "MB",
@@ -379,6 +379,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/disque-dur-pny-cs900-500go-ssd-interne-sata-iii-25-3481459?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=disque-dur-pny-cs900-500go-ssd-interne-sata-iii-25-3481459",
    "posted_at": "2026-12-08T20:37:19+00:00"
+  },
+  {
+   "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
+   "model": "MB:B450",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 53.24,
+   "shipping_eur": 0.0,
+   "effective_eur": 53.24,
+   "median_eur": 68.44,
+   "discount_pct": 22.2,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · alpha38 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960231379225?_skw=carte+m%C3%A8re&hash=itemdf92401119:g:WF0AAeSwxIZrF-au",
+   "posted_at": "2026-11-22T22:16:21+00:00"
   },
   {
    "title": "Mémoire RAM Lexar DDR5 16Go (1x16Go) UDIMM 5600MHz CL46 (Vendeur Tiers)",
@@ -485,18 +502,32 @@
  ],
  "unclassified": [
   {
+   "title": "Routeur Gaming tri-Bande MSI Radix AXE6600 WiFi 6E (vendeur tiers)",
+   "price_raw": "125€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/routeur-gaming-tri-bande-msi-radix-axe6600-wifi-6e-3482890?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=routeur-gaming-tri-bande-msi-radix-axe6600-wifi-6e-3482890",
+   "posted_at": "2026-12-10T13:39:07+00:00"
+  },
+  {
+   "title": "AMD Duron 800 MHz D800AUT1B Socket A 462 processeur rétro",
+   "price_raw": "14.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/257892955658?_skw=processeur&hash=item3c0b9e360a:g:h50AAeSwLbRrGrFj",
+   "posted_at": "2026-12-10T14:04:53+00:00"
+  },
+  {
+   "title": "carte mere pc",
+   "price_raw": "52.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336936925293?_skw=carte+m%C3%A8re&hash=item4e7301786d:g:Uv4AAeSwc-1rGq1B",
+   "posted_at": "2026-12-10T13:50:26+00:00"
+  },
+  {
    "title": "Mini PC GMKtec G3 Pro - Intel Core i3-10110U, RAM 8 Go, SSD 256 Go, Windows 11",
    "price_raw": "225,69€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/mini-pc-gmktec-g3-pro-8gb-ram-256gb-3482868?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=mini-pc-gmktec-g3-pro-8gb-ram-256gb-3482868",
    "posted_at": "2026-12-10T13:14:21+00:00"
-  },
-  {
-   "title": "Carte mére - Mother Board - Toshiba Sat L870-156",
-   "price_raw": "41.26 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/188256858359?_skw=carte+m%C3%A8re&hash=item2bd4fbb0f7:g:3gkAAeSwGjRp1l8q",
-   "posted_at": "2026-04-08T14:04:49+00:00"
   },
   {
    "title": "Liseuse 6\" eBook Kobo Clara Colour - 16 Go",
@@ -558,7 +589,7 @@
    "title": "PROCESSEUR   AMD A4-8300 SERIES (AD835BYBI23JC)",
    "price_raw": "12.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCsLUN2Y6bXG5E6eyXkGj46cu5ZG1SklLHKJQUroV5QvShNNgjD7Ia8u2XJ7iJBAw%2BiPNxQvL5OKtH09z%2Bd4U2x3J%2F8bd8xOB6fDibk5gBQb5L8QgKLdmnd7WfsEelg%2FLqQH6wdMc63uWlWJicj2wSPQCKN7%2Fx9snngYfWgrKP%2Btww%3D%3D",
+   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCvv5kUb0gzH%2F4BBDGSjObFfzY28F0kDnoE3tf60vrFv7GbyIRi7Iw1HGSCoLE1hedOgUemlAOGAjD%2Fsb5vHdm1lPjg3%2Bo78tQntY5YBV68kdX3Q12KOSt%2Bl6MwbcCkN25WX6imP5e8TdhYcagSC86qBCmml65fgdhfbmQK8Dd80kQ%3D%3D",
    "posted_at": "2026-12-10T11:29:02+00:00"
   },
   {
@@ -574,6 +605,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860220990979?_skw=ddr4&hash=itemc8492aa603:g:PPkAAeSwLbRrGniV",
    "posted_at": "2026-12-10T10:04:50+00:00"
+  },
+  {
+   "title": "GeeekPi Boîtier Aluminium CNC pour Raspberry Pi 4B, Refroidissement Passif",
+   "price_raw": "24.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820461444858?_skw=boitier+pc&hash=itembf07501efa:g:ZJ4AAeSwbaFrGn~~",
+   "posted_at": "2026-12-10T10:33:49+00:00"
   },
   {
    "title": "Imprimante 3D FDM Qidi Q2 CoreXY",
@@ -667,6 +705,13 @@
    "posted_at": "2026-12-10T00:21:18+00:00"
   },
   {
+   "title": "Lot 2x8 Go (16 Go) RAM DDR4 3200 SODIMM portable – Micron + Samsung",
+   "price_raw": "57.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLXNUO7FwX2aVYwiH1NqLa8Mc4RQ4zYpaGz%2Fx%2BYQtVt%2F0OBlNfjLwbYRXeieNO%2FGvUfAAKXz7Pcx9NuLGFPR3ByWVyXqRkeVOlu6ONXW8dLmJAuDK%2BcsleGrSZo%2F%2BNzfmy9sw0YTy2NxugNvkmR3o%2FLy",
+   "posted_at": "2026-12-09T23:08:24+00:00"
+  },
+  {
    "title": "Visiophone filaire Ezviz CP7 - 2K, Interphone Video, Moniteur tactile 7\" (Vendeurs Tiers)",
    "price_raw": "199,99€",
    "source": "dealabs",
@@ -679,6 +724,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/acer-aspire-go-14-ag14-72p-53kd-14-wuxga-60-hz-intel-core-5-16-go-ram-512-go-ssd-argent-3482294?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=acer-aspire-go-14-ag14-72p-53kd-14-wuxga-60-hz-intel-core-5-16-go-ram-512-go-ssd-argent-3482294",
    "posted_at": "2026-12-09T20:19:48+00:00"
+  },
+  {
+   "title": "Creative NVIDIA GeForce2 Ultra 64 Mo DDR AGP carte graphique VGA GB0040",
+   "price_raw": "238.86 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227654698168?_skw=carte+graphique&hash=item35014704b8:g:7WIAAeSwvLlrGbhE",
+   "posted_at": "2026-12-09T20:24:53+00:00"
   },
   {
    "title": "PERITEK T07-70 Clavier mécanique AZERTY beige modèle PERITEK T07-70",
@@ -712,7 +764,7 @@
    "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
    "price_raw": "171.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9y%2FdqNbco1Lmvk7JnZSGoxQjLdXEFBpnBN3Jkc7O4XPlfi1cEK7RZtEP0mlKNdk1DaddN1tYvujMb8PRO7Iy05cI3ehnh0N%2FIfENuU35WNaRM%2Fu3WkvFt%2B1VvE%2FHyBArMUC1MKovuUKVNXZiJb2H1yT%2FiaH5uSm024E%2BUWSNZ55Uw%3D%3D",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9wCeZF1Lvwpyy78XJVY%2Fty7UfxAyo5DnYzBNde19pbkf4ZDxSmCl%2BmcqpqWpsSYcTyN9emUB2%2BWMuBAqmexO86HP7Zje%2Fh9Ppwauq6N07zWFdbJOzrpGYP1BmCTFxIGVYMQipN2dxH1t%2FnJrraykkitwRdRIcB7Ys8GwPbnPp1KNg%3D%3D",
    "posted_at": "2026-12-09T17:31:50+00:00"
   },
   {
@@ -798,45 +850,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/memoire-ram-juhor-16-go-1-16-go-ddr4-ddr5-selon-variante-3482093?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=memoire-ram-juhor-16-go-1-16-go-ddr4-ddr5-selon-variante-3482093",
    "posted_at": "2026-12-09T15:24:03+00:00"
-  },
-  {
-   "title": "Routeur GL.iNet GL-BE9300 Flint 3 - Wi-FI 7 Tri-Bande, 5 x 2,5G, OpenVPN (Vendeur Tiers)",
-   "price_raw": "167,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/routeur-glinet-gl-be9300-flint-3-wi-fi-7-tri-bande-5-x-25g-openvpn-vendeur-tiers-3482078?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=routeur-glinet-gl-be9300-flint-3-wi-fi-7-tri-bande-5-x-25g-openvpn-vendeur-tiers-3482078",
-   "posted_at": "2026-12-09T15:16:46+00:00"
-  },
-  {
-   "title": "PC fixe Apple Mac Mini 2026 - Puce M6, CPU 12cœurs, GPU 12cœurs, 16 Go Ram, 256 Go SSD",
-   "price_raw": "864€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-fixe-apple-mac-mini-2026-puce-m6-cpu-12coeursgpu-12coeurs-16-go-ram-256-go-ssd-3482077?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-fixe-apple-mac-mini-2026-puce-m6-cpu-12coeursgpu-12coeurs-16-go-ram-256-go-ssd-3482077",
-   "posted_at": "2026-12-09T15:15:43+00:00"
-  },
-  {
-   "title": "Routeur de voyage GL.iNet GL-BE3600 - Wi-Fi 7, OpenVPN (Vendeur Tiers)",
-   "price_raw": "125,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/routeur-de-voyage-glinet-gl-be3600-wi-fi-7-openvpn-vendeur-tiers-3482063?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=routeur-de-voyage-glinet-gl-be3600-wi-fi-7-openvpn-vendeur-tiers-3482063",
-   "posted_at": "2026-12-09T15:06:27+00:00"
-  },
-  {
-   "title": "Routeur Wi-FI 7 Voyage Bi-Bande GL.iNet GL-MT3600BE Beryl 7 (Vendeur tiers)",
-   "price_raw": "100,49€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/routeur-wi-fi-7-voyage-bi-bande-glinet-gl-mt3600be-beryl-7-vendeur-tiers-3482057?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=routeur-wi-fi-7-voyage-bi-bande-glinet-gl-mt3600be-beryl-7-vendeur-tiers-3482057",
-   "posted_at": "2026-12-09T14:59:19+00:00"
-  },
-  {
-   "title": "Samsung F24T450FQR Écran PC 24\" IPS Full HD 75Hz HDMI DisplayPort Pivot",
-   "price_raw": "69.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227654296559?_skw=%C3%A9cran+pc&hash=item350140e3ef:g:nUwAAeSw1bRrGWcY",
-   "posted_at": "2026-12-09T14:40:06+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1731,
-  "models_with_reference": 75
+  "listings_seen": 1737,
+  "models_with_reference": 76
  }
 }
