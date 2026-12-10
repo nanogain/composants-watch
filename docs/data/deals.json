@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T13:08:00Z",
+ "generated_at": "2026-12-10T13:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 341,
-   "last_ok": "2026-12-10T13:08:00.631115+00:00"
+   "last_ok": "2026-12-10T13:38:00.689220+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 375,
-   "last_ok": "2026-12-10T13:08:00.631115+00:00"
+   "last_ok": "2026-12-10T13:38:00.689220+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
    "items": 80,
-   "last_ok": "2026-12-10T13:08:00.631115+00:00"
+   "last_ok": "2026-12-10T13:38:00.689220+00:00"
   }
  },
  "watchlist": [
@@ -133,8 +133,8 @@
    "price_eur": 98.69,
    "shipping_eur": null,
    "effective_eur": 98.69,
-   "median_eur": 146.12,
-   "discount_pct": 32.5,
+   "median_eur": 150.13,
+   "discount_pct": 34.3,
    "target_hit": false,
    "suspect": false,
    "merchant": "AliExpress",
@@ -277,6 +277,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168915408725?_skw=ssd&hash=item2754249755:g:cxQAAeSwuU9rGT92",
    "posted_at": "2026-12-09T11:46:27+00:00"
+  },
+  {
+   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
+   "model": "RAM:DDR5-32Go-6000",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 369.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 369.99,
+   "median_eur": 504.5,
+   "discount_pct": 26.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · dr.click_34 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
+   "posted_at": "2026-10-14T12:03:59+00:00"
   },
   {
    "title": "SSD interne 1 To Netac NV3000 - M.2 2280 NVMe PCIe 3.0 x4, jusqu'à 3100 Mo/s, dissipateur graphène",
@@ -432,23 +449,6 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
-   "title": "Gigabyte B360M AORUS PRO",
-   "model": "MB:B360",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 99.0,
-   "shipping_eur": 8.99,
-   "effective_eur": 107.99,
-   "median_eur": 127.99,
-   "discount_pct": 15.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · celercards (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960236047485?_skw=carte+m%C3%A8re&hash=itemdf92874c7d:g:e~sAAeSwKMZrBK~6",
-   "posted_at": "2026-11-23T22:10:33+00:00"
-  },
-  {
    "title": "PC Tout-en-un 23.8\" Asus V400 AiO V440VA-WPC0540 - Intel Core 5 210H 8Go DDR5 512Go SSD Graphics Free DOS Blanc",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -485,6 +485,20 @@
  ],
  "unclassified": [
   {
+   "title": "Mini PC GMKtec G3 Pro - Intel Core i3-10110U, RAM 8 Go, SSD 256 Go, Windows 11",
+   "price_raw": "225,69€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/mini-pc-gmktec-g3-pro-8gb-ram-256gb-3482868?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=mini-pc-gmktec-g3-pro-8gb-ram-256gb-3482868",
+   "posted_at": "2026-12-10T13:14:21+00:00"
+  },
+  {
+   "title": "Carte mére - Mother Board - Toshiba Sat L870-156",
+   "price_raw": "41.26 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/188256858359?_skw=carte+m%C3%A8re&hash=item2bd4fbb0f7:g:3gkAAeSwGjRp1l8q",
+   "posted_at": "2026-04-08T14:04:49+00:00"
+  },
+  {
    "title": "Liseuse 6\" eBook Kobo Clara Colour - 16 Go",
    "price_raw": "159,99€",
    "source": "dealabs",
@@ -497,20 +511,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-lenovo-ideapad-slim-5-ultra-14iwc11-oled-14-core-5-315-8-go-ram-ssd-256-go-souris-3482845?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-lenovo-ideapad-slim-5-ultra-14iwc11-oled-14-core-5-315-8-go-ram-ssd-256-go-souris-3482845",
    "posted_at": "2026-12-10T12:42:56+00:00"
-  },
-  {
-   "title": "LC-Power Gaming 703B Quad Luxx Boîtier PC Midi Tour Noir avec Fenêtre",
-   "price_raw": "96.40 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128197210489?_skw=boitier+pc&hash=item1dd9263179:g:P8EAAeSwzv1pFGJc",
-   "posted_at": "2026-11-15T23:09:34+00:00"
-  },
-  {
-   "title": "Écran Dell P2314HT 23\" IPS Full HD 1920x1080 pied réglable pivotant",
-   "price_raw": "89.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/388692411565?_skw=%C3%A9cran+pc&hash=item5a7fdf84ad:g:oiwAAeSw7nNob9AS&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7muNvH90foXpKjU4mKN3rQXo%2BD4tNynE7jos9YLgPblWTB0MsAy1rmqMpQ9rw23KrhauJeCwDA0L7fD4UieV6ZA0XVgxl2kEKznZAeIS43eeGcJF2ZB5PXGzkI9%2BNBXtcsyYpONYIhVDpIOd%2FJm7cj176wdGoTk%2FYsCTyiH85qzFL2qMszniVnPHXXXV2BH4JgBarqeqga9wk4wWHzlqUhQnQrGnM37y7qWk5U1PxMtqGmm64LmgUJ5PS2R0H52ZdYXs8leNuOyiIRjOQq4ksiEmxw4xblsc2CwWqTextJC5g%3D%3D",
-   "posted_at": "2025-07-10T14:39:24+00:00"
   },
   {
    "title": "PC portable 16\" Chuwi CoreBook Plus - processeur Intel i5-12450H, écran FHD, 16 Go de RAM SO-DIMM DDR4 (Via paiement Scalapay)",
@@ -558,7 +558,7 @@
    "title": "PROCESSEUR   AMD A4-8300 SERIES (AD835BYBI23JC)",
    "price_raw": "12.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCsXAf3mmLIf0ow%2BGiDuRxoUXn7%2BENrhSyz0m4V0OM5NwsgYcoVMI9%2Bv9aCzuFivoWSFnwJC5deTwNqqHYkmNW5BOtGbYTrjlpPpVdc1XU590aJ7OUsaAuvNgPCR967arByqOD4aEn%2BEwFl6JC%2FsYmNS0Psbk2GcjkuNNtObVgvMvQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCsLUN2Y6bXG5E6eyXkGj46cu5ZG1SklLHKJQUroV5QvShNNgjD7Ia8u2XJ7iJBAw%2BiPNxQvL5OKtH09z%2Bd4U2x3J%2F8bd8xOB6fDibk5gBQb5L8QgKLdmnd7WfsEelg%2FLqQH6wdMc63uWlWJicj2wSPQCKN7%2Fx9snngYfWgrKP%2Btww%3D%3D",
    "posted_at": "2026-12-10T11:29:02+00:00"
   },
   {
@@ -574,13 +574,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860220990979?_skw=ddr4&hash=itemc8492aa603:g:PPkAAeSwLbRrGniV",
    "posted_at": "2026-12-10T10:04:50+00:00"
-  },
-  {
-   "title": "GeeekPi Boîtier Aluminium CNC pour Raspberry Pi 4B, Refroidissement Passif",
-   "price_raw": "24.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820461444858?_skw=boitier+pc&hash=itembf07501efa:g:ZJ4AAeSwbaFrGn~~",
-   "posted_at": "2026-12-10T10:33:49+00:00"
   },
   {
    "title": "Imprimante 3D FDM Qidi Q2 CoreXY",
@@ -667,13 +660,6 @@
    "posted_at": "2026-12-10T05:27:16+00:00"
   },
   {
-   "title": "Processeur Vintage IBM 6x86 P166+  (Socket 7) - Années 90",
-   "price_raw": "26.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307122279443?_skw=processeur&hash=item4781ea1413:g:NYsAAeSw1cJqfEkr",
-   "posted_at": "2026-08-12T10:38:53+00:00"
-  },
-  {
    "title": "PC Portable 14\" Chromebook Lenovo 14M9610 - MediaTek Kompanio Ultra, 12 Go RAM, 128 Go, SSD Beige",
    "price_raw": "499,99€",
    "source": "dealabs",
@@ -688,25 +674,11 @@
    "posted_at": "2026-12-09T22:31:10+00:00"
   },
   {
-   "title": "Microprocesseur SR048 Intel I5-2520M Socket G2 2,50GHz Cache 3MB Processeur CPU",
-   "price_raw": "11.33 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377593620765?_skw=processeur&hash=item57ea55691d:g:D74AAOSwxtFly5Rw",
-   "posted_at": "2026-10-24T03:03:53+00:00"
-  },
-  {
    "title": "PC Portable 14\" Acer Aspire GO 14 AG14-72P-53KD - WUXGA, 60 HZ, Intel Core 5, 16 GO RAM, 512 GO SSD",
    "price_raw": "699,99€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/acer-aspire-go-14-ag14-72p-53kd-14-wuxga-60-hz-intel-core-5-16-go-ram-512-go-ssd-argent-3482294?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=acer-aspire-go-14-ag14-72p-53kd-14-wuxga-60-hz-intel-core-5-16-go-ram-512-go-ssd-argent-3482294",
    "posted_at": "2026-12-09T20:19:48+00:00"
-  },
-  {
-   "title": "Creative NVIDIA GeForce2 Ultra 64 Mo DDR AGP carte graphique VGA GB0040",
-   "price_raw": "238.86 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227654698168?_skw=carte+graphique&hash=item35014704b8:g:7WIAAeSwvLlrGbhE",
-   "posted_at": "2026-12-09T20:24:53+00:00"
   },
   {
    "title": "PERITEK T07-70 Clavier mécanique AZERTY beige modèle PERITEK T07-70",
@@ -740,14 +712,14 @@
    "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
    "price_raw": "171.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9xbqNeFTunHu%2B1PU0NeTpLZseNCKc6Rgn44uDY6gW6YbLwrxmPpNEIgX9uwIJRzzPXqxiKUqL%2BSQUWt8JcVow0In%2Bp9FBnLWfAYCmH75%2BCW2T9dfbiAG1x%2F2F998GUsYUK0Mc%2FFcpXc9HTIVSHVKeKQfGtUC3xWgIIZICviOyTkuQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9y%2FdqNbco1Lmvk7JnZSGoxQjLdXEFBpnBN3Jkc7O4XPlfi1cEK7RZtEP0mlKNdk1DaddN1tYvujMb8PRO7Iy05cI3ehnh0N%2FIfENuU35WNaRM%2Fu3WkvFt%2B1VvE%2FHyBArMUC1MKovuUKVNXZiJb2H1yT%2FiaH5uSm024E%2BUWSNZ55Uw%3D%3D",
    "posted_at": "2026-12-09T17:31:50+00:00"
   },
   {
    "title": "Ecran PC 26,5\" Msi MPG 271QR X50 - QD-OLED, WQHD",
    "price_raw": "533,54€",
    "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/msi-mpg-271qr-qd-oled-x50-ecran-gaming-265-wqhd-3482175?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=msi-mpg-271qr-qd-oled-x50-ecran-gaming-265-wqhd-3482175",
+   "url": "https://www.dealabs.com/bons-plans/msi-mpg-271qr-qd-oled-x50-ecran-gaming-265-wqhd-3482175?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=msi-mpg-271qr-qd-oled-x50-ecran-gaming-265-wqhd-3482175",
    "posted_at": "2026-12-09T17:00:39+00:00"
   },
   {
@@ -833,10 +805,38 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/routeur-glinet-gl-be9300-flint-3-wi-fi-7-tri-bande-5-x-25g-openvpn-vendeur-tiers-3482078?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=routeur-glinet-gl-be9300-flint-3-wi-fi-7-tri-bande-5-x-25g-openvpn-vendeur-tiers-3482078",
    "posted_at": "2026-12-09T15:16:46+00:00"
+  },
+  {
+   "title": "PC fixe Apple Mac Mini 2026 - Puce M6, CPU 12cœurs, GPU 12cœurs, 16 Go Ram, 256 Go SSD",
+   "price_raw": "864€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-fixe-apple-mac-mini-2026-puce-m6-cpu-12coeursgpu-12coeurs-16-go-ram-256-go-ssd-3482077?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-fixe-apple-mac-mini-2026-puce-m6-cpu-12coeursgpu-12coeurs-16-go-ram-256-go-ssd-3482077",
+   "posted_at": "2026-12-09T15:15:43+00:00"
+  },
+  {
+   "title": "Routeur de voyage GL.iNet GL-BE3600 - Wi-Fi 7, OpenVPN (Vendeur Tiers)",
+   "price_raw": "125,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/routeur-de-voyage-glinet-gl-be3600-wi-fi-7-openvpn-vendeur-tiers-3482063?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=routeur-de-voyage-glinet-gl-be3600-wi-fi-7-openvpn-vendeur-tiers-3482063",
+   "posted_at": "2026-12-09T15:06:27+00:00"
+  },
+  {
+   "title": "Routeur Wi-FI 7 Voyage Bi-Bande GL.iNet GL-MT3600BE Beryl 7 (Vendeur tiers)",
+   "price_raw": "100,49€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/routeur-wi-fi-7-voyage-bi-bande-glinet-gl-mt3600be-beryl-7-vendeur-tiers-3482057?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=routeur-wi-fi-7-voyage-bi-bande-glinet-gl-mt3600be-beryl-7-vendeur-tiers-3482057",
+   "posted_at": "2026-12-09T14:59:19+00:00"
+  },
+  {
+   "title": "Samsung F24T450FQR Écran PC 24\" IPS Full HD 75Hz HDMI DisplayPort Pivot",
+   "price_raw": "69.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227654296559?_skw=%C3%A9cran+pc&hash=item350140e3ef:g:nUwAAeSw1bRrGWcY",
+   "posted_at": "2026-12-09T14:40:06+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1738,
-  "models_with_reference": 76
+  "listings_seen": 1731,
+  "models_with_reference": 75
  }
 }
