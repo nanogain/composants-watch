@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T00:08:00Z",
+ "generated_at": "2026-12-10T00:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 338,
-   "last_ok": "2026-12-10T00:08:00.673267+00:00"
+   "last_ok": "2026-12-10T00:38:00.657337+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 383,
-   "last_ok": "2026-12-10T00:08:00.673267+00:00"
+   "items": 387,
+   "last_ok": "2026-12-10T00:38:00.657337+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-10T00:08:00.673267+00:00"
+   "items": 3,
+   "last_ok": "2026-12-10T00:38:00.657337+00:00"
   }
  },
  "watchlist": [
@@ -415,6 +415,23 @@
    "posted_at": "2026-11-20T13:57:09+00:00"
   },
   {
+   "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
+   "model": "RAM:DDR4-8Go-2400",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 26.7,
+   "shipping_eur": 2.78,
+   "effective_eur": 29.48,
+   "median_eur": 35.0,
+   "discount_pct": 15.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · letresup (100,0 %, 132 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
+   "posted_at": "2026-10-03T18:54:25+00:00"
+  },
+  {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
    "model": "GPU:RTX 4070 Super",
    "category": "GPU",
@@ -434,17 +451,24 @@
  ],
  "unclassified": [
   {
-   "title": "Carte mère A2780 2023 pour MacBook Pro 16\" M2 | 16 Go | SSD 512 Go...",
-   "price_raw": "499.00 EUR",
+   "title": "PC Portable 14\" Chromebook Lenovo 14M9610 - MediaTek Kompanio Ultra, 12 Go RAM, 128 Go, SSD Beige",
+   "price_raw": "499,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/chromebook-lenovo-14m9610-14-mediatek-kompanio-ultra-12-go-ram-128-go-ssd-beige-3482441?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=chromebook-lenovo-14m9610-14-mediatek-kompanio-ultra-12-go-ram-128-go-ssd-beige-3482441",
+   "posted_at": "2026-12-10T00:21:18+00:00"
+  },
+  {
+   "title": "Carte graphique MSI NX6800gt-TD256 avec boîte, accessoires, jeux et CD.",
+   "price_raw": "298.98 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820459636782?_skw=carte+m%C3%A8re&hash=itembf0734882e:g:-vIAAeSwMG5rGexz",
-   "posted_at": "2026-12-10T00:04:02+00:00"
+   "url": "https://www.ebay.fr/itm/880193505094?_skw=carte+graphique&hash=itemccef9f0746:g:K5gAAeSwfnhrGfE-",
+   "posted_at": "2026-12-10T00:24:28+00:00"
   },
   {
    "title": "Lot 2x8 Go (16 Go) RAM DDR4 3200 SODIMM portable – Micron + Samsung",
    "price_raw": "57.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLUMznWulb1onbR%2B%2BMngUoatlLriZQfEpX4ObzUePqUdhkiJyKSZfxoxjbeFj3d1LxweLkp03tj9ih5aJn4Mi%2BQpsp1LhDvqEZHdXA4U6v4qPNIGT8MOI5DlUPu6VznaSf5320nqZg4nJ5kV%2BTDEsEjV",
+   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLWjx7KzazBLKc0ERUsOak0VTKdv9lELDpaObmHNLrjEwu%2Bx5cVmUJycZtJeopK85GKLfx1f2zGY4Y%2Frc%2BwTbPbVOCI7XEn7HWhJC4Q75eEzfqXC5Tz%2FHatV4ARC153Ev2DgGxFIq1SkyHOmcz4ojesG",
    "posted_at": "2026-12-09T23:08:24+00:00"
   },
   {
@@ -514,7 +538,7 @@
    "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
    "price_raw": "171.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9yp2dohXlDkjNxsmjKfw13I0Jk0UjWevcWH9uGxmhOxmpSTVIVQW9fCyP4TmZ5Uk60Ni%2FzpIdhlKFaGR1tyXyqx%2FRF73ElTEr3rtJHYTZQR7QyuJ%2FiMlhH0h16b8GIEWYzwlDQiEOdIG462nw4NHWAIijh%2BEyalolqLkLuiJXHzyg%3D%3D",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9yFORXq99GnNcN7z4GHWnLope7xrEEPr0RZD8tdGsC1OVYuyTMfcbl03Q7TcJ4ny6iWDXr2JmvlVbHxDIUexnuXK5QYrQAQnFIkjjscPg9B%2FpSuCogaNYa9IbFP1lIiAyZapMQSE9xvN6zOEMIlx%2FgRMJqI3moolbFWqL%2Bs1QQA9Q%3D%3D",
    "posted_at": "2026-12-09T17:31:50+00:00"
   },
   {
@@ -626,7 +650,7 @@
    "title": "Intel Xeon E5520 SLBFD 2,26 GHz LGA1366 – Processeur 4 cœurs 8 Mo",
    "price_raw": "12.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287789355736?_skw=processeur&hash=item43019512d8:g:uGIAAeSwqPprGXQr&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n%2B9feVudCPbdmx%2FZeTNHpo6sO0TgUdrJhdcToOlseFWrmxvX70yBeMCrw%2FSiW7mnHb16plMuz3qa1AbyIjIT2TjIptfR7JCRyO907fjwYwo0TlEjcAuTdfLXstC0L%2Bn%2FDIZbBtjcsiPh1juimJQAeZb1r9QRiik0zpA8KVVZvOWvjgctKcDdjoWS4%2Bny6Hj%2FNSOdNU6WozymXSppc3W%2F53H1EhKYCw0gZjtOC9lr0%2BMkOr4UYHZNTNGEMjRuQZZt8GxTyKyeTPRET5bsXga7spEdmo8Waofymh%2B8QGZOBsig%3D%3D",
+   "url": "https://www.ebay.fr/itm/287789355736?_skw=processeur&hash=item43019512d8:g:uGIAAeSwqPprGXQr&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n%2B9feVudCPbdmx%2FZeTNHpo6sO0TgUdrJhdcToOlseFWrmxvX70yBeMCrw%2FSiW7mnHb16plMuz3qa1AbyIjIT2TjIptfR7JCRyO907fjwYwo0TlEjcAuTdfLXstC0L%2Bn%2FBVPBpM2KHc5ennQTf5kj1maPzmzu9Wx%2F7hQCWr15c0frzowt%2BBgm4GBXSkcBxV%2BBqVJ1Kjm19jKVk0JLmEdUwn%2FSFtlnG3PzRp%2BYyJuQb6JET5pUCOstgmTY3czMe5NKjVVIH3krnSrqE0Br5FYzPgBNnL%2BYkBzZ6zV--syc1e3A%3D%3D",
    "posted_at": "2026-12-09T15:31:23+00:00"
   },
   {
@@ -721,13 +745,6 @@
    "posted_at": "2026-12-09T12:59:08+00:00"
   },
   {
-   "title": "Micron 8Go DDR4 2400MHz SO-DIMM PC4-2400AA 1Rx8 RAM PC Portable",
-   "price_raw": "34.92 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860216091499?_skw=ddr4&hash=itemc848dfe36b:g:-UwAAeSwDnlrGFD9",
-   "posted_at": "2026-12-08T18:51:37+00:00"
-  },
-  {
    "title": "PC Portable 13.8” Microsoft Surface Laptop - X2 Elite 16go Ram 1to Ssd",
    "price_raw": "1 399€",
    "source": "dealabs",
@@ -785,7 +802,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1756,
-  "models_with_reference": 79
+  "listings_seen": 1763,
+  "models_with_reference": 80
  }
 }
