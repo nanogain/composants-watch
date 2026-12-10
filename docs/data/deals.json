@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T12:08:00Z",
+ "generated_at": "2026-12-10T12:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-10T12:08:00.674773+00:00"
+   "last_ok": "2026-12-10T12:38:00.672613+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 369,
-   "last_ok": "2026-12-10T12:08:00.674773+00:00"
+   "items": 377,
+   "last_ok": "2026-12-10T12:38:00.672613+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 19,
-   "last_ok": "2026-12-10T12:08:00.674773+00:00"
+   "items": 1,
+   "last_ok": "2026-12-10T12:38:00.672613+00:00"
   }
  },
  "watchlist": [
@@ -188,7 +188,7 @@
    "discount_pct": 30.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · cedcan-82 (99,0 %, 230 avis)",
+   "merchant": "eBay · cedcan-82 (99,0 %, 232 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336936628962?_skw=ddr4&hash=item4e72fcf2e2:g:xpUAAeSwGUlrGmh6",
    "posted_at": "2026-12-10T08:54:25+00:00"
@@ -218,8 +218,8 @@
    "price_eur": 209.9,
    "shipping_eur": null,
    "effective_eur": 209.9,
-   "median_eur": 289.62,
-   "discount_pct": 27.5,
+   "median_eur": 289.24,
+   "discount_pct": 27.4,
    "target_hit": false,
    "suspect": false,
    "merchant": "Alternate",
@@ -294,23 +294,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168915408725?_skw=ssd&hash=item2754249755:g:cxQAAeSwuU9rGT92",
    "posted_at": "2026-12-09T11:46:27+00:00"
-  },
-  {
-   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
-   "model": "RAM:DDR5-32Go-6000",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 369.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 369.99,
-   "median_eur": 504.5,
-   "discount_pct": 26.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · dr.click_34 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
-   "posted_at": "2026-10-14T12:03:59+00:00"
   },
   {
    "title": "SSD interne 1 To Netac NV3000 - M.2 2280 NVMe PCIe 3.0 x4, jusqu'à 3100 Mo/s, dissipateur graphène",
@@ -415,23 +398,6 @@
    "posted_at": "2026-12-09T17:50:28+00:00"
   },
   {
-   "title": "Samsung PM991 SSD interne 128 Go M.2 NVMe MZVLQ128HBHQ-000H1 HP L65186-002",
-   "model": "SSD:NVMe-128Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 12.2,
-   "shipping_eur": 3.9,
-   "effective_eur": 16.1,
-   "median_eur": 19.97,
-   "discount_pct": 19.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fastseller59 (99,7 %, 326 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206752945570?_skw=ssd&hash=item30236f95a2:g:1NMAAeSwSbxrFqKO",
-   "posted_at": "2026-12-07T12:21:27+00:00"
-  },
-  {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
    "model": "MB:B550",
    "category": "MB",
@@ -483,6 +449,23 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
+   "title": "Gigabyte B360M AORUS PRO",
+   "model": "MB:B360",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 99.0,
+   "shipping_eur": 8.99,
+   "effective_eur": 107.99,
+   "median_eur": 127.99,
+   "discount_pct": 15.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · celercards (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960236047485?_skw=carte+m%C3%A8re&hash=itemdf92874c7d:g:e~sAAeSwKMZrBK~6",
+   "posted_at": "2026-11-23T22:10:33+00:00"
+  },
+  {
    "title": "PC Tout-en-un 23.8\" Asus V400 AiO V440VA-WPC0540 - Intel Core 5 210H 8Go DDR5 512Go SSD Graphics Free DOS Blanc",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -518,6 +501,27 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "PC portable 16\" Chuwi CoreBook Plus - processeur Intel i5-12450H, écran FHD, 16 Go de RAM SO-DIMM DDR4 (Via paiement Scalapay)",
+   "price_raw": "331,70€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/chuwi-corebook-plus-ordinateur-portable-16-pouces-processeur-intel-i5-12450h-ecran-fhd-16-go-de-ram-so-dimm-ddr4-jusqua-64-go-3482837?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=chuwi-corebook-plus-ordinateur-portable-16-pouces-processeur-intel-i5-12450h-ecran-fhd-16-go-de-ram-so-dimm-ddr4-jusqua-64-go-3482837",
+   "posted_at": "2026-12-10T12:29:43+00:00"
+  },
+  {
+   "title": "Samsung M425R2GA3EB0-CWM0M 16GB 1Rx8 PC5-5600B DDR5 SODIMM Laptop Memory RAM  b",
+   "price_raw": "176.46 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267868834656?_skw=ddr5&hash=item3e5e3a0b60:g:1s0AAeSwWSBrGpcW",
+   "posted_at": "2026-12-10T12:12:30+00:00"
+  },
+  {
+   "title": "SK Hynix 16Gb LAPTOP  RAM PC5-5600B 1Rx8 DDR5 Laptop Memory HMCG78AGBSA095N",
+   "price_raw": "176.46 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267868841726?_skw=ddr5&hash=item3e5e3a26fe:g:9aAAAeSw-bBrGpiH",
+   "posted_at": "2026-12-10T12:18:32+00:00"
+  },
   {
    "title": "Liseuse numérique 6\" Kobo by Fnac Clara BW - 16 Go, Noir",
    "price_raw": "149,99€",
@@ -559,13 +563,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860220990979?_skw=ddr4&hash=itemc8492aa603:g:PPkAAeSwLbRrGniV",
    "posted_at": "2026-12-10T10:04:50+00:00"
-  },
-  {
-   "title": "CARTE MERE - MOTHERBOARD - ASUS ROG STRIX MAXIMUS XII HERO WIFI",
-   "price_raw": "238.86 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840208675139?_skw=carte+m%C3%A8re&hash=itemc3a056f143:g:Q3QAAeSwLlVrGn2B",
-   "posted_at": "2026-12-10T10:24:09+00:00"
   },
   {
    "title": "GeeekPi Boîtier Aluminium CNC pour Raspberry Pi 4B, Refroidissement Passif",
@@ -631,13 +628,6 @@
    "posted_at": "2026-12-10T07:59:47+00:00"
   },
   {
-   "title": "Processeur Intel Core i5-3380M 2.90GHz 2C/4T 3Mo Socket G2 SR0X7 Garantie :...",
-   "price_raw": "19.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801026169941?_skw=processeur&hash=itemba80e15c55:g:XhkAAeSwBWJrGl1C&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7ldeVAzU45IqBgRjMCHP4XYNMjMlVFZY8xEv8hLHXCcxKg9CHUUX8VERKIo3GUcDq%2Fsol0zftpESMaDPvFr8OGLsAg6Ue2d98HCJEugjq%2FIkypNx9ybvVzq%2BcxpVyhyqdPB0oxGE88MtBO3cnRYba8SrMrQ%2BYriM8zh65TzrJZesca7YvHfmVx5BrfqcOMEXXeO0IN%2BbqFiDinsRTmQNhsQCKYAkCZSkmkOnR9FJv89MioGKt9hnw27G%2FhhCdJBBS%2Bv6CJ1lwQx9i2GwjvCGbVbS5kwyGN5L7UNtryefgZUNg%3D%3D",
-   "posted_at": "2026-12-10T08:05:19+00:00"
-  },
-  {
    "title": "Reconditionné : PC portable hybride 13\" HP EliteBook X360 1030 G7 - FHD tactile, i7-10610U @ 1,8 GHz, 16 Go RAM, 256 Go SSD, W.11 (Correct)",
    "price_raw": "369€",
    "source": "dealabs",
@@ -666,18 +656,18 @@
    "posted_at": "2026-12-10T05:27:16+00:00"
   },
   {
+   "title": "Memory DDR5 Vengeance 16GB/5200 (2*8GB) CL40 Intel XMP Corsair",
+   "price_raw": "339.47 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/178450470553?_skw=ddr5&hash=item298c7a1699:g:BRkAAeSw2npqkvNe",
+   "posted_at": "2026-08-29T14:57:36+00:00"
+  },
+  {
    "title": "PC Portable 14\" Chromebook Lenovo 14M9610 - MediaTek Kompanio Ultra, 12 Go RAM, 128 Go, SSD Beige",
    "price_raw": "499,99€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/chromebook-lenovo-14m9610-14-mediatek-kompanio-ultra-12-go-ram-128-go-ssd-beige-3482441?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=chromebook-lenovo-14m9610-14-mediatek-kompanio-ultra-12-go-ram-128-go-ssd-beige-3482441",
    "posted_at": "2026-12-10T00:21:18+00:00"
-  },
-  {
-   "title": "Lot 2x8 Go (16 Go) RAM DDR4 3200 SODIMM portable – Micron + Samsung",
-   "price_raw": "57.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLUMb7p3c65G728FsXxbwsheW3RLM6RCImFfqvM4YMJgnlijhmW7RoiiDvgNENp1gg6dNoQGCHiHc1R7Wc7ISprScRqkPvyN%2BiVEQnuILNrgj8PjjMcTB0kgL9WV4e1R3uzSO3SmZkJtdXM83K%2FM0kVN",
-   "posted_at": "2026-12-09T23:08:24+00:00"
   },
   {
    "title": "Visiophone filaire Ezviz CP7 - 2K, Interphone Video, Moniteur tactile 7\" (Vendeurs Tiers)",
@@ -725,7 +715,7 @@
    "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
    "price_raw": "171.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9ww4SWJp8eGztGTShAhP9CxUnX7%2F4iIxrHq1sktmLbyDyDSwdvWfJgiiQlE%2BlhaCaswaB5aA6IzI5emQ00QswedgXmiH%2Fx5G3wFS%2BLW471t5kUc3oqbFMlg1A9tKbQt5PW9dHlDN1m8rmU0hCuWXK0%2B94dDvwgIqzbIRMPybiai0Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9xyAgCQfL2pQNYEIX2rkz46rxu65CvPLzd4rcQ7yitH5Va%2F93BntLmKN6kNrdp6scvNoaVahCNiqG3z5tAoLx6YVy5hcaqIpzTkijz%2B5%2BbQlWsh7OlQM6JMI9dMvJqPL2PwwFu%2F8SPC4b6yD2E7WJj1lOifmwQvg0dxEMtOknWirg%3D%3D",
    "posted_at": "2026-12-09T17:31:50+00:00"
   },
   {
@@ -860,17 +850,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/routeur-wi-fi-7-avec-vpn-pour-maison-et-gaming-glinet-gl-be6500-flint-3e-vendeur-tiers-3482023?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=routeur-wi-fi-7-avec-vpn-pour-maison-et-gaming-glinet-gl-be6500-flint-3e-vendeur-tiers-3482023",
    "posted_at": "2026-12-09T14:20:24+00:00"
-  },
-  {
-   "title": "Routeur Wi-FI 7 Tri-Bande GL.iNet Flint 4 (GL-BE14000) Maison VPN Soho (Vendeur Tiers)",
-   "price_raw": "325,54€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/routeur-wi-fi-7-tri-bande-glinet-flint-4-gl-be14000-maison-vpn-soho-3482012?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=routeur-wi-fi-7-tri-bande-glinet-flint-4-gl-be14000-maison-vpn-soho-3482012",
-   "posted_at": "2026-12-09T14:09:33+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1731,
-  "models_with_reference": 78
+  "listings_seen": 1734,
+  "models_with_reference": 77
  }
 }
