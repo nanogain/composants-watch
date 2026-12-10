@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T16:08:00Z",
+ "generated_at": "2026-12-10T16:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 343,
-   "last_ok": "2026-12-10T16:08:00.661086+00:00"
+   "items": 342,
+   "last_ok": "2026-12-10T16:38:00.684494+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 378,
-   "last_ok": "2026-12-10T16:08:00.661086+00:00"
+   "items": 381,
+   "last_ok": "2026-12-10T16:38:00.684494+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-10T16:08:00.661086+00:00"
+   "items": 1,
+   "last_ok": "2026-12-10T16:38:00.684494+00:00"
   }
  },
  "watchlist": [
@@ -209,23 +209,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860216307705?_skw=ddr4&hash=itemc848e32ff9:g:jW0AAeSwgYprGGU2",
    "posted_at": "2026-12-08T20:16:42+00:00"
-  },
-  {
-   "title": "SSD Interne FORESEE 128 Go M.2 2280 SATA III - S326F128G / FSGGCSC-128G - Testé",
-   "model": "SSD:SATA-128Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 11.94,
-   "shipping_eur": 0.0,
-   "effective_eur": 11.94,
-   "median_eur": 16.95,
-   "discount_pct": 29.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · newtech-shop-france (100,0 %, 108 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900160668149?_skw=ssd&hash=itemd195c1c1f5:g:DjAAAeSwD5RrGsUT",
-   "posted_at": "2026-12-10T15:28:33+00:00"
   },
   {
    "title": "[Via Scalapay] SSD interne 1 To CUSU CV3500Q - M.2 2280 NVMe PCIe 3.0 x4",
@@ -500,6 +483,23 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
+   "title": "KIOXIA KBG40ZNS256G 256GB SSD interne M.2 NVMe PCIe HMB RoHS PC 0FWJTG",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 3.47,
+   "effective_eur": 24.97,
+   "median_eur": 29.48,
+   "discount_pct": 15.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · pomartinet (100,0 %, 74 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307303657590?_skw=ssd&hash=item478cb9b076:g:-qcAAeSw995rCLLb",
+   "posted_at": "2026-11-26T22:30:52+00:00"
+  },
+  {
    "title": "PC Tout-en-un 23.8\" Asus V400 AiO V440VA-WPC0540 - Intel Core 5 210H 8Go DDR5 512Go SSD Graphics Free DOS Blanc",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -536,6 +536,27 @@
  ],
  "unclassified": [
   {
+   "title": "Intel Xeon E5530 SLBF7 2.40GHz 4 Cœurs 8Mo LGA1366 Processeur Serveur CPU",
+   "price_raw": "12.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/257893064625?_skw=processeur&hash=item3c0b9fdfb1:g:Ok0AAeSwX7ZrGs9x",
+   "posted_at": "2026-12-10T16:15:03+00:00"
+  },
+  {
+   "title": "Barrette mémoire PC portable DDR4 8GO CRUCIAL CT8G4SFS824A",
+   "price_raw": "29.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168918242830?_skw=ddr4&hash=item27544fd60e:g:QCUAAeSwX7ZrGtBa",
+   "posted_at": "2026-12-10T16:16:35+00:00"
+  },
+  {
+   "title": "Barrette mémoire PC portable DDR4 4Go RAM SKhynix DDR4-2666V HMA851S6CJR6N",
+   "price_raw": "14.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168918227953?_skw=ddr4&hash=item27544f9bf1:g:Tw0AAeSwm8prGs5u&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lyWWVoYFr2Gl6FDl4HYsctcZxWD%2FkpOycw1MV3CHWJyrnUpxQMvMtCQBBliII%2B2%2FPt3VfvGi2NAw37xU3Ofp2BhvqFgURgRqbGSOwxuNjRg2qM7YrjBMEMx2aruuRnDynjHI1VhvPldEuvPUqgHgQQYUr1VVZZLeqoGpFz8z3dLJONBXZGyX72VRKWQnp3KKQiXL2Ck3h1Boee2Y91ghO0VhRqLN3Hnd4DNWlAFO8GvhGw%2FIlg7zJg0Yb8tV9Isb0WCXEsJnqFgCI%2BKCC1haTZ",
+   "posted_at": "2026-12-10T16:09:33+00:00"
+  },
+  {
    "title": "[Adhérents] 10% de remise immédiate sur tous les PC portable et tablettes Android (hors Apple/PC Gaming)",
    "price_raw": "",
    "source": "dealabs",
@@ -546,15 +567,8 @@
    "title": "Barrette mémoire PC portable DDR4 4Go RAM SKhynix DDR4-2133P HMA451S6AFR8N",
    "price_raw": "14.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168918212686?_skw=ddr4&hash=item27544f604e:g:OVMAAeSwirRrGsxw",
+   "url": "https://www.ebay.fr/itm/168918212686?_skw=ddr4&hash=item27544f604e:g:OVMAAeSwirRrGsxw&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lmXOjQWshM038zQFUrLURMfu9mgSQvKNXvBOBMHb5R%2FJRkLNIOT1Q6zKzSbJhHDYjj0hyWhG32RsKaoITL98bYhoox3BU74WB1qZMxk75Xq7K3w8Y%2B%2F3X01Z4ON7D%2FYOTdP4z0rljY95y2WZQM%2FBRyLHj9xsR5%2FLcHkhKqPA2zApYsmexw%2BgelYpQAO52LUQ%2BtpENAqfcbn1dVjyNMKjaJxLzqTux%2Ba0f6Ur9hdbqODTgy2OQFrHubMshWJss0lmBWw6%2FoM%2FXeIkNxYBs206rY",
    "posted_at": "2026-12-10T16:01:12+00:00"
-  },
-  {
-   "title": "Barrette mémoire PC portable DDR4 4Go RAM Samsung DDR4-2133P M471A5143EB0-CPB",
-   "price_raw": "14.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168918208717?_skw=ddr4&hash=item27544f50cd:g:H58AAeSwryJrGswd&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lF4vRtHjMkxOW4Bbw2ySS1Qy2dVqgtV5cJmrlT9W%2BwBMq6eTaqnpJtGe3kvmOnLEEQoLaRRAUwA6CQsHuzcKBOmfWdFJq%2FQZDvFKa7amLBwUKgCHPsGtKLnNFXF%2F%2BwfQ6UoZSOaSr6PM3YM9ZwVkh0SzfmdB0AQ8pQLfmUf8XV%2B%2FF1Dn60a%2F%2BUJd5JXmB39f2JNsvi2BvBCyhz5zP%2BVO57kOWZI2jTmuTOxvzkUzu2LYqahzkrUbfZIiqJ5XH4OKt175oGbmx%2BqOnQr01mkz9G",
-   "posted_at": "2026-12-10T15:58:37+00:00"
   },
   {
    "title": "ASUS Clavier AZERTY E402N Noir avec pavé tactile",
@@ -714,7 +728,7 @@
    "title": "PROCESSEUR   AMD A4-8300 SERIES (AD835BYBI23JC)",
    "price_raw": "12.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCvlf1FtWjF0Vko0vSIP3JUAj%2F7gDI5%2FzdU0%2FfU0y7ytvOnIKMYsOmB3vZkhY4YzdzQFAHBFMTDwe1%2FPQJsR%2FQPbXoprXGCOjUqAzmYfPff5TzSWamL0tEtGTl20luvRVDt3vACkn8BkpBLpBWkHNINJhH06pfHgjHJF4jaUaZIiFQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCu5x5SISQaIHK30w3z13w8VovBxW3vCY4%2B7IufJdQnA7OS1No6j444bdvq1t0TIFV6oWhmUD1L1p%2Fl956PO77KgYGcxSVHuNeDasZOr4Ue9NieIUwzpIj99cMiMGnmElrbOWM0U64Ur5E7WYyMLLeXoM4oxGinMI1D97a1iTm6ZQg%3D%3D",
    "posted_at": "2026-12-10T11:29:02+00:00"
   },
   {
@@ -751,13 +765,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/macbook-neo-512go-couleur-jaune-3482662?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=macbook-neo-512go-couleur-jaune-3482662",
    "posted_at": "2026-12-10T09:14:26+00:00"
-  },
-  {
-   "title": "Lot 5 RAM 8GB DDR4 PC4-3200aa est 2133p SO-DIMM Laptop Mémoire- Lot de 5",
-   "price_raw": "130.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336936653922?_skw=ddr4&hash=item4e72fd5462:g:7mIAAeSw-bBrGm3g",
-   "posted_at": "2026-12-10T09:18:32+00:00"
   },
   {
    "title": "PC Portable 13\" Apple Macbook NeoLiquid Retina A18 Pro - CPU 6 coeurs / GPU 5 coeurs 8 Go RAM SSD 256 Go Indigo, Sans chargeur",
@@ -819,7 +826,7 @@
    "title": "Lot 2x8 Go (16 Go) RAM DDR4 3200 SODIMM portable – Micron + Samsung",
    "price_raw": "57.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLVPmM28sXK8879se5gZ8kuX3P8Y%2FtOX5Y79eFghPwToTiQPtVE5qv6oGbkZDKAm1QTinsDCm%2FQBdQ8tY4bEultoaHoTIJT77IjwPczEIiQvbHjSRX6tdg6c24mA5V7RU4uJcjmnbv%2FWmG%2BM%2FqzfNE3H",
+   "url": "https://www.ebay.fr/itm/267868402574?_skw=ddr4&hash=item3e5e33738e:g:w2kAAeSwNndrGd6a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mBUbHqZi5asnjicjFY1%2FWntclEKdCPz5KuebCiiafXl%2BzXey5R5MZpPpOgzsNX0%2FHXaGMCL9OfoWifKwTC23W3yqWiEA%2BQqp%2BvHDT4%2Fzs4ijDI7TFeiQbceO%2Fo80j7PLU6TUQ%2F4L1x%2FJxccLYQVVh0g7YVavZpyAUD0lxbDoHkJ%2FB4G7%2FvsunIPR3xz%2BkQ2yWAytKVWhlc4Oh6kQVp4DGcUYtr6azxr4SoIREmlS5Eyy1UviLu1jJE26KQy%2F%2BTxuAAAxYzqTb%2FUbTuztp89fpw",
    "posted_at": "2026-12-09T23:08:24+00:00"
   },
   {
@@ -861,7 +868,7 @@
    "title": "Carte graphique AMD Sapphire Radeon RX Vega 64 8GB",
    "price_raw": "171.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9wS6PuRqJvHaiYl7qeCSO7TJ%2B8ftKQ3O5jL2bT91dAoeuAq4M5Jryg6GFv%2BKd5i8v70YvUQXOhQnSpCSuYA15in5%2BuMvPNTG6XfciyaNrEmEBW%2BzOdbIFih8izwqkxBV7Tnt4kkrUfwC0vzAUWYSemDY3MS%2F1x3Q5KQje7j0azLoA%3D%3D",
+   "url": "https://www.ebay.fr/itm/336935734239?_skw=carte+graphique&hash=item4e72ef4bdf:g:x50AAeSw1p1rGZCJ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kiMtUvhg6xZ%2FtS4gRonkkbg0L5fN%2FdxS7CzL6BYU6MzXAuTcEywgSPHawkZQzB63fijCn4dEqVin%2BHuLCz9UzQEz2QeIplbSxlrdJyJkIFOYkn2wSS5u5rw58cSI9os9z192Yg%2BTSxRn2JGXCLZx9Z1aAFffP9BPHIokgWyokWWWe%2FuqHFZlgOO0bfaMQDo6Mau3R%2BPbSwBFH3IS7fwihghRplOVeNiXkWxtyuaNb5Xlxw55okvjAYkWG%2BRyg4tafusseBa2IeEwifrTu5RcF6BkRuk2StSIQjuB24r1Ph6g%3D%3D",
    "posted_at": "2026-12-09T17:31:50+00:00"
   },
   {
@@ -877,17 +884,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/apple-136-macbook-air-m5-2026-ram-16go-stockage-512go-3482156?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=apple-136-macbook-air-m5-2026-ram-16go-stockage-512go-3482156",
    "posted_at": "2026-12-09T16:42:33+00:00"
-  },
-  {
-   "title": "Ensemble carte mère MSI Micro ATX, CPU Intel i3-9100, 16 Go de RAM DDR-4",
-   "price_raw": "146.30 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/940156725682?_skw=carte+m%C3%A8re&hash=itemdae5b529b2:g:bcoAAeSwwpNrGYYv",
-   "posted_at": "2026-12-09T16:56:19+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1741,
+  "listings_seen": 1742,
   "models_with_reference": 75
  }
 }
