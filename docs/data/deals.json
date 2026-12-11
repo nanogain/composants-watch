@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T22:38:00Z",
+ "generated_at": "2026-12-11T23:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 343,
-   "last_ok": "2026-12-11T22:38:00.693678+00:00"
+   "last_ok": "2026-12-11T23:08:00.643796+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 380,
-   "last_ok": "2026-12-11T22:38:00.693678+00:00"
+   "items": 381,
+   "last_ok": "2026-12-11T23:08:00.643796+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 75,
-   "last_ok": "2026-12-11T22:38:00.693678+00:00"
+   "items": 14,
+   "last_ok": "2026-12-11T23:08:00.643796+00:00"
   }
  },
  "watchlist": [
@@ -160,23 +160,6 @@
    "posted_at": "2026-12-07T07:07:58+00:00"
   },
   {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 64.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 64.99,
-   "median_eur": 95.64,
-   "discount_pct": 32.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
-  },
-  {
    "title": "SSD Interne FORESEE 128 Go M.2 2280 SATA III - S326F128G / FSGGCSC-128G - Testé",
    "model": "SSD:SATA-128Go",
    "category": "SSD",
@@ -294,6 +277,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168915408725?_skw=ssd&hash=item2754249755:g:cxQAAeSwuU9rGT92",
    "posted_at": "2026-12-09T11:46:27+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 69.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 69.99,
+   "median_eur": 95.64,
+   "discount_pct": 26.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
@@ -540,13 +540,6 @@
    "posted_at": "2026-12-11T20:49:02+00:00"
   },
   {
-   "title": "Carte graphique NVIDIA Quadro NVS 310 PCI E x16 1 Go GDDR3 2xDisplayPort",
-   "price_raw": "23.58 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267870099675?_skw=carte+graphique&hash=item3e5e4d58db:g:-Y0AAeSwPn9rHFUr",
-   "posted_at": "2026-12-11T19:59:16+00:00"
-  },
-  {
    "title": "SuperMicro X9SRI-F-B Serveur Carte Mère C602 DDR3 RAM Base LGA2011 Avec Ipmi 2.0",
    "price_raw": "55.49 EUR",
    "source": "ebay",
@@ -608,13 +601,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840212552339?_skw=ddr4&hash=itemc3a0921a93:g:~wgAAeSwgeNrHClJ",
    "posted_at": "2026-12-11T16:50:52+00:00"
-  },
-  {
-   "title": "Boîtier Aluminium pour Raspberry Pi 4 avec Ventilateur et Dissipateurs de",
-   "price_raw": "31.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820467509996?_skw=boitier+pc&hash=itembf07acaaec:g:zLcAAeSwxsxrHClj",
-   "posted_at": "2026-12-11T16:48:47+00:00"
   },
   {
    "title": "Gilet Moto Chauffant Artik avec Batterie - Tailles du XS au 4XL",
@@ -867,10 +853,24 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tablette-tactile-redmi-pad-2-97-128-go-gris-3483338?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-tactile-redmi-pad-2-97-128-go-gris-3483338",
    "posted_at": "2026-12-11T04:59:51+00:00"
+  },
+  {
+   "title": "Ampoule LED Connectée TP-Link Tapo L530E Multicolore - Culot E27",
+   "price_raw": "7,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ampoule-led-connectee-tp-link-tapo-l530e-multicolore-culot-e27-3483321?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ampoule-led-connectee-tp-link-tapo-l530e-multicolore-culot-e27-3483321",
+   "posted_at": "2026-12-11T01:42:51+00:00"
+  },
+  {
+   "title": "Boitier PC NZXT H9 Flow",
+   "price_raw": "99,90€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/nzxt-h9-flow-3483303?utm_source=rss&utm_medium=rss&utm_campaign=group-boitiers-pc&utm_content=nzxt-h9-flow-3483303",
+   "posted_at": "2026-12-10T23:55:43+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1665,
+  "listings_seen": 1664,
   "models_with_reference": 73
  }
 }
