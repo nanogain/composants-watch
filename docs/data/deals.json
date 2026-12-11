@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T20:08:00Z",
+ "generated_at": "2026-12-11T20:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 341,
-   "last_ok": "2026-12-11T20:08:00.639585+00:00"
+   "last_ok": "2026-12-11T20:38:00.622171+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 380,
-   "last_ok": "2026-12-11T20:08:00.639585+00:00"
+   "items": 384,
+   "last_ok": "2026-12-11T20:38:00.622171+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 14,
-   "last_ok": "2026-12-11T20:08:00.639585+00:00"
+   "items": 12,
+   "last_ok": "2026-12-11T20:38:00.622171+00:00"
   }
  },
  "watchlist": [
@@ -40,6 +40,23 @@
   }
  ],
  "opportunities": [
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 29.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 29.99,
+   "median_eur": 95.64,
+   "discount_pct": 68.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
+  },
   {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
    "model": "MON:27-QHD-240Hz",
@@ -107,23 +124,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168871515443?_skw=carte+m%C3%A8re&hash=item275186d533:g:mD0AAeSwGs5rGm0B",
    "posted_at": "2026-11-18T18:28:36+00:00"
-  },
-  {
-   "title": "boitier alimentation PC  EDEN 500W",
-   "model": "PSU:500W",
-   "category": "PSU",
-   "condition": "used",
-   "price_eur": 10.79,
-   "shipping_eur": 6.9,
-   "effective_eur": 17.69,
-   "median_eur": 28.0,
-   "discount_pct": 36.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 003 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
-   "posted_at": "2026-09-26T13:49:06+00:00"
   },
   {
    "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIN",
@@ -526,13 +526,6 @@
    "posted_at": "2026-12-11T19:59:16+00:00"
   },
   {
-   "title": "SuperMicro X9SRI-F-B Serveur Carte Mère C602 DDR3 RAM Base LGA2011 Avec Ipmi 2.0",
-   "price_raw": "55.49 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168885380882?_skw=carte+m%C3%A8re&hash=item27525a6712:g:DVUAAeSwh-BrDYpi",
-   "posted_at": "2026-11-25T04:18:26+00:00"
-  },
-  {
    "title": "NVIDIA Module carte graphique MXM N17P-Q3-A1 2 Go GDDR5 CUDA Direct3D",
    "price_raw": "104.69 EUR",
    "source": "ebay",
@@ -680,13 +673,6 @@
    "posted_at": "2026-12-11T12:42:59+00:00"
   },
   {
-   "title": "BARRETTE MEMOIRE DDR4 8Go HP SAMSUNG PC4-2400T 288-pin DIMM MEMORY",
-   "price_raw": "73.49 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168920243436?_skw=ddr4&hash=item27546e5cec:g:VawAAeSw2YBrG~NL",
-   "posted_at": "2026-12-11T13:03:59+00:00"
-  },
-  {
    "title": "Samsung 8gb DDR5 SODIMM 5600 MHz PC5-5600B M425R1GB4PB0-CWMOD – RAM PC portable",
    "price_raw": "156.69 EUR",
    "source": "ebay",
@@ -727,13 +713,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/138000409168?_skw=carte+m%C3%A8re&hash=item2021772250:g:ILcAAeSwpTFrG-jb",
    "posted_at": "2026-12-11T12:24:03+00:00"
-  },
-  {
-   "title": "Lot 40 x 4 Go RAM DDR4 PC4 ",
-   "price_raw": "440.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860224282145?_skw=ddr4&hash=itemc8495cde21:g:YCEAAeSwzbxrG-W0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mY5hmD9GFJi21E%2FJ8fJVqDvVuN44qKagSgqv1oCrhKh%2B7xfEZElOh%2BbyvRMhC89KMmzeMCSnsF8zqdhKlwYn4VARTn%2F5FOBLMtqNiwmOAVSTJO3kgOaXJ9Xr%2Bc8vmPL84Eq3ZMgr3z9Z2KAbpZfZtuT8cSTKNuCTlDWw7KZH3PNFBh79YfrySsYPdgGLv5ykLnFmMJkSyCCKIQxX1IfQfrKIvIrpAaYDPRREmE9VCajut5b5g%2BjFN%2FU%2BoR0UdsDqb5X2QcRcXtuMaL9W4dsyyQCUH522l8c2Y5dscH0N%2Bj0A%3D%3D",
-   "posted_at": "2026-12-11T12:00:31+00:00"
   },
   {
    "title": "Imprimante Canon multifonctions Pixma TS4150i",
@@ -867,10 +846,31 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ampoule-led-connectee-tp-link-tapo-l530e-multicolore-culot-e27-3483321?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ampoule-led-connectee-tp-link-tapo-l530e-multicolore-culot-e27-3483321",
    "posted_at": "2026-12-11T01:42:51+00:00"
+  },
+  {
+   "title": "Boitier PC NZXT H9 Flow",
+   "price_raw": "99,90€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/nzxt-h9-flow-3483303?utm_source=rss&utm_medium=rss&utm_campaign=group-boitiers-pc&utm_content=nzxt-h9-flow-3483303",
+   "posted_at": "2026-12-10T23:55:43+00:00"
+  },
+  {
+   "title": "Souris sans fil gaming Cherry XTRFY M64, 2,4 GHz - Bleue",
+   "price_raw": "19,90€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-gaming-cherry-xtrfy-m64-24-ghz-bleue-3483229?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-gaming-cherry-xtrfy-m64-24-ghz-bleue-3483229",
+   "posted_at": "2026-12-10T21:31:04+00:00"
+  },
+  {
+   "title": "PC Portable 15.6\" Samsung Galaxy Book4 - Intel Core i5, 256 Go SSD",
+   "price_raw": "499€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/samsung-galaxy-book4-ordinateur-portable-156-intel-core-i5-256-go-ssd-3483212?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=samsung-galaxy-book4-ordinateur-portable-156-intel-core-i5-256-go-ssd-3483212",
+   "posted_at": "2026-12-10T20:55:52+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1680,
-  "models_with_reference": 73
+  "listings_seen": 1684,
+  "models_with_reference": 74
  }
 }
