@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T01:08:00Z",
+ "generated_at": "2026-12-11T01:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-11T01:08:00.639231+00:00"
+   "last_ok": "2026-12-11T01:38:00.627493+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 372,
-   "last_ok": "2026-12-11T01:08:00.639231+00:00"
+   "items": 373,
+   "last_ok": "2026-12-11T01:38:00.627493+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
    "items": 80,
-   "last_ok": "2026-12-11T01:08:00.639231+00:00"
+   "last_ok": "2026-12-11T01:38:00.627493+00:00"
   }
  },
  "watchlist": [
@@ -279,23 +279,6 @@
    "posted_at": "2026-12-09T11:44:34+00:00"
   },
   {
-   "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
-   "model": "SSD:NVMe-2To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 209.9,
-   "shipping_eur": null,
-   "effective_eur": 209.9,
-   "median_eur": 289.24,
-   "discount_pct": 27.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Alternate",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/disque-dur-nvme-patriot-p300-m2-2000-go-pci-express-30-3481656?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=disque-dur-nvme-patriot-p300-m2-2000-go-pci-express-30-3481656",
-   "posted_at": "2026-12-09T06:59:19+00:00"
-  },
-  {
    "title": "Barrette mémoire RAM 16 Go DDR4 3200 MHz – Samsung / SK Hynix – SO-DIMM",
    "model": "RAM:DDR4-16Go-3200",
    "category": "RAM",
@@ -362,6 +345,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-interne-1-to-netac-nv3000-m2-2280-nvme-pcie-30-x4-jusqua-3100-mos-dissipateur-graphene-3480160?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=ssd-interne-1-to-netac-nv3000-m2-2280-nvme-pcie-30-x4-jusqua-3100-mos-dissipateur-graphene-3480160",
    "posted_at": "2026-12-07T09:52:59+00:00"
+  },
+  {
+   "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
+   "model": "SSD:NVMe-2To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 209.9,
+   "shipping_eur": null,
+   "effective_eur": 209.9,
+   "median_eur": 282.49,
+   "discount_pct": 25.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Alternate",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/disque-dur-nvme-patriot-p300-m2-2000-go-pci-express-30-3481656?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=disque-dur-nvme-patriot-p300-m2-2000-go-pci-express-30-3481656",
+   "posted_at": "2026-12-09T06:59:19+00:00"
   },
   {
    "title": "Écran PC Gaming Koorui G2721E 27\" - Dalle IPS QHD 2560 x 1440, 320 Hz, 1 ms, Adaptive-Sync, HDR, Pied Réglable en Hauteur (Vendeur tiers)",
@@ -534,6 +534,23 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
+   "title": "KIOXIA KBG40ZNS256G 256GB SSD interne M.2 NVMe PCIe HMB RoHS PC 0FWJTG",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 3.47,
+   "effective_eur": 24.97,
+   "median_eur": 29.48,
+   "discount_pct": 15.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · pomartinet (100,0 %, 75 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307303657590?_skw=ssd&hash=item478cb9b076:g:-qcAAeSw995rCLLb",
+   "posted_at": "2026-11-26T22:30:52+00:00"
+  },
+  {
    "title": "PC Tout-en-un 23.8\" Asus V400 AiO V440VA-WPC0540 - Intel Core 5 210H 8Go DDR5 512Go SSD Graphics Free DOS Blanc",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -570,10 +587,17 @@
  ],
  "unclassified": [
   {
+   "title": "SSD M.2 NVMe PCIe 4.0 2To 4To 7300 Mo/s Disque Dur Interne Gen4 PS5 PC Portable",
+   "price_raw": "375.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137999338999?_skw=ssd&hash=item202166cdf7:g:3OIAAeSwr1prG08l",
+   "posted_at": "2026-12-11T01:17:23+00:00"
+  },
+  {
    "title": "Carte graphique vintage NVIDIA GeForce 7100GS 128MB DDR2 VGA DVI TV rétro gaming",
    "price_raw": "18.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257892849487?_skw=carte+graphique&hash=item3c0b9c974f:g:wZ4AAeSwno9rGpLK&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nuzuYfzMHH9pxVKTY%2B7UCdMaG%2BQDrsL9xeq6SeTPVvHZ8%2F8UOUmRxm8AODsOT9dGamTJOpD1pOhZ0ISuBqhbfLNH6QbIFLIArA2X3WshgNH5DSEL08Y3dw8KWCgneXzmu6LE8DdxS24BayEkr%2FXXFXsSbEQ3W85BccgiqdFxs3v5f%2BF3uNTLBWP51C3dazofZrJ6qWnBAO8LiDW96Ksd4hSMvQ2jP7uvQQA3dXWplvJ2Psiv%2F%2B%2Fj5iOfLbOZP9jrgdq8oqq1j9AT27Fwn4CrrmPie20Obp10ItUWa%2FRIitcQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/257892849487?_skw=carte+graphique&hash=item3c0b9c974f:g:wZ4AAeSwno9rGpLK&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nuzuYfzMHH9pxVKTY%2B7UCdMaG%2BQDrsL9xeq6SeTPVvHZ8%2F8UOUmRxm8AODsOT9dGamTJOpD1pOhZ0ISuBqhbfLNH6QbIFLIArA2X3WshgNH5DSEL08Y3dw8KWCgneXzmsQ%2FSeVyNhRfgHm%2Fi5Np%2BYZRId0USH0tljOaOyOrUA3qjKiuoJXH06u4zH4TQDVHOmW%2Bbsv9nAOF%2FjM5FEidWzbsC8rXq5vTU9oalQEQSUaxk7DczpJbMUyc0xu6EVorTvO0ApGMl0b9u%2FRPgyGJ3mBQLEV7HXpKEMeqOLBrh3G2w%3D%3D",
    "posted_at": "2026-12-10T11:53:54+00:00"
   },
   {
@@ -615,7 +639,7 @@
    "title": "HEWLETT PACKARD - Cordon Alimentation PC - HP Desktop 90W  Kit EURO 90 W - Neuf",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B2zywU9bI2G9Pskn%2FfdJtPHZc7e9iz0nJHT8k2MszTloKDz%2B25JjMmk0PSAupCRb4MbOIGsDoiaK302BdcxYwUHujMTAhN4RgYki%2BBv9g1W%2B4vEj6UmEQ6EqmJAWvyPrSyej8%2FmRIQl%2BU3uZBuC%2FvPZ3eHE1eMv2uP8MF2Ho6kbHA%3D%3D",
+   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B216IjAoTIhhA35zdJHs8TVCJzcznFJvYy4sKZ5FMxAAH%2FRvdA53xy8R7A2ADOpGvmLMoxjCJ45nhikdBE4jO%2BZ%2Fk%2FevgZuxZscBwrE2zlxHjeK0e%2FNWS0oZUDxNLoZWaF45xGyqw2s07rwlYKVT%2BzzSf5IZsaLPzdQqiE0OQSA2A%3D%3D",
    "posted_at": "2026-12-10T19:42:22+00:00"
   },
   {
@@ -678,7 +702,7 @@
    "title": "Intel Xeon E5530 SLBF7 2.40GHz 4 Cœurs 8Mo LGA1366 Processeur Serveur CPU",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257893064625?_skw=processeur&hash=item3c0b9fdfb1:g:Ok0AAeSwX7ZrGs9x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lgES%2F75eKaoTYzMNLB5s05kKXTg7gV1qc3ZIMRMlX7YnjNcnhNFRILDg9Nd5tll%2Bp%2Fgc%2Bx5Ku9pl17kHqkdxgSvWz2gT1PUajAiN20Yxyzz0zqRetyRu%2FHvL%2BBIqZnWHV%2Fhy66HnVUDfm1kl4FRMM2YVTS040nf660TfVSWW6W6j3YpF10C2av3P3VvZ7zRKyiE6qJXUDIrbDJKsHepI9zZgzP2UnvswSkfeQxhGL7wIQv4tfK39CNTxUCk70KYmXhgv%2BcrGqJukOA8tfBIVpkpsD5Zr35J0H39FYBoORhDw%3D%3D",
+   "url": "https://www.ebay.fr/itm/257893064625?_skw=processeur&hash=item3c0b9fdfb1:g:Ok0AAeSwX7ZrGs9x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lgES%2F75eKaoTYzMNLB5s05kKXTg7gV1qc3ZIMRMlX7YnjNcnhNFRILDg9Nd5tll%2Bp%2Fgc%2Bx5Ku9pl17kHqkdxgSvWz2gT1PUajAiN20Yxyzz0zqRetyRu%2FHvL%2BBIqZnWHVydRCdSWwDboGVvWWEbg1lgfsJHh9DrZLQaGtuCPlUUXYjzYrLnWQZ3sk%2Brmm4%2BRLwTitWtUcnYjCAWOxefXQucyUpJ%2FTw%2Fs43tYS7gfEosh%2BbN493GHwS2hveSC7jdOI5yFJ3f4BQmzevqUuWlxdBnBlQ1pevcf5hj1C43ixaUg%3D%3D",
    "posted_at": "2026-12-10T16:15:03+00:00"
   },
   {
@@ -708,13 +732,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-14-samsung-galaxy-book6-wuxga-intel-core-5-315-8-go-ram-256-go-ssd-windows-11-via-code-3482952?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-14-samsung-galaxy-book6-wuxga-intel-core-5-315-8-go-ram-256-go-ssd-windows-11-via-code-3482952",
    "posted_at": "2026-12-10T14:46:10+00:00"
-  },
-  {
-   "title": "DDR4 Corsair Dominator Platinum Special Edition Torque 32GB (4x4Gb) 3200c14",
-   "price_raw": "332.08 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137998281191?_skw=ddr4&hash=item202156a9e7:g:rtEAAeSw7-xrGrfV",
-   "posted_at": "2026-12-10T14:41:36+00:00"
   },
   {
    "title": "Modulo mémoire desktop DDR5 16 Go Transcend JM5600ALE-16G",
@@ -921,7 +938,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1734,
-  "models_with_reference": 75
+  "listings_seen": 1733,
+  "models_with_reference": 74
  }
 }
