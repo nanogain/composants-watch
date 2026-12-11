@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T12:38:00Z",
+ "generated_at": "2026-12-11T13:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 343,
-   "last_ok": "2026-12-11T12:38:00.675208+00:00"
+   "items": 344,
+   "last_ok": "2026-12-11T13:08:00.627078+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 381,
-   "last_ok": "2026-12-11T12:38:00.675208+00:00"
+   "items": 386,
+   "last_ok": "2026-12-11T13:08:00.627078+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-11T12:38:00.675208+00:00"
+   "items": 18,
+   "last_ok": "2026-12-11T13:08:00.627078+00:00"
   }
  },
  "watchlist": [
@@ -73,6 +73,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-h810m-h-micro-atx-chipset-intel-h810-ddr4-3481142?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=carte-mere-gigabyte-h810m-h-micro-atx-chipset-intel-h810-ddr4-3481142",
    "posted_at": "2026-12-08T13:12:17+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 43.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 43.99,
+   "median_eur": 95.64,
+   "discount_pct": 54.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "RAM Crucial Ballistix 32 Go (2 × 16 Go) DDR4 3200 MHz SO-DIMM",
@@ -175,23 +192,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981",
    "posted_at": "2026-12-07T07:07:58+00:00"
-  },
-  {
-   "title": "Disc dur SSD SATA 2.5\" - 120 GB - KINGSTON",
-   "model": "SSD:SATA-120Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 14.9,
-   "shipping_eur": 0.0,
-   "effective_eur": 14.9,
-   "median_eur": 22.29,
-   "discount_pct": 33.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · recyclageinformatiquesologne (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960292278707?_skw=ssd&hash=itemdf95e151b3:g:Z0YAAeSwHaZrGbyQ",
-   "posted_at": "2026-12-09T20:40:10+00:00"
   },
   {
    "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
@@ -341,7 +341,7 @@
    "discount_pct": 26.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · poyepodomi (100,0 %, 411 avis)",
+   "merchant": "eBay · poyepodomi (100,0 %, 412 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/128238173764?_skw=ssd&hash=item1ddb973e44:g:hegAAeSw8gFrFoRe",
    "posted_at": "2026-12-07T10:04:39+00:00"
@@ -536,6 +536,27 @@
  ],
  "unclassified": [
   {
+   "title": "PC portable 14\" Acer Googlebook GP714-91N-59V0 - Écran tactile 2,8K 120 Hz, Core Ultra 5, 16 Go RAM, 512 Go SSD",
+   "price_raw": "999,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-14-acer-googlebook-gp714-91n-59v0-ecran-tactile-28k-120-hz-core-ultra-5-16-go-ram-512-go-ssd-3483677?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-14-acer-googlebook-gp714-91n-59v0-ecran-tactile-28k-120-hz-core-ultra-5-16-go-ram-512-go-ssd-3483677",
+   "posted_at": "2026-12-11T12:42:59+00:00"
+  },
+  {
+   "title": "BARRETTE MEMOIRE DDR4 8Go HP SAMSUNG PC4-2400T 288-pin DIMM MEMORY",
+   "price_raw": "73.49 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168920243436?_skw=ddr4&hash=item27546e5cec:g:VawAAeSw2YBrG~NL",
+   "posted_at": "2026-12-11T13:03:59+00:00"
+  },
+  {
+   "title": "Samsung 8gb DDR5 SODIMM 5600 MHz PC5-5600B M425R1GB4PB0-CWMOD – RAM PC portable",
+   "price_raw": "156.69 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960287827752?_skw=ddr5&hash=itemdf959d6728:g:TZkAAeSw7yhrGB8D",
+   "posted_at": "2026-12-08T15:16:20+00:00"
+  },
+  {
    "title": "SSD externe portable Lenovo PS6S 1 To - USB-C 3.1 Gen 2, 550 Mo/s, Boîtier métal",
    "price_raw": "129,99€",
    "source": "dealabs",
@@ -592,13 +613,6 @@
    "posted_at": "2026-12-11T11:13:20+00:00"
   },
   {
-   "title": "Barette Mémoire RAM DDR5 Corsair Vengeance RS 32 - Go 2 x 16 Go (via coupon)",
-   "price_raw": "485,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/amazon-it-ram-ddr5-corsair-vengeance-rs-32-go-2-x-16-go-via-bon-de-reduction-de-10-a-cocher-3483575?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=amazon-it-ram-ddr5-corsair-vengeance-rs-32-go-2-x-16-go-via-bon-de-reduction-de-10-a-cocher-3483575",
-   "posted_at": "2026-12-11T10:44:05+00:00"
-  },
-  {
    "title": "Tablette 11\" Lenovo IdeaTab 128 Go + Stylet (80€ Cagnotté)",
    "price_raw": "199€",
    "source": "dealabs",
@@ -653,13 +667,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/880024604339?_skw=%C3%A9cran+pc&hash=itemcce58dceb3:g:3X0AAeSwDbxrG8td",
    "posted_at": "2026-10-17T09:59:56+00:00"
-  },
-  {
-   "title": "AOC Ecran PC Gamer 27'' FHD - 180Hz IPS 0.5 ms - HDR10 Adaptive Sync",
-   "price_raw": "104.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/178554797856?_skw=%C3%A9cran+pc&hash=item2992b1ff20:g:MbUAAeSwODdrG8tg",
-   "posted_at": "2026-10-04T18:49:23+00:00"
   },
   {
    "title": "PC Portable 14\" Acer Aspire Go 14 AG14-72P-53KD - Intel Core 5 120U, RAM 16 Go, SSD 512 Go, WUXGA, Argent, Windows 11",
@@ -739,13 +746,6 @@
    "posted_at": "2026-12-11T04:59:51+00:00"
   },
   {
-   "title": "Crucial T500 SSD 2T interne M.2 NVMe PCIe Gen4 PCI Express noir",
-   "price_raw": "177.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880196643765?_skw=ssd&hash=itemccefceebb5:g:sS0AAeSwEndrG3Qj&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kTThmLB%2Byrb1nescEGuJSu7MPSmxbsPRnMmRDCRzhfjNn%2Fba8tKLHB8KjllJPF3GVUwu5xCSmNS3HybIbxfbJ2VELbv0FyjpE0oCZ4OXME4y3%2F5fKx2ktcr5k98GBh7CdDiZZH0i5BicqlC5xqdUtRe30yz%2FsfGQy9p4vHu3r7%2Fl12Z5MM8GourNDlwsDN0Scbi3S51bAdYlbd5XkYcEcAIAsdVRm8wKYTyhkODOckhI7w0UW6K73XB32Mw597m9yYiElUTKz14FSYrTnH%2B4uA",
-   "posted_at": "2026-12-11T03:59:48+00:00"
-  },
-  {
    "title": "Ampoule LED Connectée TP-Link Tapo L530E Multicolore - Culot E27",
    "price_raw": "7,99€",
    "source": "dealabs",
@@ -784,7 +784,7 @@
    "title": "HEWLETT PACKARD - Cordon Alimentation PC - HP Desktop 90W  Kit EURO 90 W - Neuf",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B2ZQuU9tYY3kBnOA54TTl%2BWokwpf2DZdYA7nmKh5i9s5iU9X21dBejQenyhZ26k3MXBbbwcNuHm4eUqwC8Nic4m0gZ7uKxbUtgzXt9kBUs0YOkBt6IbgJzgu8ZoWCKMkiYvwSYjQL98KKb4jkUzzpB%2Bl80I6ZtZxW2NTcFke2BQDA%3D%3D",
+   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B2eOmgByXcvE5Z1sIvZiUEWYpBEHy2IJgnjAiolDhiAnUcJRBswG9rltEO84%2BqdiYPEq8oOXTYupVsavocvOBQ%2F7NkBW4Tkku6Yv%2FANKO%2B9rNWcFELRhlLiukaA2Rl%2FoL7fzCsNI%2B9zbQvow2NUrPhI0bRL1Qs4m%2BI%2FYf%2Fj2CgDmQ%3D%3D",
    "posted_at": "2026-12-10T19:42:22+00:00"
   },
   {
@@ -814,6 +814,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/meross-module-commutateur-wifi-matter-mesure-de-consommation-mss815ma-un-3483042?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=meross-module-commutateur-wifi-matter-mesure-de-consommation-mss815ma-un-3483042",
    "posted_at": "2026-12-10T16:39:25+00:00"
+  },
+  {
+   "title": "Écran PC Keep Out XGM24V12 Neuf",
+   "price_raw": "80.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327501898332?_skw=%C3%A9cran+pc&hash=item4c40a2625c:g:kmEAAeSwFTRrGtq0",
+   "posted_at": "2026-12-10T17:01:49+00:00"
   },
   {
    "title": "[Adhérents] 10% de remise immédiate sur tous les PC portable et tablettes Android (hors Apple/PC Gaming)",
@@ -877,17 +884,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/routeur-gaming-tri-bande-msi-radix-axe6600-wifi-6e-3482890?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=routeur-gaming-tri-bande-msi-radix-axe6600-wifi-6e-3482890",
    "posted_at": "2026-12-10T13:39:07+00:00"
-  },
-  {
-   "title": "carte mere pc",
-   "price_raw": "52.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336936925293?_skw=carte+m%C3%A8re&hash=item4e7301786d:g:Uv4AAeSwc-1rGq1B",
-   "posted_at": "2026-12-10T13:50:26+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1702,
-  "models_with_reference": 75
+  "listings_seen": 1703,
+  "models_with_reference": 74
  }
 }
