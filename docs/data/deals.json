@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T14:08:00Z",
+ "generated_at": "2026-12-11T14:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 342,
-   "last_ok": "2026-12-11T14:08:00.625949+00:00"
+   "items": 343,
+   "last_ok": "2026-12-11T14:38:00.623310+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 386,
-   "last_ok": "2026-12-11T14:08:00.625949+00:00"
+   "items": 384,
+   "last_ok": "2026-12-11T14:38:00.623310+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 11,
-   "last_ok": "2026-12-11T14:08:00.625949+00:00"
+   "items": 80,
+   "last_ok": "2026-12-11T14:38:00.623310+00:00"
   }
  },
  "watchlist": [
@@ -90,23 +90,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/880195210112?_skw=ddr4&hash=itemccefb90b80:g:87YAAeSwZ3JrGHf1",
    "posted_at": "2026-12-10T14:51:26+00:00"
-  },
-  {
-   "title": "SSD interne Lexar NM620 256 Go M.2 2280 NVMe PCIe Gen3x4 (3500 Mo/s en lecture)",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 42.99,
-   "shipping_eur": null,
-   "effective_eur": 42.99,
-   "median_eur": 80.84,
-   "discount_pct": 46.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ssd-interne-lexar-nm620-256-go-m2-2280-nvme-pcie-gen3x4-3500-mos-en-lecture-3480559?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=ssd-interne-lexar-nm620-256-go-m2-2280-nvme-pcie-gen3x4-3500-mos-en-lecture-3480559",
-   "posted_at": "2026-12-07T18:32:20+00:00"
   },
   {
    "title": "Asus B150M-C Intel B150 Carte Mère LGA Socle 1151 DDR4 Matx Skylake Kaby Lake",
@@ -324,7 +307,7 @@
    "discount_pct": 26.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · poyepodomi (100,0 %, 411 avis)",
+   "merchant": "eBay · poyepodomi (100,0 %, 412 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/128238173764?_skw=ssd&hash=item1ddb973e44:g:hegAAeSw8gFrFoRe",
    "posted_at": "2026-12-07T10:04:39+00:00"
@@ -536,6 +519,27 @@
  ],
  "unclassified": [
   {
+   "title": "PC Portable 15,3\" Lenovo IdeaPad Slim 3 15Q8X10 - Snapdragon X, 8 Go RAM, 512 Go SSD",
+   "price_raw": "519€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-153-lenovo-ideapad-slim-3-15q8x10-snapdragon-x-8-go-ram-512-go-ssd-3483752?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-153-lenovo-ideapad-slim-3-15q8x10-snapdragon-x-8-go-ram-512-go-ssd-3483752",
+   "posted_at": "2026-12-11T14:26:23+00:00"
+  },
+  {
+   "title": "PC Portable 16\" HP OmniBook 3 16-bu0022nfx - WUXGA IPS, Core 5 120U, 8 Go RAM, 512 Go SSD, Windows 11, AZERTY",
+   "price_raw": "399,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-16-hp-omnibook-3-16-bu0022nfx-wuxga-ips-core-5-120u-8-go-ram-512-go-ssd-windows-11-azerty-3483743?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-16-hp-omnibook-3-16-bu0022nfx-wuxga-ips-core-5-120u-8-go-ram-512-go-ssd-windows-11-azerty-3483743",
+   "posted_at": "2026-12-11T14:21:50+00:00"
+  },
+  {
+   "title": "[Carte Club ou PASS] PC Portable 13\" Apple MacBook Neo - CPU 6, GPU 5, 8 Go, 256 Go (+20 bon d'achat de 10€ pendant 20 mois)",
+   "price_raw": "799€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/carte-club-ou-pass-200-eur-en-bons-dachat-carrefour-10-eurmois-pendant-20-mois-pour-lachat-dun-apple-macbook-neo-13-4-coloris-3483730?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=carte-club-ou-pass-200-eur-en-bons-dachat-carrefour-10-eurmois-pendant-20-mois-pour-lachat-dun-apple-macbook-neo-13-4-coloris-3483730",
+   "posted_at": "2026-12-11T14:12:02+00:00"
+  },
+  {
    "title": "PC portable 14\" ASUS ZenBook 14 UX3480 - OLED, Snapdragon X, 8 Go RAM, 512 Go SSD, Windows 11",
    "price_raw": "599,99€",
    "source": "dealabs",
@@ -616,7 +620,7 @@
    "title": "Lot 40 x 4 Go RAM DDR4 PC4 ",
    "price_raw": "440.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860224282145?_skw=ddr4&hash=itemc8495cde21:g:YCEAAeSwzbxrG-W0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mY5hmD9GFJi21E%2FJ8fJVqDvVuN44qKagSgqv1oCrhKh%2B7xfEZElOh%2BbyvRMhC89KMmzeMCSnsF8zqdhKlwYn4VARTn%2F5FOBLMtqNiwmOAVSTJO3kgOaXJ9Xr%2Bc8vmPL87IobalBcoPKQjY5KYqn04NwLePkPvpd05UV4llpKfIZZW2naOxuxglSAJydbwK3RTtgHoefeo1%2BHmtzr4E9ZUbDJ4uaUfEdo%2FjgdZtHgF4Bc%2FRjXNKucvrtEdd%2BK%2BVkyFwyrm2OXaXGGIdCIfN%2F7EkmcM2VHijXQOjvzhKESiazw%3D%3D",
+   "url": "https://www.ebay.fr/itm/860224282145?_skw=ddr4&hash=itemc8495cde21:g:YCEAAeSwzbxrG-W0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mY5hmD9GFJi21E%2FJ8fJVqDvVuN44qKagSgqv1oCrhKh%2B7xfEZElOh%2BbyvRMhC89KMmzeMCSnsF8zqdhKlwYn4VARTn%2F5FOBLMtqNiwmOAVSTJO3kgOaXJ9Xr%2Bc8vmPL84QN3sbcXeWsky6l481yzZj3%2F5TU7QGNd59dI2Ax0f5sPR%2BiKPzQBNUOZrdpj2Uf2Kwo%2FMgDmtEwolD%2F1tHpokWSMoyNM8sWHv7yJgRS9QY7It%2FvWaBl%2FE0vgLSM%2B6ILWLK1LE89n9VZhdinDzHd%2B75R1mV6c5%2BEJhSkv0ydKaWgg%3D%3D",
    "posted_at": "2026-12-11T12:00:31+00:00"
   },
   {
@@ -798,7 +802,7 @@
    "title": "HEWLETT PACKARD - Cordon Alimentation PC - HP Desktop 90W  Kit EURO 90 W - Neuf",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B3tDaaqmeo5YGlGKREXpyMqJySx%2BBVnPd7Rm%2B%2B2yEvPuoRaW4dIMNx2MB0BGKwfHX4lzDb0RMLqLzfK41%2FeOUvsWKg%2BKe%2BLMlvuXyrsaGzzMiWaE%2BeOMkVtY72Dab%2FFg4snjAJJKoNHj%2BpTcvHqQx%2FeCk2ARG1XSqRKX9q4rsW99g%3D%3D",
+   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B0BOAUzuBWWOPFRZ%2BE8tgMnkj28DQKeSy9ZVL4k64urutH1HWv7H7Mlam4CXTkH83goI2DOTREujX%2FqjdkaiV3LarNyHXYsshwLv7AFExhCj12r1iUuCrane3r8B9rhYN2gejGx4CYETNe3uuqIHGt%2FmdJ209NWGYdnrMAvFqubGQ%3D%3D",
    "posted_at": "2026-12-10T19:42:22+00:00"
   },
   {
@@ -828,13 +832,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/meross-module-commutateur-wifi-matter-mesure-de-consommation-mss815ma-un-3483042?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=meross-module-commutateur-wifi-matter-mesure-de-consommation-mss815ma-un-3483042",
    "posted_at": "2026-12-10T16:39:25+00:00"
-  },
-  {
-   "title": "Écran PC Keep Out XGM24V12 Neuf",
-   "price_raw": "80.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327501898332?_skw=%C3%A9cran+pc&hash=item4c40a2625c:g:kmEAAeSwFTRrGtq0",
-   "posted_at": "2026-12-10T17:01:49+00:00"
   },
   {
    "title": "[Adhérents] 10% de remise immédiate sur tous les PC portable et tablettes Android (hors Apple/PC Gaming)",
@@ -870,24 +867,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198859498725?_skw=ddr5&hash=item2e4cf324e5:g:qk0AAeSwX81rGrtw",
    "posted_at": "2026-12-10T14:47:26+00:00"
-  },
-  {
-   "title": "Souris sans fil Logitech M185 - 2.4 GHz, avec Mini Récepteur USB, 1000 PPP",
-   "price_raw": "9,29€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-logitech-m185-24-ghz-avec-mini-recepteur-usb-1000-ppp-3482945?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-logitech-m185-24-ghz-avec-mini-recepteur-usb-1000-ppp-3482945",
-   "posted_at": "2026-12-10T14:33:48+00:00"
-  },
-  {
-   "title": "PC Portable 16\" Gaming A16 CVHI3FR894SH - FHD+ 165Hz i7-13620H RTX 5060 16Go 1To W11",
-   "price_raw": "1 199,90€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/gaming-a16-cvhi3fr894sh-16-fhd-165hz-i7-13620h-rtx-5060-16go-1to-w11-3482937?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=gaming-a16-cvhi3fr894sh-16-fhd-165hz-i7-13620h-rtx-5060-16go-1to-w11-3482937",
-   "posted_at": "2026-12-10T14:25:46+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1699,
+  "listings_seen": 1697,
   "models_with_reference": 73
  }
 }
