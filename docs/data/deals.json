@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T23:38:00Z",
+ "generated_at": "2026-12-11T00:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-10T23:38:00.674292+00:00"
+   "last_ok": "2026-12-11T00:08:00.618422+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 373,
-   "last_ok": "2026-12-10T23:38:00.674292+00:00"
+   "items": 372,
+   "last_ok": "2026-12-11T00:08:00.618422+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 76,
-   "last_ok": "2026-12-10T23:38:00.674292+00:00"
+   "items": 1,
+   "last_ok": "2026-12-11T00:08:00.618422+00:00"
   }
  },
  "watchlist": [
@@ -449,23 +449,6 @@
    "posted_at": "2026-12-10T08:13:55+00:00"
   },
   {
-   "title": "SSD SanDisk X400 256 Go SATA M.2 2280 SD8TN8U-256G-1001 (00UP619) Santé 90-100%",
-   "model": "SSD:SATA-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 18.76,
-   "shipping_eur": 3.47,
-   "effective_eur": 22.23,
-   "median_eur": 28.29,
-   "discount_pct": 21.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · irevanta (100,0 %, 57 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227656342154?_skw=ssd&hash=item3501601a8a:g:tLIAAeSwtTJrGxhi&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kznX2LGRI79i%2Bd8cnrRCaj03UB%2BtALIH0lFZdOD%2B%2BiL%2F8b53ddqPiBTBtv5TpXDghjUnBR%2BD0wqbw5jIP8v7CzcaCW6fwmhF4Lk%2BtFt3XTMHj92kd3d5CGlqDSSvq5Qw7gCQgSnsl87DY3m4KnbQKANIjMRZG8gIqSeKULChSTU5iHbQuewSdl5pWMW3e7T48Wa%2Fs5t%2FQ2RtiePHAGLRZ%2BE376Ss19M8TQNgQdFWTxbvEZ47ACHbjSlyTVFfbGKL279hfQS5kvXW8deTopkIws",
-   "posted_at": "2026-12-10T21:24:50+00:00"
-  },
-  {
    "title": "Mémoire RAM Lexar DDR5 16Go (1x16Go) UDIMM 5600MHz CL46 (Vendeur Tiers)",
    "model": "RAM:DDR5-16Go-5600",
    "category": "RAM",
@@ -587,6 +570,20 @@
  ],
  "unclassified": [
   {
+   "title": "Boitier PC NZXT H9 Flow",
+   "price_raw": "99,90€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/nzxt-h9-flow-3483303?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=nzxt-h9-flow-3483303",
+   "posted_at": "2026-12-10T23:55:43+00:00"
+  },
+  {
+   "title": "Boîtier Aluminium Miuzei pour Raspberry Pi 4 avec Alimentation 5V 3A et",
+   "price_raw": "31.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/920241664958?_skw=boitier+pc&hash=itemd642ad73be:g:50sAAeSwRl5rGzyL",
+   "posted_at": "2026-12-10T23:58:14+00:00"
+  },
+  {
    "title": "Souris sans fil gaming Cherry XTRFY M64, 2,4 GHz - Bleue",
    "price_raw": "19,90€",
    "source": "dealabs",
@@ -611,7 +608,7 @@
    "title": "HEWLETT PACKARD - Cordon Alimentation PC - HP Desktop 90W  Kit EURO 90 W - Neuf",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B14ixbq4Q6GVFDJ9bRzD7OY9Xo5td13bKjcukjeijflcJUwVIJJNQb61QWdOVvUYuiNx4QB6oXJg631HlAXaXN3QRbL7LhwdHgt8Cupb0N1OH3x%2Bpn42a4lFobmQfMxwXCBNZiFiApW6lvxy1O7ZvgL1XWkVVfM0f0mmuXymUVoIA%3D%3D",
+   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B3%2Bj5fJtht5En%2BqytaXgk%2BuPSEwHqOpsfJx%2Bpk1qM3XpKLURuZPooaY%2BlJkNQnsfx1sDCtijOkCVJqoSC9J1PgJFzf8AzkOdhFv2Of92lCGlv2NzJr4wvL7%2Fvwgw%2FvYrcpoilOD74ImI70o2VCfhtLUTAdbggiN2kiaxAJ1mVWqzw%3D%3D",
    "posted_at": "2026-12-10T19:42:22+00:00"
   },
   {
@@ -674,7 +671,7 @@
    "title": "Intel Xeon E5530 SLBF7 2.40GHz 4 Cœurs 8Mo LGA1366 Processeur Serveur CPU",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257893064625?_skw=processeur&hash=item3c0b9fdfb1:g:Ok0AAeSwX7ZrGs9x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lgES%2F75eKaoTYzMNLB5s05kKXTg7gV1qc3ZIMRMlX7YnjNcnhNFRILDg9Nd5tll%2Bp%2Fgc%2Bx5Ku9pl17kHqkdxgSvWz2gT1PUajAiN20Yxyzz0zqRetyRu%2FHvL%2BBIqZnWHU2b9v3NwqQ0n5PLkXOeFMJkqcrB0YgLn6fSjsKf6F46j1eRCIZfnVDM46dYPPNqo4P2adghuW00Q9p58UaKJwq0Iwheugxd0chi%2BWiRjbFbQjdnDgxdf85ZpcWLgY%2B%2Byj7ZheH57dx28dlorXvK98rbJxLvBTafDxW%2B96PUfM2OA%3D%3D",
+   "url": "https://www.ebay.fr/itm/257893064625?_skw=processeur&hash=item3c0b9fdfb1:g:Ok0AAeSwX7ZrGs9x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lgES%2F75eKaoTYzMNLB5s05kKXTg7gV1qc3ZIMRMlX7YnjNcnhNFRILDg9Nd5tll%2Bp%2Fgc%2Bx5Ku9pl17kHqkdxgSvWz2gT1PUajAiN20Yxyzz0zqRetyRu%2FHvL%2BBIqZnWHVd0p0sRUbpOwGEPOuqXltBhf0r3SKcDFXgprZn3YPravYr7LH01bPN28Mx%2FUmWSW7aTMY40aKfnL5NFaDLaOFOddJciMmcn0k50AK3Sh2979%2BXRYVKsP%2Bs7JKzBL0Jsv9m%2F1R4qFATruFYpBPaOu84dIfDhpDwEgr83O%2B9eaadAQ%3D%3D",
    "posted_at": "2026-12-10T16:15:03+00:00"
   },
   {
@@ -821,7 +818,7 @@
    "title": "PROCESSEUR   AMD A4-8300 SERIES (AD835BYBI23JC)",
    "price_raw": "12.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCtruHXsCpnz4cPRpYHbgHnLZ41xt9KWJnenMsImoCxhFdoroqpFkB5tOg5ezHOdV4gcX%2FWF6m%2BKSJ3ATpRQgPNKtg2EszVbwZ5%2B9UP%2F2vG7dy8sNVLTpD6iWAwQvss7%2BVzh5ZdYnMQHnW3oRdxmF%2FuyOfxufUWaYUu8cVb7XX2uOQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287791000434?_skw=processeur&hash=item4301ae2b72:g:oHIAAeSwxl9rGoyo&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbrOjfyl5ingL4P7I%2FopQfMC6DlR9kDEDlt1g0uQxDRs775nwkPixiJaO%2FFRrc%2FgraLMwa%2BXUBiDXowXYhtJaj3sQJ0EryPJTZRV%2FLanNyrujXbDzTq%2BbPaywpDUYPtCuR8EoOGd52QXoG5LbmeX5iCPpLIrLd9wfc07ifAJ1GyxyTSfpes93PhJ%2FRvWh1ivsOVOc1cEX0lq3B9s4ILLArOVUQldr0hazeQBheJUvPSMIDg8gxUpRiJv1ngVwusMfcaOG8hoqslHJpAzc0KMRSwAmFk8WBv%2F2H6zA1j%2Bdb5Q%3D%3D",
    "posted_at": "2026-12-10T11:29:02+00:00"
   },
   {
@@ -921,24 +918,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/acer-aspire-go-14-ag14-72p-53kd-14-wuxga-60-hz-intel-core-5-16-go-ram-512-go-ssd-argent-3482294?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=acer-aspire-go-14-ag14-72p-53kd-14-wuxga-60-hz-intel-core-5-16-go-ram-512-go-ssd-argent-3482294",
    "posted_at": "2026-12-09T20:19:48+00:00"
-  },
-  {
-   "title": "PC Portable 16\" MSI Modern 16S - Intel Core 5 320, 16 Go RAM, 512 Go SSD",
-   "price_raw": "899€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-16-msi-modern-16s-intel-core-5-320-16-go-ram-512-go-ssd-3482223?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-16-msi-modern-16s-intel-core-5-320-16-go-ram-512-go-ssd-3482223",
-   "posted_at": "2026-12-09T18:10:35+00:00"
-  },
-  {
-   "title": "Camera Exterieur sans fil TP-Link Tapo C660 KIT 4K - solaire 360°",
-   "price_raw": "111,66€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tp-link-tapo-c660-kit-4k-3482179?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tp-link-tapo-c660-kit-4k-3482179",
-   "posted_at": "2026-12-09T17:11:04+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1735,
-  "models_with_reference": 75
+  "listings_seen": 1736,
+  "models_with_reference": 74
  }
 }
