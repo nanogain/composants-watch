@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T07:08:00Z",
+ "generated_at": "2026-12-11T07:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 341,
-   "last_ok": "2026-12-11T07:08:00.674860+00:00"
+   "last_ok": "2026-12-11T07:38:00.631577+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 383,
-   "last_ok": "2026-12-11T07:08:00.674860+00:00"
+   "items": 382,
+   "last_ok": "2026-12-11T07:38:00.631577+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 3,
-   "last_ok": "2026-12-11T07:08:00.674860+00:00"
+   "items": 80,
+   "last_ok": "2026-12-11T07:38:00.631577+00:00"
   }
  },
  "watchlist": [
@@ -40,6 +40,23 @@
   }
  ],
  "opportunities": [
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 29.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 29.99,
+   "median_eur": 95.64,
+   "discount_pct": 68.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
+  },
   {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
    "model": "MON:27-QHD-240Hz",
@@ -192,23 +209,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981",
    "posted_at": "2026-12-07T07:07:58+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 64.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 64.99,
-   "median_eur": 95.64,
-   "discount_pct": 32.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
   },
   {
    "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
@@ -375,7 +375,7 @@
    "discount_pct": 26.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · poyepodomi (100,0 %, 411 avis)",
+   "merchant": "eBay · poyepodomi (100,0 %, 412 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/128238173764?_skw=ssd&hash=item1ddb973e44:g:hegAAeSw8gFrFoRe",
    "posted_at": "2026-12-07T10:04:39+00:00"
@@ -536,6 +536,20 @@
  ],
  "unclassified": [
   {
+   "title": "Souris filaire Logitech G G203 Lightsync - Éclairage RVB Personnalisable, 6 Boutons Programmables, 8000 PPP, Noir",
+   "price_raw": "18,59€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/logitech-g-g203-lightsync-souris-gaming-avec-eclairage-rvb-personnalisable-6-boutons-programmables-capteur-niveau-gaming-8-000-pppnoire-3483402?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=logitech-g-g203-lightsync-souris-gaming-avec-eclairage-rvb-personnalisable-6-boutons-programmables-capteur-niveau-gaming-8-000-pppnoire-3483402",
+   "posted_at": "2026-12-11T07:35:56+00:00"
+  },
+  {
+   "title": "Routeur Wi-Fi 7 TP-Link Archer BE3600 - bi-bande 3.6 Gbit/s, 2 ports 2.5G, USB 3.0, 4 antennes, EasyMesh, HomeShield (vendeur tiers)",
+   "price_raw": "69,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/routeur-wi-fi-7-tp-link-archer-be3600-bi-bande-36-gbits-2-ports-25g-usb-30-4-antennes-easymesh-homeshield-vendeur-tiers-3483401?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=routeur-wi-fi-7-tp-link-archer-be3600-bi-bande-36-gbits-2-ports-25g-usb-30-4-antennes-easymesh-homeshield-vendeur-tiers-3483401",
+   "posted_at": "2026-12-11T07:24:58+00:00"
+  },
+  {
    "title": "PC portable 14\" Asus ExpertBook A7 A7406CMA-U80508W - OLED 120 Hz, Intel Core 7, 16 Go RAM, SSD 512 Go",
    "price_raw": "1 049,99€",
    "source": "dealabs",
@@ -543,7 +557,7 @@
    "posted_at": "2026-12-11T07:02:05+00:00"
   },
   {
-   "title": "Macbook air m5 16 Go / 1 TO",
+   "title": "PC portable 15\" Macbook Air M5, 16 Go RAM, 1 To SSD, Lumière stellaire, AZERTY",
    "price_raw": "1 549€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/macbook-air-m5-16-go-1-to-3483385?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=macbook-air-m5-16-go-1-to-3483385",
@@ -558,7 +572,7 @@
   },
   {
    "title": "Souris Gaming Filaire Logitech G G502 Hero - Capteur Gaming Hero 25K, 25 600 PPP, RVB, Poids Ajustable, 11 Boutons Programmables",
-   "price_raw": "28,29€",
+   "price_raw": "26,94€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-gaming-filaire-logitech-g-g502-hero-capteur-gaming-hero-25k-25-600-ppp-rvb-poids-ajustable-11-boutons-programmables-3483362?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-gaming-filaire-logitech-g-g502-hero-capteur-gaming-hero-25k-25-600-ppp-rvb-poids-ajustable-11-boutons-programmables-3483362",
    "posted_at": "2026-12-11T06:21:36+00:00"
@@ -623,7 +637,7 @@
    "title": "HEWLETT PACKARD - Cordon Alimentation PC - HP Desktop 90W  Kit EURO 90 W - Neuf",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B1YuCJNmHbZJAP%2BSDM8hFCwzsgVnlvxKvqVzAcNXXQQboSr0XYqxwvKQ4X0GPs%2Fjg8JlvK%2BHqcfDipX%2FXWBXKjAxDH%2Bhx6SOD4gcqmuQw%2F13XgD0CXdH1Uao1GsOp7jvPcC7BG3IvG2GSEqahHad0nB5cx3sVM4eJbABoUc8Mvznw%3D%3D",
+   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B2xwIZOTzxmfjBTMT1onhF0Xzqb%2BMHCUI2Guj8fk%2FjsFYBtod5DNAZaaWx8M%2Bo5fsIDGpLkT2WYmFbCpJo96ktdzabTmEd1Haf0brdhe53meVOPVGUS9tI%2FUy7OIUgaiCLoXjHnDS11txJYBpvVnL7YUdE3CnhBhcV8rCv2p4ag4g%3D%3D",
    "posted_at": "2026-12-10T19:42:22+00:00"
   },
   {
@@ -667,13 +681,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/327501898332?_skw=%C3%A9cran+pc&hash=item4c40a2625c:g:kmEAAeSwFTRrGtq0",
    "posted_at": "2026-12-10T17:01:49+00:00"
-  },
-  {
-   "title": "Intel Xeon E5530 SLBF7 2.40GHz 4 Cœurs 8Mo LGA1366 Processeur Serveur CPU",
-   "price_raw": "12.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257893064625?_skw=processeur&hash=item3c0b9fdfb1:g:Ok0AAeSwX7ZrGs9x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lgES%2F75eKaoTYzMNLB5s05kKXTg7gV1qc3ZIMRMlX7YnjNcnhNFRILDg9Nd5tll%2Bp%2Fgc%2Bx5Ku9pl17kHqkdxgSvWz2gT1PUajAiN20Yxyzz0zqRetyRu%2FHvL%2BBIqZnWHWrxM6Gtgk79BRYr7gN2dzKQ3T7I%2FHPm1lwYeFlIoFXBqfKu8wNNNP3TxFxFfoLTM%2Fh3U5DbxdPW9uKEuqyFBJFa2YRTMKQHkOhIjb1u3za4QrdBEpU5C50EqzBoW9by6dM%2FND2rdczkNutEqRqOkPe6VVn2J9PGBKcNNC5e10gkQ%3D%3D",
-   "posted_at": "2026-12-10T16:15:03+00:00"
   },
   {
    "title": "Barrette mémoire PC portable DDR4 8GO CRUCIAL CT8G4SFS824A",
@@ -772,13 +779,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-lenovo-ideapad-slim-5-ultra-14iwc11-oled-14-core-5-315-8-go-ram-ssd-256-go-souris-3482845?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-lenovo-ideapad-slim-5-ultra-14iwc11-oled-14-core-5-315-8-go-ram-ssd-256-go-souris-3482845",
    "posted_at": "2026-12-10T12:42:56+00:00"
-  },
-  {
-   "title": "LC-Power Gaming 703B Quad Luxx Boîtier PC Midi Tour Noir avec Fenêtre",
-   "price_raw": "96.40 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128197210489?_skw=boitier+pc&hash=item1dd9263179:g:P8EAAeSwzv1pFGJc",
-   "posted_at": "2026-11-15T23:09:34+00:00"
   },
   {
    "title": "PC portable 16\" Chuwi CoreBook Plus - processeur Intel i5-12450H, écran FHD, 16 Go de RAM SO-DIMM DDR4 (Via paiement Scalapay)",
@@ -887,7 +887,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1693,
-  "models_with_reference": 78
+  "listings_seen": 1695,
+  "models_with_reference": 77
  }
 }
