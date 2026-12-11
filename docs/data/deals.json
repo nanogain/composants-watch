@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T08:08:00Z",
+ "generated_at": "2026-12-11T08:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-11T08:08:00.661734+00:00"
+   "last_ok": "2026-12-11T08:38:00.618734+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 384,
-   "last_ok": "2026-12-11T08:08:00.661734+00:00"
+   "items": 385,
+   "last_ok": "2026-12-11T08:38:00.618734+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-11T08:08:00.661734+00:00"
+   "items": 30,
+   "last_ok": "2026-12-11T08:38:00.618734+00:00"
   }
  },
  "watchlist": [
@@ -432,6 +432,23 @@
    "posted_at": "2026-12-08T20:37:19+00:00"
   },
   {
+   "title": "PNY CS900 120GB SSD : 120,0 GB(Objet n°Y151)",
+   "model": "SSD:NVMe-120Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 9.0,
+   "shipping_eur": 5.9,
+   "effective_eur": 14.9,
+   "median_eur": 19.08,
+   "discount_pct": 21.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · arcade-game-5892 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/920239048090?_skw=ssd&hash=itemd64285859a:g:fxoAAeSw6GZrGl7n",
+   "posted_at": "2026-12-10T08:13:55+00:00"
+  },
+  {
    "title": "Mémoire RAM Lexar DDR5 16Go (1x16Go) UDIMM 5600MHz CL46 (Vendeur Tiers)",
    "model": "RAM:DDR5-16Go-5600",
    "category": "RAM",
@@ -518,6 +535,20 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Station d'accueil Orico Thunderbolt 5 avec boitier SSD M.2 NVMe (vendeur tiers - Via remise panier)",
+   "price_raw": "273,69€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/orico-station-daccueil-thunderbolt-5-avec-boitier-ssd-m2-nvme-3483436?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=orico-station-daccueil-thunderbolt-5-avec-boitier-ssd-m2-nvme-3483436",
+   "posted_at": "2026-12-11T08:10:15+00:00"
+  },
+  {
+   "title": "Imprimante 3D Flashforge Adventurer 5M - 220 x 220 x 220 mm (vendeur tiers)",
+   "price_raw": "249€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/flashforge-adventurer-5m-imprimante-3d-220x220x220mm-3483461?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=flashforge-adventurer-5m-imprimante-3d-220x220x220mm-3483461",
+   "posted_at": "2026-12-11T08:28:19+00:00"
+  },
   {
    "title": "Souris filaire Logitech G G203 Lightsync - Éclairage RVB Personnalisable, 6 Boutons Programmables, 8000 PPP, Noir",
    "price_raw": "18,59€",
@@ -620,7 +651,7 @@
    "title": "HEWLETT PACKARD - Cordon Alimentation PC - HP Desktop 90W  Kit EURO 90 W - Neuf",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B0kV8xlBSnKn%2FbxpBTc2ozu4Lde%2BxgWIDrnZE3Zz958%2BJq96jBv74yNQIaD8CgtLyuUWr0eCE594lW5KxjwVQ8euuWdlp2A%2Bwl71wAMlrxa6ag4c%2FhvfWT3QuNgA%2F%2BYkBxcVtfHqEbpBdSotqkU4EPePHXXUQlLKHFXxf53%2BxGNHw%3D%3D",
+   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B37KGNH4WCJLOkskHfC%2Ba%2BSnqWC2K%2FoCwkvbES5oODJ7PQutkgbHBHGFc9mXFko7KbgYzpQLLOcZdF8LbbBqPbMH1CtuLrba0dKzuZtoGVNoohhOR4oFVzkUkfpMk2AnX%2BgHh3TF%2BFbzFN%2B0NCA3dxgjK86smLdW0q9ac9FTEzg7A%3D%3D",
    "posted_at": "2026-12-10T19:42:22+00:00"
   },
   {
@@ -664,13 +695,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/327501898332?_skw=%C3%A9cran+pc&hash=item4c40a2625c:g:kmEAAeSwFTRrGtq0",
    "posted_at": "2026-12-10T17:01:49+00:00"
-  },
-  {
-   "title": "Barrette mémoire PC portable DDR4 8GO CRUCIAL CT8G4SFS824A",
-   "price_raw": "29.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168918242830?_skw=ddr4&hash=item27544fd60e:g:QCUAAeSwX7ZrGtBa",
-   "posted_at": "2026-12-10T16:16:35+00:00"
   },
   {
    "title": "[Adhérents] 10% de remise immédiate sur tous les PC portable et tablettes Android (hors Apple/PC Gaming)",
@@ -785,13 +809,6 @@
    "posted_at": "2026-12-10T12:18:32+00:00"
   },
   {
-   "title": "Liseuse numérique 6\" Kobo by Fnac Clara BW - 16 Go, Noir",
-   "price_raw": "149,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/liseuse-numerique-kobo-by-fnac-clara-bw-6-16-go-noir-3482816?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=liseuse-numerique-kobo-by-fnac-clara-bw-6-16-go-noir-3482816",
-   "posted_at": "2026-12-10T12:05:06+00:00"
-  },
-  {
    "title": "Mini PC Soyo S5 Air - AMD Ryzen 5 7535HS, RAM 16 Go, SSD 512Go",
    "price_raw": "284,56€",
    "source": "dealabs",
@@ -871,6 +888,6 @@
  ],
  "stats": {
   "listings_seen": 1691,
-  "models_with_reference": 75
+  "models_with_reference": 76
  }
 }
