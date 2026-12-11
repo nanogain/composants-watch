@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T15:38:00Z",
+ "generated_at": "2026-12-11T16:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 343,
-   "last_ok": "2026-12-11T15:38:00.674859+00:00"
+   "last_ok": "2026-12-11T16:08:00.631334+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 379,
-   "last_ok": "2026-12-11T15:38:00.674859+00:00"
+   "last_ok": "2026-12-11T16:08:00.631334+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 38,
-   "last_ok": "2026-12-11T15:38:00.674859+00:00"
+   "items": 80,
+   "last_ok": "2026-12-11T16:08:00.631334+00:00"
   }
  },
  "watchlist": [
@@ -307,7 +307,7 @@
    "discount_pct": 26.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · poyepodomi (100,0 %, 411 avis)",
+   "merchant": "eBay · poyepodomi (100,0 %, 412 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/128238173764?_skw=ssd&hash=item1ddb973e44:g:hegAAeSw8gFrFoRe",
    "posted_at": "2026-12-07T10:04:39+00:00"
@@ -536,6 +536,27 @@
  ],
  "unclassified": [
   {
+   "title": "Kit mémoire serveur 2 X 8 Gb 2666 ECC",
+   "price_raw": "120.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840212433582?_skw=ddr4&hash=itemc3a0904aae:g:azEAAeSwaINrHBeT",
+   "posted_at": "2026-12-11T15:54:57+00:00"
+  },
+  {
+   "title": "GeeekPi Boîtier Blanc pour Raspberry Pi 3/2 Modèle B B+ avec Ventilateur et",
+   "price_raw": "19.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820467384401?_skw=boitier+pc&hash=itembf07aac051:g:oeYAAeSwo51rHB49",
+   "posted_at": "2026-12-11T16:01:13+00:00"
+  },
+  {
+   "title": "GeeekPi Boîtier Raspberry Pi 3B/3B+ modulaire rail DIN ventilé transparent",
+   "price_raw": "28.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820467387671?_skw=boitier+pc&hash=itembf07aacd17:g:iVoAAeSwH7trHB6Y",
+   "posted_at": "2026-12-11T16:02:44+00:00"
+  },
+  {
    "title": "Smartphone Huawei P30 Pro - Processeur Kirin 980, 8/256 Go (Vendeur Tiers)",
    "price_raw": "149,99€",
    "source": "dealabs",
@@ -555,6 +576,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-156-tecno-megabook-k15sra-intel-core-i9-13900hk-16-go-ram-ssd-1-to-windows-11-3483772?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-156-tecno-megabook-k15sra-intel-core-i9-13900hk-16-go-ram-ssd-1-to-windows-11-3483772",
    "posted_at": "2026-12-11T14:47:59+00:00"
+  },
+  {
+   "title": "Trust Ody II Clavier sans Fil AZERTY Français Silencieux RF 2.4 GHz Noir",
+   "price_raw": "29.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/920228369439?_skw=clavier&hash=itemd641e2941f:g:SN8AAeSw0TtrFrkh",
+   "posted_at": "2026-12-07T13:49:10+00:00"
   },
   {
    "title": "PC Portable 15,3\" Lenovo IdeaPad Slim 3 15Q8X10 - Snapdragon X, 8 Go RAM, 512 Go SSD",
@@ -634,13 +662,6 @@
    "posted_at": "2026-12-11T12:21:52+00:00"
   },
   {
-   "title": "[Via App] Tablette 12.1\" OPPO Pad 3 Pro - 12Go/256Go + Smart Case offerte",
-   "price_raw": "279€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-121-oppo-pad-3-pro-12go256go-smart-case-offerte-via-application-oppo-store-3483649?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-121-oppo-pad-3-pro-12go256go-smart-case-offerte-via-application-oppo-store-3483649",
-   "posted_at": "2026-12-11T12:16:35+00:00"
-  },
-  {
    "title": "Lot 16 Go RAM DDR4 2666 MHz (2x8 Go) Samsung + Crucial PC4-21300 UDIMM PC fixe",
    "price_raw": "78.70 EUR",
    "source": "ebay",
@@ -651,7 +672,7 @@
    "title": "Lot 40 x 4 Go RAM DDR4 PC4 ",
    "price_raw": "440.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860224282145?_skw=ddr4&hash=itemc8495cde21:g:YCEAAeSwzbxrG-W0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mY5hmD9GFJi21E%2FJ8fJVqDvVuN44qKagSgqv1oCrhKh%2B7xfEZElOh%2BbyvRMhC89KMmzeMCSnsF8zqdhKlwYn4VARTn%2F5FOBLMtqNiwmOAVSTJO3kgOaXJ9Xr%2Bc8vmPL87GXdoRLiIDc8a%2Fe3Rt3rj74FVYA6mgILP6CzFn1PV3Rf%2FSz%2FrgLSW7I67OzL5EEkkbNYACDIhlxoDgauQkF01G9PSwdq2ei80JFSj6yQYKaxdVbOuRHzWuIZ8LVdR5uThYBeMKtRVs2bJOKkN0rPbuHWtkbwwsHxBj%2FrVRxMy4uQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/860224282145?_skw=ddr4&hash=itemc8495cde21:g:YCEAAeSwzbxrG-W0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mY5hmD9GFJi21E%2FJ8fJVqDvVuN44qKagSgqv1oCrhKh%2B7xfEZElOh%2BbyvRMhC89KMmzeMCSnsF8zqdhKlwYn4VARTn%2F5FOBLMtqNiwmOAVSTJO3kgOaXJ9Xr%2Bc8vmPL86EM2Nfuwm1xcsJy0NRmd99zu%2BJiRLky8CM0PpF2YzdMSzyqIbwU4wfDr01JG0IYZTv5wmYnuAwaRIw8TPY89h%2FYBY0r1oSC7ALnbXfOJEZ4IjU2Xmf3q9n8sLNr1lDlLms4XRnz4IiCZPoKmUT2FIaubxzVP0MRoF0q1PXONILYw%3D%3D",
    "posted_at": "2026-12-11T12:00:31+00:00"
   },
   {
@@ -833,7 +854,7 @@
    "title": "HEWLETT PACKARD - Cordon Alimentation PC - HP Desktop 90W  Kit EURO 90 W - Neuf",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B2DGcX%2FV%2ByRS0gktcqekPlhp6BrVC2koDVSvBF0MTA8uefxiYihqM4KkIpys1%2BL95dcC%2Fp6M4rf3z3lVIIV%2BEd2a72Vrdlfwlt5mBFmhA2%2B5AxyyjDF5APTsyLWo2W0BCwF%2BuNSyxXDVtLJ3JJz7UF%2BsJTEC1KrliiYs5svj2hsJw%3D%3D",
+   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B165kaeFxQ0O1c9iaFDuGuS98x%2BQbZsroHi1Rc6JBwyCSHMyeVVF80vG4J4plQ2mU28ub7LCmzCPGLlNRy4iJNFkOskkCeAk1Zqa2WPrtitEBs8wO05HG8oYJzqQa9B8QuLIkZeFz%2BeRRVe%2B84b2nPnlYL%2F2uLpO1lOhyajJbTi1A%3D%3D",
    "posted_at": "2026-12-10T19:42:22+00:00"
   },
   {
@@ -842,13 +863,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/micromodule-commutateur-double-enocean-nodon-sin-2-2-01-3483150?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=micromodule-commutateur-double-enocean-nodon-sin-2-2-01-3483150",
    "posted_at": "2026-12-10T19:20:23+00:00"
-  },
-  {
-   "title": "Corsair AX750 Alimentation Pc Professional Series Gold AX 750 Power Supply Alim",
-   "price_raw": "999.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407425005594?_skw=alimentation+pc&hash=item5edc6c381a:g:GRYAAeSwc5JrGvCd",
-   "posted_at": "2026-12-10T18:36:09+00:00"
   },
   {
    "title": "PC Portable 16\" Lenovo IdeaPad Slim 5 16IMH10 - Intel core Ultra 9 185h, 32 Go DDR5, 1 To SSD",
@@ -870,20 +884,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/adherents-one-fnac-10-de-remise-immediate-sur-tous-les-pc-portable-et-tablettes-android-hors-applepc-gaming-3482869?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=adherents-one-fnac-10-de-remise-immediate-sur-tous-les-pc-portable-et-tablettes-android-hors-applepc-gaming-3482869",
    "posted_at": "2026-12-10T16:00:01+00:00"
-  },
-  {
-   "title": "Imprimante 3D Centauri Carbon 2 Combo All-in-One Bundle",
-   "price_raw": "479,93€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/centauri-carbon-2-combo-all-in-one-bundle-3482972?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=centauri-carbon-2-combo-all-in-one-bundle-3482972",
-   "posted_at": "2026-12-10T15:10:53+00:00"
-  },
-  {
-   "title": "Boitier PC SilverStone FLP03",
-   "price_raw": "115,90€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/boitier-pc-silverstone-flp02-3482969?utm_source=rss&utm_medium=rss&utm_campaign=group-boitiers-pc&utm_content=boitier-pc-silverstone-flp02-3482969",
-   "posted_at": "2026-12-10T15:05:29+00:00"
   }
  ],
  "stats": {
