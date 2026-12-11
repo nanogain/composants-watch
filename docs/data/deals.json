@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T07:38:00Z",
+ "generated_at": "2026-12-11T08:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 341,
-   "last_ok": "2026-12-11T07:38:00.631577+00:00"
+   "items": 340,
+   "last_ok": "2026-12-11T08:08:00.661734+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 382,
-   "last_ok": "2026-12-11T07:38:00.631577+00:00"
+   "items": 384,
+   "last_ok": "2026-12-11T08:08:00.661734+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
    "items": 80,
-   "last_ok": "2026-12-11T07:38:00.631577+00:00"
+   "last_ok": "2026-12-11T08:08:00.661734+00:00"
   }
  },
  "watchlist": [
@@ -40,23 +40,6 @@
   }
  ],
  "opportunities": [
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 29.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 29.99,
-   "median_eur": 95.64,
-   "discount_pct": 68.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
-  },
   {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
    "model": "MON:27-QHD-240Hz",
@@ -211,6 +194,23 @@
    "posted_at": "2026-12-07T07:07:58+00:00"
   },
   {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 64.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 64.99,
+   "median_eur": 95.64,
+   "discount_pct": 32.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
+  },
+  {
    "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
    "model": "GPU:RTX 5060 Ti",
    "category": "GPU",
@@ -347,23 +347,6 @@
    "posted_at": "2026-12-09T11:46:27+00:00"
   },
   {
-   "title": "CARTE MERE µATX TERRA ASUS PRO B760M-C LGA 1700 12 13 14 TH GEN DDR5 OK + I/O",
-   "model": "MB:B760",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 73.4,
-   "shipping_eur": 3.5,
-   "effective_eur": 76.9,
-   "median_eur": 104.5,
-   "discount_pct": 26.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · renouillers158 (99,4 %, 3 858 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960293843554?_skw=carte+m%C3%A8re&hash=itemdf95f93262:g:ESYAAeSwgYBrGklk",
-   "posted_at": "2026-12-10T07:22:28+00:00"
-  },
-  {
    "title": "Samsung 870 EVO SSD interne 2,5\" SATA 250 Go V-NAND Noir",
    "model": "SSD:SATA-250Go",
    "category": "SSD",
@@ -375,7 +358,7 @@
    "discount_pct": 26.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · poyepodomi (100,0 %, 412 avis)",
+   "merchant": "eBay · poyepodomi (100,0 %, 411 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/128238173764?_skw=ssd&hash=item1ddb973e44:g:hegAAeSw8gFrFoRe",
    "posted_at": "2026-12-07T10:04:39+00:00"
@@ -483,6 +466,23 @@
    "posted_at": "2026-12-10T08:16:13+00:00"
   },
   {
+   "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
+   "model": "RAM:DDR4-8Go-2400",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 26.7,
+   "shipping_eur": 2.78,
+   "effective_eur": 29.48,
+   "median_eur": 35.94,
+   "discount_pct": 18.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · letresup (100,0 %, 133 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
+   "posted_at": "2026-10-03T18:54:25+00:00"
+  },
+  {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
    "model": "MB:B550",
    "category": "MB",
@@ -498,23 +498,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
-  },
-  {
-   "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
-   "model": "RAM:DDR4-8Go-2400",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 26.7,
-   "shipping_eur": 2.78,
-   "effective_eur": 29.48,
-   "median_eur": 35.0,
-   "discount_pct": 15.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 133 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
-   "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
@@ -637,7 +620,7 @@
    "title": "HEWLETT PACKARD - Cordon Alimentation PC - HP Desktop 90W  Kit EURO 90 W - Neuf",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B2xwIZOTzxmfjBTMT1onhF0Xzqb%2BMHCUI2Guj8fk%2FjsFYBtod5DNAZaaWx8M%2Bo5fsIDGpLkT2WYmFbCpJo96ktdzabTmEd1Haf0brdhe53meVOPVGUS9tI%2FUy7OIUgaiCLoXjHnDS11txJYBpvVnL7YUdE3CnhBhcV8rCv2p4ag4g%3D%3D",
+   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B0kV8xlBSnKn%2FbxpBTc2ozu4Lde%2BxgWIDrnZE3Zz958%2BJq96jBv74yNQIaD8CgtLyuUWr0eCE594lW5KxjwVQ8euuWdlp2A%2Bwl71wAMlrxa6ag4c%2FhvfWT3QuNgA%2F%2BYkBxcVtfHqEbpBdSotqkU4EPePHXXUQlLKHFXxf53%2BxGNHw%3D%3D",
    "posted_at": "2026-12-10T19:42:22+00:00"
   },
   {
@@ -887,7 +870,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1695,
-  "models_with_reference": 77
+  "listings_seen": 1691,
+  "models_with_reference": 75
  }
 }
