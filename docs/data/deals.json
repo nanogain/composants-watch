@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T23:08:00Z",
+ "generated_at": "2026-12-11T23:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 343,
-   "last_ok": "2026-12-11T23:08:00.643796+00:00"
+   "last_ok": "2026-12-11T23:38:00.685327+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 381,
-   "last_ok": "2026-12-11T23:08:00.643796+00:00"
+   "last_ok": "2026-12-11T23:38:00.685327+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 14,
-   "last_ok": "2026-12-11T23:08:00.643796+00:00"
+   "items": 12,
+   "last_ok": "2026-12-11T23:38:00.685327+00:00"
   }
  },
  "watchlist": [
@@ -330,6 +330,23 @@
    "posted_at": "2026-12-07T09:52:59+00:00"
   },
   {
+   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
+   "model": "RAM:DDR5-32Go-6000",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 369.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 369.99,
+   "median_eur": 499.99,
+   "discount_pct": 26.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · dr.click_34 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
+   "posted_at": "2026-10-14T12:03:59+00:00"
+  },
+  {
    "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
    "model": "GPU:RTX 5060 Ti",
    "category": "GPU",
@@ -519,6 +536,27 @@
  ],
  "unclassified": [
   {
+   "title": "Processeur CPU Intel Pentium G4600 SR35F 3.60Ghz FCLGA1151 Dual Core",
+   "price_raw": "34.95 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307330821153?_skw=processeur&hash=item478e582c21:g:IBsAAeSwQJJrHIbB",
+   "posted_at": "2026-12-11T23:26:53+00:00"
+  },
+  {
+   "title": "Processeur CPU Intel Core 2 Quad Q9500 SLGZ4 2.83 GHz LGA775 Quad-Core",
+   "price_raw": "39.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/147145276797?_skw=processeur&hash=item22428abd7d:g:R6wAAeSwK6FrHIfd",
+   "posted_at": "2026-02-09T14:17:04+00:00"
+  },
+  {
+   "title": "Écran PC Acer Vero B247Y Gbmiprzx 23.8 Full HD 120Hz IPS Noir",
+   "price_raw": "144.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840044627555?_skw=%C3%A9cran+pc&hash=itemc3968fc663:g:KxUAAeSwf3Fq2Lr7&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k93Yl7KY6Ae1y2UH4p8ocGo%2Ftm7dtRcAA4d5sO%2BVLoobmmIJBfJC9CPeYREJn2pO9v1f0Co5YnCWII3QUKWKogA5zxw19U1sj03laxL4FIQsMeV2JMFqG8Kg5OiNdElvqv7WJ%2FpI0OHDoNpFH5zZloDt6Ae9%2FJE1G21svCrMObno93ZFpJpYevn%2BBGyOrR1z0wT33c60ehoLR8TxKSC2OBhmqCaP%2BqRyOdWy0f4X9UYVnDHk6%2FQKs7nqIDGXWqHGmCeCxTKxRdf%2BI3w0bZ6M7WWMx7KaB0FRF6%2BfuFQ1pkLg%3D%3D",
+   "posted_at": "2026-10-21T13:17:06+00:00"
+  },
+  {
    "title": "Imprimante multifonction Epson EcoTank ET-2911",
    "price_raw": "149,99€",
    "source": "dealabs",
@@ -545,13 +583,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168885380882?_skw=carte+m%C3%A8re&hash=item27525a6712:g:DVUAAeSwh-BrDYpi",
    "posted_at": "2026-11-25T04:18:26+00:00"
-  },
-  {
-   "title": "NVIDIA Module carte graphique MXM N17P-Q3-A1 2 Go GDDR5 CUDA Direct3D",
-   "price_raw": "104.69 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198862202997?_skw=carte+graphique&hash=item2e4d1c6875:g:-owAAeSwSC1rHE9e",
-   "posted_at": "2026-12-11T19:31:24+00:00"
   },
   {
    "title": "PC Portable 14\" Asus Vivobook S14 - Snapdragon X, 8 Go RAM, 256 Go SSD",
@@ -615,13 +646,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840212433582?_skw=ddr4&hash=itemc3a0904aae:g:azEAAeSwaINrHBeT",
    "posted_at": "2026-12-11T15:54:57+00:00"
-  },
-  {
-   "title": "GeeekPi Boîtier Raspberry Pi 3B/3B+ modulaire rail DIN ventilé transparent",
-   "price_raw": "28.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820467387671?_skw=boitier+pc&hash=itembf07aacd17:g:iVoAAeSwH7trHB6Y",
-   "posted_at": "2026-12-11T16:02:44+00:00"
   },
   {
    "title": "Smartphone Huawei P30 Pro - Processeur Kirin 980, 8/256 Go (Vendeur Tiers)",
@@ -860,17 +884,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ampoule-led-connectee-tp-link-tapo-l530e-multicolore-culot-e27-3483321?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ampoule-led-connectee-tp-link-tapo-l530e-multicolore-culot-e27-3483321",
    "posted_at": "2026-12-11T01:42:51+00:00"
-  },
-  {
-   "title": "Boitier PC NZXT H9 Flow",
-   "price_raw": "99,90€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/nzxt-h9-flow-3483303?utm_source=rss&utm_medium=rss&utm_campaign=group-boitiers-pc&utm_content=nzxt-h9-flow-3483303",
-   "posted_at": "2026-12-10T23:55:43+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1664,
-  "models_with_reference": 73
+  "listings_seen": 1666,
+  "models_with_reference": 74
  }
 }
