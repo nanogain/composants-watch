@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T10:08:00Z",
+ "generated_at": "2026-12-11T10:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 340,
-   "last_ok": "2026-12-11T10:08:00.674732+00:00"
+   "items": 339,
+   "last_ok": "2026-12-11T10:38:00.627497+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 379,
-   "last_ok": "2026-12-11T10:08:00.674732+00:00"
+   "items": 375,
+   "last_ok": "2026-12-11T10:38:00.627497+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 7,
-   "last_ok": "2026-12-11T10:08:00.674732+00:00"
+   "items": 9,
+   "last_ok": "2026-12-11T10:38:00.627497+00:00"
   }
  },
  "watchlist": [
@@ -40,23 +40,6 @@
   }
  ],
  "opportunities": [
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 29.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 29.99,
-   "median_eur": 95.64,
-   "discount_pct": 68.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
-  },
   {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
    "model": "MON:27-QHD-240Hz",
@@ -536,6 +519,41 @@
  ],
  "unclassified": [
   {
+   "title": "PC Portable 14\" Asus Zenbook 14 UX3480QA-U1107W - Snapdragon X, RAM 8 Go, 256 Go, OLED, Windows 11",
+   "price_raw": "669€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-14-asus-zenbook-14-ux3480qa-u1107w-oled-snapdragon-x-8-go-256-go-3483560?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-14-asus-zenbook-14-ux3480qa-u1107w-oled-snapdragon-x-8-go-256-go-3483560",
+   "posted_at": "2026-12-11T10:23:43+00:00"
+  },
+  {
+   "title": "Souris gamer Sans fil Logitech G G502 X Lightspeed - Boutons LIGHTFORCE, Capteur Hero 44K, Noir",
+   "price_raw": "63,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/souris-gamer-sans-fil-logitech-g-g502-x-lightspeed-boutons-lightforce-capteur-hero-44k-noir-3483555?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-gamer-sans-fil-logitech-g-g502-x-lightspeed-boutons-lightforce-capteur-hero-44k-noir-3483555",
+   "posted_at": "2026-12-11T10:20:55+00:00"
+  },
+  {
+   "title": "Souris Sans Fil HP 400 Silencieuse Beige - Connexion Sans Fil 2,4 GHz",
+   "price_raw": "18,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/hp-400-souris-sans-fil-silencieuse-beige-connexion-sans-fil-24-ghz-3483552?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=hp-400-souris-sans-fil-silencieuse-beige-connexion-sans-fil-24-ghz-3483552",
+   "posted_at": "2026-12-11T10:17:46+00:00"
+  },
+  {
+   "title": "Souris sans fil Logitech MX Master 4 - Noir",
+   "price_raw": "79,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/logitech-mx-master-4-3483540?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=logitech-mx-master-4-3483540",
+   "posted_at": "2026-12-11T10:09:15+00:00"
+  },
+  {
+   "title": "be quiet! Dark Rock Pro 5 Ventirad CPU noir 4 broches kit de montage",
+   "price_raw": "68.30 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840211736005?_skw=ventirad&hash=itemc3a085a5c5:g:TNsAAeSwUCFrG820",
+   "posted_at": "2026-12-11T10:18:37+00:00"
+  },
+  {
    "title": "PC Portable 15,3\" Lenovo IdeaPad Slim 5 15Q8Y11 - OLED 165 Hz, Snapdragon X2 Plus, RAM 16 Go, SSD 512 Go, Windows 11",
    "price_raw": "1 199,99€",
    "source": "dealabs",
@@ -546,14 +564,14 @@
    "title": "AOC CU34G4 Ecran PC Gamer incurvé 34'' WQHD 180Hz Fast VA 0.5ms - DP, HDMI",
    "price_raw": "218.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880024604339?_skw=%C3%A9cran+pc&hash=itemcce58dceb3:i:880024604339",
+   "url": "https://www.ebay.fr/itm/880024604339?_skw=%C3%A9cran+pc&hash=itemcce58dceb3:g:3X0AAeSwDbxrG8td",
    "posted_at": "2026-10-17T09:59:56+00:00"
   },
   {
    "title": "AOC Ecran PC Gamer 27'' FHD - 180Hz IPS 0.5 ms - HDR10 Adaptive Sync",
    "price_raw": "104.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/178554797856?_skw=%C3%A9cran+pc&hash=item2992b1ff20:i:178554797856",
+   "url": "https://www.ebay.fr/itm/178554797856?_skw=%C3%A9cran+pc&hash=item2992b1ff20:g:MbUAAeSwODdrG8tg",
    "posted_at": "2026-10-04T18:49:23+00:00"
   },
   {
@@ -567,7 +585,7 @@
    "title": "FRACTAL DESIGN Define R5 Noir Boitier PC Moyen Tour - Format ATX (FD-CA-DEF-R5-B",
    "price_raw": "191.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/175764706825?_skw=boitier+pc&hash=item28ec649609:i:175764706825",
+   "url": "https://www.ebay.fr/itm/175764706825?_skw=boitier+pc&hash=item28ec649609:g:5S8AAeSweilrG8wV",
    "posted_at": "2023-06-09T14:13:23+00:00"
   },
   {
@@ -641,6 +659,13 @@
    "posted_at": "2026-12-11T04:59:51+00:00"
   },
   {
+   "title": "Crucial T500 SSD 2T interne M.2 NVMe PCIe Gen4 PCI Express noir",
+   "price_raw": "177.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880196643765?_skw=ssd&hash=itemccefceebb5:g:sS0AAeSwEndrG3Qj&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kTThmLB%2Byrb1nescEGuJSu7MPSmxbsPRnMmRDCRzhfjNn%2Fba8tKLHB8KjllJPF3GVUwu5xCSmNS3HybIbxfbJ2VELbv0FyjpE0oCZ4OXME4y3%2F5fKx2ktcr5k98GBh7CdjnBXWrdzPpYSvMJO%2Bxd4L2eMR7x46uWkJe4btI2i%2FIB7nUbDXVtdOyaxbsgKxyI9UVJ8mUbXInPc1XD%2FEEUjcXDifW1mVFaPv5Ar7I6xSJ43ioy9T53X%2F1%2Bl0vH0qIZxfV4QI%2Fw9SRr7PgPW%2B%2FIdc",
+   "posted_at": "2026-12-11T03:59:48+00:00"
+  },
+  {
    "title": "Ampoule LED Connectée TP-Link Tapo L530E Multicolore - Culot E27",
    "price_raw": "7,99€",
    "source": "dealabs",
@@ -679,7 +704,7 @@
    "title": "HEWLETT PACKARD - Cordon Alimentation PC - HP Desktop 90W  Kit EURO 90 W - Neuf",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B1FxBAG5dnGedb3Y43vcOVY2RqfHB8QR6oWL1aHvqanrDewNkDqqWC7Bz85ijbCrJz9RgEBBEbhqN85d%2Bm1IKzIqlDFYEF2buq%2B7h4YkYqSkgHPKSBtFuaYAlnCv8M%2BGFtm5JES9yt3J3e5zb5rYUQQ%2B2uyfPeqEnZ7g%2Ffy2BDigg%3D%3D",
+   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B1hSQDUq%2BaL5YPzHKG%2FV5ID4LffvcVnEDLrMshe3l%2BJH5amNGX%2BPSP%2FQ7u1n0Uj7A8L%2BrITy5y2TGshM1CrU%2Fv0PHzcpAkoDaq%2Fpi6n8aUiz9tCpaY0HNNXyQzfZgTciLqVuPQsMXDNNTI8pWi%2F8%2BovLMGoSIlWmb2Bbf8ZaMQufQ%3D%3D",
    "posted_at": "2026-12-10T19:42:22+00:00"
   },
   {
@@ -842,52 +867,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/mini-pc-soyo-s5-air-amd-ryzen-5-7535hs-ram-16-go-ssd-512go-3482810?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=mini-pc-soyo-s5-air-amd-ryzen-5-7535hs-ram-16-go-ssd-512go-3482810",
    "posted_at": "2026-12-10T11:51:37+00:00"
-  },
-  {
-   "title": "Séchoir à Filament pour Imprimante 3D Creality Space Pi V2 (vendeur tiers)",
-   "price_raw": "54€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/creality-space-pi-v2-sechoir-a-filament-pour-imprimante-3d-3482788?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=creality-space-pi-v2-sechoir-a-filament-pour-imprimante-3d-3482788",
-   "posted_at": "2026-12-10T11:27:21+00:00"
-  },
-  {
-   "title": "Routeur 5G TP-Link Archer NX600 WiFi 6 AX3600Mbps - 2,5G Port Ethernet (Vendeur Tiers)",
-   "price_raw": "229€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tp-link-routeur-5g-archer-nx600-wifi-6-ax3600mbps-25g-port-ethernet-3482715?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tp-link-routeur-5g-archer-nx600-wifi-6-ax3600mbps-25g-port-ethernet-3482715",
-   "posted_at": "2026-12-10T10:09:54+00:00"
-  },
-  {
-   "title": "Imprimante 3D FDM Qidi Q2 CoreXY",
-   "price_raw": "379€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-3d-fdm-qidi-q2-corexy-3482699?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-3d-fdm-qidi-q2-corexy-3482699",
-   "posted_at": "2026-12-10T09:38:44+00:00"
-  },
-  {
-   "title": "PC Portable 13\" Macbook Neo 512go couleur Jaune",
-   "price_raw": "779€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/macbook-neo-512go-couleur-jaune-3482662?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=macbook-neo-512go-couleur-jaune-3482662",
-   "posted_at": "2026-12-10T09:14:26+00:00"
-  },
-  {
-   "title": "PC Portable 13\" Apple Macbook NeoLiquid Retina A18 Pro - CPU 6 coeurs / GPU 5 coeurs 8 Go RAM SSD 256 Go Indigo, Sans chargeur",
-   "price_raw": "749€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ordinateur-apple-macbook-neo-13-liquid-retina-a18-pro-cpu-6-coeurs-gpu-5-coeurs-8-go-ram-ssd-256-go-indigo-3482637?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ordinateur-apple-macbook-neo-13-liquid-retina-a18-pro-cpu-6-coeurs-gpu-5-coeurs-8-go-ram-ssd-256-go-indigo-3482637",
-   "posted_at": "2026-12-10T08:49:35+00:00"
-  },
-  {
-   "title": "Liseuse 6\" Kobo Clara BW - 16 Go, Noir",
-   "price_raw": "149,95€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/liseuse-kobo-clara-bw-6-3482584?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=liseuse-kobo-clara-bw-6-3482584",
-   "posted_at": "2026-12-10T08:03:29+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1693,
-  "models_with_reference": 77
+  "listings_seen": 1702,
+  "models_with_reference": 78
  }
 }
