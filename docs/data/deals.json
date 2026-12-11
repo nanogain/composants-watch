@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T15:08:00Z",
+ "generated_at": "2026-12-11T15:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 344,
-   "last_ok": "2026-12-11T15:08:00.618897+00:00"
+   "items": 343,
+   "last_ok": "2026-12-11T15:38:00.674859+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 381,
-   "last_ok": "2026-12-11T15:08:00.618897+00:00"
+   "items": 379,
+   "last_ok": "2026-12-11T15:38:00.674859+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-11T15:08:00.618897+00:00"
+   "items": 38,
+   "last_ok": "2026-12-11T15:38:00.674859+00:00"
   }
  },
  "watchlist": [
@@ -307,7 +307,7 @@
    "discount_pct": 26.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · poyepodomi (100,0 %, 412 avis)",
+   "merchant": "eBay · poyepodomi (100,0 %, 411 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/128238173764?_skw=ssd&hash=item1ddb973e44:g:hegAAeSw8gFrFoRe",
    "posted_at": "2026-12-07T10:04:39+00:00"
@@ -500,6 +500,23 @@
    "posted_at": "2026-11-20T13:57:09+00:00"
   },
   {
+   "title": "KIOXIA KBG40ZNS256G 256GB SSD interne M.2 NVMe PCIe HMB RoHS PC 0FWJTG",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 3.47,
+   "effective_eur": 24.97,
+   "median_eur": 29.48,
+   "discount_pct": 15.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · pomartinet (100,0 %, 75 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307303657590?_skw=ssd&hash=item478cb9b076:g:-qcAAeSw995rCLLb",
+   "posted_at": "2026-11-26T22:30:52+00:00"
+  },
+  {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
    "model": "GPU:RTX 4070 Super",
    "category": "GPU",
@@ -519,18 +536,25 @@
  ],
  "unclassified": [
   {
+   "title": "Smartphone Huawei P30 Pro - Processeur Kirin 980, 8/256 Go (Vendeur Tiers)",
+   "price_raw": "149,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/huawei-p30-pro-processeur-kirin-980-8256-go-3483799?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=huawei-p30-pro-processeur-kirin-980-8256-go-3483799",
+   "posted_at": "2026-12-11T15:19:56+00:00"
+  },
+  {
+   "title": "Pack Volant + Pédales Logitech G29 Driving Force - Compatible PS, PC et Mac (via ODR 40€)",
+   "price_raw": "149,20€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/volant-gaming-logitech-g29-driving-force-volant-de-course-et-pedales-pour-ps-pc-et-mac-40-euros-via-odr-logitech-3483808?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=volant-gaming-logitech-g29-driving-force-volant-de-course-et-pedales-pour-ps-pc-et-mac-40-euros-via-odr-logitech-3483808",
+   "posted_at": "2026-12-11T15:34:57+00:00"
+  },
+  {
    "title": "PC Portable 15,6\" Tecno MegaBook K15SRA, Intel Core i9-13900HK, 16 Go RAM, SSD 1 To, Windows 11",
    "price_raw": "849€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-156-tecno-megabook-k15sra-intel-core-i9-13900hk-16-go-ram-ssd-1-to-windows-11-3483772?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-156-tecno-megabook-k15sra-intel-core-i9-13900hk-16-go-ram-ssd-1-to-windows-11-3483772",
    "posted_at": "2026-12-11T14:47:59+00:00"
-  },
-  {
-   "title": "Trust Ody II Clavier sans Fil AZERTY Français Silencieux RF 2.4 GHz Noir",
-   "price_raw": "29.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920228369439?_skw=clavier&hash=itemd641e2941f:g:SN8AAeSw0TtrFrkh",
-   "posted_at": "2026-12-07T13:49:10+00:00"
   },
   {
    "title": "PC Portable 15,3\" Lenovo IdeaPad Slim 3 15Q8X10 - Snapdragon X, 8 Go RAM, 512 Go SSD",
@@ -624,17 +648,10 @@
    "posted_at": "2026-12-11T12:19:13+00:00"
   },
   {
-   "title": "ASUS P5E3 WS Professionnal",
-   "price_raw": "83.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138000409168?_skw=carte+m%C3%A8re&hash=item2021772250:g:ILcAAeSwpTFrG-jb",
-   "posted_at": "2026-12-11T12:24:03+00:00"
-  },
-  {
    "title": "Lot 40 x 4 Go RAM DDR4 PC4 ",
    "price_raw": "440.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860224282145?_skw=ddr4&hash=itemc8495cde21:g:YCEAAeSwzbxrG-W0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mY5hmD9GFJi21E%2FJ8fJVqDvVuN44qKagSgqv1oCrhKh%2B7xfEZElOh%2BbyvRMhC89KMmzeMCSnsF8zqdhKlwYn4VARTn%2F5FOBLMtqNiwmOAVSTJO3kgOaXJ9Xr%2Bc8vmPL849yPY%2FV3jHx32TFiIJko6KAsFkGt36rqSW%2FITkSNVCb1suCd3BDnOEGRmm6X0DeEYPaUgTk3d9jcopRB%2BnWP11KyR54UUQto3hVEKTf3G2NHrJJ3p2XLh7fIkNSOXxBfPje%2FpN4fgJ4jKalwsSdpvdTHspsu3e2s6waJzGE715jA%3D%3D",
+   "url": "https://www.ebay.fr/itm/860224282145?_skw=ddr4&hash=itemc8495cde21:g:YCEAAeSwzbxrG-W0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mY5hmD9GFJi21E%2FJ8fJVqDvVuN44qKagSgqv1oCrhKh%2B7xfEZElOh%2BbyvRMhC89KMmzeMCSnsF8zqdhKlwYn4VARTn%2F5FOBLMtqNiwmOAVSTJO3kgOaXJ9Xr%2Bc8vmPL87GXdoRLiIDc8a%2Fe3Rt3rj74FVYA6mgILP6CzFn1PV3Rf%2FSz%2FrgLSW7I67OzL5EEkkbNYACDIhlxoDgauQkF01G9PSwdq2ei80JFSj6yQYKaxdVbOuRHzWuIZ8LVdR5uThYBeMKtRVs2bJOKkN0rPbuHWtkbwwsHxBj%2FrVRxMy4uQ%3D%3D",
    "posted_at": "2026-12-11T12:00:31+00:00"
   },
   {
@@ -816,7 +833,7 @@
    "title": "HEWLETT PACKARD - Cordon Alimentation PC - HP Desktop 90W  Kit EURO 90 W - Neuf",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B0tYxxXadp1OHcFjljSrAOZTaXklMSjRtZztn8HxRwZy75pq9OUCr7%2B86H9A9Uz93lHCw2j1jFyydFwW%2BgDoTk8rNtBy2XlNND6EXZGRwoeZHQcQVrvkymbq26JqtJGF2R2jo9dvbGKf6PIBOHBeyMWIkFOtY4EMKzdVUU71H4D0g%3D%3D",
+   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B2DGcX%2FV%2ByRS0gktcqekPlhp6BrVC2koDVSvBF0MTA8uefxiYihqM4KkIpys1%2BL95dcC%2Fp6M4rf3z3lVIIV%2BEd2a72Vrdlfwlt5mBFmhA2%2B5AxyyjDF5APTsyLWo2W0BCwF%2BuNSyxXDVtLJ3JJz7UF%2BsJTEC1KrliiYs5svj2hsJw%3D%3D",
    "posted_at": "2026-12-10T19:42:22+00:00"
   },
   {
@@ -870,7 +887,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1698,
-  "models_with_reference": 74
+  "listings_seen": 1699,
+  "models_with_reference": 73
  }
 }
