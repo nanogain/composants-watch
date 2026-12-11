@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T18:08:00Z",
+ "generated_at": "2026-12-11T18:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 342,
-   "last_ok": "2026-12-11T18:08:00.631638+00:00"
+   "items": 343,
+   "last_ok": "2026-12-11T18:38:00.678091+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 380,
-   "last_ok": "2026-12-11T18:08:00.631638+00:00"
+   "items": 376,
+   "last_ok": "2026-12-11T18:38:00.678091+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-11T18:08:00.631638+00:00"
+   "items": 43,
+   "last_ok": "2026-12-11T18:38:00.678091+00:00"
   }
  },
  "watchlist": [
@@ -235,8 +235,8 @@
    "price_eur": 36.9,
    "shipping_eur": 0.0,
    "effective_eur": 36.9,
-   "median_eur": 50.97,
-   "discount_pct": 27.6,
+   "median_eur": 50.73,
+   "discount_pct": 27.3,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · recyclageinformatiquesologne (pro)",
@@ -519,6 +519,27 @@
  ],
  "unclassified": [
   {
+   "title": "PC Portable 14\" Asus Vivobook S14 - Snapdragon X, 8 Go RAM, 256 Go SSD",
+   "price_raw": "399€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-14-asus-vivobook-s14-snapdragon-x-8-go-ram-256-go-ssd-clavier-azerty-3483919?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-14-asus-vivobook-s14-snapdragon-x-8-go-ram-256-go-ssd-clavier-azerty-3483919",
+   "posted_at": "2026-12-11T18:33:09+00:00"
+  },
+  {
+   "title": "[Adhérents] Tablette 11\" Lenovo Idea Tab - 6 Go Ram, 128 Go + Stylet + Coque de protection avec clavier + 30€ fidélité",
+   "price_raw": "252,09€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-lenovo-idea-tab-11-128-go-6-go-ram-gris-lunaire-stylet-coque-de-protection-avec-clavier-3483908?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-lenovo-idea-tab-11-128-go-6-go-ram-gris-lunaire-stylet-coque-de-protection-avec-clavier-3483908",
+   "posted_at": "2026-12-11T18:15:17+00:00"
+  },
+  {
+   "title": "EMPIRE GAMING RF800 sans dungle Clavier AZERTY Français noir",
+   "price_raw": "9.73 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327503702000?_skw=clavier&hash=item4c40bde7f0:g:f0MAAeSwE-5rHDye",
+   "posted_at": "2026-12-11T18:14:11+00:00"
+  },
+  {
    "title": "PC Portable 14\" Medion Signium 14 S1 - 2,8K OLED 120Hz, Intel Core 5-120U, RAM 16 Go, SSD 512 Go, Sans OS",
    "price_raw": "549,99€",
    "source": "dealabs",
@@ -704,7 +725,7 @@
    "title": "Lot 40 x 4 Go RAM DDR4 PC4 ",
    "price_raw": "440.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860224282145?_skw=ddr4&hash=itemc8495cde21:g:YCEAAeSwzbxrG-W0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mY5hmD9GFJi21E%2FJ8fJVqDvVuN44qKagSgqv1oCrhKh%2B7xfEZElOh%2BbyvRMhC89KMmzeMCSnsF8zqdhKlwYn4VARTn%2F5FOBLMtqNiwmOAVSTJO3kgOaXJ9Xr%2Bc8vmPL863RvM8HUDIAnkZirN9SnPYTiYd%2FnMdt%2BA3GyMKt%2Fe16PoIikVtDNwBTQSRTe70VoniQhQaRDLvnKMejUnpGRKOnshJcxG53AwqMJAe4OvwSNtS4X8IdUx96pNKrwEBEyysMtKaI4n3jupVkPPIu7yRQwtbbO8GhVOUrApyLBv7mw%3D%3D",
+   "url": "https://www.ebay.fr/itm/860224282145?_skw=ddr4&hash=itemc8495cde21:g:YCEAAeSwzbxrG-W0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mY5hmD9GFJi21E%2FJ8fJVqDvVuN44qKagSgqv1oCrhKh%2B7xfEZElOh%2BbyvRMhC89KMmzeMCSnsF8zqdhKlwYn4VARTn%2F5FOBLMtqNiwmOAVSTJO3kgOaXJ9Xr%2Bc8vmPL851E0du0HBKEpJgCJyoylLK51rcLxwgvguI1X3C%2BY%2B8Nis1EkLO300b4KjJTwt0YswZ90jvQHj0xi0FgDDHI36Nnk13K1wZWeuAgQVZfMPTJhX6OAfdpYJtMozfZxtevH4JCIrKILKr5prueqH%2BH1thAHXOiEPFZ%2BdcCBR0DQ3hag%3D%3D",
    "posted_at": "2026-12-11T12:00:31+00:00"
   },
   {
@@ -846,31 +867,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ampoule-led-connectee-tp-link-tapo-l530e-multicolore-culot-e27-3483321?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ampoule-led-connectee-tp-link-tapo-l530e-multicolore-culot-e27-3483321",
    "posted_at": "2026-12-11T01:42:51+00:00"
-  },
-  {
-   "title": "Boitier PC NZXT H9 Flow",
-   "price_raw": "99,90€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/nzxt-h9-flow-3483303?utm_source=rss&utm_medium=rss&utm_campaign=group-boitiers-pc&utm_content=nzxt-h9-flow-3483303",
-   "posted_at": "2026-12-10T23:55:43+00:00"
-  },
-  {
-   "title": "Souris sans fil gaming Cherry XTRFY M64, 2,4 GHz - Bleue",
-   "price_raw": "19,90€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-gaming-cherry-xtrfy-m64-24-ghz-bleue-3483229?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-gaming-cherry-xtrfy-m64-24-ghz-bleue-3483229",
-   "posted_at": "2026-12-10T21:31:04+00:00"
-  },
-  {
-   "title": "PC Portable 15.6\" Samsung Galaxy Book4 - Intel Core i5, 256 Go SSD",
-   "price_raw": "499€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/samsung-galaxy-book4-ordinateur-portable-156-intel-core-i5-256-go-ssd-3483212?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=samsung-galaxy-book4-ordinateur-portable-156-intel-core-i5-256-go-ssd-3483212",
-   "posted_at": "2026-12-10T20:55:52+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1696,
-  "models_with_reference": 73
+  "listings_seen": 1697,
+  "models_with_reference": 72
  }
 }
