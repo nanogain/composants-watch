@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T16:08:00Z",
+ "generated_at": "2026-12-11T16:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 343,
-   "last_ok": "2026-12-11T16:08:00.631334+00:00"
+   "last_ok": "2026-12-11T16:38:00.662430+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 379,
-   "last_ok": "2026-12-11T16:08:00.631334+00:00"
+   "items": 377,
+   "last_ok": "2026-12-11T16:38:00.662430+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-11T16:08:00.631334+00:00"
+   "items": 16,
+   "last_ok": "2026-12-11T16:38:00.662430+00:00"
   }
  },
  "watchlist": [
@@ -73,6 +73,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-h810m-h-micro-atx-chipset-intel-h810-ddr4-3481142?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=carte-mere-gigabyte-h810m-h-micro-atx-chipset-intel-h810-ddr4-3481142",
    "posted_at": "2026-12-08T13:12:17+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 43.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 43.99,
+   "median_eur": 95.64,
+   "discount_pct": 54.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "RAM Crucial Ballistix 32 Go (2 × 16 Go) DDR4 3200 MHz SO-DIMM",
@@ -536,18 +553,18 @@
  ],
  "unclassified": [
   {
+   "title": "Gilet Moto Chauffant Artik avec Batterie - Tailles du XS au 4XL",
+   "price_raw": "129,90€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/gilet-moto-chauffant-artik-avec-batterie-tailles-du-xs-au-4xl-3483830?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=gilet-moto-chauffant-artik-avec-batterie-tailles-du-xs-au-4xl-3483830",
+   "posted_at": "2026-12-11T16:14:37+00:00"
+  },
+  {
    "title": "Kit mémoire serveur 2 X 8 Gb 2666 ECC",
    "price_raw": "120.00 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840212433582?_skw=ddr4&hash=itemc3a0904aae:g:azEAAeSwaINrHBeT",
    "posted_at": "2026-12-11T15:54:57+00:00"
-  },
-  {
-   "title": "GeeekPi Boîtier Blanc pour Raspberry Pi 3/2 Modèle B B+ avec Ventilateur et",
-   "price_raw": "19.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820467384401?_skw=boitier+pc&hash=itembf07aac051:g:oeYAAeSwo51rHB49",
-   "posted_at": "2026-12-11T16:01:13+00:00"
   },
   {
    "title": "GeeekPi Boîtier Raspberry Pi 3B/3B+ modulaire rail DIN ventilé transparent",
@@ -672,7 +689,7 @@
    "title": "Lot 40 x 4 Go RAM DDR4 PC4 ",
    "price_raw": "440.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860224282145?_skw=ddr4&hash=itemc8495cde21:g:YCEAAeSwzbxrG-W0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mY5hmD9GFJi21E%2FJ8fJVqDvVuN44qKagSgqv1oCrhKh%2B7xfEZElOh%2BbyvRMhC89KMmzeMCSnsF8zqdhKlwYn4VARTn%2F5FOBLMtqNiwmOAVSTJO3kgOaXJ9Xr%2Bc8vmPL86EM2Nfuwm1xcsJy0NRmd99zu%2BJiRLky8CM0PpF2YzdMSzyqIbwU4wfDr01JG0IYZTv5wmYnuAwaRIw8TPY89h%2FYBY0r1oSC7ALnbXfOJEZ4IjU2Xmf3q9n8sLNr1lDlLms4XRnz4IiCZPoKmUT2FIaubxzVP0MRoF0q1PXONILYw%3D%3D",
+   "url": "https://www.ebay.fr/itm/860224282145?_skw=ddr4&hash=itemc8495cde21:g:YCEAAeSwzbxrG-W0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mY5hmD9GFJi21E%2FJ8fJVqDvVuN44qKagSgqv1oCrhKh%2B7xfEZElOh%2BbyvRMhC89KMmzeMCSnsF8zqdhKlwYn4VARTn%2F5FOBLMtqNiwmOAVSTJO3kgOaXJ9Xr%2Bc8vmPL85GTiC2jjg%2Fzgtacd7T82H3H%2FnGGjJKWYk9FBSerhce%2B8xxW9fOFfRw9G6BxgSKjEg20FE95%2FR1YEVOqJ7oglQUSB3xSOPYgeelVLEuTpRu3n9ck%2F9qJM6qryjUWj09ak7hY1Z6cSc0sRCHAAp6Z7m8J99Z%2BFwgaSn7uyyJ1sdSqA%3D%3D",
    "posted_at": "2026-12-11T12:00:31+00:00"
   },
   {
@@ -854,7 +871,7 @@
    "title": "HEWLETT PACKARD - Cordon Alimentation PC - HP Desktop 90W  Kit EURO 90 W - Neuf",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B165kaeFxQ0O1c9iaFDuGuS98x%2BQbZsroHi1Rc6JBwyCSHMyeVVF80vG4J4plQ2mU28ub7LCmzCPGLlNRy4iJNFkOskkCeAk1Zqa2WPrtitEBs8wO05HG8oYJzqQa9B8QuLIkZeFz%2BeRRVe%2B84b2nPnlYL%2F2uLpO1lOhyajJbTi1A%3D%3D",
+   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B2DTW7v60Oug0CttHA%2BVsdRo8ONkTCduL3jTZ0eMW4l1BhTMRZyWHcaXfhQ8o2jvpisjlkcc5lJpUFF3NDn0mqBFA8F8fsMP8JyHgJqKZwZ57reGP1HiXuKIfyTK5QwDgLfoNA%2BRTKjtW%2BqD49RU1P0ZqjQfX91FPzNPJjgEP4cdQ%3D%3D",
    "posted_at": "2026-12-10T19:42:22+00:00"
   },
   {
@@ -887,7 +904,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1699,
+  "listings_seen": 1694,
   "models_with_reference": 73
  }
 }
