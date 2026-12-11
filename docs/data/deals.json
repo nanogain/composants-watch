@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T19:08:00Z",
+ "generated_at": "2026-12-11T19:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 343,
-   "last_ok": "2026-12-11T19:08:00.618931+00:00"
+   "items": 341,
+   "last_ok": "2026-12-11T19:38:00.689363+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 377,
-   "last_ok": "2026-12-11T19:08:00.618931+00:00"
+   "items": 382,
+   "last_ok": "2026-12-11T19:38:00.689363+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-11T19:08:00.618931+00:00"
+   "items": 80,
+   "last_ok": "2026-12-11T19:38:00.689363+00:00"
   }
  },
  "watchlist": [
@@ -209,6 +209,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
    "posted_at": "2026-09-12T22:24:41+00:00"
+  },
+  {
+   "title": "Mémoire RAM Lexar DDR5 16Go (1x16Go) UDIMM 5600MHz CL46 (Vendeur Tiers)",
+   "model": "RAM:DDR5-16Go-5600",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 237.49,
+   "shipping_eur": null,
+   "effective_eur": 237.49,
+   "median_eur": 337.09,
+   "discount_pct": 29.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Amazon",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/lexar-ddr5-memoire-16go-1x16go-udimm-5600mhz-cl46-3482209?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=lexar-ddr5-memoire-16go-1x16go-udimm-5600mhz-cl46-3482209",
+   "posted_at": "2026-12-09T17:50:28+00:00"
   },
   {
    "title": "[Via Scalapay] SSD interne 1 To CUSU CV3500Q - M.2 2280 NVMe PCIe 3.0 x4",
@@ -415,23 +432,6 @@
    "posted_at": "2026-11-22T22:16:21+00:00"
   },
   {
-   "title": "Mémoire RAM Lexar DDR5 16Go (1x16Go) UDIMM 5600MHz CL46 (Vendeur Tiers)",
-   "model": "RAM:DDR5-16Go-5600",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 237.49,
-   "shipping_eur": null,
-   "effective_eur": 237.49,
-   "median_eur": 302.3,
-   "discount_pct": 21.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/lexar-ddr5-memoire-16go-1x16go-udimm-5600mhz-cl46-3482209?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=lexar-ddr5-memoire-16go-1x16go-udimm-5600mhz-cl46-3482209",
-   "posted_at": "2026-12-09T17:50:28+00:00"
-  },
-  {
    "title": "SAMSUNG SSD PM810 2.5\" 7mm 128GB : 128,0 GB (Objet n°Y153)",
    "model": "SSD:NVMe-128Go",
    "category": "SSD",
@@ -500,6 +500,23 @@
    "posted_at": "2026-11-26T22:30:52+00:00"
   },
   {
+   "title": "Samsung SSD interne M.2 256 Go noir interface M.2 MZ-JPV2560/0A3 655-1858D",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 22.26,
+   "shipping_eur": 2.78,
+   "effective_eur": 25.04,
+   "median_eur": 29.48,
+   "discount_pct": 15.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · boiteachiner (100,0 %, 243 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327454817829?_skw=ssd&hash=item4c3dd3fe25:g:cGYAAeSwX9pq94nW",
+   "posted_at": "2026-11-13T22:07:37+00:00"
+  },
+  {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
    "model": "GPU:RTX 4070 Super",
    "category": "GPU",
@@ -518,6 +535,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "NVIDIA Module carte graphique MXM N17P-Q3-A1 2 Go GDDR5 CUDA Direct3D",
+   "price_raw": "104.69 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198862202997?_skw=carte+graphique&hash=item2e4d1c6875:g:-owAAeSwSC1rHE9e",
+   "posted_at": "2026-12-11T19:31:24+00:00"
+  },
   {
    "title": "PC Portable 14\" Asus Vivobook S14 - Snapdragon X, 8 Go RAM, 256 Go SSD",
    "price_raw": "399€",
@@ -596,13 +620,6 @@
    "posted_at": "2026-12-11T15:54:57+00:00"
   },
   {
-   "title": "GeeekPi Boîtier Blanc pour Raspberry Pi 3/2 Modèle B B+ avec Ventilateur et",
-   "price_raw": "19.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820467384401?_skw=boitier+pc&hash=itembf07aac051:g:oeYAAeSwo51rHB49",
-   "posted_at": "2026-12-11T16:01:13+00:00"
-  },
-  {
    "title": "Smartphone Huawei P30 Pro - Processeur Kirin 980, 8/256 Go (Vendeur Tiers)",
    "price_raw": "149,99€",
    "source": "dealabs",
@@ -622,6 +639,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-156-tecno-megabook-k15sra-intel-core-i9-13900hk-16-go-ram-ssd-1-to-windows-11-3483772?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-156-tecno-megabook-k15sra-intel-core-i9-13900hk-16-go-ram-ssd-1-to-windows-11-3483772",
    "posted_at": "2026-12-11T14:47:59+00:00"
+  },
+  {
+   "title": "Trust Ody II Clavier sans Fil AZERTY Français Silencieux RF 2.4 GHz Noir",
+   "price_raw": "29.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/920228369439?_skw=clavier&hash=itemd641e2941f:g:SN8AAeSw0TtrFrkh",
+   "posted_at": "2026-12-07T13:49:10+00:00"
   },
   {
    "title": "PC Portable 15,3\" Lenovo IdeaPad Slim 3 15Q8X10 - Snapdragon X, 8 Go RAM, 512 Go SSD",
@@ -718,7 +742,7 @@
    "title": "Lot 40 x 4 Go RAM DDR4 PC4 ",
    "price_raw": "440.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860224282145?_skw=ddr4&hash=itemc8495cde21:g:YCEAAeSwzbxrG-W0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mY5hmD9GFJi21E%2FJ8fJVqDvVuN44qKagSgqv1oCrhKh%2B7xfEZElOh%2BbyvRMhC89KMmzeMCSnsF8zqdhKlwYn4VARTn%2F5FOBLMtqNiwmOAVSTJO3kgOaXJ9Xr%2Bc8vmPL85rX%2BIGI9wTuuHHMBOcfLmTHzrp58N3OKPuhrKyIJpikwdMUPkinGWAXy8FNLnxpSR%2F9DuK4epxHzVdknVPyorvkLaDYOi65V5o38dGIZ67dv4BaExidAkcnQ82lrDOvo9MUtK39rdh5xuL6pW6V71pP5peUhXOKZWz73OogUNofw%3D%3D",
+   "url": "https://www.ebay.fr/itm/860224282145?_skw=ddr4&hash=itemc8495cde21:g:YCEAAeSwzbxrG-W0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mY5hmD9GFJi21E%2FJ8fJVqDvVuN44qKagSgqv1oCrhKh%2B7xfEZElOh%2BbyvRMhC89KMmzeMCSnsF8zqdhKlwYn4VARTn%2F5FOBLMtqNiwmOAVSTJO3kgOaXJ9Xr%2Bc8vmPL84VlRF2CY%2BsldmfaE9OtsaGJ1WG1VSAgVIH0qErVmCtXaBvuVF6xGbYhaolxXVmDcvVtErGzlIP6uolGVXxYvz065d0f5YQAV%2FBkrkIhH%2Fb%2Bw9mmjcOca9AmizTYBoOxvBJnOAM7z%2B62ih%2BwBXNuOj1rsC09wMVBdoCMvMZ65kliw%3D%3D",
    "posted_at": "2026-12-11T12:00:31+00:00"
   },
   {
@@ -860,17 +884,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/nzxt-h9-flow-3483303?utm_source=rss&utm_medium=rss&utm_campaign=group-boitiers-pc&utm_content=nzxt-h9-flow-3483303",
    "posted_at": "2026-12-10T23:55:43+00:00"
-  },
-  {
-   "title": "Souris sans fil gaming Cherry XTRFY M64, 2,4 GHz - Bleue",
-   "price_raw": "19,90€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-gaming-cherry-xtrfy-m64-24-ghz-bleue-3483229?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-gaming-cherry-xtrfy-m64-24-ghz-bleue-3483229",
-   "posted_at": "2026-12-10T21:31:04+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1695,
-  "models_with_reference": 72
+  "listings_seen": 1685,
+  "models_with_reference": 74
  }
 }
