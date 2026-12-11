@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T03:38:00Z",
+ "generated_at": "2026-12-11T04:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 340,
-   "last_ok": "2026-12-11T03:38:00.660502+00:00"
+   "items": 339,
+   "last_ok": "2026-12-11T04:08:00.675601+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 374,
-   "last_ok": "2026-12-11T03:38:00.660502+00:00"
+   "items": 375,
+   "last_ok": "2026-12-11T04:08:00.675601+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-11T03:38:00.660502+00:00"
+   "items": 80,
+   "last_ok": "2026-12-11T04:08:00.675601+00:00"
   }
  },
  "watchlist": [
@@ -324,7 +324,7 @@
    "discount_pct": 26.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · poyepodomi (100,0 %, 411 avis)",
+   "merchant": "eBay · poyepodomi (100,0 %, 412 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/128238173764?_skw=ssd&hash=item1ddb973e44:g:hegAAeSw8gFrFoRe",
    "posted_at": "2026-12-07T10:04:39+00:00"
@@ -413,23 +413,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/disque-dur-pny-cs900-500go-ssd-interne-sata-iii-25-3481459?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=disque-dur-pny-cs900-500go-ssd-interne-sata-iii-25-3481459",
    "posted_at": "2026-12-08T20:37:19+00:00"
-  },
-  {
-   "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
-   "model": "MB:B450",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 53.24,
-   "shipping_eur": 0.0,
-   "effective_eur": 53.24,
-   "median_eur": 68.44,
-   "discount_pct": 22.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · alpha38 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960231379225?_skw=carte+m%C3%A8re&hash=itemdf92401119:g:WF0AAeSwxIZrF-au",
-   "posted_at": "2026-11-22T22:16:21+00:00"
   },
   {
    "title": "PNY CS900 120GB SSD : 120,0 GB(Objet n°Y151)",
@@ -587,6 +570,13 @@
  ],
  "unclassified": [
   {
+   "title": "Crucial T500 SSD 2T interne M.2 NVMe PCIe Gen4 PCI Express noir",
+   "price_raw": "177.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880196643765?_skw=ssd&hash=itemccefceebb5:g:sS0AAeSwEndrG3Qj",
+   "posted_at": "2026-12-11T03:59:48+00:00"
+  },
+  {
    "title": "Ampoule LED Connectée TP-Link Tapo L530E Multicolore - Culot E27",
    "price_raw": "7,99€",
    "source": "dealabs",
@@ -632,7 +622,7 @@
    "title": "HEWLETT PACKARD - Cordon Alimentation PC - HP Desktop 90W  Kit EURO 90 W - Neuf",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B3xmykpjRX8CAE9hXASROp4GTnn9xX91ArAqMNOgYXN1pHYhqPsrLh%2FE8esYmLKNZir7M7oh3KaW6r01ZD3XodMIZjsrVN7sxdELEsGpfSVUhL238AEC5i%2BOf%2Fpqa%2F27Ya5ooyj1vODPgVnAFad8Xovi7rAHoBj8%2FsxTuk0QhVaxA%3D%3D",
+   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B09jXwlSzHAZZ1MXaiiDREB6j0Mz4rwoRDs6ZDxaWymew5u%2Fszxe4grXBxiO34YCFi2wCvOrOFKpquwxHKRr89tMK3hIn8ja3kHnW83lf47hg1A7x%2FSkF9oT%2Fp61bVVQvGFrDu%2F0I2BOmTrz1sgiiXO9zriR9ztIv3qIsh8vaRoMg%3D%3D",
    "posted_at": "2026-12-10T19:42:22+00:00"
   },
   {
@@ -664,13 +654,6 @@
    "posted_at": "2026-12-10T17:36:56+00:00"
   },
   {
-   "title": "KOORUI Écran PC Gamer 27 Pouces Incurvé FHD 180Hz 1500R HDR10",
-   "price_raw": "333.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287791429862?_skw=%C3%A9cran+pc&hash=item4301b4b8e6:g:vpkAAeSwCE9rGuMs",
-   "posted_at": "2026-12-10T17:37:36+00:00"
-  },
-  {
    "title": "KOORUI Écran PC Incurvé 24 Pouces 100Hz Full HD VA 3000:1 24N5CA",
    "price_raw": "164.99 EUR",
    "source": "ebay",
@@ -695,7 +678,7 @@
    "title": "Intel Xeon E5530 SLBF7 2.40GHz 4 Cœurs 8Mo LGA1366 Processeur Serveur CPU",
    "price_raw": "12.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257893064625?_skw=processeur&hash=item3c0b9fdfb1:g:Ok0AAeSwX7ZrGs9x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lgES%2F75eKaoTYzMNLB5s05kKXTg7gV1qc3ZIMRMlX7YnjNcnhNFRILDg9Nd5tll%2Bp%2Fgc%2Bx5Ku9pl17kHqkdxgSvWz2gT1PUajAiN20Yxyzz0zqRetyRu%2FHvL%2BBIqZnWHWZ55UKzLredfp%2BZCywYD0Pal7zqfO24igysE9MLdzRB9I7ocyMA1WSy0yRo8dQPTovteF2FoMteFYK3zfczJ5bO3ahc14fDC6%2FaUWE9pH7lr9OrytGqJwCK3JFWHkqwiZHrDKYxw03J8E40M3G34ltNRC%2Bb6AexfGCAebQDd59Mw%3D%3D",
+   "url": "https://www.ebay.fr/itm/257893064625?_skw=processeur&hash=item3c0b9fdfb1:g:Ok0AAeSwX7ZrGs9x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lgES%2F75eKaoTYzMNLB5s05kKXTg7gV1qc3ZIMRMlX7YnjNcnhNFRILDg9Nd5tll%2Bp%2Fgc%2Bx5Ku9pl17kHqkdxgSvWz2gT1PUajAiN20Yxyzz0zqRetyRu%2FHvL%2BBIqZnWHXRsUT4QKLefoN1T4jj%2F6iUPXgIVkp3DayZjRtBdnpK73fVEzuyAerrZkZ0q%2FCK%2F9vOdjCx%2FqVg%2FPZc%2FYnpouQWPze70hjPhDIdoiRCc0mU7ZE0j0LL8OtMiSrRMFNpUyqW5K0GN1jDNNGXNhD18MnZp1SfHgGDf1MqmUzkj0O3mA%3D%3D",
    "posted_at": "2026-12-10T16:15:03+00:00"
   },
   {
@@ -795,6 +778,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-lenovo-ideapad-slim-5-ultra-14iwc11-oled-14-core-5-315-8-go-ram-ssd-256-go-souris-3482845?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-lenovo-ideapad-slim-5-ultra-14iwc11-oled-14-core-5-315-8-go-ram-ssd-256-go-souris-3482845",
    "posted_at": "2026-12-10T12:42:56+00:00"
+  },
+  {
+   "title": "LC-Power Gaming 703B Quad Luxx Boîtier PC Midi Tour Noir avec Fenêtre",
+   "price_raw": "96.40 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/128197210489?_skw=boitier+pc&hash=item1dd9263179:g:P8EAAeSwzv1pFGJc",
+   "posted_at": "2026-11-15T23:09:34+00:00"
   },
   {
    "title": "PC portable 16\" Chuwi CoreBook Plus - processeur Intel i5-12450H, écran FHD, 16 Go de RAM SO-DIMM DDR4 (Via paiement Scalapay)",
@@ -928,17 +918,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/acer-aspire-go-14-ag14-72p-53kd-14-wuxga-60-hz-intel-core-5-16-go-ram-512-go-ssd-argent-3482294?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=acer-aspire-go-14-ag14-72p-53kd-14-wuxga-60-hz-intel-core-5-16-go-ram-512-go-ssd-argent-3482294",
    "posted_at": "2026-12-09T20:19:48+00:00"
-  },
-  {
-   "title": "PC Portable 16\" MSI Modern 16S - Intel Core 5 320, 16 Go RAM, 512 Go SSD",
-   "price_raw": "899€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-16-msi-modern-16s-intel-core-5-320-16-go-ram-512-go-ssd-3482223?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-16-msi-modern-16s-intel-core-5-320-16-go-ram-512-go-ssd-3482223",
-   "posted_at": "2026-12-09T18:10:35+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1731,
-  "models_with_reference": 75
+  "listings_seen": 1729,
+  "models_with_reference": 76
  }
 }
