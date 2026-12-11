@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T09:38:00Z",
+ "generated_at": "2026-12-11T10:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-11T09:38:00.622653+00:00"
+   "last_ok": "2026-12-11T10:08:00.674732+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 379,
-   "last_ok": "2026-12-11T09:38:00.622653+00:00"
+   "last_ok": "2026-12-11T10:08:00.674732+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 75,
-   "last_ok": "2026-12-11T09:38:00.622653+00:00"
+   "items": 7,
+   "last_ok": "2026-12-11T10:08:00.674732+00:00"
   }
  },
  "watchlist": [
@@ -40,6 +40,23 @@
   }
  ],
  "opportunities": [
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 29.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 29.99,
+   "median_eur": 95.64,
+   "discount_pct": 68.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
+  },
   {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
    "model": "MON:27-QHD-240Hz",
@@ -194,23 +211,6 @@
    "posted_at": "2026-12-07T07:07:58+00:00"
   },
   {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 64.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 64.99,
-   "median_eur": 95.64,
-   "discount_pct": 32.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
-  },
-  {
    "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
    "model": "GPU:RTX 5060 Ti",
    "category": "GPU",
@@ -358,7 +358,7 @@
    "discount_pct": 26.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · poyepodomi (100,0 %, 411 avis)",
+   "merchant": "eBay · poyepodomi (100,0 %, 412 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/128238173764?_skw=ssd&hash=item1ddb973e44:g:hegAAeSw8gFrFoRe",
    "posted_at": "2026-12-07T10:04:39+00:00"
@@ -430,6 +430,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/disque-dur-pny-cs900-500go-ssd-interne-sata-iii-25-3481459?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=disque-dur-pny-cs900-500go-ssd-interne-sata-iii-25-3481459",
    "posted_at": "2026-12-08T20:37:19+00:00"
+  },
+  {
+   "title": "PNY CS900 120GB SSD : 120,0 GB(Objet n°Y151)",
+   "model": "SSD:NVMe-120Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 9.0,
+   "shipping_eur": 5.9,
+   "effective_eur": 14.9,
+   "median_eur": 19.08,
+   "discount_pct": 21.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · arcade-game-5892 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/920239048090?_skw=ssd&hash=itemd64285859a:g:fxoAAeSw6GZrGl7n",
+   "posted_at": "2026-12-10T08:13:55+00:00"
   },
   {
    "title": "Mémoire RAM Lexar DDR5 16Go (1x16Go) UDIMM 5600MHz CL46 (Vendeur Tiers)",
@@ -519,6 +536,27 @@
  ],
  "unclassified": [
   {
+   "title": "PC Portable 15,3\" Lenovo IdeaPad Slim 5 15Q8Y11 - OLED 165 Hz, Snapdragon X2 Plus, RAM 16 Go, SSD 512 Go, Windows 11",
+   "price_raw": "1 199,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-153-lenovo-ideapad-slim-5-15q8y11-oled-165-hz-snapdragon-x2-plus-ram-16-go-ssd-512-go-windows-11-3483521?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-153-lenovo-ideapad-slim-5-15q8y11-oled-165-hz-snapdragon-x2-plus-ram-16-go-ssd-512-go-windows-11-3483521",
+   "posted_at": "2026-12-11T09:40:28+00:00"
+  },
+  {
+   "title": "AOC CU34G4 Ecran PC Gamer incurvé 34'' WQHD 180Hz Fast VA 0.5ms - DP, HDMI",
+   "price_raw": "218.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880024604339?_skw=%C3%A9cran+pc&hash=itemcce58dceb3:i:880024604339",
+   "posted_at": "2026-10-17T09:59:56+00:00"
+  },
+  {
+   "title": "AOC Ecran PC Gamer 27'' FHD - 180Hz IPS 0.5 ms - HDR10 Adaptive Sync",
+   "price_raw": "104.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/178554797856?_skw=%C3%A9cran+pc&hash=item2992b1ff20:i:178554797856",
+   "posted_at": "2026-10-04T18:49:23+00:00"
+  },
+  {
    "title": "PC Portable 14\" Acer Aspire Go 14 AG14-72P-53KD - Intel Core 5 120U, RAM 16 Go, SSD 512 Go, WUXGA, Argent, Windows 11",
    "price_raw": "649,99€",
    "source": "dealabs",
@@ -529,22 +567,15 @@
    "title": "FRACTAL DESIGN Define R5 Noir Boitier PC Moyen Tour - Format ATX (FD-CA-DEF-R5-B",
    "price_raw": "191.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/175764706825?_skw=boitier+pc&hash=item28ec649609:g:6vQAAeSwtEtrG8E8",
+   "url": "https://www.ebay.fr/itm/175764706825?_skw=boitier+pc&hash=item28ec649609:i:175764706825",
    "posted_at": "2023-06-09T14:13:23+00:00"
   },
   {
    "title": "FRACTAL DESIGN Core 1000 Noir Boitier PC Mini Tour USB 3.0 Format Micro-ATX (FD-",
    "price_raw": "67.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/175256945596?_skw=boitier+pc&hash=item28ce20c3bc:g:jBUAAeSwV75rG8FK",
+   "url": "https://www.ebay.fr/itm/175256945596?_skw=boitier+pc&hash=item28ce20c3bc:g:zmwAAeSw50trG8oU",
    "posted_at": "2022-04-25T18:58:09+00:00"
-  },
-  {
-   "title": "VIEWSONIC VX3218 Ecran PC 32'' FHD Gamer incurvé MHD - 1 ms - 165Hz DP - AMD Fre",
-   "price_raw": "162.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/185304676129?_skw=%C3%A9cran+pc&hash=item2b2504f721:g:pnIAAeSwxOBrG8GR",
-   "posted_at": "2022-02-20T10:32:16+00:00"
   },
   {
    "title": "Station d'accueil Orico Thunderbolt 5 avec boitier SSD M.2 NVMe (vendeur tiers - Via remise panier)",
@@ -587,13 +618,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/macbook-air-m5-16-go-1-to-3483385?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=macbook-air-m5-16-go-1-to-3483385",
    "posted_at": "2026-12-11T07:01:36+00:00"
-  },
-  {
-   "title": "(Adhérent Fnac+) PC portable Asus Vivobook 14 M1407GA-DRLY048W 14\" WUXGA 60 Hz AMD Ryzen AI 7 16 Go RAM 512 Go SSD Argent froid",
-   "price_raw": "810,44€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/adherent-fnac-pc-portable-asus-vivobook-14-m1407ga-drly048w-14-wuxga-60-hz-amd-ryzen-ai-7-16-go-ram-512-go-ssd-argent-froid-3483367?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=adherent-fnac-pc-portable-asus-vivobook-14-m1407ga-drly048w-14-wuxga-60-hz-amd-ryzen-ai-7-16-go-ram-512-go-ssd-argent-froid-3483367",
-   "posted_at": "2026-12-11T06:30:16+00:00"
   },
   {
    "title": "Souris Gaming Filaire Logitech G G502 Hero - Capteur Gaming Hero 25K, 25 600 PPP, RVB, Poids Ajustable, 11 Boutons Programmables",
@@ -655,7 +679,7 @@
    "title": "HEWLETT PACKARD - Cordon Alimentation PC - HP Desktop 90W  Kit EURO 90 W - Neuf",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B3%2FnZgNAD70uS79aapjJXlASgoTzKyTSDQ3cirVGAb72EFnwzIbXjJ929jWglItG4Mx8L5QyAhIoz1K7b3wK%2B4m3Fbkz7tIdErXDD%2BeF4j52XegDcsVMejmD9i5%2BWh1l2Xrl%2FGg8edan9hpkPWbNGEujdVrMyPE35mW7MWk8eopwA%3D%3D",
+   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B1FxBAG5dnGedb3Y43vcOVY2RqfHB8QR6oWL1aHvqanrDewNkDqqWC7Bz85ijbCrJz9RgEBBEbhqN85d%2Bm1IKzIqlDFYEF2buq%2B7h4YkYqSkgHPKSBtFuaYAlnCv8M%2BGFtm5JES9yt3J3e5zb5rYUQQ%2B2uyfPeqEnZ7g%2Ffy2BDigg%3D%3D",
    "posted_at": "2026-12-10T19:42:22+00:00"
   },
   {
@@ -860,17 +884,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/liseuse-kobo-clara-bw-6-3482584?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=liseuse-kobo-clara-bw-6-3482584",
    "posted_at": "2026-12-10T08:03:29+00:00"
-  },
-  {
-   "title": "Souris Sans Fil Ergonomique Ugreen - Silencieuse, 4000 DPI Réglables, 2,4 GHz Noir (vendeur tiers)",
-   "price_raw": "12,61€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/prime-souris-sans-fil-ergonomique-ugreen-silencieuse-4000-dpi-reglables-24-ghz-noir-3482582?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=prime-souris-sans-fil-ergonomique-ugreen-silencieuse-4000-dpi-reglables-24-ghz-noir-3482582",
-   "posted_at": "2026-12-10T07:59:47+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1694,
+  "listings_seen": 1693,
   "models_with_reference": 77
  }
 }
