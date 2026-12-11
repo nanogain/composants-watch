@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T11:08:00Z",
+ "generated_at": "2026-12-11T11:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 339,
-   "last_ok": "2026-12-11T11:08:00.632534+00:00"
+   "items": 340,
+   "last_ok": "2026-12-11T11:38:00.633905+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 375,
-   "last_ok": "2026-12-11T11:08:00.632534+00:00"
+   "items": 378,
+   "last_ok": "2026-12-11T11:38:00.633905+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
    "items": 80,
-   "last_ok": "2026-12-11T11:08:00.632534+00:00"
+   "last_ok": "2026-12-11T11:38:00.633905+00:00"
   }
  },
  "watchlist": [
@@ -143,23 +143,6 @@
    "posted_at": "2026-11-18T18:28:36+00:00"
   },
   {
-   "title": "Disc dur SSD SATA 2.5\" - 120 GB - KINGSTON",
-   "model": "SSD:SATA-120Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 14.9,
-   "shipping_eur": 0.0,
-   "effective_eur": 14.9,
-   "median_eur": 23.79,
-   "discount_pct": 37.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · recyclageinformatiquesologne (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960292278707?_skw=ssd&hash=itemdf95e151b3:g:Z0YAAeSwHaZrGbyQ",
-   "posted_at": "2026-12-09T20:40:10+00:00"
-  },
-  {
    "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIN",
    "model": "RAM:DDR4-16Go-3200",
    "category": "RAM",
@@ -209,6 +192,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981",
    "posted_at": "2026-12-07T07:07:58+00:00"
+  },
+  {
+   "title": "Disc dur SSD SATA 2.5\" - 120 GB - KINGSTON",
+   "model": "SSD:SATA-120Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 14.9,
+   "shipping_eur": 0.0,
+   "effective_eur": 14.9,
+   "median_eur": 22.29,
+   "discount_pct": 33.2,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · recyclageinformatiquesologne (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960292278707?_skw=ssd&hash=itemdf95e151b3:g:Z0YAAeSwHaZrGbyQ",
+   "posted_at": "2026-12-09T20:40:10+00:00"
   },
   {
    "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
@@ -381,6 +381,23 @@
    "posted_at": "2026-12-07T09:52:59+00:00"
   },
   {
+   "title": "SSD interne M2 NVMe Ediloca - 1 To Gen3 (Vendeur Tiers)",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 113.89,
+   "shipping_eur": null,
+   "effective_eur": 113.89,
+   "median_eur": 149.99,
+   "discount_pct": 24.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Amazon.de",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ssd-interne-m2-nvme-ediloca-1-to-gen3-3483615?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=ssd-interne-m2-nvme-ediloca-1-to-gen3-3483615",
+   "posted_at": "2026-12-11T11:32:41+00:00"
+  },
+  {
    "title": "Écran PC Gaming Koorui G2721E 27\" - Dalle IPS QHD 2560 x 1440, 320 Hz, 1 ms, Adaptive-Sync, HDR, Pied Réglable en Hauteur (Vendeur tiers)",
    "model": "MON:27-QHD-320Hz",
    "category": "MON",
@@ -430,23 +447,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/disque-dur-pny-cs900-500go-ssd-interne-sata-iii-25-3481459?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=disque-dur-pny-cs900-500go-ssd-interne-sata-iii-25-3481459",
    "posted_at": "2026-12-08T20:37:19+00:00"
-  },
-  {
-   "title": "PNY CS900 120GB SSD : 120,0 GB(Objet n°Y151)",
-   "model": "SSD:NVMe-120Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 9.0,
-   "shipping_eur": 5.9,
-   "effective_eur": 14.9,
-   "median_eur": 19.08,
-   "discount_pct": 21.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · arcade-game-5892 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920239048090?_skw=ssd&hash=itemd64285859a:g:fxoAAeSw6GZrGl7n",
-   "posted_at": "2026-12-10T08:13:55+00:00"
   },
   {
    "title": "Mémoire RAM Lexar DDR5 16Go (1x16Go) UDIMM 5600MHz CL46 (Vendeur Tiers)",
@@ -535,6 +535,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Imprimante Canon multifonctions Pixma TS4150i",
+   "price_raw": "54,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/canon-imprimante-multifonctions-pixma-ts4150i-3483601?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=canon-imprimante-multifonctions-pixma-ts4150i-3483601",
+   "posted_at": "2026-12-11T11:13:20+00:00"
+  },
   {
    "title": "Barette Mémoire RAM DDR5 Corsair Vengeance RS 32 - Go 2 x 16 Go (via coupon)",
    "price_raw": "485,99€",
@@ -686,7 +693,7 @@
    "title": "Crucial T500 SSD 2T interne M.2 NVMe PCIe Gen4 PCI Express noir",
    "price_raw": "177.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880196643765?_skw=ssd&hash=itemccefceebb5:g:sS0AAeSwEndrG3Qj&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kTThmLB%2Byrb1nescEGuJSu7MPSmxbsPRnMmRDCRzhfjNn%2Fba8tKLHB8KjllJPF3GVUwu5xCSmNS3HybIbxfbJ2VELbv0FyjpE0oCZ4OXME4y3%2F5fKx2ktcr5k98GBh7CeL6SKA%2BtX4YcJ9kE1QjBezumQqDEyGWosVTYG87GbBUP44HdCemWFakzYXO3CTWkBUHqT%2BxVVdZxxAdVZ51jMeAc7qEtBqHe86116FSNUkA%2FIBfpu%2FFLa8R2ncC6zZAnDN2j01WaDE8PQ0ZGQuv0w%2F",
+   "url": "https://www.ebay.fr/itm/880196643765?_skw=ssd&hash=itemccefceebb5:g:sS0AAeSwEndrG3Qj&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kTThmLB%2Byrb1nescEGuJSu7MPSmxbsPRnMmRDCRzhfjNn%2Fba8tKLHB8KjllJPF3GVUwu5xCSmNS3HybIbxfbJ2VELbv0FyjpE0oCZ4OXME4y3%2F5fKx2ktcr5k98GBh7CcOaOVw%2BU15Y%2B%2FK6iaaf2xSfVLiFq1bm8gGIwJ9zxRJ293ppEfV9%2B1QQk5lvGA9iRJW0wv4IHazcmIC7eB1zDUMTUnRWCCpE1Etrz3yM3koOxPXmPEYKfDviRSJ4PKbuShDJzgqLIgTiFgI3z7awIRb",
    "posted_at": "2026-12-11T03:59:48+00:00"
   },
   {
@@ -700,7 +707,7 @@
    "title": "Boitier PC NZXT H9 Flow",
    "price_raw": "99,90€",
    "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/nzxt-h9-flow-3483303?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=nzxt-h9-flow-3483303",
+   "url": "https://www.dealabs.com/bons-plans/nzxt-h9-flow-3483303?utm_source=rss&utm_medium=rss&utm_campaign=group-boitiers-pc&utm_content=nzxt-h9-flow-3483303",
    "posted_at": "2026-12-10T23:55:43+00:00"
   },
   {
@@ -728,7 +735,7 @@
    "title": "HEWLETT PACKARD - Cordon Alimentation PC - HP Desktop 90W  Kit EURO 90 W - Neuf",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B2a7gn3DhR%2FNzddoXYPKdcNo4RP4%2F54Lm6Pk9jDgqb4mYjea48wgDocXpghyqW06b8GCTToiU7v1FONdws5uFY%2Feo0eYcXE%2FR61G7bnqOTX4aYY0AkQLGAeTqAq0v95ZFvhbHOf2EYydJ6Chxj%2B6jXreFkpEo0UtlTWzbpnBcgP4w%3D%3D",
+   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B0hP%2FQzIJ2ggDlTdzOlS20jD54pqeLx4DP%2B7QWt9OuLTWFdG6u0Q7Mr%2BtR%2F5festaEYBW5Nk977kZU4zmMwZ9iGFr5UW3THhFLCMSAIF8JCOt04B1wdDAITlC2uPi%2BX9lt61aGrP4RLrGmVq5qrPLc%2FxjRhDt4PoSpWQpETR2WFDQ%3D%3D",
    "posted_at": "2026-12-10T19:42:22+00:00"
   },
   {
@@ -837,6 +844,13 @@
    "posted_at": "2026-12-10T13:39:07+00:00"
   },
   {
+   "title": "carte mere pc",
+   "price_raw": "52.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336936925293?_skw=carte+m%C3%A8re&hash=item4e7301786d:g:Uv4AAeSwc-1rGq1B",
+   "posted_at": "2026-12-10T13:50:26+00:00"
+  },
+  {
    "title": "Mini PC GMKtec G3 Pro - Intel Core i3-10110U, RAM 8 Go, SSD 256 Go, Windows 11",
    "price_raw": "225,69€",
    "source": "dealabs",
@@ -870,24 +884,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267868834656?_skw=ddr5&hash=item3e5e3a0b60:g:1s0AAeSwWSBrGpcW",
    "posted_at": "2026-12-10T12:12:30+00:00"
-  },
-  {
-   "title": "SK Hynix 16Gb LAPTOP  RAM PC5-5600B 1Rx8 DDR5 Laptop Memory HMCG78AGBSA095N",
-   "price_raw": "176.46 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267868841726?_skw=ddr5&hash=item3e5e3a26fe:g:9aAAAeSw-bBrGpiH",
-   "posted_at": "2026-12-10T12:18:32+00:00"
-  },
-  {
-   "title": "Mini PC Soyo S5 Air - AMD Ryzen 5 7535HS, RAM 16 Go, SSD 512Go",
-   "price_raw": "284,56€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/mini-pc-soyo-s5-air-amd-ryzen-5-7535hs-ram-16-go-ssd-512go-3482810?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=mini-pc-soyo-s5-air-amd-ryzen-5-7535hs-ram-16-go-ssd-512go-3482810",
-   "posted_at": "2026-12-10T11:51:37+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1704,
-  "models_with_reference": 78
+  "listings_seen": 1702,
+  "models_with_reference": 76
  }
 }
