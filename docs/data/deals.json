@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T07:08:00Z",
+ "generated_at": "2026-12-12T07:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 343,
-   "last_ok": "2026-12-12T07:08:00.680129+00:00"
+   "items": 344,
+   "last_ok": "2026-12-12T07:38:00.658910+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 377,
-   "last_ok": "2026-12-12T07:08:00.680129+00:00"
+   "items": 373,
+   "last_ok": "2026-12-12T07:38:00.658910+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-12T07:08:00.680129+00:00"
+   "items": 4,
+   "last_ok": "2026-12-12T07:38:00.658910+00:00"
   }
  },
  "watchlist": [
@@ -398,23 +398,6 @@
    "posted_at": "2026-12-06T17:57:59+00:00"
   },
   {
-   "title": "Samsung 8Go DDR4 2666MHz PC4-21300 RAM M378A1K43CB2-CTD DIMM PC Bureau",
-   "model": "RAM:DDR4-8Go-2666",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 21.5,
-   "shipping_eur": 5.2,
-   "effective_eur": 26.7,
-   "median_eur": 34.96,
-   "discount_pct": 23.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · imaaiss7 (100,0 %, 55 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840213695626?_skw=ddr4&hash=itemc3a0a38c8a:g:deYAAeSwQ9prHL8n",
-   "posted_at": "2026-12-12T03:30:50+00:00"
-  },
-  {
    "title": "MSI B360M MORTAR",
    "model": "MB:B360",
    "category": "MB",
@@ -519,6 +502,13 @@
  ],
  "unclassified": [
   {
+   "title": "Tapis de Souris Razer Gentlemates XXL",
+   "price_raw": "12,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tapis-de-souris-razer-gentlemates-3484143?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tapis-de-souris-razer-gentlemates-3484143",
+   "posted_at": "2026-12-12T07:11:35+00:00"
+  },
+  {
    "title": "Lot 16 Go RAM DDR4 2666 MHz (2x8 Go) Samsung + Crucial PC4-21300 UDIMM PC fixe",
    "price_raw": "78.70 EUR",
    "source": "ebay",
@@ -533,11 +523,11 @@
    "posted_at": "2026-12-12T04:45:30+00:00"
   },
   {
-   "title": "Thermalright Peerless Assassin 120 SE ventirad CPU double ventilateur 120mm PWM",
-   "price_raw": "58.99 EUR",
+   "title": "Processeurs Intel nombreuses références disponibles",
+   "price_raw": "15.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128246883732?_skw=ventirad&hash=item1ddc1c2594:g:iJkAAeSwV75rHNKe",
-   "posted_at": "2026-12-12T04:50:49+00:00"
+   "url": "https://www.ebay.fr/itm/277315036703?_skw=processeur&hash=item409143a61f:g:Ut4AAeSwpTFolcj1",
+   "posted_at": "2025-08-08T15:07:34+00:00"
   },
   {
    "title": "AOC, Écran PC 34\" UltraWide Quad HD LED, Noir, CU34E4CW",
@@ -547,25 +537,11 @@
    "posted_at": "2026-10-11T09:16:27+00:00"
   },
   {
-   "title": "Ramaxel 8Go DDR4 DIMM PC4-2666V 1Rx8 RMUA5110KD78HAE",
-   "price_raw": "21.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840213701149?_skw=ddr4&hash=itemc3a0a3a21d:g:XLkAAeSwxhprHMAQ",
-   "posted_at": "2026-12-12T03:34:02+00:00"
-  },
-  {
    "title": "Souris sans fil Logitech MX Master 4 for Mac - Bluetooth, Noir (via 15€ d'ODR)",
    "price_raw": "68,99€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-logitech-mx-master-4-for-mac-bluetooth-noir-via-15eur-dodr-3484078?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-logitech-mx-master-4-for-mac-bluetooth-noir-via-15eur-dodr-3484078",
    "posted_at": "2026-12-12T00:53:07+00:00"
-  },
-  {
-   "title": "Écran PC Acer Vero B247Y Gbmiprzx 23.8 Full HD 120Hz IPS Noir",
-   "price_raw": "144.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840044627555?_skw=%C3%A9cran+pc&hash=itemc3968fc663:g:KxUAAeSwf3Fq2Lr7&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k93Yl7KY6Ae1y2UH4p8ocGo%2Ftm7dtRcAA4d5sO%2BVLoobmmIJBfJC9CPeYREJn2pO9v1f0Co5YnCWII3QUKWKogA5zxw19U1sj03laxL4FIQsMeV2JMFqG8Kg5OiNdElvoKBsBON%2B7ab5qT1%2FPARxQCSpZmraGDPLdBXtrC6RtOQ7xVS%2BiXOLsY3OLv8dIIEsPetBkrtK%2BWJusZIAXwINODz4RKO54h7q7RuDxlWWmhfiBaXHyL6yOsX8yIIpr7B8vpxW3drBrBlgkGVofjbp%2BUJcnqaNFFZi7%2BcAYn8RDOUA%3D%3D",
-   "posted_at": "2026-10-21T13:17:06+00:00"
   },
   {
    "title": "Imprimante multifonction Epson EcoTank ET-2911",
@@ -580,13 +556,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/asus-rog-strix-g16-strix-g16-g614pr-rv164w-16-pouces-amd-ryzen-9-8940hx-rtx-5070-ti-16-goddr5-512-go-ssd-windows-11clavier-azerty-3484008?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=asus-rog-strix-g16-strix-g16-g614pr-rv164w-16-pouces-amd-ryzen-9-8940hx-rtx-5070-ti-16-goddr5-512-go-ssd-windows-11clavier-azerty-3484008",
    "posted_at": "2026-12-11T21:58:28+00:00"
-  },
-  {
-   "title": "Mémoire Samsung 32GB DDR4 PC4-2400T ECC Registered RDIMM M393A4K40BB1-CRC0Q",
-   "price_raw": "89.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960300509445?_skw=ddr4&hash=itemdf965ee905:g:vXcAAeSwpJBrGUJ-",
-   "posted_at": "2026-12-11T20:49:02+00:00"
   },
   {
    "title": "PC Portable 14\" Asus Vivobook S14 - Snapdragon X, 8 Go RAM, 256 Go SSD",
@@ -867,10 +836,24 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-gaming-cherry-xtrfy-m64-24-ghz-bleue-3483229?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-gaming-cherry-xtrfy-m64-24-ghz-bleue-3483229",
    "posted_at": "2026-12-10T21:31:04+00:00"
+  },
+  {
+   "title": "PC Portable 15.6\" Samsung Galaxy Book4 - Intel Core i5, 256 Go SSD",
+   "price_raw": "499€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/samsung-galaxy-book4-ordinateur-portable-156-intel-core-i5-256-go-ssd-3483212?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=samsung-galaxy-book4-ordinateur-portable-156-intel-core-i5-256-go-ssd-3483212",
+   "posted_at": "2026-12-10T20:55:52+00:00"
+  },
+  {
+   "title": "HEWLETT PACKARD - Cordon Alimentation PC - HP Desktop 90W  Kit EURO 90 W - Neuf",
+   "price_raw": "19.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B3U7DWxu4BK1EriGn8pKxCNOJZBaPjSmgK27%2BqIzIT0%2BdumV7UxPwyNEZ%2BG3wTv5yRBQW4eC4uZ6syu4%2B9Kn8iRpylpkC3NViP4MJ1miu8d8yxRVjPaQyRQNcWb87E35oJ4B7rZP5kZuglnSeS%2FcRSzU0d4voSbNCGAZ61%2BJPrSFg%3D%3D",
+   "posted_at": "2026-12-10T19:42:22+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1639,
-  "models_with_reference": 74
+  "listings_seen": 1640,
+  "models_with_reference": 76
  }
 }
