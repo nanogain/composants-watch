@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T15:08:00Z",
+ "generated_at": "2026-12-12T15:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-12T15:08:00.684922+00:00"
+   "last_ok": "2026-12-12T15:38:00.676527+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 382,
-   "last_ok": "2026-12-12T15:08:00.684922+00:00"
+   "items": 386,
+   "last_ok": "2026-12-12T15:38:00.676527+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-12T15:08:00.684922+00:00"
+   "items": 12,
+   "last_ok": "2026-12-12T15:38:00.676527+00:00"
   }
  },
  "watchlist": [
@@ -194,6 +194,23 @@
    "posted_at": "2026-12-09T17:50:28+00:00"
   },
   {
+   "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
+   "model": "SSD:NVMe-2To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 209.9,
+   "shipping_eur": null,
+   "effective_eur": 209.9,
+   "median_eur": 295.58,
+   "discount_pct": 29.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Alternate",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/disque-dur-nvme-patriot-p300-m2-2000-go-pci-express-30-3481656?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=disque-dur-nvme-patriot-p300-m2-2000-go-pci-express-30-3481656",
+   "posted_at": "2026-12-09T06:59:19+00:00"
+  },
+  {
    "title": "SSD Interne FORESEE 128 Go M.2 2280 SATA III - S326F128G / FSGGCSC-128G - Testé",
    "model": "SSD:SATA-128Go",
    "category": "SSD",
@@ -209,23 +226,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/900160668149?_skw=ssd&hash=itemd195c1c1f5:g:DjAAAeSwD5RrGsUT",
    "posted_at": "2026-12-10T15:28:33+00:00"
-  },
-  {
-   "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
-   "model": "SSD:NVMe-2To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 209.9,
-   "shipping_eur": null,
-   "effective_eur": 209.9,
-   "median_eur": 295.35,
-   "discount_pct": 28.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Alternate",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/disque-dur-nvme-patriot-p300-m2-2000-go-pci-express-30-3481656?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=disque-dur-nvme-patriot-p300-m2-2000-go-pci-express-30-3481656",
-   "posted_at": "2026-12-09T06:59:19+00:00"
   },
   {
    "title": "Disc dur SSD SATA 2.5\" - 512 GB - SP",
@@ -411,7 +411,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 135 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lSHznvo2iBhxglWD%2FKbpyWC6bLhcWWi32%2B%2BcrHv0MRCbWehJJxmzmzNjWmCvnMto8qL4r%2B86SUCN1J7ZkC7dLkC8jkUmp71NTPj6CSozJwOQvlVHNrS2NfUmnetQ66vZ%2Bd4Xj%2FtwKjf8NAVFoXGswZC0qJlu5530jHd6pkWc47xftUDVB5roi%2FruEMLzg0FnNg8w%2B1NlzbbX0unIrnE7n9gE4%2FJzBrJITgkvJ2Ex7xbM40KybxHAoZLCdm3VHZSIs2EqLHCCEPP7IRDnpdyLPO",
+   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lSHznvo2iBhxglWD%2FKbpyWC6bLhcWWi32%2B%2BcrHv0MRCbWehJJxmzmzNjWmCvnMto8qL4r%2B86SUCN1J7ZkC7dLkC8jkUmp71NTPj6CSozJwOQvlVHNrS2NfUmnetQ66vZ8aGhax6WuzJ0U--oFN2DvI9Pk%2BSDhGGpVjUWkdsdtAm1WUXdICiYrFLmfCp%2FVDkWabnv%2BgydULQPhmke21m2GQXa4VPYWJ3qLvMrNu7uNMJ0QqyPg2Xs%2FABw959k7qBH7mTkQAAfWGEzgMHCuVD%2FlW",
    "posted_at": "2026-12-12T13:37:37+00:00"
   },
   {
@@ -468,6 +468,34 @@
  ],
  "unclassified": [
   {
+   "title": "PC Portable 17\" ASUS X1702VA-AU907W - IPS, i7 150U, RAM 16 Go, SSD 512 Go, Windows 11 - E.Leclerc Bellerive-Sur-Allier (03)",
+   "price_raw": "475,30€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-17-asus-x1702va-au907w-full-hd-ips-intel-core-7-150u-ram-16-go-ssd-512-go-windows-11-3484468?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-17-asus-x1702va-au907w-full-hd-ips-intel-core-7-150u-ram-16-go-ssd-512-go-windows-11-3484468",
+   "posted_at": "2026-12-12T15:32:57+00:00"
+  },
+  {
+   "title": "Micron barrette mémoire RAM 16 Go DDR4  DIMM 1 module 16 go ECC pour serveur",
+   "price_raw": "31.45 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327504999060?_skw=ddr4&hash=item4c40d1b294:g:THMAAeSwJgFrHWPN",
+   "posted_at": "2026-12-12T15:16:57+00:00"
+  },
+  {
+   "title": "Samsung 8 Go DDR4 SDRAM DIMM 288 broches RAM M378A1G43DB0-CPB0",
+   "price_raw": "24.88 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327504999812?_skw=ddr4&hash=item4c40d1b584:g:XKYAAeSwjMZrHWWS",
+   "posted_at": "2026-12-12T15:18:37+00:00"
+  },
+  {
+   "title": "RAPOO E2700 clavier + SOURIS  AZERTY français  original constructeur Valeur 70€",
+   "price_raw": "27.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/128247643379?_skw=clavier&hash=item1ddc27bcf3:g:QT8AAeSwqW5rHWPA",
+   "posted_at": "2026-12-12T15:13:46+00:00"
+  },
+  {
    "title": ".Carte Graphique Gtx 950 MSI Dual Fan 6xpin Ok",
    "price_raw": "75.00 EUR",
    "source": "ebay",
@@ -485,15 +513,8 @@
    "title": "Carte mère Wincor Nixdorf 1750132357 1750120367 POS + Intel Celeron M 370",
    "price_raw": "29.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287795128045?_skw=carte+m%C3%A8re&hash=item4301ed26ed:g:WwUAAeSw~htrHVEc&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lBD1jhSDkKum5FlLwHsGEry0ZPeyQvILtuWfKZixLMHgpsJHNdWT%2BLW7PaR%2FTaHgiJZ8dT2nkjx6jk9Z20%2BGT4zCnZZFOak7RUG8emrZ58L2%2F4GWZnMWufimqj7U5eg%2B4C4Mzrc6xgoSv%2F3n8RLdoGNhNCUT642zGLMtnLFJPpYxnrGHHMTI9B9N3qaUXozdbyiQaqmuCBCB23m9%2Bt4TXmD7S8IQxVyinsWoHqsbVwELXNlvPhCMM0EEa5EMXSCjH4XVLXPvhjiqDHUweOBVq8Ia1HXbUzhkzJNFX3PLKj5g%3D%3D",
+   "url": "https://www.ebay.fr/itm/287795128045?_skw=carte+m%C3%A8re&hash=item4301ed26ed:g:WwUAAeSw~htrHVEc&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lBD1jhSDkKum5FlLwHsGEry0ZPeyQvILtuWfKZixLMHgpsJHNdWT%2BLW7PaR%2FTaHgiJZ8dT2nkjx6jk9Z20%2BGT4zCnZZFOak7RUG8emrZ58L2%2F4GWZnMWufimqj7U5eg%2B44mbWW7J1HV2Y6ca2%2F25YVkoRM4sIpHsUNNfmyXvu%2FIJ7Gqao2o2Fg4F%2F5JP3DaywBqY1RCWtmVQqyENWb29q3s%2FEe6K1Gudra1Lt3W8he41osSNCHNQOxsnol%2BEK2bD96dw8WO%2BCyJlAFkV79gEataI8%2B7wka%2B%2BR0x9%2BO%2FFJ%2Byw%3D%3D",
    "posted_at": "2026-12-12T13:52:30+00:00"
-  },
-  {
-   "title": "SK Hynix RAM 1x16GB 2Rx2 PC4 - 2666V - SE1 - 11",
-   "price_raw": "167.10 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128247598753?_skw=ddr4&hash=item1ddc270ea1:g:CkoAAeSwy2BrHVeA",
-   "posted_at": "2026-12-12T14:23:46+00:00"
   },
   {
    "title": "Tablette Apple 11\" Ipad air - 512 Go, lumière stellaire",
@@ -534,7 +555,7 @@
    "title": "Intel Processeur i5 - 9400F CFL GT0 Lga1151(2.9GHz/9M)(Bx80684I59400F) *0354",
    "price_raw": "77.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237239292966?_skw=processeur&hash=item373c905426:g:hLUAAeSwQlhrG5nF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lD%2BQbNKYOMZPYccYxsrgwltbJRv8olRTAJ1KgICQPZpr8P5USXgYfRu6LraywmhohIujvXKRZxuSJqIBxFWYe%2F0K9Jgn7A3jusA5DOPQngukbCxv0uRsytpvKCmZjOSmvPlqyPNjqMdCF1k6%2B5ekFbsuO9imKTvzqaQFNPgzK%2BTsGVcm%2FxFUzb1cEhxbJzeRtbQGS0mo386ubSZgIV7CeeD2JdqgJhljGc2Nc%2FR8NApSNbUzEsF6c%2FtKSuTsYIGGmc4f%2FP%2BuH7wdtjFImYg%2B%2F0Osc6VzqVb9jgD7Cyup94Nw%3D%3D",
+   "url": "https://www.ebay.fr/itm/237239292966?_skw=processeur&hash=item373c905426:g:hLUAAeSwQlhrG5nF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lD%2BQbNKYOMZPYccYxsrgwltbJRv8olRTAJ1KgICQPZpr8P5USXgYfRu6LraywmhohIujvXKRZxuSJqIBxFWYe%2F0K9Jgn7A3jusA5DOPQngukbCxv0uRsytpvKCmZjOSms1lLridwJJjq1QbPqAf6asQPVv5ZcMLmdlglJA7TbDhErbSAoqriVFKw9FU4zrKkKkhBEduOEeqqwx7MtWC9A4sQyiEa%2FqwYnlpKfJcQfR7VUWUfY3lR42OtPQPEz937%2BmZMjGlQo9iZtoYTUvIgZQX3y6U5VNLVkM1ezaj0z0vQ%3D%3D",
    "posted_at": "2026-12-10T06:48:44+00:00"
   },
   {
@@ -550,13 +571,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168554929489?_skw=carte+graphique&hash=item273ea81d51:g:MgoAAeSwQttqKa1H",
    "posted_at": "2026-07-22T12:59:23+00:00"
-  },
-  {
-   "title": "Paire de Processeurs INTEL XEON E5-2697 V2 LGA 2011",
-   "price_raw": "104.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138002778395?_skw=processeur&hash=item20219b491b:g:f5MAAeSwbPBrHTvR",
-   "posted_at": "2026-12-12T12:23:51+00:00"
   },
   {
    "title": "Paire de Ventirads DYNATRON R17 LGA 2011 / 2011-3 / 2066",
@@ -802,24 +816,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-14-acer-googlebook-gp714-91n-59v0-ecran-tactile-28k-120-hz-core-ultra-5-16-go-ram-512-go-ssd-3483677?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-14-acer-googlebook-gp714-91n-59v0-ecran-tactile-28k-120-hz-core-ultra-5-16-go-ram-512-go-ssd-3483677",
    "posted_at": "2026-12-11T12:42:59+00:00"
-  },
-  {
-   "title": "SSD externe portable Lenovo PS6S 1 To - USB-C 3.1 Gen 2, 550 Mo/s, Boîtier métal",
-   "price_raw": "129,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ssd-externe-portable-lenovo-ps6s-1-to-usb-c-31-gen-2-550-mos-boitier-metal-3483661?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ssd-externe-portable-lenovo-ps6s-1-to-usb-c-31-gen-2-550-mos-boitier-metal-3483661",
-   "posted_at": "2026-12-11T12:27:05+00:00"
-  },
-  {
-   "title": "Station d'Accueil Rétro Wokyis M5 - pour Mac Mini M4, M5 & M6 (Vendeur Tiers)",
-   "price_raw": "108,29€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/station-daccueil-retro-pour-mac-mini-m4m5m6-3483656?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=station-daccueil-retro-pour-mac-mini-m4m5m6-3483656",
-   "posted_at": "2026-12-11T12:22:06+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1657,
-  "models_with_reference": 70
+  "listings_seen": 1662,
+  "models_with_reference": 69
  }
 }
