@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T01:08:00Z",
+ "generated_at": "2026-12-12T01:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 344,
-   "last_ok": "2026-12-12T01:08:00.676155+00:00"
+   "last_ok": "2026-12-12T01:38:00.638087+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 381,
-   "last_ok": "2026-12-12T01:08:00.676155+00:00"
+   "items": 382,
+   "last_ok": "2026-12-12T01:38:00.638087+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 44,
-   "last_ok": "2026-12-12T01:08:00.676155+00:00"
+   "items": 0,
+   "last_ok": "2026-12-12T01:38:00.638087+00:00"
   }
  },
  "watchlist": [
@@ -160,6 +160,23 @@
    "posted_at": "2026-12-07T07:07:58+00:00"
   },
   {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 64.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 64.99,
+   "median_eur": 95.64,
+   "discount_pct": 32.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
+  },
+  {
    "title": "SSD Interne FORESEE 128 Go M.2 2280 SATA III - S326F128G / FSGGCSC-128G - Testé",
    "model": "SSD:SATA-128Go",
    "category": "SSD",
@@ -277,23 +294,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168915408725?_skw=ssd&hash=item2754249755:g:cxQAAeSwuU9rGT92",
    "posted_at": "2026-12-09T11:46:27+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 69.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 69.99,
-   "median_eur": 95.64,
-   "discount_pct": 26.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
@@ -529,21 +529,21 @@
    "title": "Lot de 3 Écrans PC 19 Pouces avec Support de Bureau – Triple Écran – Câbles Incl",
    "price_raw": "128.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147274671216?_skw=%C3%A9cran+pc&hash=item224a412470:g:KioAAeSwuPlrHIgN&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n5EviYOx6usdRB%2FKavJ75H5fTHUSoQCNBugNfuuXxNrENanytvaa7zLXVVmJ9%2F9se2liYzz2FK03fRLGr3D2dwF2nPmzmuJcU%2BKVppsR15UcwjR%2BbSGPE8GujZWY6qJI8h8%2BjdsplF8y96FE2rFaCZ8mB2JuILSAtwL0bSgQz8UrGZ8WDCm4pM1Rqq8LNA3ciYVTc%2BydjpbHf5%2BIUJ%2B3rAMNTfDJNyxsWlF1dzmqn6TkN2WUXcycyz91Y1TT8%2FQpSrJOgWZRlh5dTmNAdYUTXiFt3kqW77OxdtiG0upHw19A%3D%3D",
+   "url": "https://www.ebay.fr/itm/147274671216?_skw=%C3%A9cran+pc&hash=item224a412470:g:KioAAeSwuPlrHIgN&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n5EviYOx6usdRB%2FKavJ75H5fTHUSoQCNBugNfuuXxNrENanytvaa7zLXVVmJ9%2F9se2liYzz2FK03fRLGr3D2dwF2nPmzmuJcU%2BKVppsR15UcwjR%2BbSGPE8GujZWY6qJI%2BrvqEQJ0%2BQ%2FfGn0Zt1TGeWtwSS0VsZq3z3PyoA9PPQL2Y%2BDeVXHEhsRtex0CZW68mlIpDJrzibpBIx7y79gjGH9mSzrmJYnkNa290UhF6O%2FnaX0c1Rj5Pwdcjb0Z9D2O5ezz9uMJRKevznS%2FFD%2BheC%2B9JAR3ftac3gYyQ0FichIQ%3D%3D",
    "posted_at": "2026-04-23T17:43:45+00:00"
   },
   {
    "title": "Processeur CPU Intel Core 2 Quad Q9500 SLGZ4 2.83 GHz LGA775 Quad-Core",
    "price_raw": "39.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147145276797?_skw=processeur&hash=item22428abd7d:g:R6wAAeSwK6FrHIfd&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mhxORbR7jOuJejrSnD2EJoumiYOF3XjZtHF3HRNyooQdF9QCnDq1ODz9EhxLIHmAbF2rWFYYJbtPbNGwc%2FY4YDfmvL2QTfE9YDd4skERi%2FDbs9CsvQxJGN8o2vhs3jfKLFMJFSkRpUA3HuT8by%2BBTWnMr3%2FiycOQJUTz%2BOIlpq84NEmyRGteKlGjtYtEGn7rEctd6MyCMP7KNmV6bZkwfHAdyfozYq3MbNtSFM%2B0LGURQaTJetJzc1pljB5HM%2Bb7Ul6PiSrD99%2FBLWePE%2FsGZV",
+   "url": "https://www.ebay.fr/itm/147145276797?_skw=processeur&hash=item22428abd7d:g:R6wAAeSwK6FrHIfd&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mhxORbR7jOuJejrSnD2EJoumiYOF3XjZtHF3HRNyooQdF9QCnDq1ODz9EhxLIHmAbF2rWFYYJbtPbNGwc%2FY4YDfmvL2QTfE9YDd4skERi%2FDbs9CsvQxJGN8o2vhs3jfKJLiC9lTLHyUvpO835V3%2F6B2oUkvCpOvhEb%2BuIFPtdSeQKWXaegVy8nb0XTTa10E6IoJZk7qkVQ2tQMoTqaSjCBgVLeoUlRf%2FAR1A19jm--zu8qDNMC7M%2FXkaIYlfsd36Vg%2B2gw7u1QtpiZN9nwgqh1",
    "posted_at": "2026-02-09T14:17:04+00:00"
   },
   {
    "title": "Écran PC Acer Vero B247Y Gbmiprzx 23.8 Full HD 120Hz IPS Noir",
    "price_raw": "144.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840044627555?_skw=%C3%A9cran+pc&hash=itemc3968fc663:g:KxUAAeSwf3Fq2Lr7&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k93Yl7KY6Ae1y2UH4p8ocGo%2Ftm7dtRcAA4d5sO%2BVLoobmmIJBfJC9CPeYREJn2pO9v1f0Co5YnCWII3QUKWKogA5zxw19U1sj03laxL4FIQsMeV2JMFqG8Kg5OiNdElvpdQb5%2Byjl1RSvak8qlSn5JbSxvLjZf73TtLKGoX8mWTt%2BdSl4BW6%2BPpvj5tOKZ9OsZP5jnqsdcOC5DNxt4wJHI%2BlxYCeMnYSPTjGuhT3cvn1RF%2FnvS7CYo5OFAvnszpfyvjVd94GuHeAYywntAgK28uabKDbXeyZk%2F4G9K8BR%2F8A%3D%3D",
+   "url": "https://www.ebay.fr/itm/840044627555?_skw=%C3%A9cran+pc&hash=itemc3968fc663:g:KxUAAeSwf3Fq2Lr7&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k93Yl7KY6Ae1y2UH4p8ocGo%2Ftm7dtRcAA4d5sO%2BVLoobmmIJBfJC9CPeYREJn2pO9v1f0Co5YnCWII3QUKWKogA5zxw19U1sj03laxL4FIQsMeV2JMFqG8Kg5OiNdElvoiXL4xO%2B6eGOQ3WWnijd7eblmOcBoRDkpte4i1AQGrN8%2BA5fEC19Bg3Xc91MYED7es6i87q7LVl7U34pknyIDEZ5wGgRZK5znK2cLgYVDzKcMRrU7yV1CI626Vvbd7ci8sHmXhQSLMU%2FElpcfECufF%2Fcu5H8TEHh2mQunpW%2FLThQ%3D%3D",
    "posted_at": "2026-10-21T13:17:06+00:00"
   },
   {
