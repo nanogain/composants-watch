@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T12:08:00Z",
+ "generated_at": "2026-12-12T12:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 343,
-   "last_ok": "2026-12-12T12:08:00.659435+00:00"
+   "items": 342,
+   "last_ok": "2026-12-12T12:38:00.659425+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 368,
-   "last_ok": "2026-12-12T12:08:00.659435+00:00"
+   "items": 371,
+   "last_ok": "2026-12-12T12:38:00.659425+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-12T12:08:00.659435+00:00"
+   "items": 11,
+   "last_ok": "2026-12-12T12:38:00.659425+00:00"
   }
  },
  "watchlist": [
@@ -313,23 +313,6 @@
    "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
-   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
-   "model": "RAM:DDR5-32Go-6000",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 369.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 369.99,
-   "median_eur": 504.5,
-   "discount_pct": 26.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · dr.click_34 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
-   "posted_at": "2026-10-14T12:03:59+00:00"
-  },
-  {
    "title": "SSD interne 1 To Netac NV3000 - M.2 2280 NVMe PCIe 3.0 x4, jusqu'à 3100 Mo/s, dissipateur graphène",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -536,6 +519,41 @@
  ],
  "unclassified": [
   {
+   "title": "Bundle Souris Razer - DeathAdder Essential 2021 + Goliathus Mobile Stealth Ed (Via Retrait en Magasin)",
+   "price_raw": "20,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/bundle-souris-razer-deathadder-essential-2021-goliathus-mobile-stealth-ed-3484349?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=bundle-souris-razer-deathadder-essential-2021-goliathus-mobile-stealth-ed-3484349",
+   "posted_at": "2026-12-12T12:24:37+00:00"
+  },
+  {
+   "title": "Carte Graphique NVIDIA QUADRO K2000 2 Go GDDR5 PCI Express 2.0 x16",
+   "price_raw": "17.22 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168554929489?_skw=carte+graphique&hash=item273ea81d51:g:MgoAAeSwQttqKa1H",
+   "posted_at": "2026-07-22T12:59:23+00:00"
+  },
+  {
+   "title": "Paire de Processeurs INTEL XEON E5-2697 V2 LGA 2011",
+   "price_raw": "104.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/138002778395?_skw=processeur&hash=item20219b491b:g:f5MAAeSwbPBrHTvR",
+   "posted_at": "2026-12-12T12:23:51+00:00"
+  },
+  {
+   "title": "Paire de Ventirads DYNATRON R17 LGA 2011 / 2011-3 / 2066",
+   "price_raw": "104.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/138002786427?_skw=ventirad&hash=item20219b687b:g:4KEAAeSwbRdrHT0v",
+   "posted_at": "2026-12-12T12:30:26+00:00"
+  },
+  {
+   "title": "❄️ Ventirad BeQuiet! Pure Rock Pro 3 Double Tour 250W TDP CPU Intel AMD",
+   "price_raw": "42.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168922454330?_skw=ventirad&hash=item275490193a:g:4AEAAeSwqg9rHThR",
+   "posted_at": "2026-12-12T12:06:15+00:00"
+  },
+  {
    "title": "PC Portable 18” Asus ROG Strix G18 G815LM-S9101W - WQXGA 240 Hz, Core Ultra 7 255HX, RTX 5060, 16 Go RAM, 512 Go SSD",
    "price_raw": "1 259,30€",
    "source": "dealabs",
@@ -609,7 +627,7 @@
    "title": "lot de 4 barrettes mémoire 4 Go DDR4 SO-DIMM PC4-3200AA",
    "price_raw": "63.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198863176373?_skw=ddr4&hash=item2e4d2b42b5:g:AN8AAeSwc99rHQWs&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nRLgSWzlZRJp%2FMhOtESsXKxEfNXiVYCTr%2FYl2uZ3umr3IVml%2B%2B31DmsFoO9pKjGoZG39rv1zeI9OvtTLpRsSWBy3hg09G%2BEsHrZPhEuf4VCNfbmukgbfWNDsEo6FldsajZ1OW5Kqsb3xy6S4HA%2FIQYNwfalRWoSUC86%2BQRUndpBR1GCXlzA6NVs30HB1uALkbdHibaMhRF%2BmgzYSrJCAZ0nO%2F6ttqSN01tjQ58CeexGF6GxM2lc9omO1jjxv2FtuzIx4Tm3rtW8vWbg2Zqo4FU",
+   "url": "https://www.ebay.fr/itm/198863176373?_skw=ddr4&hash=item2e4d2b42b5:g:AN8AAeSwc99rHQWs",
    "posted_at": "2026-12-12T08:34:36+00:00"
   },
   {
@@ -651,7 +669,7 @@
    "title": "Écran PC Acer Vero B247Y Gbmiprzx 23.8 Full HD 120Hz IPS Noir",
    "price_raw": "144.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840044627555?_skw=%C3%A9cran+pc&hash=itemc3968fc663:g:KxUAAeSwf3Fq2Lr7&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k93Yl7KY6Ae1y2UH4p8ocGo%2Ftm7dtRcAA4d5sO%2BVLoobmmIJBfJC9CPeYREJn2pO9v1f0Co5YnCWII3QUKWKogA5zxw19U1sj03laxL4FIQsMeV2JMFqG8Kg5OiNdElvoewqzBLOUukHTSEkRX%2Bs5wpwJvDRt6ATJoo84giU3XP2KC%2F03xYiDWTclMYYLyLYFYT3njxUuwao4O7gOtcnLJo64TfkR0lsfIbPKzItQxlDF2DKakvM9GsMYoTN1tgCDL3m%2BOJnlWyZfBtbBJ9dqc2h7nHiT9ao01ilnoSe5NIg%3D%3D",
+   "url": "https://www.ebay.fr/itm/840044627555?_skw=%C3%A9cran+pc&hash=itemc3968fc663:g:KxUAAeSwf3Fq2Lr7&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k93Yl7KY6Ae1y2UH4p8ocGo%2Ftm7dtRcAA4d5sO%2BVLoobmmIJBfJC9CPeYREJn2pO9v1f0Co5YnCWII3QUKWKogA5zxw19U1sj03laxL4FIQsMeV2JMFqG8Kg5OiNdElvpLh87W3f4SCjKZA4uzTLKCDqJDMMeSrCgrV6HRsqWQNKMIkFBgjhJAvcciC7rd3iHTtewBJunEJDSpPoOeeyQh44thg1Np7BE3o9pncYHvoLJiWfpvh0dgLQHXq36I834dNsRQgJjGp310cTt6V5rEK2j6HbI3YjULyIuOlArpjQ%3D%3D",
    "posted_at": "2026-10-21T13:17:06+00:00"
   },
   {
@@ -849,45 +867,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-153-lenovo-ideapad-slim-5-15q8y11-oled-165-hz-snapdragon-x2-plus-ram-16-go-ssd-512-go-windows-11-3483521?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-153-lenovo-ideapad-slim-5-15q8y11-oled-165-hz-snapdragon-x2-plus-ram-16-go-ssd-512-go-windows-11-3483521",
    "posted_at": "2026-12-11T09:40:28+00:00"
-  },
-  {
-   "title": "PC Portable 14\" Acer Aspire Go 14 AG14-72P-53KD - Intel Core 5 120U, RAM 16 Go, SSD 512 Go, WUXGA, Argent, Windows 11",
-   "price_raw": "649,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-14-acer-aspire-go-14-ag14-72p-53kd-intel-core-5-16-go-ram-512-go-ssd-wuxga-argent-3483501?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-14-acer-aspire-go-14-ag14-72p-53kd-intel-core-5-16-go-ram-512-go-ssd-wuxga-argent-3483501",
-   "posted_at": "2026-12-11T09:21:17+00:00"
-  },
-  {
-   "title": "Station d'accueil Orico Thunderbolt 5 avec boitier SSD M.2 NVMe (vendeur tiers - Via remise panier)",
-   "price_raw": "273,69€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/orico-station-daccueil-thunderbolt-5-avec-boitier-ssd-m2-nvme-3483436?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=orico-station-daccueil-thunderbolt-5-avec-boitier-ssd-m2-nvme-3483436",
-   "posted_at": "2026-12-11T08:10:15+00:00"
-  },
-  {
-   "title": "Imprimante 3D Flashforge Adventurer 5M - 220 x 220 x 220 mm (vendeur tiers)",
-   "price_raw": "249€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/flashforge-adventurer-5m-imprimante-3d-220x220x220mm-3483461?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=flashforge-adventurer-5m-imprimante-3d-220x220x220mm-3483461",
-   "posted_at": "2026-12-11T08:28:19+00:00"
-  },
-  {
-   "title": "Souris filaire Logitech G G203 Lightsync - Éclairage RVB Personnalisable, 6 Boutons Programmables, 8000 PPP, Noir",
-   "price_raw": "18,59€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/logitech-g-g203-lightsync-souris-gaming-avec-eclairage-rvb-personnalisable-6-boutons-programmables-capteur-niveau-gaming-8-000-pppnoire-3483402?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=logitech-g-g203-lightsync-souris-gaming-avec-eclairage-rvb-personnalisable-6-boutons-programmables-capteur-niveau-gaming-8-000-pppnoire-3483402",
-   "posted_at": "2026-12-11T07:35:56+00:00"
-  },
-  {
-   "title": "Routeur Wi-Fi 7 TP-Link Archer BE3600 - bi-bande 3.6 Gbit/s, 2 ports 2.5G, USB 3.0, 4 antennes, EasyMesh, HomeShield (vendeur tiers)",
-   "price_raw": "69,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/routeur-wi-fi-7-tp-link-archer-be3600-bi-bande-36-gbits-2-ports-25g-usb-30-4-antennes-easymesh-homeshield-vendeur-tiers-3483401?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=routeur-wi-fi-7-tp-link-archer-be3600-bi-bande-36-gbits-2-ports-25g-usb-30-4-antennes-easymesh-homeshield-vendeur-tiers-3483401",
-   "posted_at": "2026-12-11T07:24:58+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1641,
-  "models_with_reference": 68
+  "listings_seen": 1639,
+  "models_with_reference": 67
  }
 }
