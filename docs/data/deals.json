@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T09:08:00Z",
+ "generated_at": "2026-12-12T09:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 343,
-   "last_ok": "2026-12-12T09:08:00.674742+00:00"
+   "last_ok": "2026-12-12T09:38:00.683584+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 376,
-   "last_ok": "2026-12-12T09:08:00.674742+00:00"
+   "last_ok": "2026-12-12T09:38:00.683584+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 9,
-   "last_ok": "2026-12-12T09:08:00.674742+00:00"
+   "items": 80,
+   "last_ok": "2026-12-12T09:38:00.683584+00:00"
   }
  },
  "watchlist": [
@@ -296,23 +296,6 @@
    "posted_at": "2026-12-09T11:46:27+00:00"
   },
   {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 69.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 69.99,
-   "median_eur": 95.64,
-   "discount_pct": 26.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-03T08:24:17+00:00"
-  },
-  {
    "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
    "model": "RAM:DDR5-32Go-6000",
    "category": "RAM",
@@ -413,6 +396,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-koorui-g2721e-27-dalle-ips-qhd-2560-x-1440-320-hz-1-ms-adaptive-sync-hdr-pied-reglable-en-hauteur-vendeur-darty-3479723",
    "posted_at": "2026-12-06T17:57:59+00:00"
+  },
+  {
+   "title": "Samsung 8Go DDR4 2666MHz PC4-21300 RAM M378A1K43CB2-CTD DIMM PC Bureau",
+   "model": "RAM:DDR4-8Go-2666",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 5.2,
+   "effective_eur": 26.7,
+   "median_eur": 34.96,
+   "discount_pct": 23.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · imaaiss7 (100,0 %, 55 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840213695626?_skw=ddr4&hash=itemc3a0a38c8a:g:deYAAeSwQ9prHL8n",
+   "posted_at": "2026-12-12T03:30:50+00:00"
   },
   {
    "title": "MSI B360M MORTAR",
@@ -519,6 +519,20 @@
  ],
  "unclassified": [
   {
+   "title": "Imprimante 3D Bambu Lab P2S + AMS 2 Pro Combo",
+   "price_raw": "599€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/imprimante-3d-bambu-lab-p2s-ams-2-pro-combo-3484236?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-3d-bambu-lab-p2s-ams-2-pro-combo-3484236",
+   "posted_at": "2026-12-12T09:36:04+00:00"
+  },
+  {
+   "title": "Logitech sans fil MX Master 4 + Tapis de souris Logitech Mouse Pad Studio (via 15€ d'odr)",
+   "price_raw": "66,02€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/logitech-sans-fil-mx-master-4-tapis-de-souris-logitech-mouse-pad-studio-via-15eur-dodr-3484212?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=logitech-sans-fil-mx-master-4-tapis-de-souris-logitech-mouse-pad-studio-via-15eur-dodr-3484212",
+   "posted_at": "2026-12-12T09:10:55+00:00"
+  },
+  {
    "title": "PC Portable 16\" Gigabyte Gaming A16 PRO DXHG4DECC4SH - IPS WQXGA 165Hz, I7 240H, 32 Go Ram, 1 To SSD, RTX 5070 Ti, Win 11, QWERTZ",
    "price_raw": "2 015,80€",
    "source": "dealabs",
@@ -561,11 +575,25 @@
    "posted_at": "2026-12-12T06:16:46+00:00"
   },
   {
+   "title": "Processeurs Intel nombreuses références disponibles",
+   "price_raw": "15.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/277315036703?_skw=processeur&hash=item409143a61f:g:Ut4AAeSwpTFolcj1",
+   "posted_at": "2025-08-08T15:07:34+00:00"
+  },
+  {
    "title": "AOC, Écran PC 34\" UltraWide Quad HD LED, Noir, CU34E4CW",
    "price_raw": "323.98 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860032461353?_skw=%C3%A9cran+pc&hash=itemc83dedea29:g:isIAAeSwh9lq4I~j",
    "posted_at": "2026-10-11T09:16:27+00:00"
+  },
+  {
+   "title": "Ramaxel 8Go DDR4 DIMM PC4-2666V 1Rx8 RMUA5110KD78HAE",
+   "price_raw": "21.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840213701149?_skw=ddr4&hash=itemc3a0a3a21d:g:XLkAAeSwxhprHMAQ",
+   "posted_at": "2026-12-12T03:34:02+00:00"
   },
   {
    "title": "Souris sans fil Logitech MX Master 4 for Mac - Bluetooth, Noir (via 15€ d'ODR)",
@@ -778,20 +806,6 @@
    "posted_at": "2026-12-11T09:21:17+00:00"
   },
   {
-   "title": "FRACTAL DESIGN Define R5 Noir Boitier PC Moyen Tour - Format ATX (FD-CA-DEF-R5-B",
-   "price_raw": "191.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/175764706825?_skw=boitier+pc&hash=item28ec649609:g:5S8AAeSweilrG8wV",
-   "posted_at": "2023-06-09T14:13:23+00:00"
-  },
-  {
-   "title": "FRACTAL DESIGN Core 1000 Noir Boitier PC Mini Tour USB 3.0 Format Micro-ATX (FD-",
-   "price_raw": "67.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/175256945596?_skw=boitier+pc&hash=item28ce20c3bc:g:zmwAAeSw50trG8oU",
-   "posted_at": "2022-04-25T18:58:09+00:00"
-  },
-  {
    "title": "Station d'accueil Orico Thunderbolt 5 avec boitier SSD M.2 NVMe (vendeur tiers - Via remise panier)",
    "price_raw": "273,69€",
    "source": "dealabs",
@@ -853,24 +867,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ampoule-led-connectee-tp-link-tapo-l530e-multicolore-culot-e27-3483321?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ampoule-led-connectee-tp-link-tapo-l530e-multicolore-culot-e27-3483321",
    "posted_at": "2026-12-11T01:42:51+00:00"
-  },
-  {
-   "title": "Boitier PC NZXT H9 Flow",
-   "price_raw": "99,90€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/nzxt-h9-flow-3483303?utm_source=rss&utm_medium=rss&utm_campaign=group-boitiers-pc&utm_content=nzxt-h9-flow-3483303",
-   "posted_at": "2026-12-10T23:55:43+00:00"
-  },
-  {
-   "title": "Souris sans fil gaming Cherry XTRFY M64, 2,4 GHz - Bleue",
-   "price_raw": "19,90€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-gaming-cherry-xtrfy-m64-24-ghz-bleue-3483229?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-gaming-cherry-xtrfy-m64-24-ghz-bleue-3483229",
-   "posted_at": "2026-12-10T21:31:04+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1638,
-  "models_with_reference": 73
+  "listings_seen": 1636,
+  "models_with_reference": 75
  }
 }
