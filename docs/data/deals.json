@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T18:08:00Z",
+ "generated_at": "2026-12-12T18:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-12T18:08:00.668012+00:00"
+   "last_ok": "2026-12-12T18:38:00.686355+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 379,
-   "last_ok": "2026-12-12T18:08:00.668012+00:00"
+   "items": 377,
+   "last_ok": "2026-12-12T18:38:00.686355+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-12T18:08:00.668012+00:00"
+   "items": 80,
+   "last_ok": "2026-12-12T18:38:00.686355+00:00"
   }
  },
  "watchlist": [
@@ -40,23 +40,6 @@
   }
  ],
  "opportunities": [
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 29.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 29.99,
-   "median_eur": 95.64,
-   "discount_pct": 68.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
-  },
   {
    "title": "Carte mère Gigabyte H810M H - Micro-ATX, Chipset Intel H810, DDR5",
    "model": "MB:H810",
@@ -160,23 +143,6 @@
    "posted_at": "2026-12-01T16:50:29+00:00"
   },
   {
-   "title": "[Via Scalapay] SSD interne 1 To CUSU CV3500Q - M.2 2280 NVMe PCIe 3.0 x4",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 105.69,
-   "shipping_eur": null,
-   "effective_eur": 105.69,
-   "median_eur": 150.99,
-   "discount_pct": 30.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "AliExpress",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/via-scalapay-ssd-interne-1-to-cusu-cv3500q-m2-2280-nvme-pcie-30-x4-3480001?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=via-scalapay-ssd-interne-1-to-cusu-cv3500q-m2-2280-nvme-pcie-30-x4-3480001",
-   "posted_at": "2026-12-07T07:29:46+00:00"
-  },
-  {
    "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
    "model": "SSD:NVMe-256Go",
    "category": "SSD",
@@ -209,6 +175,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/lexar-ddr5-memoire-16go-1x16go-udimm-5600mhz-cl46-3482209?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=lexar-ddr5-memoire-16go-1x16go-udimm-5600mhz-cl46-3482209",
    "posted_at": "2026-12-09T17:50:28+00:00"
+  },
+  {
+   "title": "[Via Scalapay] SSD interne 1 To CUSU CV3500Q - M.2 2280 NVMe PCIe 3.0 x4",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 105.69,
+   "shipping_eur": null,
+   "effective_eur": 105.69,
+   "median_eur": 149.99,
+   "discount_pct": 29.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "AliExpress",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/via-scalapay-ssd-interne-1-to-cusu-cv3500q-m2-2280-nvme-pcie-30-x4-3480001?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=via-scalapay-ssd-interne-1-to-cusu-cv3500q-m2-2280-nvme-pcie-30-x4-3480001",
+   "posted_at": "2026-12-07T07:29:46+00:00"
   },
   {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
@@ -303,31 +286,14 @@
    "price_eur": 111.01,
    "shipping_eur": null,
    "effective_eur": 111.01,
-   "median_eur": 150.99,
-   "discount_pct": 26.5,
+   "median_eur": 149.99,
+   "discount_pct": 26.0,
    "target_hit": false,
    "suspect": false,
    "merchant": "AliExpress",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-interne-1-to-netac-nv3000-m2-2280-nvme-pcie-30-x4-jusqua-3100-mos-dissipateur-graphene-3480160?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=ssd-interne-1-to-netac-nv3000-m2-2280-nvme-pcie-30-x4-jusqua-3100-mos-dissipateur-graphene-3480160",
    "posted_at": "2026-12-07T09:52:59+00:00"
-  },
-  {
-   "title": "SSD interne M2 NVMe Ediloca - 1 To Gen3 (Vendeur Tiers)",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 113.89,
-   "shipping_eur": null,
-   "effective_eur": 113.89,
-   "median_eur": 150.99,
-   "discount_pct": 24.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon.de",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ssd-interne-m2-nvme-ediloca-1-to-gen3-3483615?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=ssd-interne-m2-nvme-ediloca-1-to-gen3-3483615",
-   "posted_at": "2026-12-11T11:32:41+00:00"
   },
   {
    "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
@@ -345,6 +311,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-graphique-inno3d-geforce-rtx-5060-ti-twin-x2-8gb-3481264?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-graphiques&utm_content=carte-graphique-inno3d-geforce-rtx-5060-ti-twin-x2-8gb-3481264",
    "posted_at": "2026-12-08T15:45:35+00:00"
+  },
+  {
+   "title": "SSD interne M2 NVMe Ediloca - 1 To Gen3 (Vendeur Tiers)",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 113.89,
+   "shipping_eur": null,
+   "effective_eur": 113.89,
+   "median_eur": 149.99,
+   "discount_pct": 24.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Amazon.de",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ssd-interne-m2-nvme-ediloca-1-to-gen3-3483615?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=ssd-interne-m2-nvme-ediloca-1-to-gen3-3483615",
+   "posted_at": "2026-12-11T11:32:41+00:00"
   },
   {
    "title": "SSD interne 2.5\" PNY CS900 - 500 Go",
@@ -428,7 +411,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 135 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lSHznvo2iBhxglWD%2FKbpyWC6bLhcWWi32%2B%2BcrHv0MRCbWehJJxmzmzNjWmCvnMto8qL4r%2B86SUCN1J7ZkC7dLkC8jkUmp71NTPj6CSozJwOQvlVHNrS2NfUmnetQ66vZ%2FstrQni3fAbkmA5P9qoxewF2E8y5zE5jcf%2BGX6evq50izvq0OZqkQkcXydQh8%2BGuMtlaTtwmTLTT0HRysjDE3cu%2BRvsHbzcFqKKvVLvno2pPZId6OvGnKR9OisoALkH3u7QqRf0%2FZtM%2B4IY8TQAvgt",
+   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lSHznvo2iBhxglWD%2FKbpyWC6bLhcWWi32%2B%2BcrHv0MRCbWehJJxmzmzNjWmCvnMto8qL4r%2B86SUCN1J7ZkC7dLkC8jkUmp71NTPj6CSozJwOQvlVHNrS2NfUmnetQ66vZ9DTBSXASqt7K3YeJ8YjD1QbiTUzZU6oZl7cGy2oOtFghcowA3pesDHvHHoVHn4Cu3f%2FWuNKksojP11nwV3GvDfcJQy2%2Fkfz8FK3mOqqwd5l5osbf%2BJh5%2BLcOG9mXQ%2BsPVw8Nas3MtjxemzNqyCTKQb",
    "posted_at": "2026-12-12T13:37:37+00:00"
   },
   {
@@ -485,7 +468,21 @@
  ],
  "unclassified": [
   {
-   "title": "Tablette Honor MagicPad 4 - 12/256Go OLED 165Hz + clavier et stylet offerts",
+   "title": "MSI MPG GUNGNIR 300R AIRFLOW WHITE - BOITIER PC MID-TOWER - USB TYPE-C (20Gb/s)",
+   "price_raw": "139.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/326889617199?_skw=boitier+pc&hash=item4c1c23b72f:g:~r8AAeSwkD9pKea-&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l2CG6qFAQtNX9gEM%2F43zYg6%2FFpNz1QxsmMx4rBH0GZNjBCocGSv7EChRVjpZWtsEIlcWgM9Ua4PoxMFLVy7jRO1g0AFkENTisryB99Dk12U3gae8yPxiiOc9HSujDdoegv1d6UcyUkUKhInZU7v4KwD49C%2F%2B3c0ZUboC1MdsLg8Pa%2BKEMihbC9wrVnngl52l18%2FBPX0IjRhfsPM%2BtWbnHgxHAYJf4vFdreAITL1nLMahFUCSQHqpveraRBB1kd9C2b--8TloH2Bs6wu%2BAYT3hg8TT3DWlojGk%2Bf6ZDFVkHjw%3D%3D",
+   "posted_at": "2025-11-28T18:20:31+00:00"
+  },
+  {
+   "title": "Pack Gaming SteelSeries : Clavier Apex Pro Mini AZERTY + Souris Rival 3 Wireless",
+   "price_raw": "135.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960304309372?_skw=clavier&hash=itemdf9698e47c:g:OFsAAeSwG8lrHZHV",
+   "posted_at": "2026-12-12T18:31:16+00:00"
+  },
+  {
+   "title": "Tablette 12,3\" Honor Magic Pad 4 - RAM 8 Go, 256 Go, avec Clavier Honor Smart Keyboard & Stylet Honor Magic Pencil 4s",
    "price_raw": "539,91€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tablette-honor-magicpad-4-12go256go-oled-165hz-clavier-et-stylet-offerts-53991eur-3484519?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-honor-magicpad-4-12go256go-oled-165hz-clavier-et-stylet-offerts-53991eur-3484519",
@@ -819,24 +816,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-externe-portable-lenovo-ps6s-1-to-usb-c-31-gen-2-550-mos-boitier-metal-3483661?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ssd-externe-portable-lenovo-ps6s-1-to-usb-c-31-gen-2-550-mos-boitier-metal-3483661",
    "posted_at": "2026-12-11T12:27:05+00:00"
-  },
-  {
-   "title": "Station d'Accueil Rétro Wokyis M5 - pour Mac Mini M4, M5 & M6 (Vendeur Tiers)",
-   "price_raw": "108,29€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/station-daccueil-retro-pour-mac-mini-m4m5m6-3483656?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=station-daccueil-retro-pour-mac-mini-m4m5m6-3483656",
-   "posted_at": "2026-12-11T12:22:06+00:00"
-  },
-  {
-   "title": "Reconditionné : PC portable hybride 13,3\" HP EliteBook X360 1030 G8 - FHD tactile, i7-1165G7 2,8 GHz, 16 Go RAM, 256 Go SSD, W.11 (Correct)",
-   "price_raw": "399€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/reconditionne-pc-portable-hybride-133-hp-elitebook-x360-1030-g8-fhd-tactile-i7-1165g7-28-ghz-16-go-ram-256-go-ssd-w11-correct-3483654?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=reconditionne-pc-portable-hybride-133-hp-elitebook-x360-1030-g8-fhd-tactile-i7-1165g7-28-ghz-16-go-ram-256-go-ssd-w11-correct-3483654",
-   "posted_at": "2026-12-11T12:21:52+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1659,
-  "models_with_reference": 71
+  "listings_seen": 1661,
+  "models_with_reference": 70
  }
 }
