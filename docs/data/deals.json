@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T14:38:00Z",
+ "generated_at": "2026-12-12T15:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-12T14:38:00.619051+00:00"
+   "last_ok": "2026-12-12T15:08:00.684922+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 372,
-   "last_ok": "2026-12-12T14:38:00.619051+00:00"
+   "items": 382,
+   "last_ok": "2026-12-12T15:08:00.684922+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 44,
-   "last_ok": "2026-12-12T14:38:00.619051+00:00"
+   "items": 80,
+   "last_ok": "2026-12-12T15:08:00.684922+00:00"
   }
  },
  "watchlist": [
@@ -409,9 +409,9 @@
    "discount_pct": 18.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 134 avis)",
+   "merchant": "eBay · letresup (100,0 %, 135 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lSHznvo2iBhxglWD%2FKbpyWC6bLhcWWi32%2B%2BcrHv0MRCbWehJJxmzmzNjWmCvnMto8qL4r%2B86SUCN1J7ZkC7dLkC8jkUmp71NTPj6CSozJwOQvlVHNrS2NfUmnetQ66vZ%2BXul2ZXpLXEki0F%2FdNvnJkMXST0cjAxw%2FGBLVhuEhLz8sfvVjickOfTw0Qim5u0O6ZvTrF1qbFPgzJRXw7WIY8MNJe4jUIbZS8Xk3b1HPxn72dqWqOi158keV05FbgW%2BS%2FPnzYpMHADIKedg5yDliX",
+   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lSHznvo2iBhxglWD%2FKbpyWC6bLhcWWi32%2B%2BcrHv0MRCbWehJJxmzmzNjWmCvnMto8qL4r%2B86SUCN1J7ZkC7dLkC8jkUmp71NTPj6CSozJwOQvlVHNrS2NfUmnetQ66vZ%2Bd4Xj%2FtwKjf8NAVFoXGswZC0qJlu5530jHd6pkWc47xftUDVB5roi%2FruEMLzg0FnNg8w%2B1NlzbbX0unIrnE7n9gE4%2FJzBrJITgkvJ2Ex7xbM40KybxHAoZLCdm3VHZSIs2EqLHCCEPP7IRDnpdyLPO",
    "posted_at": "2026-12-12T13:37:37+00:00"
   },
   {
@@ -426,7 +426,7 @@
    "discount_pct": 18.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 134 avis)",
+   "merchant": "eBay · letresup (100,0 %, 135 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
@@ -468,18 +468,32 @@
  ],
  "unclassified": [
   {
+   "title": ".Carte Graphique Gtx 950 MSI Dual Fan 6xpin Ok",
+   "price_raw": "75.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168922659947?_skw=carte+graphique&hash=item2754933c6b:g:OW0AAeSwy-xrHVy5",
+   "posted_at": "2026-12-12T14:42:47+00:00"
+  },
+  {
+   "title": "PNY Quadro P1000 4Go GDDR5 Carte Graphique Low Profile",
+   "price_raw": "68.30 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801035129156?_skw=carte+graphique&hash=itemba816a1144:g:zZwAAeSwNrZpF3Xs",
+   "posted_at": "2026-12-12T14:49:07+00:00"
+  },
+  {
+   "title": "Carte mère Wincor Nixdorf 1750132357 1750120367 POS + Intel Celeron M 370",
+   "price_raw": "29.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287795128045?_skw=carte+m%C3%A8re&hash=item4301ed26ed:g:WwUAAeSw~htrHVEc&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lBD1jhSDkKum5FlLwHsGEry0ZPeyQvILtuWfKZixLMHgpsJHNdWT%2BLW7PaR%2FTaHgiJZ8dT2nkjx6jk9Z20%2BGT4zCnZZFOak7RUG8emrZ58L2%2F4GWZnMWufimqj7U5eg%2B4C4Mzrc6xgoSv%2F3n8RLdoGNhNCUT642zGLMtnLFJPpYxnrGHHMTI9B9N3qaUXozdbyiQaqmuCBCB23m9%2Bt4TXmD7S8IQxVyinsWoHqsbVwELXNlvPhCMM0EEa5EMXSCjH4XVLXPvhjiqDHUweOBVq8Ia1HXbUzhkzJNFX3PLKj5g%3D%3D",
+   "posted_at": "2026-12-12T13:52:30+00:00"
+  },
+  {
    "title": "SK Hynix RAM 1x16GB 2Rx2 PC4 - 2666V - SE1 - 11",
    "price_raw": "167.10 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/128247598753?_skw=ddr4&hash=item1ddc270ea1:g:CkoAAeSwy2BrHVeA",
    "posted_at": "2026-12-12T14:23:46+00:00"
-  },
-  {
-   "title": "Carte-mère Biostar A520MHP en AM4",
-   "price_raw": "51.66 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6",
-   "posted_at": "2026-12-12T14:06:56+00:00"
   },
   {
    "title": "Tablette Apple 11\" Ipad air - 512 Go, lumière stellaire",
@@ -520,7 +534,7 @@
    "title": "Intel Processeur i5 - 9400F CFL GT0 Lga1151(2.9GHz/9M)(Bx80684I59400F) *0354",
    "price_raw": "77.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237239292966?_skw=processeur&hash=item373c905426:g:hLUAAeSwQlhrG5nF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lD%2BQbNKYOMZPYccYxsrgwltbJRv8olRTAJ1KgICQPZpr8P5USXgYfRu6LraywmhohIujvXKRZxuSJqIBxFWYe%2F0K9Jgn7A3jusA5DOPQngukbCxv0uRsytpvKCmZjOSmtILDLs0wgRgYm1clVEZTVcRCQ1XWFdN9jTIGPkAbNIiiqn%2BSoxHKtmm7NMhg2Ftid%2FxRXzVMTNuvun92SZ39xvVMTbsvsaBAfpHrdn9AcmD0IdyVzHIZJsvWa2nU0XDNSZmbZrUOkZjWEBrrwH96gl%2BmzVpBurOva7vZso%2BiquxQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/237239292966?_skw=processeur&hash=item373c905426:g:hLUAAeSwQlhrG5nF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lD%2BQbNKYOMZPYccYxsrgwltbJRv8olRTAJ1KgICQPZpr8P5USXgYfRu6LraywmhohIujvXKRZxuSJqIBxFWYe%2F0K9Jgn7A3jusA5DOPQngukbCxv0uRsytpvKCmZjOSmvPlqyPNjqMdCF1k6%2B5ekFbsuO9imKTvzqaQFNPgzK%2BTsGVcm%2FxFUzb1cEhxbJzeRtbQGS0mo386ubSZgIV7CeeD2JdqgJhljGc2Nc%2FR8NApSNbUzEsF6c%2FtKSuTsYIGGmc4f%2FP%2BuH7wdtjFImYg%2B%2F0Osc6VzqVb9jgD7Cyup94Nw%3D%3D",
    "posted_at": "2026-12-10T06:48:44+00:00"
   },
   {
@@ -599,6 +613,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960302623642?_skw=ddr4&hash=itemdf967f2b9a:g:vXcAAeSwpJBrGUJ-",
    "posted_at": "2026-12-12T09:54:01+00:00"
+  },
+  {
+   "title": "SK hynix 8 Go DDR4 SDRAM SO-DIMM PC4-3200AA HMA81GS6DJR8N-XN",
+   "price_raw": "30.28 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206764874775?_skw=ddr4&hash=item3024259c17:g:M~kAAeSwSaBrHRoY",
+   "posted_at": "2026-12-12T09:57:12+00:00"
   },
   {
    "title": "Imprimante 3D Bambu Lab P2S + AMS 2 Pro Combo",
@@ -795,31 +816,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/station-daccueil-retro-pour-mac-mini-m4m5m6-3483656?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=station-daccueil-retro-pour-mac-mini-m4m5m6-3483656",
    "posted_at": "2026-12-11T12:22:06+00:00"
-  },
-  {
-   "title": "Reconditionné : PC portable hybride 13,3\" HP EliteBook X360 1030 G8 - FHD tactile, i7-1165G7 2,8 GHz, 16 Go RAM, 256 Go SSD, W.11 (Correct)",
-   "price_raw": "399€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/reconditionne-pc-portable-hybride-133-hp-elitebook-x360-1030-g8-fhd-tactile-i7-1165g7-28-ghz-16-go-ram-256-go-ssd-w11-correct-3483654?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=reconditionne-pc-portable-hybride-133-hp-elitebook-x360-1030-g8-fhd-tactile-i7-1165g7-28-ghz-16-go-ram-256-go-ssd-w11-correct-3483654",
-   "posted_at": "2026-12-11T12:21:52+00:00"
-  },
-  {
-   "title": "ASUS P5E3 WS Professionnal",
-   "price_raw": "83.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138000409168?_skw=carte+m%C3%A8re&hash=item2021772250:g:ILcAAeSwpTFrG-jb",
-   "posted_at": "2026-12-11T12:24:03+00:00"
-  },
-  {
-   "title": "Imprimante Canon multifonctions Pixma TS4150i",
-   "price_raw": "54,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/canon-imprimante-multifonctions-pixma-ts4150i-3483601?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=canon-imprimante-multifonctions-pixma-ts4150i-3483601",
-   "posted_at": "2026-12-11T11:13:20+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1650,
-  "models_with_reference": 69
+  "listings_seen": 1657,
+  "models_with_reference": 70
  }
 }
