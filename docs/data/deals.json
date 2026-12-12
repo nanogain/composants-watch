@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T22:08:00Z",
+ "generated_at": "2026-12-12T22:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 341,
-   "last_ok": "2026-12-12T22:08:00.670815+00:00"
+   "last_ok": "2026-12-12T22:38:00.678843+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 371,
-   "last_ok": "2026-12-12T22:08:00.670815+00:00"
+   "items": 374,
+   "last_ok": "2026-12-12T22:38:00.678843+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
    "items": 80,
-   "last_ok": "2026-12-12T22:08:00.670815+00:00"
+   "last_ok": "2026-12-12T22:38:00.678843+00:00"
   }
  },
  "watchlist": [
@@ -411,7 +411,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 135 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lSHznvo2iBhxglWD%2FKbpyWC6bLhcWWi32%2B%2BcrHv0MRCbWehJJxmzmzNjWmCvnMto8qL4r%2B86SUCN1J7ZkC7dLkC8jkUmp71NTPj6CSozJwOQvlVHNrS2NfUmnetQ66vZ%2F8Ji0p6IfShUA9ZdjjIbuEjxDX5YJHvmG2R5fzTx%2BhVUaGwmL83zw7a8%2FibzCT%2BcS19oF%2BE05pRtACpOeP3Cjc9a7f%2BgmWTllsRVN%2FVKpONL%2BdaRPKec%2Bzu%2FQ1BlrHgZcoP4%2FjDMh03aqDCuLuCXhO",
+   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lSHznvo2iBhxglWD%2FKbpyWC6bLhcWWi32%2B%2BcrHv0MRCbWehJJxmzmzNjWmCvnMto8qL4r%2B86SUCN1J7ZkC7dLkC8jkUmp71NTPj6CSozJwOQvlVHNrS2NfUmnetQ66vZ9d%2FoMUcDlXy0WZa4eRiaRVFDulgkkcgbkt1NDuuuMrHuBnv%2BCC5txlV3Oeqyofk9nthZnKlp%2FJelIHZDgmsjyT7hOR9%2FHSP4jlTV1pvfOIW1soaDxFW7yqPbRK0aX760hvjHwOwZqvf5ibTcKOlMvW",
    "posted_at": "2026-12-12T13:37:37+00:00"
   },
   {
@@ -468,6 +468,27 @@
  ],
  "unclassified": [
   {
+   "title": "PC Portable 15,6\" HP 15-fc1000nfx - FHD, Ryzen 3 7320U, RAM 8Go, Stockage 512Go SSD, AZERTY, sans OS",
+   "price_raw": "374,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-156-hp-15-fc1000nfx-fhd-ryzen-3-7320u-ram-8go-stockage-512go-ssd-azerty-sans-os-3484720?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-156-hp-15-fc1000nfx-fhd-ryzen-3-7320u-ram-8go-stockage-512go-ssd-azerty-sans-os-3484720",
+   "posted_at": "2026-12-12T22:10:22+00:00"
+  },
+  {
+   "title": "Processeurs Intel nombreuses références disponibles",
+   "price_raw": "45.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/277315036703?_skw=processeur&hash=item409143a61f:g:Ut4AAeSwpTFolcj1",
+   "posted_at": "2025-08-08T15:07:34+00:00"
+  },
+  {
+   "title": "TUF Gaming VG249QM1A - Ecran PC Gamer Esport 23,8 FHD - Dalle IPS - 270Hz - 1ms",
+   "price_raw": "154.65 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820470148281?_skw=%C3%A9cran+pc&hash=itembf07d4ecb9:g:~RcAAeSwTbhrHO2M",
+   "posted_at": "2026-12-12T06:45:29+00:00"
+  },
+  {
    "title": "PC Portable 14\" Lenovo IdeaPad Slim 3 - Core 3, 8 Go Ram, 256 Go SSD",
    "price_raw": "429,99€",
    "source": "dealabs",
@@ -478,7 +499,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsQPhwluHRdFiKyhwHTjLEZqUqV3jiofBZex7ym%2BcTXZVe3KASpSzwZ0QN3fkWdevEWSFR3KzTM0dj5KQusbQcfNHkb3ATnKaNegUPgX9DtIiN8si%2BWxJSYqy5%2FLNc%2BUSkWoXtEeoGyC9lcHwYXwd0xQteDVIT5z3O%2FLJz23iim8ow%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsSBkP970junbWg5kvH1QkTDk80L4rPrR6CUuqlPl31D%2FC5UKB8MtEZ66rha7E122eSIxocPaGVmuHWmdcYYh53%2FONJhCLTnWeNA%2FQdVltd6X8NRUcFJVZs4iW54P5fSueuaZGJi4vSRNn1G7RzAEM29bNgud7e8tqnNEX4dQW6VLA%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -496,17 +517,10 @@
    "posted_at": "2026-12-12T18:56:54+00:00"
   },
   {
-   "title": "RAM Kingston 32 Go DDR4 3200 SO-DIMM PC portable KCP432SD8/32 CL22 2Rx8",
-   "price_raw": "185.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840215367482?_skw=ddr4&hash=itemc3a0bd0f3a:g:IPgAAeSw1ahrHYxn",
-   "posted_at": "2026-12-12T18:55:10+00:00"
-  },
-  {
    "title": "MSI MPG GUNGNIR 300R AIRFLOW WHITE - BOITIER PC MID-TOWER - USB TYPE-C (20Gb/s)",
    "price_raw": "139.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/326889617199?_skw=boitier+pc&hash=item4c1c23b72f:g:~r8AAeSwkD9pKea-&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l2CG6qFAQtNX9gEM%2F43zYg6%2FFpNz1QxsmMx4rBH0GZNjBCocGSv7EChRVjpZWtsEIlcWgM9Ua4PoxMFLVy7jRO1g0AFkENTisryB99Dk12U3gae8yPxiiOc9HSujDdoeg3sAc%2Bzr4IK2Exj70AMM1cV9w1DcSMVyudi5YNOSS%2FvKxM5QkFuoZ7tfY10oTkOw8TcyUbb4nLqTJB4ffl2b1xNTQkHAIzMwtWtAyrNKafjtqbM3p%2B4xtQv71D041zmS1g6Hez8R4NXNiVKLK0OOa6EbIVf12G030ZUKIvd2wK5A%3D%3D",
+   "url": "https://www.ebay.fr/itm/326889617199?_skw=boitier+pc&hash=item4c1c23b72f:g:~r8AAeSwkD9pKea-&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l2CG6qFAQtNX9gEM%2F43zYg6%2FFpNz1QxsmMx4rBH0GZNjBCocGSv7EChRVjpZWtsEIlcWgM9Ua4PoxMFLVy7jRO1g0AFkENTisryB99Dk12U3gae8yPxiiOc9HSujDdoejWnWUPTaKW0HdW1AJoy4aUjixfyKlv%2BEoAj%2FIVwo4dBaeQ03YuXNFHnJ0Ppka5i3CSiI8Y2UqwsfdmZ4R789jPuotIKbLRWUKfeGqQompgxIFPl161TCh4Gy%2B3I%2BrcW3DzFlSupeQZJRrL7pCav%2F%2BPQk54PqivqZjDYMzFCAB8eg%3D%3D",
    "posted_at": "2025-11-28T18:20:31+00:00"
   },
   {
@@ -562,7 +576,7 @@
    "title": "Carte-mère Biostar A520MHP en AM4",
    "price_raw": "51.66 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33c9kJy5h9aUWqxWCNKVzcG4T%2BN%2BxN6FyDYj8jLL7ZceRU7cqOba0EUxe%2BHag6F1Njw6AKq1HRHjONrqbT8hboy7IgtuiHwtsm42BZvjQToegzt8hLfqmt%2BGSZFm2Iv0lUI6hChqJ3gqW9UIEoi580JP0oXhJgH%2BSHyPPjKwGX6UJQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33cLSkf5KOySKPN7KlzC9PqbcFCpNbp9L2gIzInS4pBMom13o49kAssPjy7YBSnhmJveq4ix20lAkEcK1B49wNT4xqyfXWZZe7lZYV%2BlrIHSYvfODmTnKJacSw5MlcoKdMGOrlTjWORyWuHWwHE%2BN0x17v7UfWGIsikMaBo8nPA2%2Fw%3D%3D",
    "posted_at": "2026-12-12T14:06:56+00:00"
   },
   {
@@ -802,24 +816,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-16-hp-omnibook-3-16-bu0022nfx-wuxga-ips-core-5-120u-8-go-ram-512-go-ssd-windows-11-azerty-3483743?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-16-hp-omnibook-3-16-bu0022nfx-wuxga-ips-core-5-120u-8-go-ram-512-go-ssd-windows-11-azerty-3483743",
    "posted_at": "2026-12-11T14:21:50+00:00"
-  },
-  {
-   "title": "[Carte Club ou PASS] PC Portable 13\" Apple MacBook Neo - CPU 6, GPU 5, 8 Go, 256 Go (+20 bon d'achat de 10€ pendant 20 mois)",
-   "price_raw": "799€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/carte-club-ou-pass-200-eur-en-bons-dachat-carrefour-10-eurmois-pendant-20-mois-pour-lachat-dun-apple-macbook-neo-13-4-coloris-3483730?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=carte-club-ou-pass-200-eur-en-bons-dachat-carrefour-10-eurmois-pendant-20-mois-pour-lachat-dun-apple-macbook-neo-13-4-coloris-3483730",
-   "posted_at": "2026-12-11T14:12:02+00:00"
-  },
-  {
-   "title": "PC portable 14\" ASUS ZenBook 14 UX3480 - OLED, Snapdragon X, 8 Go RAM, 512 Go SSD, Windows 11",
-   "price_raw": "599,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-14-asus-zenbook-14-ux3480-oled-snapdragon-x-8-go-ram-512-go-ssd-windows-11-3483703?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-14-asus-zenbook-14-ux3480-oled-snapdragon-x-8-go-ram-512-go-ssd-windows-11-3483703",
-   "posted_at": "2026-12-11T13:23:21+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1654,
-  "models_with_reference": 70
+  "listings_seen": 1659,
+  "models_with_reference": 72
  }
 }
