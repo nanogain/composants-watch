@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T02:08:00Z",
+ "generated_at": "2026-12-12T02:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 344,
-   "last_ok": "2026-12-12T02:08:00.672494+00:00"
+   "last_ok": "2026-12-12T02:38:00.677429+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 384,
-   "last_ok": "2026-12-12T02:08:00.672494+00:00"
+   "items": 381,
+   "last_ok": "2026-12-12T02:38:00.677429+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-12T02:08:00.672494+00:00"
+   "items": 7,
+   "last_ok": "2026-12-12T02:38:00.677429+00:00"
   }
  },
  "watchlist": [
@@ -330,23 +330,6 @@
    "posted_at": "2026-12-07T09:52:59+00:00"
   },
   {
-   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
-   "model": "RAM:DDR5-32Go-6000",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 369.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 369.99,
-   "median_eur": 499.99,
-   "discount_pct": 26.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · dr.click_34 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
-   "posted_at": "2026-10-14T12:03:59+00:00"
-  },
-  {
    "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
    "model": "GPU:RTX 5060 Ti",
    "category": "GPU",
@@ -546,7 +529,7 @@
    "title": "Processeur CPU Intel Core 2 Quad Q9500 SLGZ4 2.83 GHz LGA775 Quad-Core",
    "price_raw": "39.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147145276797?_skw=processeur&hash=item22428abd7d:g:R6wAAeSwK6FrHIfd&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mhxORbR7jOuJejrSnD2EJoumiYOF3XjZtHF3HRNyooQdF9QCnDq1ODz9EhxLIHmAbF2rWFYYJbtPbNGwc%2FY4YDfmvL2QTfE9YDd4skERi%2FDbs9CsvQxJGN8o2vhs3jfKIdNygZO8BvAVO2AUTcUO4dBC3i5RVznwnnFR989ZMZuT%2FDloBln1m%2FMVoeTE12Vl9Lio9n%2Fcg%2BpMm8wyOq5cUMr90a8VFizEdJFIThmoPEB9Tueb0zVKpdGanMCuLFC9kYAbNyX%2B9QjrAKghy92OVb",
+   "url": "https://www.ebay.fr/itm/147145276797?_skw=processeur&hash=item22428abd7d:g:R6wAAeSwK6FrHIfd&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mhxORbR7jOuJejrSnD2EJoumiYOF3XjZtHF3HRNyooQdF9QCnDq1ODz9EhxLIHmAbF2rWFYYJbtPbNGwc%2FY4YDfmvL2QTfE9YDd4skERi%2FDbs9CsvQxJGN8o2vhs3jfKLMJKfGYkcXbNc8gGiKsIoV7lBzWjmFJzQGLLyrVs7G8SkFmIDQwoUsuIHpR9tBesRD1PQaufwnw7%2Bn6PZNP0FvwO7mvd9OTWIc1y3JrQxs199vreMy8PlhA2vJuTGsPgeW60nlvIvkL5hcMSCzvf4f",
    "posted_at": "2026-02-09T14:17:04+00:00"
   },
   {
@@ -887,7 +870,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1655,
+  "listings_seen": 1654,
   "models_with_reference": 74
  }
 }
