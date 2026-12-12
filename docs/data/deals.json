@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T14:08:00Z",
+ "generated_at": "2026-12-12T14:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 341,
-   "last_ok": "2026-12-12T14:08:00.669883+00:00"
+   "items": 340,
+   "last_ok": "2026-12-12T14:38:00.619051+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 369,
-   "last_ok": "2026-12-12T14:08:00.669883+00:00"
+   "items": 372,
+   "last_ok": "2026-12-12T14:38:00.619051+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 8,
-   "last_ok": "2026-12-12T14:08:00.669883+00:00"
+   "items": 44,
+   "last_ok": "2026-12-12T14:38:00.619051+00:00"
   }
  },
  "watchlist": [
@@ -398,23 +398,6 @@
    "posted_at": "2026-11-22T22:16:21+00:00"
   },
   {
-   "title": "RAM SK hynix 16 Go DDR4 3200 MHz PC4-25600 UDIMM PC bureau HMAA2GU6CJR8N-XN",
-   "model": "RAM:DDR4-16Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 68.3,
-   "shipping_eur": 7.0,
-   "effective_eur": 75.3,
-   "median_eur": 95.0,
-   "discount_pct": 20.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · yann921 (100,0 %, 2 039 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/117566451281?_skw=ddr4&hash=item1b5f81ae51:g:dMEAAeSwKBNrHTaP",
-   "posted_at": "2026-12-12T12:01:01+00:00"
-  },
-  {
    "title": "1 barrette de 8go de ddr Kingston ref: KSM24RS8/8HAI PC4-19200 (DDR4-2400) DIMM ",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -428,7 +411,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 134 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lSHznvo2iBhxglWD%2FKbpyWC6bLhcWWi32%2B%2BcrHv0MRCbWehJJxmzmzNjWmCvnMto8qL4r%2B86SUCN1J7ZkC7dLkC8jkUmp71NTPj6CSozJwOQvlVHNrS2NfUmnetQ66vZ9IHPxjrPoHiGyAMtQcB%2FQD0q%2FoiVOAz2mymQ9QUnHmDTRCzCZFOYkkj0dDKPaCQIsN7%2FFh4O%2FHDMBfkjHbx3uou7j9%2BmWawh2JVQ1KFA2fOaonTfc%2FI0C3dTeHLMJALCEr4wi96hq6tNkck9XgJo40",
+   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lSHznvo2iBhxglWD%2FKbpyWC6bLhcWWi32%2B%2BcrHv0MRCbWehJJxmzmzNjWmCvnMto8qL4r%2B86SUCN1J7ZkC7dLkC8jkUmp71NTPj6CSozJwOQvlVHNrS2NfUmnetQ66vZ%2BXul2ZXpLXEki0F%2FdNvnJkMXST0cjAxw%2FGBLVhuEhLz8sfvVjickOfTw0Qim5u0O6ZvTrF1qbFPgzJRXw7WIY8MNJe4jUIbZS8Xk3b1HPxn72dqWqOi158keV05FbgW%2BS%2FPnzYpMHADIKedg5yDliX",
    "posted_at": "2026-12-12T13:37:37+00:00"
   },
   {
@@ -485,6 +468,20 @@
  ],
  "unclassified": [
   {
+   "title": "SK Hynix RAM 1x16GB 2Rx2 PC4 - 2666V - SE1 - 11",
+   "price_raw": "167.10 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/128247598753?_skw=ddr4&hash=item1ddc270ea1:g:CkoAAeSwy2BrHVeA",
+   "posted_at": "2026-12-12T14:23:46+00:00"
+  },
+  {
+   "title": "Carte-mère Biostar A520MHP en AM4",
+   "price_raw": "51.66 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6",
+   "posted_at": "2026-12-12T14:06:56+00:00"
+  },
+  {
    "title": "Tablette Apple 11\" Ipad air - 512 Go, lumière stellaire",
    "price_raw": "985,83€",
    "source": "dealabs",
@@ -523,7 +520,7 @@
    "title": "Intel Processeur i5 - 9400F CFL GT0 Lga1151(2.9GHz/9M)(Bx80684I59400F) *0354",
    "price_raw": "77.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237239292966?_skw=processeur&hash=item373c905426:g:hLUAAeSwQlhrG5nF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lD%2BQbNKYOMZPYccYxsrgwltbJRv8olRTAJ1KgICQPZpr8P5USXgYfRu6LraywmhohIujvXKRZxuSJqIBxFWYe%2F0K9Jgn7A3jusA5DOPQngukbCxv0uRsytpvKCmZjOSmvnKdFFSErQCxyqCXamexD4eOoIfq2TAeUBfNhquyeMYuwQdioDHwm7ooyjfE1gMaE1L6v2%2Bylr9eqxPWjuMzcoJf7ChoPuaYmOE6Qs0gLvopWeTsLMe7159wlY2HXSGCbCr3h%2BEpo%2FkeuZftPtds55oTxEwsUl1mmTg54V4OxTBA%3D%3D",
+   "url": "https://www.ebay.fr/itm/237239292966?_skw=processeur&hash=item373c905426:g:hLUAAeSwQlhrG5nF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lD%2BQbNKYOMZPYccYxsrgwltbJRv8olRTAJ1KgICQPZpr8P5USXgYfRu6LraywmhohIujvXKRZxuSJqIBxFWYe%2F0K9Jgn7A3jusA5DOPQngukbCxv0uRsytpvKCmZjOSmtILDLs0wgRgYm1clVEZTVcRCQ1XWFdN9jTIGPkAbNIiiqn%2BSoxHKtmm7NMhg2Ftid%2FxRXzVMTNuvun92SZ39xvVMTbsvsaBAfpHrdn9AcmD0IdyVzHIZJsvWa2nU0XDNSZmbZrUOkZjWEBrrwH96gl%2BmzVpBurOva7vZso%2BiquxQ%3D%3D",
    "posted_at": "2026-12-10T06:48:44+00:00"
   },
   {
@@ -602,13 +599,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960302623642?_skw=ddr4&hash=itemdf967f2b9a:g:vXcAAeSwpJBrGUJ-",
    "posted_at": "2026-12-12T09:54:01+00:00"
-  },
-  {
-   "title": "SK hynix 8 Go DDR4 SDRAM SO-DIMM PC4-3200AA HMA81GS6DJR8N-XN",
-   "price_raw": "30.28 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206764874775?_skw=ddr4&hash=item3024259c17:g:M~kAAeSwSaBrHRoY",
-   "posted_at": "2026-12-12T09:57:12+00:00"
   },
   {
    "title": "Imprimante 3D Bambu Lab P2S + AMS 2 Pro Combo",
@@ -826,17 +816,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/canon-imprimante-multifonctions-pixma-ts4150i-3483601?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=canon-imprimante-multifonctions-pixma-ts4150i-3483601",
    "posted_at": "2026-12-11T11:13:20+00:00"
-  },
-  {
-   "title": "Tablette 11\" Lenovo IdeaTab 128 Go + Stylet (80€ Cagnotté)",
-   "price_raw": "199€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-lenovo-ideatab-11-pouces-128-go-stylet-199eur-chez-eleclerc-carte-eleclerc-3483581?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-lenovo-ideatab-11-pouces-128-go-stylet-199eur-chez-eleclerc-carte-eleclerc-3483581",
-   "posted_at": "2026-12-11T10:49:27+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1644,
-  "models_with_reference": 68
+  "listings_seen": 1650,
+  "models_with_reference": 69
  }
 }
