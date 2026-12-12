@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T13:08:00Z",
+ "generated_at": "2026-12-12T13:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 342,
-   "last_ok": "2026-12-12T13:08:00.673223+00:00"
+   "last_ok": "2026-12-12T13:38:00.680641+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 367,
-   "last_ok": "2026-12-12T13:08:00.673223+00:00"
+   "items": 372,
+   "last_ok": "2026-12-12T13:38:00.680641+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 79,
-   "last_ok": "2026-12-12T13:08:00.673223+00:00"
+   "items": 80,
+   "last_ok": "2026-12-12T13:38:00.680641+00:00"
   }
  },
  "watchlist": [
@@ -40,23 +40,6 @@
   }
  ],
  "opportunities": [
-  {
-   "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
-   "model": "MON:27-QHD-240Hz",
-   "category": "MON",
-   "condition": "new",
-   "price_eur": 129.95,
-   "shipping_eur": null,
-   "effective_eur": 129.95,
-   "median_eur": 299.98,
-   "discount_pct": 56.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "LDLC",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/acer-27-led-nitro-gaming-3481495?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=acer-27-led-nitro-gaming-3481495",
-   "posted_at": "2026-12-08T21:42:32+00:00"
-  },
   {
    "title": "Carte mère Gigabyte H810M H - Micro-ATX, Chipset Intel H810, DDR5",
    "model": "MB:H810",
@@ -82,8 +65,8 @@
    "price_eur": 125.5,
    "shipping_eur": 2.78,
    "effective_eur": 128.28,
-   "median_eur": 248.56,
-   "discount_pct": 48.4,
+   "median_eur": 263.66,
+   "discount_pct": 51.3,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · mroaky (100,0 %, 510 avis)",
@@ -485,6 +468,20 @@
  ],
  "unclassified": [
   {
+   "title": "Tablette Apple 11\" Ipad air - 512 Go, lumière stellaire",
+   "price_raw": "985,83€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ipad-air-11-512go-lumiere-stellaire-3484401?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ipad-air-11-512go-lumiere-stellaire-3484401",
+   "posted_at": "2026-12-12T13:06:38+00:00"
+  },
+  {
+   "title": "Carte graphique KFA2 GeForce GTX 1060 OC 3 Go (Complète en boite)",
+   "price_raw": "54.78 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/138002863911?_skw=carte+graphique&hash=item20219c9727:g:4CEAAeSwMNRrFCYG",
+   "posted_at": "2026-12-12T13:07:06+00:00"
+  },
+  {
    "title": "Souris sans Fil Dell MS700 - Bluetooth, Multi-Appareils, Autonomie 24 Mois",
    "price_raw": "35,33€",
    "source": "dealabs",
@@ -509,7 +506,7 @@
    "title": "Intel Processeur i5 - 9400F CFL GT0 Lga1151(2.9GHz/9M)(Bx80684I59400F) *0354",
    "price_raw": "77.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237239292966?_skw=processeur&hash=item373c905426:g:hLUAAeSwQlhrG5nF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lD%2BQbNKYOMZPYccYxsrgwltbJRv8olRTAJ1KgICQPZpr8P5USXgYfRu6LraywmhohIujvXKRZxuSJqIBxFWYe%2F0K9Jgn7A3jusA5DOPQngukbCxv0uRsytpvKCmZjOSmtjEzW61kPKEcAfw7jmwPAv0jpCwzgX7wM43Y07NsdYmW9AZv66OPqUQWS7XG7eVxmjZcCeD9mpNlHjNlY3eFHw1HfAH0ynqT1kZtoN1BtDyUcZkcGATtcZazf6sHFVG%2Fr1JrAhfbQgHwSTMLajAKEGIgPf6m7TTqlLK%2BV%2FMxCuxQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/237239292966?_skw=processeur&hash=item373c905426:g:hLUAAeSwQlhrG5nF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lD%2BQbNKYOMZPYccYxsrgwltbJRv8olRTAJ1KgICQPZpr8P5USXgYfRu6LraywmhohIujvXKRZxuSJqIBxFWYe%2F0K9Jgn7A3jusA5DOPQngukbCxv0uRsytpvKCmZjOSmug%2BJExYCNKm43%2BKFuMCaFmSfPqlX6k72wIb2cW%2F6zQvjR5wIQp68cA7wc%2BvdW2uj1fDBX6960sNT8CRYubT4mFLMyvVz7%2BK9kYQqjqWA7AzCPPEQXPh9qWh3G2QHBe%2FRex3yhpS7laOIXvxDuDfdwjFZ14I5YPCDBIDJzyJ1BzgQ%3D%3D",
    "posted_at": "2026-12-10T06:48:44+00:00"
   },
   {
@@ -555,8 +552,8 @@
    "posted_at": "2026-12-12T11:52:41+00:00"
   },
   {
-   "title": "Corsair Vengeance DDR5 32 Go (2x16 Go) 6000MT/S CL30 Neuve / Garantie.",
-   "price_raw": "532.00 EUR",
+   "title": "Corsair Vengeance DDR5 32 Go (2x16 Go) 6000MT/S CL30 Neuve Scellé / Garantie.",
+   "price_raw": "495.00 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/117566437121?_skw=ddr5&hash=item1b5f817701:g:efMAAeSwm7NrHTFQ",
    "posted_at": "2026-12-12T11:37:32+00:00"
@@ -819,24 +816,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tablette-lenovo-ideatab-11-pouces-128-go-stylet-199eur-chez-eleclerc-carte-eleclerc-3483581?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-lenovo-ideatab-11-pouces-128-go-stylet-199eur-chez-eleclerc-carte-eleclerc-3483581",
    "posted_at": "2026-12-11T10:49:27+00:00"
-  },
-  {
-   "title": "PC Portable 14\" Asus Zenbook 14 UX3480QA-U1107W - Snapdragon X, RAM 8 Go, 256 Go, OLED, Windows 11",
-   "price_raw": "669€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-14-asus-zenbook-14-ux3480qa-u1107w-oled-snapdragon-x-8-go-256-go-3483560?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-14-asus-zenbook-14-ux3480qa-u1107w-oled-snapdragon-x-8-go-256-go-3483560",
-   "posted_at": "2026-12-11T10:23:43+00:00"
-  },
-  {
-   "title": "Souris gamer Sans fil Logitech G G502 X Lightspeed - Boutons LIGHTFORCE, Capteur Hero 44K, Noir",
-   "price_raw": "63,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-gamer-sans-fil-logitech-g-g502-x-lightspeed-boutons-lightforce-capteur-hero-44k-noir-3483555?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-gamer-sans-fil-logitech-g-g502-x-lightspeed-boutons-lightforce-capteur-hero-44k-noir-3483555",
-   "posted_at": "2026-12-11T10:20:55+00:00"
   }
  ],
  "stats": {
   "listings_seen": 1642,
-  "models_with_reference": 67
+  "models_with_reference": 70
  }
 }
