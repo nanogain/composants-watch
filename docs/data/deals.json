@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T19:08:00Z",
+ "generated_at": "2026-12-12T19:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-12T19:08:00.625455+00:00"
+   "last_ok": "2026-12-12T19:38:00.673719+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 380,
-   "last_ok": "2026-12-12T19:08:00.625455+00:00"
+   "items": 375,
+   "last_ok": "2026-12-12T19:38:00.673719+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 11,
-   "last_ok": "2026-12-12T19:08:00.625455+00:00"
+   "items": 79,
+   "last_ok": "2026-12-12T19:38:00.673719+00:00"
   }
  },
  "watchlist": [
@@ -92,23 +92,6 @@
    "posted_at": "2026-12-10T14:51:26+00:00"
   },
   {
-   "title": "Mémoire PC RAM 16 Go (2x8Go) Netac Shadow 3 White - DDR4, 3200Mhz, CL16",
-   "model": "RAM:DDR4-16Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 98.69,
-   "shipping_eur": null,
-   "effective_eur": 98.69,
-   "median_eur": 164.09,
-   "discount_pct": 39.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "AliExpress",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981",
-   "posted_at": "2026-12-07T07:07:58+00:00"
-  },
-  {
    "title": "Asus B150M-C Intel B150 Carte Mère LGA Socle 1151 DDR4 Matx Skylake Kaby Lake",
    "model": "MB:B150",
    "category": "MB",
@@ -124,6 +107,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168871515443?_skw=carte+m%C3%A8re&hash=item275186d533:g:mD0AAeSwGs5rGm0B",
    "posted_at": "2026-11-18T18:28:36+00:00"
+  },
+  {
+   "title": "Mémoire PC RAM 16 Go (2x8Go) Netac Shadow 3 White - DDR4, 3200Mhz, CL16",
+   "model": "RAM:DDR4-16Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 98.69,
+   "shipping_eur": null,
+   "effective_eur": 98.69,
+   "median_eur": 154.14,
+   "discount_pct": 36.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "AliExpress",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981",
+   "posted_at": "2026-12-07T07:07:58+00:00"
   },
   {
    "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIN",
@@ -296,23 +296,6 @@
    "posted_at": "2026-12-09T11:46:27+00:00"
   },
   {
-   "title": "SSD interne 1 To Netac NV3000 - M.2 2280 NVMe PCIe 3.0 x4, jusqu'à 3100 Mo/s, dissipateur graphène",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 111.01,
-   "shipping_eur": null,
-   "effective_eur": 111.01,
-   "median_eur": 149.99,
-   "discount_pct": 26.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "AliExpress",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ssd-interne-1-to-netac-nv3000-m2-2280-nvme-pcie-30-x4-jusqua-3100-mos-dissipateur-graphene-3480160?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=ssd-interne-1-to-netac-nv3000-m2-2280-nvme-pcie-30-x4-jusqua-3100-mos-dissipateur-graphene-3480160",
-   "posted_at": "2026-12-07T09:52:59+00:00"
-  },
-  {
    "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
    "model": "GPU:RTX 5060 Ti",
    "category": "GPU",
@@ -428,7 +411,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 135 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lSHznvo2iBhxglWD%2FKbpyWC6bLhcWWi32%2B%2BcrHv0MRCbWehJJxmzmzNjWmCvnMto8qL4r%2B86SUCN1J7ZkC7dLkC8jkUmp71NTPj6CSozJwOQvlVHNrS2NfUmnetQ66vZ%2B82bgjYlmZlPNKnadTubhJos%2FzEgMQGQKkDgAdJBjRNA6fh6oy4xmXJ6fFppCyNz8XVw7LHpw9QT7Y23%2FXufueRe32O%2BvJhaxPuyEb60mnHfZdAzY9LyPtu0kUs4dLYV9iDTiBV7jkUcIG%2FrUkdLC5",
+   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lSHznvo2iBhxglWD%2FKbpyWC6bLhcWWi32%2B%2BcrHv0MRCbWehJJxmzmzNjWmCvnMto8qL4r%2B86SUCN1J7ZkC7dLkC8jkUmp71NTPj6CSozJwOQvlVHNrS2NfUmnetQ66vZ%2FRhIzxrvgCNwSTLFSLsUOG%2F4829p655suJXS4DyddgdL0%2FGAIfVH%2B67TE8rc%2Fqzlsj0lMrjC7S6tP2%2Bjqnd2gzCk7Rt4%2FaHOapfsEymCPIdp4wJ3ZX3BRAoT%2FWpq57U2Az8F9ZV0J29NFHrbYTOY8u",
    "posted_at": "2026-12-12T13:37:37+00:00"
   },
   {
@@ -485,6 +468,13 @@
  ],
  "unclassified": [
   {
+   "title": "Vélo tout chemin enfant Btwin 500 - 24 pouces, 9-12 ans, beige",
+   "price_raw": "199,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/velo-tout-chemin-enfant-btwin-500-24-pouces-9-a-12-ans-beige-3484589?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=velo-tout-chemin-enfant-btwin-500-24-pouces-9-a-12-ans-beige-3484589",
+   "posted_at": "2026-12-12T19:08:20+00:00"
+  },
+  {
    "title": "PC Portable 15\" Macbook Air M5 - 16 Go RAM, SSD 512 Go (via remise au panier)",
    "price_raw": "1 423€",
    "source": "dealabs",
@@ -502,7 +492,7 @@
    "title": "MSI MPG GUNGNIR 300R AIRFLOW WHITE - BOITIER PC MID-TOWER - USB TYPE-C (20Gb/s)",
    "price_raw": "139.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/326889617199?_skw=boitier+pc&hash=item4c1c23b72f:g:~r8AAeSwkD9pKea-&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l2CG6qFAQtNX9gEM%2F43zYg6%2FFpNz1QxsmMx4rBH0GZNjBCocGSv7EChRVjpZWtsEIlcWgM9Ua4PoxMFLVy7jRO1g0AFkENTisryB99Dk12U3gae8yPxiiOc9HSujDdoeiBODJ60a1ag%2Fkrsz3sDgSJ4PKHsvksfhRhQWNYO0GnECHVOhURBLmBIK0HwGNJ9%2FDNoBrBxuEYm2N%2FBCSK0PqDDcSXsq7sE7Q0VAP1iT893Ja2u8Z7YVvd%2Fh63XspfESAyRQRmgPXIHlFHHDJ3tgKYrhHKiDvm%2Buajse2J1CX02Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/326889617199?_skw=boitier+pc&hash=item4c1c23b72f:g:~r8AAeSwkD9pKea-&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l2CG6qFAQtNX9gEM%2F43zYg6%2FFpNz1QxsmMx4rBH0GZNjBCocGSv7EChRVjpZWtsEIlcWgM9Ua4PoxMFLVy7jRO1g0AFkENTisryB99Dk12U3gae8yPxiiOc9HSujDdoegD4W4t2JSwVpjFns%2FqNlAsYHvzGwt1G%2B5RtVpSpBX9CVueXdiuBCeA1zXZsU663F53oil0cE9%2FAU4Yvs%2B2nASWoJX5VJ7p8DiP4e4Y%2FSrVmDYVM2IH76EfCksYNgzMU%2BKxsSMPIolWlly3qIBxrUOp923Zbi%2F8SD0PvkT0wwfhCQ%3D%3D",
    "posted_at": "2025-11-28T18:20:31+00:00"
   },
   {
@@ -560,6 +550,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168922659947?_skw=carte+graphique&hash=item2754933c6b:g:OW0AAeSwy-xrHVy5",
    "posted_at": "2026-12-12T14:42:47+00:00"
+  },
+  {
+   "title": "PNY Quadro P1000 4Go GDDR5 Carte Graphique Low Profile",
+   "price_raw": "68.30 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801035129156?_skw=carte+graphique&hash=itemba816a1144:g:zZwAAeSwNrZpF3Xs",
+   "posted_at": "2026-12-12T14:49:07+00:00"
   },
   {
    "title": "Tablette Apple 11\" Ipad air - 512 Go, lumière stellaire",
@@ -660,13 +657,6 @@
    "posted_at": "2026-12-12T09:36:04+00:00"
   },
   {
-   "title": "Logitech sans fil MX Master 4 + Tapis de souris Logitech Mouse Pad Studio (via 15€ d'odr)",
-   "price_raw": "66,02€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/logitech-sans-fil-mx-master-4-tapis-de-souris-logitech-mouse-pad-studio-via-15eur-dodr-3484212?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=logitech-sans-fil-mx-master-4-tapis-de-souris-logitech-mouse-pad-studio-via-15eur-dodr-3484212",
-   "posted_at": "2026-12-12T09:10:55+00:00"
-  },
-  {
    "title": "PC Portable 16\" Gigabyte Gaming A16 PRO DXHG4DECC4SH - IPS WQXGA 165Hz, I7 240H, 32 Go Ram, 1 To SSD, RTX 5070 Ti, Win 11, QWERTZ",
    "price_raw": "2 015,80€",
    "source": "dealabs",
@@ -677,7 +667,7 @@
    "title": "lot de 4 barrettes mémoire 4 Go DDR4 SO-DIMM PC4-3200AA",
    "price_raw": "63.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198863176373?_skw=ddr4&hash=item2e4d2b42b5:g:AN8AAeSwc99rHQWs&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nRLgSWzlZRJp%2FMhOtESsXKxEfNXiVYCTr%2FYl2uZ3umr3IVml%2B%2B31DmsFoO9pKjGoZG39rv1zeI9OvtTLpRsSWBy3hg09G%2BEsHrZPhEuf4VCNfbmukgbfWNDsEo6FldsagLhB6%2FteMfm59SIdoUpv2SlygG3LFbc7MzlVdTnhHq0TtbZRgnluzMOVrSbq7YoE3kwKM6fv9aom27le05tfPunfujQWkNZ4yqJk7sZ3QD0JlY8u15gpn%2BSPHJz7z%2BAT67p9E8su57eNWhsG%2BMw%2FGJ",
+   "url": "https://www.ebay.fr/itm/198863176373?_skw=ddr4&hash=item2e4d2b42b5:g:AN8AAeSwc99rHQWs",
    "posted_at": "2026-12-12T08:34:36+00:00"
   },
   {
@@ -826,17 +816,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/asus-zenbook-14-oled-ux3405ca-zenbook-disqd2x-intel-core-ultra-7-255h-16-go-512-go-windows-11-pro-3483687?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=asus-zenbook-14-oled-ux3405ca-zenbook-disqd2x-intel-core-ultra-7-255h-16-go-512-go-windows-11-pro-3483687",
    "posted_at": "2026-12-11T13:06:42+00:00"
-  },
-  {
-   "title": "PC portable 14\" Acer Googlebook GP714-91N-59V0 - Écran tactile 2,8K 120 Hz, Core Ultra 5, 16 Go RAM, 512 Go SSD",
-   "price_raw": "999,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-14-acer-googlebook-gp714-91n-59v0-ecran-tactile-28k-120-hz-core-ultra-5-16-go-ram-512-go-ssd-3483677?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-14-acer-googlebook-gp714-91n-59v0-ecran-tactile-28k-120-hz-core-ultra-5-16-go-ram-512-go-ssd-3483677",
-   "posted_at": "2026-12-11T12:42:59+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1658,
-  "models_with_reference": 71
+  "listings_seen": 1652,
+  "models_with_reference": 70
  }
 }
