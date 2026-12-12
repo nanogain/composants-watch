@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T12:38:00Z",
+ "generated_at": "2026-12-12T13:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 342,
-   "last_ok": "2026-12-12T12:38:00.659425+00:00"
+   "last_ok": "2026-12-12T13:08:00.673223+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 371,
-   "last_ok": "2026-12-12T12:38:00.659425+00:00"
+   "items": 367,
+   "last_ok": "2026-12-12T13:08:00.673223+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 11,
-   "last_ok": "2026-12-12T12:38:00.659425+00:00"
+   "items": 79,
+   "last_ok": "2026-12-12T13:08:00.673223+00:00"
   }
  },
  "watchlist": [
@@ -296,23 +296,6 @@
    "posted_at": "2026-12-09T11:46:27+00:00"
   },
   {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 69.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 69.99,
-   "median_eur": 95.64,
-   "discount_pct": 26.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-03T08:24:17+00:00"
-  },
-  {
    "title": "SSD interne 1 To Netac NV3000 - M.2 2280 NVMe PCIe 3.0 x4, jusqu'à 3100 Mo/s, dissipateur graphène",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -398,23 +381,6 @@
    "posted_at": "2026-12-06T17:57:59+00:00"
   },
   {
-   "title": "Samsung 8Go DDR4 2666MHz PC4-21300 RAM M378A1K43CB2-CTD DIMM PC Bureau",
-   "model": "RAM:DDR4-8Go-2666",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 21.5,
-   "shipping_eur": 5.2,
-   "effective_eur": 26.7,
-   "median_eur": 34.96,
-   "discount_pct": 23.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · imaaiss7 (100,0 %, 55 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840213695626?_skw=ddr4&hash=itemc3a0a38c8a:g:deYAAeSwQ9prHL8n",
-   "posted_at": "2026-12-12T03:30:50+00:00"
-  },
-  {
    "title": "MSI B360M MORTAR",
    "model": "MB:B360",
    "category": "MB",
@@ -460,7 +426,7 @@
    "discount_pct": 20.7,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · yann921 (100,0 %, 2 039 avis)",
+   "merchant": "eBay · yann921 (100,0 %, 2 038 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/117566451281?_skw=ddr4&hash=item1b5f81ae51:g:dMEAAeSwKBNrHTaP",
    "posted_at": "2026-12-12T12:01:01+00:00"
@@ -519,6 +485,34 @@
  ],
  "unclassified": [
   {
+   "title": "Souris sans Fil Dell MS700 - Bluetooth, Multi-Appareils, Autonomie 24 Mois",
+   "price_raw": "35,33€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-dell-ms700-bluetooth-multi-appareils-autonomie-24-mois-3484399?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-dell-ms700-bluetooth-multi-appareils-autonomie-24-mois-3484399",
+   "posted_at": "2026-12-12T13:01:59+00:00"
+  },
+  {
+   "title": "Nas Synology DS425+ - 4 baies, 2 Go RAM DDR4",
+   "price_raw": "479,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/nas-synology-ds425-4-baies-2-go-ram-ddr4-3484380?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=nas-synology-ds425-4-baies-2-go-ram-ddr4-3484380",
+   "posted_at": "2026-12-12T12:38:39+00:00"
+  },
+  {
+   "title": "GIGABYTE GeForce GTX 1660 SUPER 6 Go GDDR6 Carte Graphique (GV-N166SGAMING...",
+   "price_raw": "135.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/138002860441?_skw=carte+graphique&hash=item20219c8999:g:JTwAAeSw0dxrHUXh",
+   "posted_at": "2026-12-12T13:04:11+00:00"
+  },
+  {
+   "title": "Intel Processeur i5 - 9400F CFL GT0 Lga1151(2.9GHz/9M)(Bx80684I59400F) *0354",
+   "price_raw": "77.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/237239292966?_skw=processeur&hash=item373c905426:g:hLUAAeSwQlhrG5nF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lD%2BQbNKYOMZPYccYxsrgwltbJRv8olRTAJ1KgICQPZpr8P5USXgYfRu6LraywmhohIujvXKRZxuSJqIBxFWYe%2F0K9Jgn7A3jusA5DOPQngukbCxv0uRsytpvKCmZjOSmtjEzW61kPKEcAfw7jmwPAv0jpCwzgX7wM43Y07NsdYmW9AZv66OPqUQWS7XG7eVxmjZcCeD9mpNlHjNlY3eFHw1HfAH0ynqT1kZtoN1BtDyUcZkcGATtcZazf6sHFVG%2Fr1JrAhfbQgHwSTMLajAKEGIgPf6m7TTqlLK%2BV%2FMxCuxQ%3D%3D",
+   "posted_at": "2026-12-10T06:48:44+00:00"
+  },
+  {
    "title": "Bundle Souris Razer - DeathAdder Essential 2021 + Goliathus Mobile Stealth Ed (Via Retrait en Magasin)",
    "price_raw": "20,99€",
    "source": "dealabs",
@@ -562,9 +556,9 @@
   },
   {
    "title": "Corsair Vengeance DDR5 32 Go (2x16 Go) 6000MT/S CL30 Neuve / Garantie.",
-   "price_raw": "545.01 EUR",
+   "price_raw": "532.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/117566437121?_skw=ddr5&hash=item1b5f817701:g:vWIAAeSwyqFrHTFP",
+   "url": "https://www.ebay.fr/itm/117566437121?_skw=ddr5&hash=item1b5f817701:g:efMAAeSwm7NrHTFQ",
    "posted_at": "2026-12-12T11:37:32+00:00"
   },
   {
@@ -664,13 +658,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-logitech-mx-master-4-for-mac-bluetooth-noir-via-15eur-dodr-3484078?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-logitech-mx-master-4-for-mac-bluetooth-noir-via-15eur-dodr-3484078",
    "posted_at": "2026-12-12T00:53:07+00:00"
-  },
-  {
-   "title": "Écran PC Acer Vero B247Y Gbmiprzx 23.8 Full HD 120Hz IPS Noir",
-   "price_raw": "144.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840044627555?_skw=%C3%A9cran+pc&hash=itemc3968fc663:g:KxUAAeSwf3Fq2Lr7&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k93Yl7KY6Ae1y2UH4p8ocGo%2Ftm7dtRcAA4d5sO%2BVLoobmmIJBfJC9CPeYREJn2pO9v1f0Co5YnCWII3QUKWKogA5zxw19U1sj03laxL4FIQsMeV2JMFqG8Kg5OiNdElvpLh87W3f4SCjKZA4uzTLKCDqJDMMeSrCgrV6HRsqWQNKMIkFBgjhJAvcciC7rd3iHTtewBJunEJDSpPoOeeyQh44thg1Np7BE3o9pncYHvoLJiWfpvh0dgLQHXq36I834dNsRQgJjGp310cTt6V5rEK2j6HbI3YjULyIuOlArpjQ%3D%3D",
-   "posted_at": "2026-10-21T13:17:06+00:00"
   },
   {
    "title": "Imprimante multifonction Epson EcoTank ET-2911",
@@ -846,31 +833,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-gamer-sans-fil-logitech-g-g502-x-lightspeed-boutons-lightforce-capteur-hero-44k-noir-3483555?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-gamer-sans-fil-logitech-g-g502-x-lightspeed-boutons-lightforce-capteur-hero-44k-noir-3483555",
    "posted_at": "2026-12-11T10:20:55+00:00"
-  },
-  {
-   "title": "Souris Sans Fil HP 400 Silencieuse Beige - Connexion Sans Fil 2,4 GHz",
-   "price_raw": "18,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/hp-400-souris-sans-fil-silencieuse-beige-connexion-sans-fil-24-ghz-3483552?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=hp-400-souris-sans-fil-silencieuse-beige-connexion-sans-fil-24-ghz-3483552",
-   "posted_at": "2026-12-11T10:17:46+00:00"
-  },
-  {
-   "title": "be quiet! Dark Rock Pro 5 Ventirad CPU noir 4 broches kit de montage",
-   "price_raw": "68.30 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840211736005?_skw=ventirad&hash=itemc3a085a5c5:g:TNsAAeSwUCFrG820",
-   "posted_at": "2026-12-11T10:18:37+00:00"
-  },
-  {
-   "title": "PC Portable 15,3\" Lenovo IdeaPad Slim 5 15Q8Y11 - OLED 165 Hz, Snapdragon X2 Plus, RAM 16 Go, SSD 512 Go, Windows 11",
-   "price_raw": "1 199,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-153-lenovo-ideapad-slim-5-15q8y11-oled-165-hz-snapdragon-x2-plus-ram-16-go-ssd-512-go-windows-11-3483521?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-153-lenovo-ideapad-slim-5-15q8y11-oled-165-hz-snapdragon-x2-plus-ram-16-go-ssd-512-go-windows-11-3483521",
-   "posted_at": "2026-12-11T09:40:28+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1639,
+  "listings_seen": 1642,
   "models_with_reference": 67
  }
 }
