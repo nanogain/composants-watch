@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T16:08:00Z",
+ "generated_at": "2026-12-12T16:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-12T16:08:00.684992+00:00"
+   "last_ok": "2026-12-12T16:38:00.678807+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 386,
-   "last_ok": "2026-12-12T16:08:00.684992+00:00"
+   "items": 379,
+   "last_ok": "2026-12-12T16:38:00.678807+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 78,
-   "last_ok": "2026-12-12T16:08:00.684992+00:00"
+   "items": 0,
+   "last_ok": "2026-12-12T16:38:00.678807+00:00"
   }
  },
  "watchlist": [
@@ -75,6 +75,23 @@
    "posted_at": "2026-12-10T14:51:26+00:00"
   },
   {
+   "title": "Mémoire PC RAM 16 Go (2x8Go) Netac Shadow 3 White - DDR4, 3200Mhz, CL16",
+   "model": "RAM:DDR4-16Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 98.69,
+   "shipping_eur": null,
+   "effective_eur": 98.69,
+   "median_eur": 164.09,
+   "discount_pct": 39.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "AliExpress",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981",
+   "posted_at": "2026-12-07T07:07:58+00:00"
+  },
+  {
    "title": "Asus B150M-C Intel B150 Carte Mère LGA Socle 1151 DDR4 Matx Skylake Kaby Lake",
    "model": "MB:B150",
    "category": "MB",
@@ -90,23 +107,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168871515443?_skw=carte+m%C3%A8re&hash=item275186d533:g:mD0AAeSwGs5rGm0B",
    "posted_at": "2026-11-18T18:28:36+00:00"
-  },
-  {
-   "title": "Mémoire PC RAM 16 Go (2x8Go) Netac Shadow 3 White - DDR4, 3200Mhz, CL16",
-   "model": "RAM:DDR4-16Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 98.69,
-   "shipping_eur": null,
-   "effective_eur": 98.69,
-   "median_eur": 154.14,
-   "discount_pct": 36.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "AliExpress",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981",
-   "posted_at": "2026-12-07T07:07:58+00:00"
   },
   {
    "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIN",
@@ -411,7 +411,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 135 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lSHznvo2iBhxglWD%2FKbpyWC6bLhcWWi32%2B%2BcrHv0MRCbWehJJxmzmzNjWmCvnMto8qL4r%2B86SUCN1J7ZkC7dLkC8jkUmp71NTPj6CSozJwOQvlVHNrS2NfUmnetQ66vZ9mA2BTNwAzt8D%2BgU0qQfDqyWvNjUbXjvzf8GS6mxbUPQn8Smd64PdhwHHjbyqdrjBuS2whkkzZwPgiaA2Vf8gPB%2Fvupcjqz%2F1zhAd9KlXa9WAoKCMsSCEBVKEmKLgdWbrdylomJ%2F%2BBsJ2GvGIPzGlC",
+   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lSHznvo2iBhxglWD%2FKbpyWC6bLhcWWi32%2B%2BcrHv0MRCbWehJJxmzmzNjWmCvnMto8qL4r%2B86SUCN1J7ZkC7dLkC8jkUmp71NTPj6CSozJwOQvlVHNrS2NfUmnetQ66vZ%2BPXm13AIoAhDhExbxt8kkaz1ZWYZUP8hrQWj%2FcVW538UHcrcemhv3tjSWIOdvYWlBo577BINO3f9ayIMTDB5CO%2BpbDpfiADglawU7YkbVTnNOgTBTKL%2Bifl6iiU5NUcy8W0Vx3UHFBAVmh5gaAG28L",
    "posted_at": "2026-12-12T13:37:37+00:00"
   },
   {
@@ -541,7 +541,7 @@
    "title": "Intel Processeur i5 - 9400F CFL GT0 Lga1151(2.9GHz/9M)(Bx80684I59400F) *0354",
    "price_raw": "77.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237239292966?_skw=processeur&hash=item373c905426:g:hLUAAeSwQlhrG5nF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lD%2BQbNKYOMZPYccYxsrgwltbJRv8olRTAJ1KgICQPZpr8P5USXgYfRu6LraywmhohIujvXKRZxuSJqIBxFWYe%2F0K9Jgn7A3jusA5DOPQngukbCxv0uRsytpvKCmZjOSmukF%2BjGOSFoDvYtMeKCqETrY%2F%2BRKnnARyFlzIgLH%2Fwl5Ap1FGfrMGx9xakYSXPDUbLbshpjb%2ByxgrF5bFi7shUTKFLYtemYNpE%2FeCuo%2Fhf%2Bmz6K4QdeAMDqbkeQIyoKsiCPI5dLfkMc1wj4o0hYUVHcPJatzfxicrh%2FQcRd60LqCA%3D%3D",
+   "url": "https://www.ebay.fr/itm/237239292966?_skw=processeur&hash=item373c905426:g:hLUAAeSwQlhrG5nF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lD%2BQbNKYOMZPYccYxsrgwltbJRv8olRTAJ1KgICQPZpr8P5USXgYfRu6LraywmhohIujvXKRZxuSJqIBxFWYe%2F0K9Jgn7A3jusA5DOPQngukbCxv0uRsytpvKCmZjOSmu1yUMZXH1%2BAlY9JP5H%2BgM5IO%2F9j%2FDrfmgwuBImoJcVjw68%2FI9TjE6YIQq6Hqu8sq1lakk7%2FEWU7whr98IMQz6svqJNXRAPLpGSBsW705o5z8NNtBAnFH9llu5tswqqUB3KyHQuvC56bH5b1aB%2BWA9bTZJik1k%2B2iatMGfspIhsJQ%3D%3D",
    "posted_at": "2026-12-10T06:48:44+00:00"
   },
   {
@@ -819,7 +819,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1665,
-  "models_with_reference": 70
+  "listings_seen": 1661,
+  "models_with_reference": 69
  }
 }
