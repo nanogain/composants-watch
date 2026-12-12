@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T04:38:00Z",
+ "generated_at": "2026-12-12T05:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 344,
-   "last_ok": "2026-12-12T04:38:00.682453+00:00"
+   "last_ok": "2026-12-12T05:08:00.649025+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 380,
-   "last_ok": "2026-12-12T04:38:00.682453+00:00"
+   "items": 382,
+   "last_ok": "2026-12-12T05:08:00.649025+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 42,
-   "last_ok": "2026-12-12T04:38:00.682453+00:00"
+   "items": 1,
+   "last_ok": "2026-12-12T05:08:00.649025+00:00"
   }
  },
  "watchlist": [
@@ -158,23 +158,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981",
    "posted_at": "2026-12-07T07:07:58+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 64.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 64.99,
-   "median_eur": 95.64,
-   "discount_pct": 32.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
   },
   {
    "title": "SSD Interne FORESEE 128 Go M.2 2280 SATA III - S326F128G / FSGGCSC-128G - Testé",
@@ -328,6 +311,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-interne-1-to-netac-nv3000-m2-2280-nvme-pcie-30-x4-jusqua-3100-mos-dissipateur-graphene-3480160?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=ssd-interne-1-to-netac-nv3000-m2-2280-nvme-pcie-30-x4-jusqua-3100-mos-dissipateur-graphene-3480160",
    "posted_at": "2026-12-07T09:52:59+00:00"
+  },
+  {
+   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
+   "model": "RAM:DDR5-32Go-6000",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 369.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 369.99,
+   "median_eur": 499.99,
+   "discount_pct": 26.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · dr.click_34 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
+   "posted_at": "2026-10-14T12:03:59+00:00"
   },
   {
    "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
@@ -500,23 +500,6 @@
    "posted_at": "2026-11-20T13:57:09+00:00"
   },
   {
-   "title": "KIOXIA KBG40ZNS256G 256GB SSD interne M.2 NVMe PCIe HMB RoHS PC 0FWJTG",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 21.5,
-   "shipping_eur": 3.47,
-   "effective_eur": 24.97,
-   "median_eur": 29.48,
-   "discount_pct": 15.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · pomartinet (100,0 %, 75 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307303657590?_skw=ssd&hash=item478cb9b076:g:-qcAAeSw995rCLLb",
-   "posted_at": "2026-11-26T22:30:52+00:00"
-  },
-  {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
    "model": "GPU:RTX 4070 Super",
    "category": "GPU",
@@ -535,6 +518,27 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "PC Portable HP OmniBook 3 16- 16\" WUXGA IPS - Snapdragon X X1-26-100 - RAM 16Go - 256Go SSD",
+   "price_raw": "559,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-hp-omnibook-3-16-16-wuxga-ips-snapdragon-x-x1-26-100-ram-16go-256go-ssd-3484108?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-hp-omnibook-3-16-16-wuxga-ips-snapdragon-x-x1-26-100-ram-16go-256go-ssd-3484108",
+   "posted_at": "2026-12-12T04:45:30+00:00"
+  },
+  {
+   "title": "Processeurs Intel nombreuses références disponibles",
+   "price_raw": "15.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/277315036703?_skw=processeur&hash=item409143a61f:g:Ut4AAeSwpTFolcj1",
+   "posted_at": "2025-08-08T15:07:34+00:00"
+  },
+  {
+   "title": "Thermalright Peerless Assassin 120 SE ventirad CPU double ventilateur 120mm PWM",
+   "price_raw": "58.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/128246883732?_skw=ventirad&hash=item1ddc1c2594:g:iJkAAeSwV75rHNKe",
+   "posted_at": "2026-12-12T04:50:49+00:00"
+  },
   {
    "title": "AOC, Écran PC 34\" UltraWide Quad HD LED, Noir, CU34E4CW",
    "price_raw": "323.98 EUR",
@@ -557,11 +561,11 @@
    "posted_at": "2026-12-12T00:53:07+00:00"
   },
   {
-   "title": "Écran PC Acer Vero B247Y Gbmiprzx 23.8 Full HD 120Hz IPS Noir",
-   "price_raw": "144.00 EUR",
+   "title": "Processeur CPU Intel Core 2 Quad Q9500 SLGZ4 2.83 GHz LGA775 Quad-Core",
+   "price_raw": "39.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840044627555?_skw=%C3%A9cran+pc&hash=itemc3968fc663:g:KxUAAeSwf3Fq2Lr7&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k93Yl7KY6Ae1y2UH4p8ocGo%2Ftm7dtRcAA4d5sO%2BVLoobmmIJBfJC9CPeYREJn2pO9v1f0Co5YnCWII3QUKWKogA5zxw19U1sj03laxL4FIQsMeV2JMFqG8Kg5OiNdElvpBsFc5NnGL--%2BJ%2B6J0c9mQQz7JynIoxAXaMkez2XCNbDFAb4XfctrvSdsvpMDCfja%2Bz%2BJ%2BbI6aI1Hf4rKVDRlF8FtrIoVuvJ6BjIvVQ4JHnS%2BW3iI6q%2FR9ykpd1auT1o7uxd2%2BQUyw7WHFPhlBgqU8yB6OhVny4dKDciUp3Zzr2g%3D%3D",
-   "posted_at": "2026-10-21T13:17:06+00:00"
+   "url": "https://www.ebay.fr/itm/147145276797?_skw=processeur&hash=item22428abd7d:g:R6wAAeSwK6FrHIfd&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mhxORbR7jOuJejrSnD2EJoumiYOF3XjZtHF3HRNyooQdF9QCnDq1ODz9EhxLIHmAbF2rWFYYJbtPbNGwc%2FY4YDfmvL2QTfE9YDd4skERi%2FDbs9CsvQxJGN8o2vhs3jfKKfyIk22BQHBLN2l4Ew39EB8Xb1HdaNJ%2F18K6w4iYYgBqylfcEAZZbbbBDPa1QxGSpMhku2hg9trM6DjoWbhsXA8sV8qpxKHpKZF2aKg8zjAr0eyyPz9m7fKbscvlFXd0o2No8usRCAFRgSTGjy8iT1",
+   "posted_at": "2026-02-09T14:17:04+00:00"
   },
   {
    "title": "Imprimante multifonction Epson EcoTank ET-2911",
@@ -583,6 +587,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960300509445?_skw=ddr4&hash=itemdf965ee905:g:vXcAAeSwpJBrGUJ-",
    "posted_at": "2026-12-11T20:49:02+00:00"
+  },
+  {
+   "title": "SuperMicro X9SRI-F-B Serveur Carte Mère C602 DDR3 RAM Base LGA2011 Avec Ipmi 2.0",
+   "price_raw": "55.49 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168885380882?_skw=carte+m%C3%A8re&hash=item27525a6712:g:DVUAAeSwh-BrDYpi",
+   "posted_at": "2026-11-25T04:18:26+00:00"
   },
   {
    "title": "PC Portable 14\" Asus Vivobook S14 - Snapdragon X, 8 Go RAM, 256 Go SSD",
@@ -618,13 +629,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/imprimante-multifonction-epson-wf-2930-3483835?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-multifonction-epson-wf-2930-3483835",
    "posted_at": "2026-12-11T16:49:56+00:00"
-  },
-  {
-   "title": "RAM Integral 16GB DDR4 3200MHz CL22 DIMM PC Desktop IN4T16GNGRTX Testata",
-   "price_raw": "89.10 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840212552339?_skw=ddr4&hash=itemc3a0921a93:g:~wgAAeSwgeNrHClJ",
-   "posted_at": "2026-12-11T16:50:52+00:00"
   },
   {
    "title": "Gilet Moto Chauffant Artik avec Batterie - Tailles du XS au 4XL",
@@ -695,13 +699,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-14-acer-googlebook-gp714-91n-59v0-ecran-tactile-28k-120-hz-core-ultra-5-16-go-ram-512-go-ssd-3483677?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-14-acer-googlebook-gp714-91n-59v0-ecran-tactile-28k-120-hz-core-ultra-5-16-go-ram-512-go-ssd-3483677",
    "posted_at": "2026-12-11T12:42:59+00:00"
-  },
-  {
-   "title": "Samsung 8gb DDR5 SODIMM 5600 MHz PC5-5600B M425R1GB4PB0-CWMOD – RAM PC portable",
-   "price_raw": "156.69 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960287827752?_skw=ddr5&hash=itemdf959d6728:g:TZkAAeSw7yhrGB8D",
-   "posted_at": "2026-12-08T15:16:20+00:00"
   },
   {
    "title": "SSD externe portable Lenovo PS6S 1 To - USB-C 3.1 Gen 2, 550 Mo/s, Boîtier métal",
@@ -870,24 +867,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-gaming-cherry-xtrfy-m64-24-ghz-bleue-3483229?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-gaming-cherry-xtrfy-m64-24-ghz-bleue-3483229",
    "posted_at": "2026-12-10T21:31:04+00:00"
-  },
-  {
-   "title": "PC Portable 15.6\" Samsung Galaxy Book4 - Intel Core i5, 256 Go SSD",
-   "price_raw": "499€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/samsung-galaxy-book4-ordinateur-portable-156-intel-core-i5-256-go-ssd-3483212?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=samsung-galaxy-book4-ordinateur-portable-156-intel-core-i5-256-go-ssd-3483212",
-   "posted_at": "2026-12-10T20:55:52+00:00"
-  },
-  {
-   "title": "HEWLETT PACKARD - Cordon Alimentation PC - HP Desktop 90W  Kit EURO 90 W - Neuf",
-   "price_raw": "19.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B2pj%2Bi8ZJFCzclPgrSw%2FClmdGVMD1vkhPIFRViEZpHd16IOQjhF%2BaYjkg5gLwsJ6hrY6C7k2MRKmU49OWw3vTXz1pMVxqFvwjY2d3tDRrHf%2Bamoe49G8DixRrNjvWiABxeArB%2Bvtog20tWS0awJy7kNQJ0Sg%2F05%2B%2Bg2FJfk9tndYg%3D%3D",
-   "posted_at": "2026-12-10T19:42:22+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1639,
-  "models_with_reference": 73
+  "listings_seen": 1638,
+  "models_with_reference": 75
  }
 }
