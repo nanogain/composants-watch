@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T03:08:00Z",
+ "generated_at": "2026-12-12T03:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 344,
-   "last_ok": "2026-12-12T03:08:00.680374+00:00"
+   "last_ok": "2026-12-12T03:38:00.679776+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 382,
-   "last_ok": "2026-12-12T03:08:00.680374+00:00"
+   "items": 384,
+   "last_ok": "2026-12-12T03:38:00.679776+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
    "items": 80,
-   "last_ok": "2026-12-12T03:08:00.680374+00:00"
+   "last_ok": "2026-12-12T03:38:00.679776+00:00"
   }
  },
  "watchlist": [
@@ -40,23 +40,6 @@
   }
  ],
  "opportunities": [
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 29.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 29.99,
-   "median_eur": 95.64,
-   "discount_pct": 68.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
-  },
   {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
    "model": "MON:27-QHD-240Hz",
@@ -175,6 +158,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981",
    "posted_at": "2026-12-07T07:07:58+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 64.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 64.99,
+   "median_eur": 95.64,
+   "discount_pct": 32.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
   },
   {
    "title": "SSD Interne FORESEE 128 Go M.2 2280 SATA III - S326F128G / FSGGCSC-128G - Testé",
@@ -398,6 +398,23 @@
    "posted_at": "2026-12-06T17:57:59+00:00"
   },
   {
+   "title": "Samsung 8Go DDR4 2666MHz PC4-21300 RAM M378A1K43CB2-CTD DIMM PC Bureau",
+   "model": "RAM:DDR4-8Go-2666",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 5.2,
+   "effective_eur": 26.7,
+   "median_eur": 34.96,
+   "discount_pct": 23.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · imaaiss7 (100,0 %, 55 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840213695626?_skw=ddr4&hash=itemc3a0a38c8a:g:deYAAeSwQ9prHL8n",
+   "posted_at": "2026-12-12T03:30:50+00:00"
+  },
+  {
    "title": "MSI B360M MORTAR",
    "model": "MB:B360",
    "category": "MB",
@@ -519,6 +536,13 @@
  ],
  "unclassified": [
   {
+   "title": "Ramaxel 8Go DDR4 DIMM PC4-2666V 1Rx8 RMUA5110KD78HAE",
+   "price_raw": "21.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840213701149?_skw=ddr4&hash=itemc3a0a3a21d:g:XLkAAeSwxhprHMAQ",
+   "posted_at": "2026-12-12T03:34:02+00:00"
+  },
+  {
    "title": "Souris sans fil Logitech MX Master 4 for Mac - Bluetooth, Noir (via 15€ d'ODR)",
    "price_raw": "68,99€",
    "source": "dealabs",
@@ -529,7 +553,7 @@
    "title": "Écran PC Acer Vero B247Y Gbmiprzx 23.8 Full HD 120Hz IPS Noir",
    "price_raw": "144.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840044627555?_skw=%C3%A9cran+pc&hash=itemc3968fc663:g:KxUAAeSwf3Fq2Lr7&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k93Yl7KY6Ae1y2UH4p8ocGo%2Ftm7dtRcAA4d5sO%2BVLoobmmIJBfJC9CPeYREJn2pO9v1f0Co5YnCWII3QUKWKogA5zxw19U1sj03laxL4FIQsMeV2JMFqG8Kg5OiNdElvqWOHWTwMSZdmn8I%2BfgbTZEJJfxPi%2FBD4yuQA0FNNcx1XJ29HBW2LbgSbNWq6qf9GSdIrKGqY9R%2FW0tQcbX%2Ft%2Bp40aMO%2BL7BKB8Yxd6r2dtSAfzqHSfqjLmt07myYIv88eI1rWy8Y2Zc30bHES4xc8QtU%2BYNvH%2B2nkPGgLRMVoZ%2BA%3D%3D",
+   "url": "https://www.ebay.fr/itm/840044627555?_skw=%C3%A9cran+pc&hash=itemc3968fc663:g:KxUAAeSwf3Fq2Lr7&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k93Yl7KY6Ae1y2UH4p8ocGo%2Ftm7dtRcAA4d5sO%2BVLoobmmIJBfJC9CPeYREJn2pO9v1f0Co5YnCWII3QUKWKogA5zxw19U1sj03laxL4FIQsMeV2JMFqG8Kg5OiNdElvqJwYUEkkopth%2B3U3Zyar%2FSUBp9m%2Bv2qjXmUwBen31M2GDQjrE2TLuYwoLvfsuWWjIW0kN62j9luH4C3TEqNnA7POaBSLlm%2F7MmijAah%2FCJHKPnG5u65lSTAcEy%2BL6Wrj4jiiMazlhJp30J7GLWj1vRuPWv3RnMY%2FFMucC1qo7%2Flw%3D%3D",
    "posted_at": "2026-10-21T13:17:06+00:00"
   },
   {
@@ -608,13 +632,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/gilet-moto-chauffant-artik-avec-batterie-tailles-du-xs-au-4xl-3483830?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=gilet-moto-chauffant-artik-avec-batterie-tailles-du-xs-au-4xl-3483830",
    "posted_at": "2026-12-11T16:14:37+00:00"
-  },
-  {
-   "title": "Kit mémoire serveur 2 X 8 Gb 2666 ECC",
-   "price_raw": "120.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840212433582?_skw=ddr4&hash=itemc3a0904aae:g:azEAAeSwaINrHBeT",
-   "posted_at": "2026-12-11T15:54:57+00:00"
   },
   {
    "title": "Smartphone Huawei P30 Pro - Processeur Kirin 980, 8/256 Go (Vendeur Tiers)",
@@ -871,6 +888,6 @@
  ],
  "stats": {
   "listings_seen": 1651,
-  "models_with_reference": 74
+  "models_with_reference": 76
  }
 }
