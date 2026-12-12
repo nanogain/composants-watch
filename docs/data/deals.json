@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T11:08:00Z",
+ "generated_at": "2026-12-12T11:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 343,
-   "last_ok": "2026-12-12T11:08:00.686441+00:00"
+   "items": 342,
+   "last_ok": "2026-12-12T11:38:00.682059+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 379,
-   "last_ok": "2026-12-12T11:08:00.686441+00:00"
+   "items": 374,
+   "last_ok": "2026-12-12T11:38:00.682059+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 43,
-   "last_ok": "2026-12-12T11:08:00.686441+00:00"
+   "items": 80,
+   "last_ok": "2026-12-12T11:38:00.682059+00:00"
   }
  },
  "watchlist": [
@@ -398,23 +398,6 @@
    "posted_at": "2026-12-06T17:57:59+00:00"
   },
   {
-   "title": "Samsung 8Go DDR4 2666MHz PC4-21300 RAM M378A1K43CB2-CTD DIMM PC Bureau",
-   "model": "RAM:DDR4-8Go-2666",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 21.5,
-   "shipping_eur": 5.2,
-   "effective_eur": 26.7,
-   "median_eur": 34.96,
-   "discount_pct": 23.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · imaaiss7 (100,0 %, 55 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840213695626?_skw=ddr4&hash=itemc3a0a38c8a:g:deYAAeSwQ9prHL8n",
-   "posted_at": "2026-12-12T03:30:50+00:00"
-  },
-  {
    "title": "MSI B360M MORTAR",
    "model": "MB:B360",
    "category": "MB",
@@ -502,18 +485,25 @@
  ],
  "unclassified": [
   {
+   "title": "processeur intel pentium 4 516 sl8j9  2.93ghz -1m533-04a",
+   "price_raw": "9.73 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/117566424968?_skw=processeur&hash=item1b5f814788:g:RmcAAeSw7mhrHS4k",
+   "posted_at": "2026-12-12T11:23:54+00:00"
+  },
+  {
+   "title": "Cooler Master Silencio 550 boîtier PC tour moyenne ATX/mATX noir",
+   "price_raw": "57.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/237243985399?_skw=boitier+pc&hash=item373cd7edf7:g:nHQAAeSwcJ5rHS3r",
+   "posted_at": "2026-12-12T11:23:05+00:00"
+  },
+  {
    "title": "Tablette Apple iPad Air 11 Pouces (M4) - 128 GO Gris Sideral (via remise au panier)",
    "price_raw": "679€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/apple-ipad-air-11-pouces-m4-128-go-gris-sideral-3484304?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=apple-ipad-air-11-pouces-m4-128-go-gris-sideral-3484304",
    "posted_at": "2026-12-12T10:50:23+00:00"
-  },
-  {
-   "title": "processeur ADH1640IAA5DH socket AM2",
-   "price_raw": "13.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227658694044?_skw=processeur&hash=item350183fd9c:g:eHsAAOSw1WtboQ1X",
-   "posted_at": "2026-12-12T10:53:03+00:00"
   },
   {
    "title": "Air fryer Ninja Cris Pi Pro AS090EUWH (Via 69,32€ sur la carte)",
@@ -586,13 +576,6 @@
    "posted_at": "2026-12-12T06:16:46+00:00"
   },
   {
-   "title": "Processeurs Intel nombreuses références disponibles",
-   "price_raw": "15.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/277315036703?_skw=processeur&hash=item409143a61f:g:Ut4AAeSwpTFolcj1",
-   "posted_at": "2025-08-08T15:07:34+00:00"
-  },
-  {
    "title": "AOC, Écran PC 34\" UltraWide Quad HD LED, Noir, CU34E4CW",
    "price_raw": "323.98 EUR",
    "source": "ebay",
@@ -610,7 +593,7 @@
    "title": "Écran PC Acer Vero B247Y Gbmiprzx 23.8 Full HD 120Hz IPS Noir",
    "price_raw": "144.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840044627555?_skw=%C3%A9cran+pc&hash=itemc3968fc663:g:KxUAAeSwf3Fq2Lr7&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k93Yl7KY6Ae1y2UH4p8ocGo%2Ftm7dtRcAA4d5sO%2BVLoobmmIJBfJC9CPeYREJn2pO9v1f0Co5YnCWII3QUKWKogA5zxw19U1sj03laxL4FIQsMeV2JMFqG8Kg5OiNdElvr3GIcOt4x%2FRJcIY%2BBfi7DSy4ncPQEoskUfbhVSm3hqYDgLcBhMT149M6j7AlVkC0MUxC3gYFnF93Wph1tO8ZM3o5Fck%2BZzbv%2BRO945kzfyNi2QmlsSXBKQaWFo2uS0M9PMm6vwt3T1zgUN9c5HZ2l7gXNLwYrPLdWM4eQJs%2FmNZw%3D%3D",
+   "url": "https://www.ebay.fr/itm/840044627555?_skw=%C3%A9cran+pc&hash=itemc3968fc663:g:KxUAAeSwf3Fq2Lr7&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k93Yl7KY6Ae1y2UH4p8ocGo%2Ftm7dtRcAA4d5sO%2BVLoobmmIJBfJC9CPeYREJn2pO9v1f0Co5YnCWII3QUKWKogA5zxw19U1sj03laxL4FIQsMeV2JMFqG8Kg5OiNdElvqjINSP4bNEbAIhnAj1XiyyO75JeEVS8recIOmVLqD9EtxfQaxDjKRsQJuhiVaFvi5zYh6NoaA1crUn%2B1xr1gM%2FQCjN0HoJrDtwZlDccemPMOiapAoHMZ%2Fz0hTM%2BsgFj1%2F5zkysJNbRfKs2MSKBWwjumvOIPMkRQBGqn6YaPQX62Q%3D%3D",
    "posted_at": "2026-10-21T13:17:06+00:00"
   },
   {
@@ -853,7 +836,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1642,
-  "models_with_reference": 73
+  "listings_seen": 1638,
+  "models_with_reference": 71
  }
 }
