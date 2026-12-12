@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T10:08:00Z",
+ "generated_at": "2026-12-12T10:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 343,
-   "last_ok": "2026-12-12T10:08:00.681537+00:00"
+   "last_ok": "2026-12-12T10:38:00.669549+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 375,
-   "last_ok": "2026-12-12T10:08:00.681537+00:00"
+   "last_ok": "2026-12-12T10:38:00.669549+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-12T10:08:00.681537+00:00"
+   "items": 4,
+   "last_ok": "2026-12-12T10:38:00.669549+00:00"
   }
  },
  "watchlist": [
@@ -439,8 +439,8 @@
    "price_eur": 26.7,
    "shipping_eur": 2.78,
    "effective_eur": 29.48,
-   "median_eur": 35.94,
-   "discount_pct": 18.0,
+   "median_eur": 36.88,
+   "discount_pct": 20.1,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 134 avis)",
@@ -484,6 +484,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "processeur INTEL PENTIUM 4 SL5YR",
+   "price_raw": "7.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227658668628?_skw=processeur&hash=item3501839a54:i:227658668628",
+   "posted_at": "2026-12-12T10:27:42+00:00"
+  },
   {
    "title": "Air fryer Ninja Cris Pi Pro AS090EUWH (Via 69,32€ sur la carte)",
    "price_raw": "134,56€",
@@ -553,13 +560,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/117566207244?_skw=ddr4&hash=item1b5f7df50c:g:XX8AAeSwAANrG-mZ",
    "posted_at": "2026-12-12T06:16:46+00:00"
-  },
-  {
-   "title": "Processeurs Intel nombreuses références disponibles",
-   "price_raw": "15.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/277315036703?_skw=processeur&hash=item409143a61f:g:Ut4AAeSwpTFolcj1",
-   "posted_at": "2025-08-08T15:07:34+00:00"
   },
   {
    "title": "AOC, Écran PC 34\" UltraWide Quad HD LED, Noir, CU34E4CW",
@@ -772,13 +772,6 @@
    "posted_at": "2026-12-11T09:40:28+00:00"
   },
   {
-   "title": "AOC CU34G4 Ecran PC Gamer incurvé 34'' WQHD 180Hz Fast VA 0.5ms - DP, HDMI",
-   "price_raw": "218.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880024604339?_skw=%C3%A9cran+pc&hash=itemcce58dceb3:g:3X0AAeSwDbxrG8td",
-   "posted_at": "2026-10-17T09:59:56+00:00"
-  },
-  {
    "title": "PC Portable 14\" Acer Aspire Go 14 AG14-72P-53KD - Intel Core 5 120U, RAM 16 Go, SSD 512 Go, WUXGA, Argent, Windows 11",
    "price_raw": "649,99€",
    "source": "dealabs",
@@ -833,10 +826,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tecnoware-power-systems-ups-2000va-pour-pcmodem-pas-pour-gamingconsole-onduleur-era-plus-6-iec-logiciel-protection-coupures-3483359?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tecnoware-power-systems-ups-2000va-pour-pcmodem-pas-pour-gamingconsole-onduleur-era-plus-6-iec-logiciel-protection-coupures-3483359",
    "posted_at": "2026-12-11T06:13:24+00:00"
+  },
+  {
+   "title": "Tablette 9,7\" Redmi Pad 2 - RAM 4 Go, 128 Go, Gris",
+   "price_raw": "199,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-tactile-redmi-pad-2-97-128-go-gris-3483338?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-tactile-redmi-pad-2-97-128-go-gris-3483338",
+   "posted_at": "2026-12-11T04:59:51+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1637,
+  "listings_seen": 1638,
   "models_with_reference": 72
  }
 }
