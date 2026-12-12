@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T10:38:00Z",
+ "generated_at": "2026-12-12T11:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 343,
-   "last_ok": "2026-12-12T10:38:00.669549+00:00"
+   "last_ok": "2026-12-12T11:08:00.686441+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 375,
-   "last_ok": "2026-12-12T10:38:00.669549+00:00"
+   "items": 379,
+   "last_ok": "2026-12-12T11:08:00.686441+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 4,
-   "last_ok": "2026-12-12T10:38:00.669549+00:00"
+   "items": 43,
+   "last_ok": "2026-12-12T11:08:00.686441+00:00"
   }
  },
  "watchlist": [
@@ -120,7 +120,7 @@
    "discount_pct": 34.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 464 avis)",
+   "merchant": "eBay · sofinformatique (100,0 %, 465 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860216307705?_skw=ddr4&hash=itemc848e32ff9:g:jW0AAeSwgYprGGU2",
    "posted_at": "2026-12-08T20:16:42+00:00"
@@ -252,8 +252,8 @@
    "price_eur": 36.9,
    "shipping_eur": 0.0,
    "effective_eur": 36.9,
-   "median_eur": 50.97,
-   "discount_pct": 27.6,
+   "median_eur": 50.62,
+   "discount_pct": 27.1,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · recyclageinformatiquesologne (pro)",
@@ -398,6 +398,23 @@
    "posted_at": "2026-12-06T17:57:59+00:00"
   },
   {
+   "title": "Samsung 8Go DDR4 2666MHz PC4-21300 RAM M378A1K43CB2-CTD DIMM PC Bureau",
+   "model": "RAM:DDR4-8Go-2666",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 5.2,
+   "effective_eur": 26.7,
+   "median_eur": 34.96,
+   "discount_pct": 23.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · imaaiss7 (100,0 %, 55 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840213695626?_skw=ddr4&hash=itemc3a0a38c8a:g:deYAAeSwQ9prHL8n",
+   "posted_at": "2026-12-12T03:30:50+00:00"
+  },
+  {
    "title": "MSI B360M MORTAR",
    "model": "MB:B360",
    "category": "MB",
@@ -485,11 +502,18 @@
  ],
  "unclassified": [
   {
-   "title": "processeur INTEL PENTIUM 4 SL5YR",
-   "price_raw": "7.00 EUR",
+   "title": "Tablette Apple iPad Air 11 Pouces (M4) - 128 GO Gris Sideral (via remise au panier)",
+   "price_raw": "679€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/apple-ipad-air-11-pouces-m4-128-go-gris-sideral-3484304?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=apple-ipad-air-11-pouces-m4-128-go-gris-sideral-3484304",
+   "posted_at": "2026-12-12T10:50:23+00:00"
+  },
+  {
+   "title": "processeur ADH1640IAA5DH socket AM2",
+   "price_raw": "13.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227658668628?_skw=processeur&hash=item3501839a54:i:227658668628",
-   "posted_at": "2026-12-12T10:27:42+00:00"
+   "url": "https://www.ebay.fr/itm/227658694044?_skw=processeur&hash=item350183fd9c:g:eHsAAOSw1WtboQ1X",
+   "posted_at": "2026-12-12T10:53:03+00:00"
   },
   {
    "title": "Air fryer Ninja Cris Pi Pro AS090EUWH (Via 69,32€ sur la carte)",
@@ -562,6 +586,13 @@
    "posted_at": "2026-12-12T06:16:46+00:00"
   },
   {
+   "title": "Processeurs Intel nombreuses références disponibles",
+   "price_raw": "15.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/277315036703?_skw=processeur&hash=item409143a61f:g:Ut4AAeSwpTFolcj1",
+   "posted_at": "2025-08-08T15:07:34+00:00"
+  },
+  {
    "title": "AOC, Écran PC 34\" UltraWide Quad HD LED, Noir, CU34E4CW",
    "price_raw": "323.98 EUR",
    "source": "ebay",
@@ -574,6 +605,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-logitech-mx-master-4-for-mac-bluetooth-noir-via-15eur-dodr-3484078?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-logitech-mx-master-4-for-mac-bluetooth-noir-via-15eur-dodr-3484078",
    "posted_at": "2026-12-12T00:53:07+00:00"
+  },
+  {
+   "title": "Écran PC Acer Vero B247Y Gbmiprzx 23.8 Full HD 120Hz IPS Noir",
+   "price_raw": "144.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840044627555?_skw=%C3%A9cran+pc&hash=itemc3968fc663:g:KxUAAeSwf3Fq2Lr7&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k93Yl7KY6Ae1y2UH4p8ocGo%2Ftm7dtRcAA4d5sO%2BVLoobmmIJBfJC9CPeYREJn2pO9v1f0Co5YnCWII3QUKWKogA5zxw19U1sj03laxL4FIQsMeV2JMFqG8Kg5OiNdElvr3GIcOt4x%2FRJcIY%2BBfi7DSy4ncPQEoskUfbhVSm3hqYDgLcBhMT149M6j7AlVkC0MUxC3gYFnF93Wph1tO8ZM3o5Fck%2BZzbv%2BRO945kzfyNi2QmlsSXBKQaWFo2uS0M9PMm6vwt3T1zgUN9c5HZ2l7gXNLwYrPLdWM4eQJs%2FmNZw%3D%3D",
+   "posted_at": "2026-10-21T13:17:06+00:00"
   },
   {
    "title": "Imprimante multifonction Epson EcoTank ET-2911",
@@ -812,31 +850,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-14-asus-expertbook-a7-a7406cma-u80508w-oled-120-hz-intel-core-7-16-go-ram-ssd-512-go-3483387?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-14-asus-expertbook-a7-a7406cma-u80508w-oled-120-hz-intel-core-7-16-go-ram-ssd-512-go-3483387",
    "posted_at": "2026-12-11T07:02:05+00:00"
-  },
-  {
-   "title": "PC portable 15\" Macbook Air M5, 16 Go RAM, 1 To SSD, Lumière stellaire, AZERTY",
-   "price_raw": "1 549€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/macbook-air-m5-16-go-1-to-3483385?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=macbook-air-m5-16-go-1-to-3483385",
-   "posted_at": "2026-12-11T07:01:36+00:00"
-  },
-  {
-   "title": "Tecnoware Power Systems UPS 2000VA pour PC/Modem, Pas pour Gaming/Console, onduleur Era Plus, 6 IEC, Logiciel, Protection coupures",
-   "price_raw": "138,44€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tecnoware-power-systems-ups-2000va-pour-pcmodem-pas-pour-gamingconsole-onduleur-era-plus-6-iec-logiciel-protection-coupures-3483359?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tecnoware-power-systems-ups-2000va-pour-pcmodem-pas-pour-gamingconsole-onduleur-era-plus-6-iec-logiciel-protection-coupures-3483359",
-   "posted_at": "2026-12-11T06:13:24+00:00"
-  },
-  {
-   "title": "Tablette 9,7\" Redmi Pad 2 - RAM 4 Go, 128 Go, Gris",
-   "price_raw": "199,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-tactile-redmi-pad-2-97-128-go-gris-3483338?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-tactile-redmi-pad-2-97-128-go-gris-3483338",
-   "posted_at": "2026-12-11T04:59:51+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1638,
-  "models_with_reference": 72
+  "listings_seen": 1642,
+  "models_with_reference": 73
  }
 }
