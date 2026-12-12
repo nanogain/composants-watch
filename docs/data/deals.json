@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T05:38:00Z",
+ "generated_at": "2026-12-12T06:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 344,
-   "last_ok": "2026-12-12T05:38:00.644077+00:00"
+   "last_ok": "2026-12-12T06:08:00.655216+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 376,
-   "last_ok": "2026-12-12T05:38:00.644077+00:00"
+   "items": 375,
+   "last_ok": "2026-12-12T06:08:00.655216+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 79,
-   "last_ok": "2026-12-12T05:38:00.644077+00:00"
+   "items": 7,
+   "last_ok": "2026-12-12T06:08:00.655216+00:00"
   }
  },
  "watchlist": [
@@ -415,6 +415,23 @@
    "posted_at": "2026-12-06T17:57:59+00:00"
   },
   {
+   "title": "Samsung 8Go DDR4 2666MHz PC4-21300 RAM M378A1K43CB2-CTD DIMM PC Bureau",
+   "model": "RAM:DDR4-8Go-2666",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 5.2,
+   "effective_eur": 26.7,
+   "median_eur": 34.96,
+   "discount_pct": 23.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · imaaiss7 (100,0 %, 55 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840213695626?_skw=ddr4&hash=itemc3a0a38c8a:g:deYAAeSwQ9prHL8n",
+   "posted_at": "2026-12-12T03:30:50+00:00"
+  },
+  {
    "title": "MSI B360M MORTAR",
    "model": "MB:B360",
    "category": "MB",
@@ -526,13 +543,6 @@
    "posted_at": "2026-12-12T04:45:30+00:00"
   },
   {
-   "title": "Processeurs Intel nombreuses références disponibles",
-   "price_raw": "15.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/277315036703?_skw=processeur&hash=item409143a61f:g:Ut4AAeSwpTFolcj1",
-   "posted_at": "2025-08-08T15:07:34+00:00"
-  },
-  {
    "title": "Thermalright Peerless Assassin 120 SE ventirad CPU double ventilateur 120mm PWM",
    "price_raw": "58.99 EUR",
    "source": "ebay",
@@ -545,6 +555,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860032461353?_skw=%C3%A9cran+pc&hash=itemc83dedea29:g:isIAAeSwh9lq4I~j",
    "posted_at": "2026-10-11T09:16:27+00:00"
+  },
+  {
+   "title": "Ramaxel 8Go DDR4 DIMM PC4-2666V 1Rx8 RMUA5110KD78HAE",
+   "price_raw": "21.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840213701149?_skw=ddr4&hash=itemc3a0a3a21d:g:XLkAAeSwxhprHMAQ",
+   "posted_at": "2026-12-12T03:34:02+00:00"
   },
   {
    "title": "Souris sans fil Logitech MX Master 4 for Mac - Bluetooth, Noir (via 15€ d'ODR)",
@@ -858,7 +875,7 @@
    "title": "HEWLETT PACKARD - Cordon Alimentation PC - HP Desktop 90W  Kit EURO 90 W - Neuf",
    "price_raw": "19.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B1yePEAQsJzv5xzm5lfYpsoKCnDgNeS%2BiAeEJWANTxPw8%2BItJ7nFNxbGppVF3iLtDtS0HUHfH0%2BZyAkPl1fb68H8ilmjeI8Fjh5hgBo4pZwdDDRchJvYAn%2BLN60o3p0Mn2C1N%2F2NRetOGEqInmXO7%2BzeOkA%2BjmenwZdjLT9QjHFBg%3D%3D",
+   "url": "https://www.ebay.fr/itm/407425103804?_skw=alimentation+pc&hash=item5edc6db7bc:g:y78AAeSw7k9qqVsj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nQWJ9MXvAyjxi4LeOKRFZeIJt7eNfKYnJrMj6m6PIZOpON7wyaM8aBvaAmKGPrnSSRU6abZ2v%2FAEKKGz16yY38pS9oF6lVWdBCdnCjG7iHbVcT1GNRcjpG%2BQXtX%2Feg5B3aEORnWJuEQxiXYKF0raTx3LbKU9C379aJoGtKjwq9FyXwqMuMpreS7qTIil2kS0BS6woc6okqYtrc15W26x%2BMwVNCavocHeoQSxiRxDDay0Rcgqr1oOlsT4CeaUyqm88GRdLEdCEZy5tT%2BmQzl2Ch2XhXqf2I94x1hN47G1UR2g%3D%3D",
    "posted_at": "2026-12-10T19:42:22+00:00"
   },
   {
@@ -871,6 +888,6 @@
  ],
  "stats": {
   "listings_seen": 1638,
-  "models_with_reference": 75
+  "models_with_reference": 76
  }
 }
