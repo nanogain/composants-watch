@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T17:38:00Z",
+ "generated_at": "2026-12-13T18:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 346,
-   "last_ok": "2026-12-13T17:38:00.672072+00:00"
+   "last_ok": "2026-12-13T18:08:00.687374+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 360,
-   "last_ok": "2026-12-13T17:38:00.672072+00:00"
+   "items": 364,
+   "last_ok": "2026-12-13T18:08:00.687374+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 77,
-   "last_ok": "2026-12-13T17:38:00.672072+00:00"
+   "items": 4,
+   "last_ok": "2026-12-13T18:08:00.687374+00:00"
   }
  },
  "watchlist": [
@@ -90,6 +90,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/880195210112?_skw=ddr4&hash=itemccefb90b80:g:87YAAeSwZ3JrGHf1",
    "posted_at": "2026-12-10T14:51:26+00:00"
+  },
+  {
+   "title": "Écran PC 27\" - AOC Q27G4ZR - Fast IPS - 16:9 - 2560 x 1440 (WQHD) - 0,3 ms - 240 Hz",
+   "model": "MON:27-QHD-240Hz",
+   "category": "MON",
+   "condition": "new",
+   "price_eur": 149.95,
+   "shipping_eur": null,
+   "effective_eur": 149.95,
+   "median_eur": 299.98,
+   "discount_pct": 50.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Materiel.net",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ecran-pc-27-aoc-q27g4zr-fast-ips-169-2560-x-1440-wqhd-03-ms-240-hz-3485207?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-pc-27-aoc-q27g4zr-fast-ips-169-2560-x-1440-wqhd-03-ms-240-hz-3485207",
+   "posted_at": "2026-12-13T18:06:37+00:00"
   },
   {
    "title": "Asus B150M-C Intel B150 Carte Mère LGA Socle 1151 DDR4 Matx Skylake Kaby Lake",
@@ -175,23 +192,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 64.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 64.99,
-   "median_eur": 95.64,
-   "discount_pct": 32.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
   },
   {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
@@ -330,40 +330,6 @@
    "posted_at": "2026-12-08T20:37:19+00:00"
   },
   {
-   "title": "Écran PC Gaming Koorui G2721E 27\" - Dalle IPS QHD 2560 x 1440, 320 Hz, 1 ms, Adaptive-Sync, HDR, Pied Réglable en Hauteur (Vendeur tiers)",
-   "model": "MON:27-QHD-320Hz",
-   "category": "MON",
-   "condition": "new",
-   "price_eur": 159.99,
-   "shipping_eur": null,
-   "effective_eur": 159.99,
-   "median_eur": 209.9,
-   "discount_pct": 23.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Cdiscount",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-koorui-g2721e-27-dalle-ips-qhd-2560-x-1440-320-hz-1-ms-adaptive-sync-hdr-pied-reglable-en-hauteur-vendeur-darty-3479723",
-   "posted_at": "2026-12-06T17:57:59+00:00"
-  },
-  {
-   "title": "MSI B360M MORTAR",
-   "model": "MB:B360",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 89.0,
-   "shipping_eur": 8.99,
-   "effective_eur": 97.99,
-   "median_eur": 127.99,
-   "discount_pct": 23.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · celercards (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
-   "posted_at": "2026-11-23T23:43:58+00:00"
-  },
-  {
    "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
    "model": "MB:B450",
    "category": "MB",
@@ -433,6 +399,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Sac à Dos Eastpak Tutor 39L Grand Multi-Poches pour Laptop 16\"",
+   "price_raw": "49€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/sac-a-dos-eastpak-tutor-39l-grand-multi-poches-pour-laptop-16-3485196?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=sac-a-dos-eastpak-tutor-39l-grand-multi-poches-pour-laptop-16-3485196",
+   "posted_at": "2026-12-13T17:54:57+00:00"
+  },
   {
    "title": "Processeur CPU Intel Xeon E3-1231 V3 SR1R5 3.4Ghz LGA1150 PC",
    "price_raw": "19.50 EUR",
@@ -591,7 +564,7 @@
    "title": "LOGITECH  Clavier d’ordinateur noir français K200- disposition Azerty",
    "price_raw": "17.75 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37bc3ZXJv5tpknhbueV7ajpf7TmV14WS4d%2FZGYeeag22aCGI%2FWv7VK1857l06og66ZHd%2BN53ckuNGAWMLFz5jCvnKduDdhWI%2BG81GBIqnwQqAJBnsPg48HabGnIlxM7szhoawZJ%2FyYzEFX6ux0O1CqLWui52yVMh1bwrgKNVhNGt5A%3D%3D",
+   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37bRfNkmzlY37SoKPoevhtqXJ0GTb8S1wm4lxRaPf7kuZ%2FwGszUmioAqQprZw9EHsyQiIPomxLy6xvFTLXDOl%2FV%2BFWsii5uXn0vrdItOUYs0jvT6i5nZSuf1f6RajCynXu5o%2BSnWwLeDKVRmiIym2f1cy%2B4wcclac1ZE1AbEYVwo4g%3D%3D",
    "posted_at": "2026-12-13T11:11:48+00:00"
   },
   {
@@ -621,13 +594,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/creality-k2-combo-imprimante-3d-3484910?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=creality-k2-combo-imprimante-3d-3484910",
    "posted_at": "2026-12-13T09:47:50+00:00"
-  },
-  {
-   "title": "RAM DDR4 16 Go (2x8 Go) 3200 MHz CL16 - PC Fixe (DIMM)",
-   "price_raw": "83.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801037646611?_skw=ddr4&hash=itemba81907b13:g:CjUAAeSwoU1rHVLZ",
-   "posted_at": "2026-12-13T09:55:59+00:00"
   },
   {
    "title": "Kit de 2X8 Go de DDR4 Gskill Trident Z 3733 C17 neuf encore scellé",
@@ -710,7 +676,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsRhzJXoJLflJKewZ6e%2BZIW78K5RzYtETRnsvHPzYVBHu9n7C1640SXr0GnYQ785LcDFJlvLPryvDOkvMrYosyVxNKLjimofyppe4VefjjeedfReKK5jcyzHpJC4upnNeqbZkeaw%2BxP0AZcn1guiuqF4MayimowmGqyBvMS%2FM1P1Qw%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsSZDGJ0lXzKvUrqHkncEjHVjBWbQ1%2BrgxmjQ6GkcKwBfLwgOqjPIE%2FEVpKUP0x4oKwzbZNTrbjHcTFcjdzcg8BATfoZCKRx%2B3Qtd46XBRw0WLWGYn0DBxe%2BZAZGsbFVX2WNviefNA8bed1n8dq64iKv%2FoP8IwFuYqe5ny8eSNAdVA%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -766,7 +732,7 @@
    "title": "Carte-mère Biostar A520MHP en AM4",
    "price_raw": "51.66 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33ehjSi1siCKCkvBJqN2p6nCtlcr7RSGvStItunr0DvhSQaa49U0c2pw2f5UuWbWJDF2rw%2FjaiK%2FChdBYiLxnxSi51X7dD%2F86XZx7EGUuwFucNRpg2x4l0mLy2fcP7nkthz6UX0Wbs6rBqroqu5DWjCLRBGB5WOYFdGY0jyBhs4%2B2A%3D%3D",
+   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33eC9gd0kcx2Ht3T8G%2BNQSSQ0e%2FWUjfwpSDtyySQ6G3wJJJ%2FnBKBOUhDPOVcu%2FSvnS8bhjl6eVZWtWf8AFw0v%2BKqkExdPf7%2FO6y9qNA4Nynyqqps9iLCgpuGxc8m78LupdRc9X147rez%2BO6c3lg%2FMpI33Y2pDNHgqNkp02YoAFn3ng%3D%3D",
    "posted_at": "2026-12-12T14:06:56+00:00"
   },
   {
@@ -785,7 +751,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1654,
-  "models_with_reference": 70
+  "listings_seen": 1652,
+  "models_with_reference": 68
  }
 }
