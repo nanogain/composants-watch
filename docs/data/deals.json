@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T18:38:00Z",
+ "generated_at": "2026-12-13T19:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 344,
-   "last_ok": "2026-12-13T18:38:00.627883+00:00"
+   "last_ok": "2026-12-13T19:08:00.626987+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 363,
-   "last_ok": "2026-12-13T18:38:00.627883+00:00"
+   "items": 358,
+   "last_ok": "2026-12-13T19:08:00.626987+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 75,
-   "last_ok": "2026-12-13T18:38:00.627883+00:00"
+   "items": 0,
+   "last_ok": "2026-12-13T19:08:00.626987+00:00"
   }
  },
  "watchlist": [
@@ -141,23 +141,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=memoire-ram-ddr4-netac-shadow-3-2-x-8go-3200mhz-cl16-3479981",
    "posted_at": "2026-12-07T07:07:58+00:00"
-  },
-  {
-   "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIN",
-   "model": "RAM:DDR4-16Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 61.96,
-   "shipping_eur": 0.0,
-   "effective_eur": 61.96,
-   "median_eur": 95.0,
-   "discount_pct": 34.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 465 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860216307705?_skw=ddr4&hash=itemc848e32ff9:g:jW0AAeSwgYprGGU2",
-   "posted_at": "2026-12-08T20:16:42+00:00"
   },
   {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
@@ -502,6 +485,13 @@
    "posted_at": "2026-12-13T14:08:39+00:00"
   },
   {
+   "title": "Carte mère Lenovo Thinkpad L380 / L380 YOGA intel core i3-8GEN DDR4",
+   "price_raw": "80.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/376850316164?_skw=carte+m%C3%A8re&hash=item57be077b84:g:7YwAAeSw0RxpYQnb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lbjbqblEgQEZTArWMz0RNL%2FgDbF9JArA9oH8L8xhdXwn%2B2cLJmZcl4bL25Rr9oxDlKeyi%2B2fUKoK9SGNXwfWbZSoThhvc%2BPt9XpfSsG5YNER42MUx8lv0XR6H3OJwOd0jwc01d%2FjLm7KS3akwTmcQN5S76KX%2ByOBH58UhFoUM0ukQDFFcFv2enTum3uGt9XA8ddyot5xnatE96jj10MUE0RAGe405kV7%2BfJheD4C5dQea9Sw1ZV5tN1mqzpyvTBiTBkS1tUYdNUG4kKMSepuhf",
+   "posted_at": "2026-01-09T14:05:54+00:00"
+  },
+  {
    "title": "Carte Graphique MSI NX8600 GTS",
    "price_raw": "23.00 EUR",
    "source": "ebay",
@@ -547,7 +537,7 @@
    "title": "LOGITECH  Clavier d’ordinateur noir français K200- disposition Azerty",
    "price_raw": "17.75 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37ZqmZjx6vju%2FWIfqAqyiaG3zqKAN%2FhbGrByUQJM%2FZhXe6IGxlNyJQzrynHeBo4w5YBBmbFea8%2FtUWStA%2F19Nw9wvNN0ZYgOp1%2FMYDSw3RXTaOh3NPdduTnbbvgWc3UR38B1CV89b%2BNMVMaM2oKOnKFXcXx2OY2Y6XaTeJ4PGsT85Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37Z8wnZMWFUKWSq8j1PabDHvLM1GV4%2Fw9WiZoxzEF5WIjweRJHtTaFANuYZ1VhFu661tOlItwJO7xjlP0EqHk3nbXV0CZ0gNRbqU%2BhCsQF51E3BO36lCQhL1SWBufWBWBBXGCpPxdwoXxSs1VdFT%2BWgyjOvwfqhoAaRM%2Bdd%2BpGV5WA%3D%3D",
    "posted_at": "2026-12-13T11:11:48+00:00"
   },
   {
@@ -659,7 +649,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsRwXksIH%2BOn%2B1%2BEJZkpu8IQKy7dNATGN%2FX3qIxLJNN6Sbh6YtBGJR%2FnGCTkZvYMnxSZn7mO%2BTDr%2Fwa8VmewUuDq17SvgDETybXrmxk8dyW8xeD6cXGFADhcFR5n4mkGbENwydJCz7%2FYpS4HXOLm1Pc7%2FrN3qnq20rncDBVFHHexvw%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsTCQvYFqrFfAxqVrk%2BOU6ENKHFmctMJL7yES%2BdWja8jPzb9CfmOc3IG98hDN8Q8kjFsgjjzr6THnKS9wU6ypvDxp9BG8CauddxaAwf8dk0tj158u0yr2kbbCCjTMwDva0beCnZf9RkvD%2F5e0CJhrHYGI--EaATkr%2FXxSZQh4JZXew%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -715,7 +705,7 @@
    "title": "Carte-mère Biostar A520MHP en AM4",
    "price_raw": "51.66 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33flq8nYX7h8Cljv0AhxS0QOUf2ZIXiWyHNocQfnN0otS6tTdrjpqtKdv172RyXpH3rmpNDn%2FtbWkFy2Sy75wrwGAKgqf3DOgmiVhHWS13al3jhrnbJmMN9%2Beb%2FzO%2FzVLow0mHbgyNZesUqgZ0VQuyos1BbX8fIc3GZ78U%2BoaGEmNA%3D%3D",
+   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33c6geOpsOaKnjMOcZK0vhvMfeT9TxyBV8VFAr1NzFB2IxFsskALLLTTnsZbmf5KO6eCeXB0Xw1lqT9AnVqsngi9pWnqNGIQolszBgP1QnXCgppvCrCNEuvwCZFzV6EXxpgFJgVXdKP5AwKFDZzdashHTWpRSLMpZ0sHw1jqaWDIPA%3D%3D",
    "posted_at": "2026-12-12T14:06:56+00:00"
   },
   {
@@ -724,17 +714,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ipad-air-11-512go-lumiere-stellaire-3484401?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ipad-air-11-512go-lumiere-stellaire-3484401",
    "posted_at": "2026-12-12T13:06:38+00:00"
-  },
-  {
-   "title": "Carte graphique KFA2 GeForce GTX 1060 OC 3 Go (Complète en boite)",
-   "price_raw": "54.78 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138002863911?_skw=carte+graphique&hash=item20219c9727:g:4CEAAeSwMNRrFCYG",
-   "posted_at": "2026-12-12T13:07:06+00:00"
   }
  ],
  "stats": {
   "listings_seen": 1653,
-  "models_with_reference": 68
+  "models_with_reference": 69
  }
 }
