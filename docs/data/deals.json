@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T16:38:00Z",
+ "generated_at": "2026-12-13T17:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 345,
-   "last_ok": "2026-12-13T16:38:00.747409+00:00"
+   "items": 346,
+   "last_ok": "2026-12-13T17:08:00.682929+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 362,
-   "last_ok": "2026-12-13T16:38:00.747409+00:00"
+   "last_ok": "2026-12-13T17:08:00.682929+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 56,
-   "last_ok": "2026-12-13T16:38:00.747409+00:00"
+   "items": 3,
+   "last_ok": "2026-12-13T17:08:00.682929+00:00"
   }
  },
  "watchlist": [
@@ -177,23 +177,6 @@
    "posted_at": "2026-12-01T16:50:29+00:00"
   },
   {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 64.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 64.99,
-   "median_eur": 95.64,
-   "discount_pct": 32.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
-  },
-  {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
    "model": "SSD:NVMe-2To",
    "category": "SSD",
@@ -260,6 +243,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287780509346?_skw=ddr4&hash=item43010e16a2:g:4vAAAeSwPjFrE2l2",
    "posted_at": "2026-12-05T01:45:21+00:00"
+  },
+  {
+   "title": "RAM Micron 16Go DDR4 2666MHz ECC RDIMM (MTA18ASF2G72PDZ-2G6D1RI) (Objet N°Y157)",
+   "model": "RAM:DDR4-16Go-2666",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 49.9,
+   "shipping_eur": 5.9,
+   "effective_eur": 55.8,
+   "median_eur": 76.28,
+   "discount_pct": 26.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · arcade-game-5892 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/920250918435?_skw=ddr4&hash=itemd6433aa623:g:zfMAAeSw7RVrHstv",
+   "posted_at": "2026-12-13T16:47:11+00:00"
   },
   {
    "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
@@ -417,6 +417,27 @@
  ],
  "unclassified": [
   {
+   "title": "Système de réseau maillé bi-Bande MSI Roamii BE Lite WiFi 7, Lot de 2",
+   "price_raw": "79,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/msi-roamii-be-lite-wifi-7-systeme-de-reseau-maille-bi-bande-lot-de-2-3485166?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=msi-roamii-be-lite-wifi-7-systeme-de-reseau-maille-bi-bande-lot-de-2-3485166",
+   "posted_at": "2026-12-13T17:02:21+00:00"
+  },
+  {
+   "title": "SSD Externe Portable Lenovo PS6S - 2 To (Vendeur Tiers Darty)",
+   "price_raw": "169,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ssd-externe-portable-lenovo-ps6s-2-to-vendeur-tiers-darty-3485154?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ssd-externe-portable-lenovo-ps6s-2-to-vendeur-tiers-darty-3485154",
+   "posted_at": "2026-12-13T16:43:19+00:00"
+  },
+  {
+   "title": "Processeur INTEL CELERON G3900 LGA1151 et boîte complète, Neuf (jamais utilisé)",
+   "price_raw": "33.98 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287487713612?_skw=processeur&hash=item42ef9a614c:g:E0cAAOSwztBmCE7G&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7myyb1nqGkqU1h8R%2FN6T9qw%2BUVgDroG5sf94NzLAlr4YeUzF1SBLiLj%2BPDQODo17JKQezFbXFHcgNUfqTYOXutF57iTf1I%2FKlfyr%2FEaxIl1B0I5MXeq3vJhAY8HIDbfvWMHG0y5fWu5fna4wWJs1DLbzjExmFIPIk0ZB3zdDKzlN5ktjOpwOXZWGejtK1Q%2F1hLhzn6LmpaWqsIJKssVwAeJ3xDarLt%2Fp74tpci4Wd8fGoDV78LVS21%2FAEW1IpSf7mEtC1HgjmQZjBOTAq%2Fxun09xPHrUj%2BmwW7KnHHFqcK9Fw%3D%3D",
+   "posted_at": "2026-07-27T19:44:44+00:00"
+  },
+  {
    "title": "SSD Externe Netac - 2To, USB 3.2 (Vendeur tiers)",
    "price_raw": "195,69€",
    "source": "dealabs",
@@ -504,7 +525,7 @@
    "title": "Carte mère Lenovo Thinkpad L380 / L380 YOGA intel core i3-8GEN DDR4",
    "price_raw": "80.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/376850316164?_skw=carte+m%C3%A8re&hash=item57be077b84:g:7YwAAeSw0RxpYQnb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lbjbqblEgQEZTArWMz0RNL%2FgDbF9JArA9oH8L8xhdXwn%2B2cLJmZcl4bL25Rr9oxDlKeyi%2B2fUKoK9SGNXwfWbZSoThhvc%2BPt9XpfSsG5YNER42MUx8lv0XR6H3OJwOd0jibN7U%2B8%2BmmxxfcnbLFcF%2BGdfNvYz2z6qM3EiDn4%2FrnFDLT4cje8F9flR7aNp4sC83uwLGIc71ht%2FikMMfM0WkeDiieFBYaN9Dg5ovMaDLzpLezcisv3pAj3GZFvcj4bYam5RGw%2F4UXJCXA1uhjVND",
+   "url": "https://www.ebay.fr/itm/376850316164?_skw=carte+m%C3%A8re&hash=item57be077b84:g:7YwAAeSw0RxpYQnb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lbjbqblEgQEZTArWMz0RNL%2FgDbF9JArA9oH8L8xhdXwn%2B2cLJmZcl4bL25Rr9oxDlKeyi%2B2fUKoK9SGNXwfWbZSoThhvc%2BPt9XpfSsG5YNER42MUx8lv0XR6H3OJwOd0hlp66E4XwnqQhAcTOu0IlvxiBGpAYe5KGZE5ZLFM3AsTfs5tpk6ix3KWAkm6OdVMx9XrFrsNkuTkq05iPvFgRyScA%2F7ZH%2BYlwzaGlMweFZW1daBrAKVUGjDjwIBP7KfEViKKuYb%2BhwqqAfQiqJlMIg",
    "posted_at": "2026-01-09T14:05:54+00:00"
   },
   {
@@ -672,7 +693,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsSDkWRNphR1qIUw%2FU1JkldjwOXfPdrDcu4YZchDauHaAG%2FNEQ7kIw9ZnTyugHjT%2FfAxMJTMOFKWCjIbMItj08uuy%2FFe0mQqc4o0abKqeuEkK9tYLrtGP0FgDU6YNyPfee5PDIkpjqhIxqe2OERs8B5NBLI56MQ35nFTrvCF%2F8dx4A%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsTM8YTYJMOlgICjtgEecnRNZW8M2jzRyoSl8CzuCSsYPJIFVN4rI%2F4DtiWZLTGcmHnDB1AWbu0YTXNSCDXmAiFK%2F9gede2bwfYSPdoQCOY7p4b3aVj6sfPcAOL9gHwcY9y7fZVLr5mggWUldIhORoLvFXWqzTLB2RDAUUv%2Bhx9Ggw%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -728,7 +749,7 @@
    "title": "Carte-mère Biostar A520MHP en AM4",
    "price_raw": "51.66 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33frC9%2Ffom0btK1HrGyWBnVrKdysfcdBFbbM5qq4lPpRGfktghA35GOM7H%2BJG8bri40XGJAPm%2BtTcDv6O7D4AfhoAJkBzg19yazDvjSwCm3HAitFS%2FNZuJy%2B7YqweZz0%2FlpmAV4X7Nc5xjJctnLTXqIJWKIpcZSime0EeKQRuMFR1w%3D%3D",
+   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33dIclbUvysrtChRtj728uN4bGLqZFplqchGXTpayPZ%2Bb29Oil7jHYLTnoBEpkwnHuP7MOY49%2B3DD5CuJb8xBsbiPhclE7oydDBwBfgUawFLn%2FnRvlOrlmUjw6YFDGWpEnEzeBsUUfHJpRLNyk0ESRmeCPoT0PY1rRspr1ITRGjF8A%3D%3D",
    "posted_at": "2026-12-12T14:06:56+00:00"
   },
   {
@@ -744,31 +765,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/138002863911?_skw=carte+graphique&hash=item20219c9727:g:4CEAAeSwMNRrFCYG",
    "posted_at": "2026-12-12T13:07:06+00:00"
-  },
-  {
-   "title": "Souris sans Fil Dell MS700 - Bluetooth, Multi-Appareils, Autonomie 24 Mois",
-   "price_raw": "35,33€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-dell-ms700-bluetooth-multi-appareils-autonomie-24-mois-3484399?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-dell-ms700-bluetooth-multi-appareils-autonomie-24-mois-3484399",
-   "posted_at": "2026-12-12T13:01:59+00:00"
-  },
-  {
-   "title": "Nas Synology DS425+ - 4 baies, 2 Go RAM DDR4",
-   "price_raw": "479,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/nas-synology-ds425-4-baies-2-go-ram-ddr4-3484380?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=nas-synology-ds425-4-baies-2-go-ram-ddr4-3484380",
-   "posted_at": "2026-12-12T12:38:39+00:00"
-  },
-  {
-   "title": "Bundle Souris Razer - DeathAdder Essential 2021 + Goliathus Mobile Stealth Ed (Via Retrait en Magasin)",
-   "price_raw": "20,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/bundle-souris-razer-deathadder-essential-2021-goliathus-mobile-stealth-ed-3484349?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=bundle-souris-razer-deathadder-essential-2021-goliathus-mobile-stealth-ed-3484349",
-   "posted_at": "2026-12-12T12:24:37+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1646,
-  "models_with_reference": 70
+  "listings_seen": 1650,
+  "models_with_reference": 69
  }
 }
