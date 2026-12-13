@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T20:08:00Z",
+ "generated_at": "2026-12-13T20:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 343,
-   "last_ok": "2026-12-13T20:08:00.693396+00:00"
+   "last_ok": "2026-12-13T20:38:00.678271+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 357,
-   "last_ok": "2026-12-13T20:08:00.693396+00:00"
+   "items": 353,
+   "last_ok": "2026-12-13T20:38:00.678271+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 59,
-   "last_ok": "2026-12-13T20:08:00.693396+00:00"
+   "items": 75,
+   "last_ok": "2026-12-13T20:38:00.678271+00:00"
   }
  },
  "watchlist": [
@@ -143,6 +143,23 @@
    "posted_at": "2026-12-01T16:50:29+00:00"
   },
   {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 64.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 64.99,
+   "median_eur": 95.64,
+   "discount_pct": 32.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
+  },
+  {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
    "model": "SSD:NVMe-2To",
    "category": "SSD",
@@ -262,6 +279,23 @@
    "posted_at": "2026-12-08T20:37:19+00:00"
   },
   {
+   "title": "MSI B360M MORTAR",
+   "model": "MB:B360",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 89.0,
+   "shipping_eur": 8.99,
+   "effective_eur": 97.99,
+   "median_eur": 127.99,
+   "discount_pct": 23.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · celercards (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
+   "posted_at": "2026-11-23T23:43:58+00:00"
+  },
+  {
    "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
    "model": "MB:B450",
    "category": "MB",
@@ -332,6 +366,20 @@
  ],
  "unclassified": [
   {
+   "title": "Kit RAM HyperX Fury DDR4 8 Go (2x4 Go) 3200 MHz CL16 HX432C16FB3K2/8 PC fixe",
+   "price_raw": "24.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820476972482?_skw=ddr4&hash=itembf083d0dc2:g:7s0AAeSwy2BrHv5A",
+   "posted_at": "2026-12-13T20:21:46+00:00"
+  },
+  {
+   "title": "Ecran Tactile Portable Gaming 15,6\" 1920x1080p Extension PC Smartphone Xbox PS5",
+   "price_raw": "189.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227660641399?_skw=%C3%A9cran+pc&hash=item3501a1b477:g:41UAAeSwRkVrHvtY&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k0S%2By5Xz1CfokVdXawSsSu1e9f926X6C2DLfHZEYXdrv9geZfV2BPNLICfnZtj4SbbKOUhQ41vtjGyQITMXAT1MMCGX0v5m5PZwXHm86UjQUyRvgNd1Vh5wOXCCOyCpTH4ptp%2FyWUe2XgqSBm%2FtYzFTqoNXSDc%2FHTWbQZKlxA%2BSeGGDUZv3zRJwYRSetkZDhfaLX40LF9FefP2H%2BbGSy%2BfNQkRbK761bl88Yw0JOZ1GVW1uaQ4NJkD5JWg364Gt8eLgXciJKPki4czl9tcyjOJXahOTeYh8rrRNVKWEDNkhA%3D%3D",
+   "posted_at": "2026-12-13T20:12:01+00:00"
+  },
+  {
    "title": "carte graphique ASUS Radeon HD 5450 SILENT neuf",
    "price_raw": "37.00 EUR",
    "source": "ebay",
@@ -342,7 +390,7 @@
    "title": "Micron / Samsung 8Go DDR4 SDRAM SO-DIMM 260 broches PC4-3200AA M471A1G44AB0-CWE",
    "price_raw": "57.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267871743571?_skw=ddr4&hash=item3e5e666e53:g:-9MAAeSwfGZrHvN5",
+   "url": "https://www.ebay.fr/itm/267871743571?_skw=ddr4&hash=item3e5e666e53:g:-9MAAeSwfGZrHvN5&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7ngJDA2f0EG2oKeeYqqaOvLUnlScG%2F8GckKfxHoIfRKAQNpw1shWiedP5Y%2BIHyDPYZwIof9GCWR9kWKWxwDEnjEEeJf5qJ2%2F37ttNUrbjfuscT%2FRk%2FzXm%2ByOS1YHQ9dYSmjINyE6R1Qi6PdsH4KIuUGwTnZFgxkQwC7nnsr9aV1uFRjW%2FWnhEl9xqTpCJ2UND8OW9hDrFqEmnAfgwgjygP7lXArQEuQ6uE1KjgYvKfsHTFlC8ooNoaEBo%2FUkn%2FqQW5angEB%2FYVCocxWXiwHbyFS",
    "posted_at": "2026-12-13T19:39:40+00:00"
   },
   {
@@ -503,7 +551,7 @@
    "title": "Carte mère Lenovo Thinkpad L380 / L380 YOGA intel core i3-8GEN DDR4",
    "price_raw": "80.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/376850316164?_skw=carte+m%C3%A8re&hash=item57be077b84:g:7YwAAeSw0RxpYQnb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lbjbqblEgQEZTArWMz0RNL%2FgDbF9JArA9oH8L8xhdXwn%2B2cLJmZcl4bL25Rr9oxDlKeyi%2B2fUKoK9SGNXwfWbZSoThhvc%2BPt9XpfSsG5YNER42MUx8lv0XR6H3OJwOd0hPtsvm8JLoId8t2LYAuSbg7hf0XPFgoityo5ytUximQQhpOEKPBpvqTENzJ2e7i4vlRpTr4WDKjcYRkCA5%2FMBF6yVeszbOX1Xzcad4no0ZgiaRMkj3e7YTX5FtQvf%2FB3LF0CZ4TD0sSrqbSekn1yYD",
+   "url": "https://www.ebay.fr/itm/376850316164?_skw=carte+m%C3%A8re&hash=item57be077b84:g:7YwAAeSw0RxpYQnb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lbjbqblEgQEZTArWMz0RNL%2FgDbF9JArA9oH8L8xhdXwn%2B2cLJmZcl4bL25Rr9oxDlKeyi%2B2fUKoK9SGNXwfWbZSoThhvc%2BPt9XpfSsG5YNER42MUx8lv0XR6H3OJwOd0iqEUdNUod6xV%2Fd83aK1dKR3kWOTUqxbo8ETXxOMS7dewOMYRghmKh4z3piHnxVsIQjCajgL8TTi9PYZwYxLoMvyHfcNaQK%2F8Nf5vyZNWbFMITtEBCXSdUE7f7bI7CWBtoyTbWWMlWHGnVSncfIIod6",
    "posted_at": "2026-01-09T14:05:54+00:00"
   },
   {
@@ -519,13 +567,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/257896757107?_skw=carte+graphique&hash=item3c0bd83773:g:RdcAAeSwUCJrHosa",
    "posted_at": "2026-12-13T12:10:26+00:00"
-  },
-  {
-   "title": "XFX NVIDIA GeForce 9600 GT carte graphique PCIe x16 2x DVI S-Video",
-   "price_raw": "26.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257896756114?_skw=carte+graphique&hash=item3c0bd83392:g:rUIAAeSwFrFrHon8",
-   "posted_at": "2026-12-13T12:07:41+00:00"
   },
   {
    "title": "Console Portable Lenovo Legion Go S AMD Ryzen Z1 Extreme 1To",
@@ -545,7 +586,7 @@
    "title": "LOGITECH  Clavier d’ordinateur noir français K200- disposition Azerty",
    "price_raw": "17.75 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37a0oXpBMejxvA3fLS6cpOZovnwfgyNg3G6E4VHmIp79U4Xsps5XWATIMLBewwSx0AuCHPmbej21XH%2FWObMXIzLwvXl9fGvocuFOAzgcB1M23ZYHUT6aPeL1DORs8VUogdMaGLRQJ96KTenu9LEa3M4mbHzPsOyNQnM4V6M%2Fge3ufg%3D%3D",
+   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37Z59HIeHMe0dqEU9zl1d4Hlky%2Fa40lFf%2FVebU9%2F9Hlr69J%2BIlSPHKVBPaH919rJ9yl9NmD2SrdaKlgHj71aL6jW7a03UPgIhhL5XOT4rcfp0Ldy6Sm2jgqc9MthpyRHijve%2B3Xi515ayXTZdBGxOIuEfDK3SjrSJZsjlaL%2F3PYxdw%3D%3D",
    "posted_at": "2026-12-13T11:11:48+00:00"
   },
   {
@@ -563,25 +604,11 @@
    "posted_at": "2026-12-13T10:09:30+00:00"
   },
   {
-   "title": "Écran PC Gamer ASUS TUF Gaming VG279QM5A Fast IPS 240Hz",
-   "price_raw": "223.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820475004366?_skw=%C3%A9cran+pc&hash=itembf081f05ce:g:1RIAAeSw9WdrHnHU",
-   "posted_at": "2026-12-13T10:23:00+00:00"
-  },
-  {
    "title": "Imprimante 3D Creality K2 Combo",
    "price_raw": "505€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/creality-k2-combo-imprimante-3d-3484910?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=creality-k2-combo-imprimante-3d-3484910",
    "posted_at": "2026-12-13T09:47:50+00:00"
-  },
-  {
-   "title": "Kit de 2X8 Go de DDR4 Gskill Trident Z 3733 C17 neuf encore scellé",
-   "price_raw": "146.30 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257896643402?_skw=ddr4&hash=item3c0bd67b4a:g:ku8AAeSwoqxrHmoA",
-   "posted_at": "2026-12-13T09:52:43+00:00"
   },
   {
    "title": "Matelas Matelas Hybride Pro 2 Fresh+ - Épaisseur de 27 cm, 3 mousses innovantes HR PRO X, 90 x 200 cm",
@@ -647,6 +674,13 @@
    "posted_at": "2026-12-12T22:10:22+00:00"
   },
   {
+   "title": "Processeurs Intel nombreuses références disponibles",
+   "price_raw": "45.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/277315036703?_skw=processeur&hash=item409143a61f:g:Ut4AAeSwpTFolcj1",
+   "posted_at": "2025-08-08T15:07:34+00:00"
+  },
+  {
    "title": "PC Portable 14\" Lenovo IdeaPad Slim 3 - Core 3, 8 Go Ram, 256 Go SSD",
    "price_raw": "429,99€",
    "source": "dealabs",
@@ -657,7 +691,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsSmVNxMvCrInC3CI6%2FyiVU%2BzqHn4C5hE1JiKF2XyA3GwQDuvU66CjI1lKhYE28JlNkac9kkkMi0OqbzAh8qAy2iePpF0IZzbwp1tISiIc2xs8ykUJ5NHTOl8qvekmPk%2FLce71olhaYXmbgy1dfDlQUu3OQi8nkOoVh2CpFDOZGL6g%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsT92azp5n4cU0Rs1LgDZFkCHZqeYA1MtFyuRKvX9mI2I4GSaU84Xxyr5tBe9u%2FNzTkshY87muwzBlSi8xJrwg0mL4JySgB2bjO3Gj1U3q19%2BpnM6FxDapSuIk%2BZLTlSFRhEExxX2yZmcBlU98OV%2FF03QRxFEs5ApB%2BljkjVoIiEzw%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -683,7 +717,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1642,
+  "listings_seen": 1644,
   "models_with_reference": 67
  }
 }
