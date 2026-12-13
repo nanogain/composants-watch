@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T17:08:00Z",
+ "generated_at": "2026-12-13T17:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 346,
-   "last_ok": "2026-12-13T17:08:00.682929+00:00"
+   "last_ok": "2026-12-13T17:38:00.672072+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 362,
-   "last_ok": "2026-12-13T17:08:00.682929+00:00"
+   "items": 360,
+   "last_ok": "2026-12-13T17:38:00.672072+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 3,
-   "last_ok": "2026-12-13T17:08:00.682929+00:00"
+   "items": 77,
+   "last_ok": "2026-12-13T17:38:00.672072+00:00"
   }
  },
  "watchlist": [
@@ -177,6 +177,23 @@
    "posted_at": "2026-12-01T16:50:29+00:00"
   },
   {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 64.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 64.99,
+   "median_eur": 95.64,
+   "discount_pct": 32.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
+  },
+  {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
    "model": "SSD:NVMe-2To",
    "category": "SSD",
@@ -192,23 +209,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/disque-dur-nvme-patriot-p300-m2-2000-go-pci-express-30-3481656?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=disque-dur-nvme-patriot-p300-m2-2000-go-pci-express-30-3481656",
    "posted_at": "2026-12-09T06:59:19+00:00"
-  },
-  {
-   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 20.76,
-   "shipping_eur": 0.0,
-   "effective_eur": 20.76,
-   "median_eur": 29.48,
-   "discount_pct": 29.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · rajasud22 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
-   "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
    "title": "SSD Interne FORESEE 128 Go M.2 2280 SATA III - S326F128G / FSGGCSC-128G - Testé",
@@ -228,6 +228,23 @@
    "posted_at": "2026-12-10T15:28:33+00:00"
   },
   {
+   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 20.76,
+   "shipping_eur": 0.0,
+   "effective_eur": 20.76,
+   "median_eur": 28.91,
+   "discount_pct": 28.2,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · rajasud22 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
+   "posted_at": "2026-09-12T22:24:41+00:00"
+  },
+  {
    "title": "Barrette mémoire RAM 16 Go DDR4 3200 MHz – Samsung / SK Hynix – SO-DIMM",
    "model": "RAM:DDR4-16Go-3200",
    "category": "RAM",
@@ -239,7 +256,7 @@
    "discount_pct": 27.1,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · infotech-93 (99,5 %, 380 avis)",
+   "merchant": "eBay · infotech-93 (99,5 %, 381 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287780509346?_skw=ddr4&hash=item43010e16a2:g:4vAAAeSwPjFrE2l2",
    "posted_at": "2026-12-05T01:45:21+00:00"
@@ -417,6 +434,20 @@
  ],
  "unclassified": [
   {
+   "title": "Processeur CPU Intel Xeon E3-1231 V3 SR1R5 3.4Ghz LGA1150 PC",
+   "price_raw": "19.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/147723586319?_skw=processeur&hash=item2265030b0f:g:HdcAAeSwmDdrHtYd",
+   "posted_at": "2026-12-11T05:21:52+00:00"
+  },
+  {
+   "title": "Lofree HYZEN Clavier mécanique tri-mode sans fil rétroéclairé aluminium",
+   "price_raw": "239.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/257897049907?_skw=clavier&hash=item3c0bdcaf33:g:GDcAAeSwR7lrHtNY",
+   "posted_at": "2026-12-13T17:19:26+00:00"
+  },
+  {
    "title": "Système de réseau maillé bi-Bande MSI Roamii BE Lite WiFi 7, Lot de 2",
    "price_raw": "79,99€",
    "source": "dealabs",
@@ -429,13 +460,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-externe-portable-lenovo-ps6s-2-to-vendeur-tiers-darty-3485154?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ssd-externe-portable-lenovo-ps6s-2-to-vendeur-tiers-darty-3485154",
    "posted_at": "2026-12-13T16:43:19+00:00"
-  },
-  {
-   "title": "Processeur INTEL CELERON G3900 LGA1151 et boîte complète, Neuf (jamais utilisé)",
-   "price_raw": "33.98 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287487713612?_skw=processeur&hash=item42ef9a614c:g:E0cAAOSwztBmCE7G&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7myyb1nqGkqU1h8R%2FN6T9qw%2BUVgDroG5sf94NzLAlr4YeUzF1SBLiLj%2BPDQODo17JKQezFbXFHcgNUfqTYOXutF57iTf1I%2FKlfyr%2FEaxIl1B0I5MXeq3vJhAY8HIDbfvWMHG0y5fWu5fna4wWJs1DLbzjExmFIPIk0ZB3zdDKzlN5ktjOpwOXZWGejtK1Q%2F1hLhzn6LmpaWqsIJKssVwAeJ3xDarLt%2Fp74tpci4Wd8fGoDV78LVS21%2FAEW1IpSf7mEtC1HgjmQZjBOTAq%2Fxun09xPHrUj%2BmwW7KnHHFqcK9Fw%3D%3D",
-   "posted_at": "2026-07-27T19:44:44+00:00"
   },
   {
    "title": "SSD Externe Netac - 2To, USB 3.2 (Vendeur tiers)",
@@ -522,13 +546,6 @@
    "posted_at": "2026-12-13T14:08:39+00:00"
   },
   {
-   "title": "Carte mère Lenovo Thinkpad L380 / L380 YOGA intel core i3-8GEN DDR4",
-   "price_raw": "80.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/376850316164?_skw=carte+m%C3%A8re&hash=item57be077b84:g:7YwAAeSw0RxpYQnb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lbjbqblEgQEZTArWMz0RNL%2FgDbF9JArA9oH8L8xhdXwn%2B2cLJmZcl4bL25Rr9oxDlKeyi%2B2fUKoK9SGNXwfWbZSoThhvc%2BPt9XpfSsG5YNER42MUx8lv0XR6H3OJwOd0hlp66E4XwnqQhAcTOu0IlvxiBGpAYe5KGZE5ZLFM3AsTfs5tpk6ix3KWAkm6OdVMx9XrFrsNkuTkq05iPvFgRyScA%2F7ZH%2BYlwzaGlMweFZW1daBrAKVUGjDjwIBP7KfEViKKuYb%2BhwqqAfQiqJlMIg",
-   "posted_at": "2026-01-09T14:05:54+00:00"
-  },
-  {
    "title": "Carte Graphique MSI NX8600 GTS",
    "price_raw": "23.00 EUR",
    "source": "ebay",
@@ -574,7 +591,7 @@
    "title": "LOGITECH  Clavier d’ordinateur noir français K200- disposition Azerty",
    "price_raw": "17.75 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ",
+   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37bc3ZXJv5tpknhbueV7ajpf7TmV14WS4d%2FZGYeeag22aCGI%2FWv7VK1857l06og66ZHd%2BN53ckuNGAWMLFz5jCvnKduDdhWI%2BG81GBIqnwQqAJBnsPg48HabGnIlxM7szhoawZJ%2FyYzEFX6ux0O1CqLWui52yVMh1bwrgKNVhNGt5A%3D%3D",
    "posted_at": "2026-12-13T11:11:48+00:00"
   },
   {
@@ -693,7 +710,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsTM8YTYJMOlgICjtgEecnRNZW8M2jzRyoSl8CzuCSsYPJIFVN4rI%2F4DtiWZLTGcmHnDB1AWbu0YTXNSCDXmAiFK%2F9gede2bwfYSPdoQCOY7p4b3aVj6sfPcAOL9gHwcY9y7fZVLr5mggWUldIhORoLvFXWqzTLB2RDAUUv%2Bhx9Ggw%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsRhzJXoJLflJKewZ6e%2BZIW78K5RzYtETRnsvHPzYVBHu9n7C1640SXr0GnYQ785LcDFJlvLPryvDOkvMrYosyVxNKLjimofyppe4VefjjeedfReKK5jcyzHpJC4upnNeqbZkeaw%2BxP0AZcn1guiuqF4MayimowmGqyBvMS%2FM1P1Qw%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -749,7 +766,7 @@
    "title": "Carte-mère Biostar A520MHP en AM4",
    "price_raw": "51.66 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33dIclbUvysrtChRtj728uN4bGLqZFplqchGXTpayPZ%2Bb29Oil7jHYLTnoBEpkwnHuP7MOY49%2B3DD5CuJb8xBsbiPhclE7oydDBwBfgUawFLn%2FnRvlOrlmUjw6YFDGWpEnEzeBsUUfHJpRLNyk0ESRmeCPoT0PY1rRspr1ITRGjF8A%3D%3D",
+   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33ehjSi1siCKCkvBJqN2p6nCtlcr7RSGvStItunr0DvhSQaa49U0c2pw2f5UuWbWJDF2rw%2FjaiK%2FChdBYiLxnxSi51X7dD%2F86XZx7EGUuwFucNRpg2x4l0mLy2fcP7nkthz6UX0Wbs6rBqroqu5DWjCLRBGB5WOYFdGY0jyBhs4%2B2A%3D%3D",
    "posted_at": "2026-12-12T14:06:56+00:00"
   },
   {
@@ -768,7 +785,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1650,
-  "models_with_reference": 69
+  "listings_seen": 1654,
+  "models_with_reference": 70
  }
 }
