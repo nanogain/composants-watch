@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T06:08:00Z",
+ "generated_at": "2026-12-13T06:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 341,
-   "last_ok": "2026-12-13T06:08:00.675118+00:00"
+   "items": 340,
+   "last_ok": "2026-12-13T06:38:00.669720+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 365,
-   "last_ok": "2026-12-13T06:08:00.675118+00:00"
+   "items": 361,
+   "last_ok": "2026-12-13T06:38:00.669720+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 4,
-   "last_ok": "2026-12-13T06:08:00.675118+00:00"
+   "items": 2,
+   "last_ok": "2026-12-13T06:38:00.669720+00:00"
   }
  },
  "watchlist": [
@@ -262,6 +262,23 @@
    "posted_at": "2026-12-09T11:46:27+00:00"
   },
   {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 69.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 69.99,
+   "median_eur": 95.64,
+   "discount_pct": 26.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
+  },
+  {
    "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
    "model": "GPU:RTX 5060 Ti",
    "category": "GPU",
@@ -417,6 +434,13 @@
  ],
  "unclassified": [
   {
+   "title": "PC Portable 13\" Apple MacBook Air - Puce M5, 16 Go RAM, SSD 512 Go, Plusieurs coloris (via 250€ sur la carte de fidélité)",
+   "price_raw": "1 049,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-13-apple-macbook-air-puce-m5-16-go-ram-ssd-512-go-plusieurs-coloris-via-250eur-sur-la-carte-de-fidelite-3484820?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-13-apple-macbook-air-puce-m5-16-go-ram-ssd-512-go-plusieurs-coloris-via-250eur-sur-la-carte-de-fidelite-3484820",
+   "posted_at": "2026-12-13T06:19:38+00:00"
+  },
+  {
    "title": "Serveur NAS - SYNOLOGY - DS223J - 2 baies - SATA 6Gb/s - RAID 1 - RAM 1 Go",
    "price_raw": "189€",
    "source": "dealabs",
@@ -438,14 +462,14 @@
    "posted_at": "2026-12-13T04:49:44+00:00"
   },
   {
-   "title": "Kingston FURY Renegade DDR5 4Go 7200MT/s CL38 DIMM",
+   "title": "Barrette de RAM Kingston FURY Renegade DDR5 4Go - 7200MT/s CL38 DIMM (Vendeur tiers)",
    "price_raw": "369,99€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/kingston-fury-renegade-ddr5-4go-7200mts-cl38-dimm-3484794?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=kingston-fury-renegade-ddr5-4go-7200mts-cl38-dimm-3484794",
    "posted_at": "2026-12-13T02:42:36+00:00"
   },
   {
-   "title": "PC de bureau PcCom Ready AMD Ryzen 7 5700X 32GB 1TB SSD RX 9060 XT 16GB Windows 11",
+   "title": "PC de bureau PcCom Ready - AMD Ryzen 7 5700X, 32Go RAM, 1To SSD, RX 9060 XT, Windows 11",
    "price_raw": "1 480,22€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-de-bureau-pccom-ready-amd-ryzen-7-5700x-32gb-1tb-ssd-rx-9060-xt-16gb-windows-11-3484787?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-de-bureau-pccom-ready-amd-ryzen-7-5700x-32gb-1tb-ssd-rx-9060-xt-16gb-windows-11-3484787",
@@ -466,13 +490,6 @@
    "posted_at": "2026-12-12T22:10:22+00:00"
   },
   {
-   "title": "Processeurs Intel nombreuses références disponibles",
-   "price_raw": "45.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/277315036703?_skw=processeur&hash=item409143a61f:g:Ut4AAeSwpTFolcj1",
-   "posted_at": "2025-08-08T15:07:34+00:00"
-  },
-  {
    "title": "PC Portable 14\" Lenovo IdeaPad Slim 3 - Core 3, 8 Go Ram, 256 Go SSD",
    "price_raw": "429,99€",
    "source": "dealabs",
@@ -483,7 +500,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsTNf75eCogUvscZyG17tFH7T0Qc42EHuK0Pjo%2FXJ6d7L3cUUXuYm%2BhLJ2faf%2FlNFErbEXfzIyuvfBSzYW8jceYdCk%2BwGvruEgsDRTDArxmeZrZFdcPSl1QnZgvcUQ%2Bf9dNIDp8QCEnX6tVrg1HsrBmUiMRlWjtTnKpK4bu4GftnTA%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsRIVWfqFAhRIIEupW%2BZlEMeojyW1950RkLJd6cKCuo5uc9Xp9Blmt8qmEkL5j58VvOb9GVzdjdOIuu1Wc8ipLjWYLNqk8uqn34AqPDRLqPbEFNyvA49XmFevDGumfI3dU2L6Zmkgnbm3%2FHBiRDLc9r%2BmE6HIjDNnm8yCQt9aZvG%2FQ%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -501,7 +518,7 @@
    "posted_at": "2026-12-12T18:56:54+00:00"
   },
   {
-   "title": "Tablette 12,3\" Honor Magic Pad 4 - RAM 12 Go, 256 Go, avec Clavier Honor Smart Keyboard & Stylet Honor Magic Pencil 4s",
+   "title": "Tablette 12,3\" Honor Magic Pad 4 - 12/256 Go + avec Clavier Honor Smart Keyboard & Stylet Honor Magic Pencil 4s",
    "price_raw": "539,91€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tablette-honor-magicpad-4-12go256go-oled-165hz-clavier-et-stylet-offerts-53991eur-3484519?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-honor-magicpad-4-12go256go-oled-165hz-clavier-et-stylet-offerts-53991eur-3484519",
@@ -539,7 +556,7 @@
    "title": "Carte-mère Biostar A520MHP en AM4",
    "price_raw": "51.66 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33c%2B%2FymZSmQ%2FULFIaY3iK1CVNkhcR3RRBxEXj43j9zmeYpBA9d8UKUJUUl87skd2bbB6V4yrEg8R5agzZPYKg0kMdlR5%2B2fuvWn82QDL2ET%2FoADQE04ENW77ujmPlJ0Z%2F%2BOSU5Vx1W14RcpC5EJSWfnOf%2FsBCX11RmYpc3vv2VZ6TQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33c5s9gPQ%2Fdhv80Ws2W3n18YMQpEgfOIiPkhyBlv86MQBR4696MfqwYY3RcVcTgegBcsVRUvD7ZdHOsmej4ykFlC%2BWHQQu8PdzRajgXUd9WzXqBxE%2Fdgln0Q%2BmjxHpXYD%2FPdQo0RFyhYIOM19xLE%2BUNQY%2B18mp%2BesMvIOdprtX8VuQ%3D%3D",
    "posted_at": "2026-12-12T14:06:56+00:00"
   },
   {
@@ -768,7 +785,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1647,
+  "listings_seen": 1646,
   "models_with_reference": 73
  }
 }
