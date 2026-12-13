@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T11:08:00Z",
+ "generated_at": "2026-12-13T11:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 342,
-   "last_ok": "2026-12-13T11:08:00.671800+00:00"
+   "items": 341,
+   "last_ok": "2026-12-13T11:38:00.618496+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 357,
-   "last_ok": "2026-12-13T11:08:00.671800+00:00"
+   "items": 355,
+   "last_ok": "2026-12-13T11:38:00.618496+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 2,
-   "last_ok": "2026-12-13T11:08:00.671800+00:00"
+   "items": 77,
+   "last_ok": "2026-12-13T11:38:00.618496+00:00"
   }
  },
  "watchlist": [
@@ -228,6 +228,23 @@
    "posted_at": "2026-12-05T01:45:21+00:00"
   },
   {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 69.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 69.99,
+   "median_eur": 95.64,
+   "discount_pct": 26.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
+  },
+  {
    "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
    "model": "GPU:RTX 5060 Ti",
    "category": "GPU",
@@ -383,6 +400,13 @@
  ],
  "unclassified": [
   {
+   "title": "LOGITECH  Clavier d’ordinateur noir français K200- disposition Azerty",
+   "price_raw": "17.75 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ",
+   "posted_at": "2026-12-13T11:11:48+00:00"
+  },
+  {
    "title": "Souris Logitech M350 Pebble - avec dongle, couleur graphite",
    "price_raw": "11,99€",
    "source": "dealabs",
@@ -495,6 +519,13 @@
    "posted_at": "2026-12-12T22:10:22+00:00"
   },
   {
+   "title": "Processeurs Intel nombreuses références disponibles",
+   "price_raw": "45.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/277315036703?_skw=processeur&hash=item409143a61f:g:Ut4AAeSwpTFolcj1",
+   "posted_at": "2025-08-08T15:07:34+00:00"
+  },
+  {
    "title": "PC Portable 14\" Lenovo IdeaPad Slim 3 - Core 3, 8 Go Ram, 256 Go SSD",
    "price_raw": "429,99€",
    "source": "dealabs",
@@ -505,7 +536,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsREg%2F12Jf9zse53DsbL6hMN0Y80jQh1SspdQfL23zG8xAybGwRQtlw07zrcxghI%2F7%2BTRAmIw%2B%2BudqCinxFM6qclJabfdRKDUqtcZ6j6%2BCwydpXGyzRkqsofZoZs7dM28PLFY75BI53HUYprVybK%2Fy1%2FV95DWQqMumXb9UnZbLHD1w%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsTxg8IfnnGZREKxJso12OacZd9T6oWvYHUpDnGxVburVGzSO68DGkPBippSCRAI240sylm7Tuibx%2FhExOXIIvgixxYHocOPq%2BRmCQBZhyt9s%2FVtVmTTHT77enZPPLDoAOFu%2B5yXBAdHqGaDixn1dKhIuMDVvNH9N5mh9CCYxYlIHw%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -526,7 +557,7 @@
    "title": "MSI MPG GUNGNIR 300R AIRFLOW WHITE - BOITIER PC MID-TOWER - USB TYPE-C (20Gb/s)",
    "price_raw": "139.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/326889617199?_skw=boitier+pc&hash=item4c1c23b72f:g:~r8AAeSwkD9pKea-&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l2CG6qFAQtNX9gEM%2F43zYg6%2FFpNz1QxsmMx4rBH0GZNjBCocGSv7EChRVjpZWtsEIlcWgM9Ua4PoxMFLVy7jRO1g0AFkENTisryB99Dk12U3gae8yPxiiOc9HSujDdoehLycUWly3vDNdQRCFXXO3oX74ahDFcTwXX30PcHmmAo%2F3zAeQi%2FR4wM5hmR9MH5UUtIyo3D9sYMfVpMpku6MoZ4lOVVH1MSxrK2fDsQS49ADGnd0%2FrN9PMwi%2BPezcO80jyvN4SIERmHRwvsYghRip4rUPHyzrYe8o6jpKGWNKifA%3D%3D",
+   "url": "https://www.ebay.fr/itm/326889617199?_skw=boitier+pc&hash=item4c1c23b72f:g:~r8AAeSwkD9pKea-&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l2CG6qFAQtNX9gEM%2F43zYg6%2FFpNz1QxsmMx4rBH0GZNjBCocGSv7EChRVjpZWtsEIlcWgM9Ua4PoxMFLVy7jRO1g0AFkENTisryB99Dk12U3gae8yPxiiOc9HSujDdoei%2FQu%2FEw%2Fdm2rpZii5NQicbDkd%2BBwqn68WbTeVffE5ajdyTRJSj%2FremHgOI%2FdaTCrXxBUXlSb0IvSdf3KAtuimTzWA%2BQ2QHYGJTMAX5ollMlg4V1MiGO3cUyrfDpQ2oqEyQZv2ptJYx10ZbKsj%2BBg68tBmoDnrz%2ByyzQXoHRvAsXA%3D%3D",
    "posted_at": "2025-11-28T18:20:31+00:00"
   },
   {
@@ -551,6 +582,13 @@
    "posted_at": "2026-12-12T17:24:46+00:00"
   },
   {
+   "title": "Lot 2*SSD Crucial BX500Go neufs, scellés",
+   "price_raw": "78.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287795427894?_skw=ssd&hash=item4301f1ba36:g:I6EAAeSwiE1rHX63",
+   "posted_at": "2026-12-12T17:06:49+00:00"
+  },
+  {
    "title": ".Carte Graphique Gtx 950 MSI Dual Fan 6xpin Ok",
    "price_raw": "75.00 EUR",
    "source": "ebay",
@@ -568,7 +606,7 @@
    "title": "Carte-mère Biostar A520MHP en AM4",
    "price_raw": "51.66 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33fIFetVVJRJuD1%2FpMeZPQsbseTnv62y3gZxB33t3zMkdpN%2B%2ByEBXf6O2fydvq2dWNrw%2B8S%2FGcISYE3G6jR9c6huBS5xYHT7psJErSHs%2FdXDuUlNLyCbZqEiSXNfvTrLpOb6Xv6wLiGicbslN8GLGYzfvTmF37urPkJXHmjU1%2FItaQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33ejaoSe30%2Fqmf887Ybe4dKBRWJMO7YNagVjQ0W2cYbTAOEBh4bDWPdRXrYiHfA9vAUXI4nv%2B4vXFv1YtbaEfyQjl4VldsBvdE6k10JlzqgKDpypWkwiYPbbcV7IZLCORxoPKAOEIFVoskKfgOmsXLTU5DgvfgfzRcpZhzMKx0fhYg%3D%3D",
    "posted_at": "2026-12-12T14:06:56+00:00"
   },
   {
@@ -673,7 +711,7 @@
    "title": "Lot de 3 Écrans PC 19 Pouces avec Support de Bureau – Triple Écran – Câbles Incl",
    "price_raw": "128.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147274671216?_skw=%C3%A9cran+pc&hash=item224a412470:g:CwsAAeSwTbRrHi1P&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n5EviYOx6usdRB%2FKavJ75H5fTHUSoQCNBugNfuuXxNrENanytvaa7zLXVVmJ9%2F9se2liYzz2FK03fRLGr3D2dwF2nPmzmuJcU%2BKVppsR15UcwjR%2BbSGPE8GujZWY6qJI9cpyit1iu3edieW5LuvJBB9oMPmXKpg0ID1yEAVhX6truBKuPzl0%2FQjtyjl9JRbeBLXtJy3UCIVKEVXmirqtAxQJKx17Sdb%2FbUevtFK5bX8gXAbzdGSs5cWiLZ4%2F8VjgdV5QHah3%2B5c7M2QgvPw2Q%2BR%2BTZJ2uTPiHvorP3vTKSnA%3D%3D",
+   "url": "https://www.ebay.fr/itm/147274671216?_skw=%C3%A9cran+pc&hash=item224a412470:g:cO8AAeSwxsxrHoKj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n5EviYOx6usdRB%2FKavJ75H5fTHUSoQCNBugNfuuXxNrENanytvaa7zLXVVmJ9%2F9se2liYzz2FK03fRLGr3D2dwF2nPmzmuJcU%2BKVppsR15UcwjR%2BbSGPE8GujZWY6qJI%2FIXljrJ%2FLvnmoGVnvLWUoyeq3giguYqAMFqTZ83q3m1e%2F4G15%2BM5Vx8QceYyud8ijavrp6ZXx4pqW7YM%2BQg2xrWykPun4AdwYpWwOqz6zPREtOpYHgUtJj6u0R4g559uOCM6eRmjav%2F6Sg6VKj2S0szKw13AzEVcVAjSSMcrtrug%3D%3D",
    "posted_at": "2026-04-23T17:43:45+00:00"
   },
   {
@@ -710,31 +748,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-logitech-sans-fil-compacte-g-pro-x-superlight-2c-se-noir-15eur-via-odr-logitech-3483862?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-logitech-sans-fil-compacte-g-pro-x-superlight-2c-se-noir-15eur-via-odr-logitech-3483862",
    "posted_at": "2026-12-11T17:11:33+00:00"
-  },
-  {
-   "title": "Imprimante Multifonction Epson WF-2930 - Carrefour Venissieux et Vaulx en Velin (69)",
-   "price_raw": "59,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-multifonction-epson-wf-2930-3483835?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-multifonction-epson-wf-2930-3483835",
-   "posted_at": "2026-12-11T16:49:56+00:00"
-  },
-  {
-   "title": "Gilet Moto Chauffant Artik avec Batterie - Tailles du XS au 4XL",
-   "price_raw": "129,90€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/gilet-moto-chauffant-artik-avec-batterie-tailles-du-xs-au-4xl-3483830?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=gilet-moto-chauffant-artik-avec-batterie-tailles-du-xs-au-4xl-3483830",
-   "posted_at": "2026-12-11T16:14:37+00:00"
-  },
-  {
-   "title": "Smartphone Huawei P30 Pro - Processeur Kirin 980, 8/256 Go (Vendeur Tiers)",
-   "price_raw": "149,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/huawei-p30-pro-processeur-kirin-980-8256-go-3483799?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=huawei-p30-pro-processeur-kirin-980-8256-go-3483799",
-   "posted_at": "2026-12-11T15:19:56+00:00"
   }
  ],
  "stats": {
   "listings_seen": 1640,
-  "models_with_reference": 68
+  "models_with_reference": 67
  }
 }
