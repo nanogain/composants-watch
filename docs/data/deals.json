@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T01:38:00Z",
+ "generated_at": "2026-12-13T02:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 341,
-   "last_ok": "2026-12-13T01:38:00.618256+00:00"
+   "last_ok": "2026-12-13T02:08:00.661891+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 374,
-   "last_ok": "2026-12-13T01:38:00.618256+00:00"
+   "items": 371,
+   "last_ok": "2026-12-13T02:08:00.661891+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 79,
-   "last_ok": "2026-12-13T01:38:00.618256+00:00"
+   "items": 80,
+   "last_ok": "2026-12-13T02:08:00.661891+00:00"
   }
  },
  "watchlist": [
@@ -177,23 +177,6 @@
    "posted_at": "2026-12-09T17:50:28+00:00"
   },
   {
-   "title": "[Via Scalapay] SSD interne 1 To CUSU CV3500Q - M.2 2280 NVMe PCIe 3.0 x4",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 105.69,
-   "shipping_eur": null,
-   "effective_eur": 105.69,
-   "median_eur": 149.99,
-   "discount_pct": 29.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "AliExpress",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/via-scalapay-ssd-interne-1-to-cusu-cv3500q-m2-2280-nvme-pcie-30-x4-3480001?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=via-scalapay-ssd-interne-1-to-cusu-cv3500q-m2-2280-nvme-pcie-30-x4-3480001",
-   "posted_at": "2026-12-07T07:29:46+00:00"
-  },
-  {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
    "model": "SSD:NVMe-2To",
    "category": "SSD",
@@ -277,6 +260,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168915408725?_skw=ssd&hash=item2754249755:g:cxQAAeSwuU9rGT92",
    "posted_at": "2026-12-09T11:46:27+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 69.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 69.99,
+   "median_eur": 95.64,
+   "discount_pct": 26.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "Carte Graphique INNO3D GeForce RTX 5060 Ti TWIN X2 8GB",
@@ -394,7 +394,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 135 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lSHznvo2iBhxglWD%2FKbpyWC6bLhcWWi32%2B%2BcrHv0MRCbWehJJxmzmzNjWmCvnMto8qL4r%2B86SUCN1J7ZkC7dLkC8jkUmp71NTPj6CSozJwOQvlVHNrS2NfUmnetQ66vZ%2F3m9paLGRU6qN83MGnGOVxPwRrGceysum3Jkr3EKxcvGXsxBJ%2B1rfN2iZ%2FdvWLuTYbxbQw3RL0SiRcvjRa0mosUc9zzpFW2yihDQANE5bsA8%2Bbl06jKadhA2NCWksJG%2BMt79CRjdZPB7T6sJwMvl8G",
+   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lSHznvo2iBhxglWD%2FKbpyWC6bLhcWWi32%2B%2BcrHv0MRCbWehJJxmzmzNjWmCvnMto8qL4r%2B86SUCN1J7ZkC7dLkC8jkUmp71NTPj6CSozJwOQvlVHNrS2NfUmnetQ66vZ%2BdjQBORTQOiJFkkyWHt03nmEoOaBya44K1--yBKFh2gl0QOa8Gi5IQ3afcjF3j1j5leZEVZNuPShBXPbHHz7HbayUccqDMfhaQB9sVvdAPylTZW1nAWMde9iO9oqUPJDBZ3zWmOlHbAC7kQOdAhfn7",
    "posted_at": "2026-12-12T13:37:37+00:00"
   },
   {
@@ -451,6 +451,13 @@
  ],
  "unclassified": [
   {
+   "title": "PC de bureau PcCom Ready AMD Ryzen 7 5700X 32GB 1TB SSD RX 9060 XT 16GB Windows 11",
+   "price_raw": "1 480,22€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-de-bureau-pccom-ready-amd-ryzen-7-5700x-32gb-1tb-ssd-rx-9060-xt-16gb-windows-11-3484787?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-de-bureau-pccom-ready-amd-ryzen-7-5700x-32gb-1tb-ssd-rx-9060-xt-16gb-windows-11-3484787",
+   "posted_at": "2026-12-13T01:54:26+00:00"
+  },
+  {
    "title": "Souris sans fil Logitech MX Master 4 - Ergonomique, Graphite, compatible Windows, macOS, Linux, ChromeOS, iPadOS et Android",
    "price_raw": "87,99€",
    "source": "dealabs",
@@ -463,6 +470,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-156-hp-15-fc1000nfx-fhd-ryzen-3-7320u-ram-8go-stockage-512go-ssd-azerty-sans-os-3484720?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-156-hp-15-fc1000nfx-fhd-ryzen-3-7320u-ram-8go-stockage-512go-ssd-azerty-sans-os-3484720",
    "posted_at": "2026-12-12T22:10:22+00:00"
+  },
+  {
+   "title": "Processeurs Intel nombreuses références disponibles",
+   "price_raw": "45.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/277315036703?_skw=processeur&hash=item409143a61f:g:Ut4AAeSwpTFolcj1",
+   "posted_at": "2025-08-08T15:07:34+00:00"
   },
   {
    "title": "TUF Gaming VG249QM1A - Ecran PC Gamer Esport 23,8 FHD - Dalle IPS - 270Hz - 1ms",
@@ -482,7 +496,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsSkWV0Jk0%2BasFV7XOkLf%2FPOjyc5VhbNmT7Uh8JBCzPDCl7dxYnQnHi9a34I4Mrumk4C4hqdmjMJkm4moZKMqndih2UOyJp55xL5xzJx7TWrENH7%2BTtAFYC16YBlXOX5gCfoJyH6AYlcXtSVi6XgED8SyF5usxydBTs1lzpwtoOcdg%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsQR%2B1zOLMSO7EXWh1fWmiGW2S0Wjt6%2BHtPVqNzcRUPqzqjaQhEevAp0cS1hXKxpS0drOx6lceZGdFs9nuZFECwrm2yfXeY3JfhMDYcnBPdG6GVCc4EwEVy4BgWjY5En8yu3qE2PVrwv6XZS8SSUwmAp6SYCVzqOJqRwCF36ci1kUA%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -503,7 +517,7 @@
    "title": "MSI MPG GUNGNIR 300R AIRFLOW WHITE - BOITIER PC MID-TOWER - USB TYPE-C (20Gb/s)",
    "price_raw": "139.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/326889617199?_skw=boitier+pc&hash=item4c1c23b72f:g:~r8AAeSwkD9pKea-&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l2CG6qFAQtNX9gEM%2F43zYg6%2FFpNz1QxsmMx4rBH0GZNjBCocGSv7EChRVjpZWtsEIlcWgM9Ua4PoxMFLVy7jRO1g0AFkENTisryB99Dk12U3gae8yPxiiOc9HSujDdoehhawrn%2BqDGML3nXBxcvhMx0L5nBazSKVM%2F59X0guzoNhEJgYbbVmx9Xx8ZY3m9D4Wyylxz%2B%2F%2Bujp2AJonNRk2KthBdPwXHFlkcp4bflpzHkUXQAlJWhMgtn4iusSOJpP6Lruk%2BDwLCAbWuriKFmR%2BBvpl%2FVlHjcXZ17VTuPvWE6Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/326889617199?_skw=boitier+pc&hash=item4c1c23b72f:g:~r8AAeSwkD9pKea-&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l2CG6qFAQtNX9gEM%2F43zYg6%2FFpNz1QxsmMx4rBH0GZNjBCocGSv7EChRVjpZWtsEIlcWgM9Ua4PoxMFLVy7jRO1g0AFkENTisryB99Dk12U3gae8yPxiiOc9HSujDdoegHkR8ejNig1O01oYs%2F21rkx%2BF7seCoYTe4ZieDz9Tr7JUx%2B4B2HWKrKmE4EvboDwE4BolERQIfBOG%2BTsrgAifpK0KpAFrfze%2Blox7uTXxfdxTkTJfl%2FtOyQ%2B6JRN4u8k42xms8DAi1yNCbGAQaLVYJ46KZHVdtPAZAv2BBZuxPgQ%3D%3D",
    "posted_at": "2025-11-28T18:20:31+00:00"
   },
   {
@@ -559,7 +573,7 @@
    "title": "Carte-mère Biostar A520MHP en AM4",
    "price_raw": "51.66 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33dzU%2Fgo3%2B0ESbLTA9TlqN0oiWyvo7jjtzbhxQHBRgU7KHdnXprtjpmoP%2B1SMlZuFx%2F0JqP9XWMGwrhD9QtoA8pSM%2BPSnbnBcRbka0JGp0paxQF2lxW%2BV3Uhnar%2BCOXEyRbOMCcajM5pg5vYYozGSFA6FgFZ%2FsoLnRWIxVZboHonCg%3D%3D",
+   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33fe2myaWGr%2FN1kYN%2B%2FDW8EOjQTmhqcl%2FnNcCGIOpjetB2FF3IoPsse40tsQhc5TLIk1CzligHtDGGvcnx9GFHKHCCS%2BG1JQK654oW1fPJuR0Yb%2BIlqGLNLkqROS9yrqlV9b9E%2BvhLLOPFlwjJTDGF72CM0gmfevz6cJHtAm9LgoyQ%3D%3D",
    "posted_at": "2026-12-12T14:06:56+00:00"
   },
   {
@@ -685,7 +699,7 @@
    "title": "Lot de 3 Écrans PC 19 Pouces avec Support de Bureau – Triple Écran – Câbles Incl",
    "price_raw": "128.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147274671216?_skw=%C3%A9cran+pc&hash=item224a412470:g:KsQAAeSw4lxrHdky&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n5EviYOx6usdRB%2FKavJ75H5fTHUSoQCNBugNfuuXxNrENanytvaa7zLXVVmJ9%2F9se2liYzz2FK03fRLGr3D2dwF2nPmzmuJcU%2BKVppsR15UcwjR%2BbSGPE8GujZWY6qJI9erNz%2BDLsG9oWzSuHu7l6vb7%2FtJ1nqNVT%2BFeK2MOF%2B3wie%2BA7jp%2BJBcMusuz0w85ePOHxwKvRKca4qtDIB8v6uIdRRIaJx%2FHsNLtM6KMzllw%2FfCdilTEyJWtrng09MPPv7h9XX8d0o2cwpZHlNmSEhe4kKx1%2B8p%2FQrV%2BUia3d0ow%3D%3D",
+   "url": "https://www.ebay.fr/itm/147274671216?_skw=%C3%A9cran+pc&hash=item224a412470:g:KsQAAeSw4lxrHdky&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n5EviYOx6usdRB%2FKavJ75H5fTHUSoQCNBugNfuuXxNrENanytvaa7zLXVVmJ9%2F9se2liYzz2FK03fRLGr3D2dwF2nPmzmuJcU%2BKVppsR15UcwjR%2BbSGPE8GujZWY6qJI%2BBZHAmEwnTKOX4WgWGZtAiakGO9qn0WDF0bpOXhuu82QLksf6OY%2BcFFqmMQpoXU7PVjhG3vYIduuBwVa2A94gbPYGo4HXFYkiGeuXqQtIRVZZRN455Bh1egNbrdC2wojuRN12MenOi5G%2F73bL9WO%2B1MKeKnQbLFVE0LYdhE9P%2BFA%3D%3D",
    "posted_at": "2026-04-23T17:43:45+00:00"
   },
   {
@@ -785,24 +799,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-club-ou-pass-200-eur-en-bons-dachat-carrefour-10-eurmois-pendant-20-mois-pour-lachat-dun-apple-macbook-neo-13-4-coloris-3483730?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=carte-club-ou-pass-200-eur-en-bons-dachat-carrefour-10-eurmois-pendant-20-mois-pour-lachat-dun-apple-macbook-neo-13-4-coloris-3483730",
    "posted_at": "2026-12-11T14:12:02+00:00"
-  },
-  {
-   "title": "PC portable 14\" ASUS ZenBook 14 UX3480 - OLED, Snapdragon X, 8 Go RAM, 512 Go SSD, Windows 11",
-   "price_raw": "599,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-14-asus-zenbook-14-ux3480-oled-snapdragon-x-8-go-ram-512-go-ssd-windows-11-3483703?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-14-asus-zenbook-14-ux3480-oled-snapdragon-x-8-go-ram-512-go-ssd-windows-11-3483703",
-   "posted_at": "2026-12-11T13:23:21+00:00"
-  },
-  {
-   "title": "PC Portable 14\" Asus Zenbook 14 UX3405CA-ZENBOOK-DISQD2X - Intel Core Ultra 7 255H, RAM 16 Go, 512 Go, OLED, Windows 11 (micrococktails.fr)",
-   "price_raw": "1 399€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/asus-zenbook-14-oled-ux3405ca-zenbook-disqd2x-intel-core-ultra-7-255h-16-go-512-go-windows-11-pro-3483687?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=asus-zenbook-14-oled-ux3405ca-zenbook-disqd2x-intel-core-ultra-7-255h-16-go-512-go-windows-11-pro-3483687",
-   "posted_at": "2026-12-11T13:06:42+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1654,
-  "models_with_reference": 72
+  "listings_seen": 1653,
+  "models_with_reference": 73
  }
 }
