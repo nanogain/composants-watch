@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T15:08:00Z",
+ "generated_at": "2026-12-13T15:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 343,
-   "last_ok": "2026-12-13T15:08:00.678402+00:00"
+   "items": 345,
+   "last_ok": "2026-12-13T15:38:00.623151+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 361,
-   "last_ok": "2026-12-13T15:08:00.678402+00:00"
+   "items": 364,
+   "last_ok": "2026-12-13T15:38:00.623151+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 2,
-   "last_ok": "2026-12-13T15:08:00.678402+00:00"
+   "items": 80,
+   "last_ok": "2026-12-13T15:38:00.623151+00:00"
   }
  },
  "watchlist": [
@@ -56,6 +56,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-h810m-h-micro-atx-chipset-intel-h810-ddr4-3481142?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=carte-mere-gigabyte-h810m-h-micro-atx-chipset-intel-h810-ddr4-3481142",
    "posted_at": "2026-12-08T13:12:17+00:00"
+  },
+  {
+   "title": "Carte Mere Gigabyte B840M DS3H - Processeurs AMD Ryzen 9000, VRM 8+2+2 Phases, jusqu'à 8200 MHz DDR5, 2xPCIe 4.0 M.2, LAN 2.5GbE, USB 3.2",
+   "model": "MB:B840",
+   "category": "MB",
+   "condition": "new",
+   "price_eur": 85.0,
+   "shipping_eur": null,
+   "effective_eur": 85.0,
+   "median_eur": 183.52,
+   "discount_pct": 53.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Amazon",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117",
+   "posted_at": "2026-12-13T15:34:18+00:00"
   },
   {
    "title": "RAM Crucial Ballistix 32 Go (2 × 16 Go) DDR4 3200 MHz SO-DIMM",
@@ -313,6 +330,23 @@
    "posted_at": "2026-12-06T17:57:59+00:00"
   },
   {
+   "title": "MSI B360M MORTAR",
+   "model": "MB:B360",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 89.0,
+   "shipping_eur": 8.99,
+   "effective_eur": 97.99,
+   "median_eur": 127.99,
+   "discount_pct": 23.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · celercards (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
+   "posted_at": "2026-11-23T23:43:58+00:00"
+  },
+  {
    "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
    "model": "MB:B450",
    "category": "MB",
@@ -383,6 +417,34 @@
  ],
  "unclassified": [
   {
+   "title": "Batterie Externe EcoFlow Rapid Pro X - 27650mAh, 99.54Wh, 300W, Câble 140W Rétractable, Écran LCD",
+   "price_raw": "159,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/batterie-externe-300-w-ecoflow-rapid-pro-x-27-650-mah-ecran-lcd-app-format-avion-3485110?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=batterie-externe-300-w-ecoflow-rapid-pro-x-27-650-mah-ecran-lcd-app-format-avion-3485110",
+   "posted_at": "2026-12-13T15:25:22+00:00"
+  },
+  {
+   "title": "Écouteurs Intra-Auriculaires Lenovo Yoga TW ST - Bluetooth 5.0, IPX4, Commandes Tactiles",
+   "price_raw": "28,49€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ecouteurs-intra-auriculaires-lenovo-yoga-tw-st-bluetooth-50-ipx4-commandes-tactiles-3485107?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ecouteurs-intra-auriculaires-lenovo-yoga-tw-st-bluetooth-50-ipx4-commandes-tactiles-3485107",
+   "posted_at": "2026-12-13T15:19:53+00:00"
+  },
+  {
+   "title": "Souris Silencieuse Bluetooth Lenovo Yoga Gris Lune - Multi-Appareils 3 PC, 4000 DPI",
+   "price_raw": "26€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/souris-silencieuse-bluetooth-lenovo-yoga-gris-lune-multi-appareils-3-pc-4000-dpi-3485104?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-silencieuse-bluetooth-lenovo-yoga-gris-lune-multi-appareils-3-pc-4000-dpi-3485104",
+   "posted_at": "2026-12-13T15:17:04+00:00"
+  },
+  {
+   "title": "Souris Gaming Sans Fil Lenovo Legion M220 RGB - Tri-Mode 2,4 GHz/BT/Filaire, 5000 DPI",
+   "price_raw": "22,01€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/souris-gaming-sans-fil-lenovo-legion-m220-rgb-tri-mode-24-ghzbtfilaire-5000-dpi-3485103?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-gaming-sans-fil-lenovo-legion-m220-rgb-tri-mode-24-ghzbtfilaire-5000-dpi-3485103",
+   "posted_at": "2026-12-13T15:15:35+00:00"
+  },
+  {
    "title": "Commutateur Switch USB 3.0 UGREEN 2 PC - 2 Entrées / 2 Sorties, 5 Gbit/s, Coque Alu (Vendeur tiers)",
    "price_raw": "26,99€",
    "source": "dealabs",
@@ -411,20 +473,6 @@
    "posted_at": "2026-12-13T14:58:10+00:00"
   },
   {
-   "title": "Lot 2x 4Go Micron MT18JSF51272AZ-1G6K1ZE DDR3 ECC PC3-12800E HP ProLiant",
-   "price_raw": "21.39 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198865674694?_skw=ddr4&hash=item2e4d5161c6:g:97sAAeSwtwlrHq61",
-   "posted_at": "2026-12-13T14:42:09+00:00"
-  },
-  {
-   "title": "ASUS P5Q PREMIUM carte mère ATX LGA775 DDR2 4 slots Ethernet USB 2.0",
-   "price_raw": "46.47 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/117567662929?_skw=carte+m%C3%A8re&hash=item1b5f942b51:g:3boAAeSwJF9rHqv6",
-   "posted_at": "2026-12-13T14:38:37+00:00"
-  },
-  {
    "title": "Noctua ventirad CPU double tour beige/marron avec ventilateurs + kit fixation",
    "price_raw": "38.64 EUR",
    "source": "ebay",
@@ -449,7 +497,7 @@
    "title": "Carte mère Lenovo Thinkpad L380 / L380 YOGA intel core i3-8GEN DDR4",
    "price_raw": "80.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/376850316164?_skw=carte+m%C3%A8re&hash=item57be077b84:g:7YwAAeSw0RxpYQnb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lbjbqblEgQEZTArWMz0RNL%2FgDbF9JArA9oH8L8xhdXwn%2B2cLJmZcl4bL25Rr9oxDlKeyi%2B2fUKoK9SGNXwfWbZSoThhvc%2BPt9XpfSsG5YNER42MUx8lv0XR6H3OJwOd0i8H6kq5StQvxSIEByfFxHxDcIwgs0qlZ6tS8P0wXJGwKnlIUAMLMVfZnMudLpmkYxC3cAcybIPolsXw3udAzj9%2FTl6RlC0F6VSAW12fGUcxeRKyiqpt2gUPxDLG0evC1HeKzLqwa8rzwH0SbBy9T45",
+   "url": "https://www.ebay.fr/itm/376850316164?_skw=carte+m%C3%A8re&hash=item57be077b84:g:7YwAAeSw0RxpYQnb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lbjbqblEgQEZTArWMz0RNL%2FgDbF9JArA9oH8L8xhdXwn%2B2cLJmZcl4bL25Rr9oxDlKeyi%2B2fUKoK9SGNXwfWbZSoThhvc%2BPt9XpfSsG5YNER42MUx8lv0XR6H3OJwOd0joN0TBwTt%2F2iaQMKVy1tyHVRoOlU7YSufoV1jcQ4f2OKk1maGyxrcYN0hxAHsfNP8oJ1JNuEEj5AgETtfH3MqyDt%2BXNWrYZIAJH4NuV%2FHHZ9LZVRtdsfB9UAlTaJhBIuNUliwyqpBpGrTqtzOovNDz",
    "posted_at": "2026-01-09T14:05:54+00:00"
   },
   {
@@ -617,7 +665,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsS9jw46BVAfglGcaunR1sRnZ7It3V9YPerJeYt5O3sWspEWSxCj0vtTndBth2pK0Pb2z8IiZZIYxZn55qMcznjW0KDSpcyhlcpTa5%2B9U%2FJyb5at542i95hA5c5Z7yE9WuG22izIc0xzd2a0NmjRfWJ9XG1mlUJvNgHp0qPhTT9m%2FA%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsTMVWQ%2F%2BkCLqV6%2BdU%2FH2ra429jjVPmVZCw0bPleAk3WpKkiid9%2BR9oGZ9er8%2Bn3ADsn%2FL7aEt5pgEAM3xV0sWN%2B4wBSQThHe5RtGKFtPFETrP%2FJA%2FVX5QmAqq%2Fh0tyBDhqzvEc5zf2Log1uTDYfVyJXBAzx7rtpAqStzDK2UHtzWQ%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -673,7 +721,7 @@
    "title": "Carte-mère Biostar A520MHP en AM4",
    "price_raw": "51.66 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33dPOTsCeQpFxaUWGVL8aKLx3y9n%2FMs4aibUup3IRPiSxuBZzMipIiNeep7JinlcRs39hlX13Km3zrQT6RNhhaCEK5Oc8mMgy6TthAyGhp8BSyi5S1j3sV0uJnVYZBcduIVJ19S76XYFuemOacGZmLgF5R7pt7oEvSY0CEuS6Vv7zg%3D%3D",
+   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33cEes1WoViiRjsBdju1b9j1ljCtgvFfiO81kHMQt%2Fa6B1DITM4WY%2F%2BFLk%2FEhDEYFZnPq%2FQT7hQBtDHfyYhuoypbOTjt1CdPagZ9MPNmnzz6mt2j7nrFg5nU7AxlTK0Q%2BtGc%2B75PhCBh9O4e4Vtdi8oSQvfSLWsoVwKBqq7j4Q7t4Q%3D%3D",
    "posted_at": "2026-12-12T14:06:56+00:00"
   },
   {
@@ -717,24 +765,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168922454330?_skw=ventirad&hash=item275490193a:g:4AEAAeSwqg9rHThR",
    "posted_at": "2026-12-12T12:06:15+00:00"
-  },
-  {
-   "title": "Corsair Vengeance DDR5 32 Go (2x16 Go) 6000MT/S CL30 Neuve Scellé / Garantie.",
-   "price_raw": "516.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/117566437121?_skw=ddr5&hash=item1b5f817701:g:efMAAeSwm7NrHTFQ",
-   "posted_at": "2026-12-12T11:37:32+00:00"
-  },
-  {
-   "title": "Cooler Master Silencio 550 boîtier PC tour moyenne ATX/mATX noir",
-   "price_raw": "57.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237243985399?_skw=boitier+pc&hash=item373cd7edf7:g:nHQAAeSwcJ5rHS3r",
-   "posted_at": "2026-12-12T11:23:05+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1650,
-  "models_with_reference": 67
+  "listings_seen": 1652,
+  "models_with_reference": 70
  }
 }
