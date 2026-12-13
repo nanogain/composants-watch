@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T13:08:00Z",
+ "generated_at": "2026-12-13T13:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 341,
-   "last_ok": "2026-12-13T13:08:00.626783+00:00"
+   "last_ok": "2026-12-13T13:38:00.624304+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 364,
-   "last_ok": "2026-12-13T13:08:00.626783+00:00"
+   "items": 358,
+   "last_ok": "2026-12-13T13:38:00.624304+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 7,
-   "last_ok": "2026-12-13T13:08:00.626783+00:00"
+   "items": 52,
+   "last_ok": "2026-12-13T13:38:00.624304+00:00"
   }
  },
  "watchlist": [
@@ -177,6 +177,23 @@
    "posted_at": "2026-12-01T16:50:29+00:00"
   },
   {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 64.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 64.99,
+   "median_eur": 95.64,
+   "discount_pct": 32.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
+  },
+  {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
    "model": "SSD:NVMe-2To",
    "category": "SSD",
@@ -313,23 +330,6 @@
    "posted_at": "2026-12-06T17:57:59+00:00"
   },
   {
-   "title": "MSI B360M MORTAR",
-   "model": "MB:B360",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 89.0,
-   "shipping_eur": 8.99,
-   "effective_eur": 97.99,
-   "median_eur": 127.99,
-   "discount_pct": 23.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · celercards (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
-   "posted_at": "2026-11-23T23:43:58+00:00"
-  },
-  {
    "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
    "model": "MB:B450",
    "category": "MB",
@@ -426,20 +426,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/257896756114?_skw=carte+graphique&hash=item3c0bd83392:g:rUIAAeSwFrFrHon8",
    "posted_at": "2026-12-13T12:07:41+00:00"
-  },
-  {
-   "title": "MSI GeForce 7600 GT 512 Mo GDDR3 carte graphique PCIe x16 DVI VGA S-Video",
-   "price_raw": "25.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257896768685?_skw=carte+graphique&hash=item3c0bd864ad:g:Op4AAeSw73FrHo8B",
-   "posted_at": "2026-12-13T12:28:15+00:00"
-  },
-  {
-   "title": "SAPPHIRE Radeon HD 6850 AMD carte graphique PCIe DisplayPort HDMI DVI",
-   "price_raw": "21.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257896761663?_skw=carte+graphique&hash=item3c0bd8493f:g:kD0AAeSw78lrHouQ",
-   "posted_at": "2026-12-13T12:14:58+00:00"
   },
   {
    "title": "Console Portable Lenovo Legion Go S AMD Ryzen Z1 Extreme 1To",
@@ -585,7 +571,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsScuPXhvL%2FjNPbL4dv9kQza4Wrcl71fWL5DLlGMc1WDsPC7n25avil%2B8k7qVGjN4k%2BaKEunPaGffLmw9ShxZ06zRMT1eJjgleWtePJAcpYFURODeZojt2VPbCrBPSH8ljmrS75ubvjo2o%2FC%2Br9%2FQ3tFPJ9%2Fe80pEfhL%2BtqKBNY6UQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsTLZc8ZEgdCPWtkmT4OfxGkanqMIUZ5tbHpoGwVSW%2FwVqrL2YD2ycrtwdAjpZXgvLgxsM1dbmwLIX%2BrHnpbia8EsIVTX0p74J0bFC60KvEDghuHw4lE%2BgeJZxRu3c2Uv4aqiU4VGbEFdM2B3HEzX6LkG%2FWrF%2BKg5rjPKmwwYF8iDQ%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -610,8 +596,8 @@
    "posted_at": "2026-12-12T17:08:22+00:00"
   },
   {
-   "title": "[MACIF] Tablette 14,6\" Samsung Galaxy Tab S12 Ultra 256Go (Via ODR Samsung de 250€)",
-   "price_raw": "841€",
+   "title": "[MACIF/The Corner Boursorama] Tablette 14,6\" Samsung Galaxy Tab S12 Ultra 256Go (Via ODR Samsung de 250€)",
+   "price_raw": "841,55€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/samsung-galaxy-tab-s12-ultra-256go-adherents-macif-3484507?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=samsung-galaxy-tab-s12-ultra-256go-adherents-macif-3484507",
    "posted_at": "2026-12-12T16:46:04+00:00"
@@ -641,7 +627,7 @@
    "title": "Carte-mère Biostar A520MHP en AM4",
    "price_raw": "51.66 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33ehav5YdtmXPDua69g1tCgSNeyPRbHnSB6crJb4IPkWZisu282VXMBiqj%2BiRgmxIUAjt2Luot%2FBtrbHsibjT8xukpPPfKLOUNB7A23ntfEeWOpuFidFOM8Hp8ZH8Ru3wVn7UwWUWV4QgPkFxeYjytXN%2B6AtP%2FaCBD8yOnPLyCUOmA%3D%3D",
+   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33fPtlQoVZ%2B%2BJ%2FtYZsS8t4GlSnrlzkbPThMjFnoJkVSa4ec%2BSRJ4E4XWCSXyq7zXRev1ft0OZIDZf01r0kdw2s1jnj5RMPYObD%2F4%2Bs0lyEpxg77SJj5rcdxvNNlgrDo30yNhTZoVhRaVlZOVzKNNSE8xPB1qxILg9OolXbVdD0%2F3xg%3D%3D",
    "posted_at": "2026-12-12T14:06:56+00:00"
   },
   {
@@ -746,12 +732,26 @@
    "title": "Lot de 3 Écrans PC 19 Pouces avec Support de Bureau – Triple Écran – Câbles Incl",
    "price_raw": "128.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147274671216?_skw=%C3%A9cran+pc&hash=item224a412470:g:cO8AAeSwxsxrHoKj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n5EviYOx6usdRB%2FKavJ75H5fTHUSoQCNBugNfuuXxNrENanytvaa7zLXVVmJ9%2F9se2liYzz2FK03fRLGr3D2dwF2nPmzmuJcU%2BKVppsR15UcwjR%2BbSGPE8GujZWY6qJI%2FIsPvXFYTOj%2Bk%2F%2BM0In93jscW3UAZig%2B2VxCR24oU20DzKtoaszWp6tlbGjyWL4EXSJ%2BOz7jcOYR5afezIj0GeIeOH9aOjGqM0CC7X3tHeduFHbrr%2FA4tMty6hCZx7c3pV3EodV0egWwjqd%2FLZTYynOQ49jj8%2FWrjLv9OE5%2Bj5jA%3D%3D",
+   "url": "https://www.ebay.fr/itm/147274671216?_skw=%C3%A9cran+pc&hash=item224a412470:g:cO8AAeSwxsxrHoKj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n5EviYOx6usdRB%2FKavJ75H5fTHUSoQCNBugNfuuXxNrENanytvaa7zLXVVmJ9%2F9se2liYzz2FK03fRLGr3D2dwF2nPmzmuJcU%2BKVppsR15UcwjR%2BbSGPE8GujZWY6qJI9hYJ2kQKY%2BUu85DcXq3ib%2BwUbNnHyxnTuUTHat8PTV1h1dS2C8beEt6teuOIS4RG%2FOVvd35JkH9RbWpSEEJO6IIOIaaxCn0evy8jBrZ%2BQDexyWUKzDn%2FzDT5C%2FNxnRzPf5yxZs8fYNO%2BiU3wSKjaCh2YRaxLNt2TCc2XwmszBUaQ%3D%3D",
    "posted_at": "2026-04-23T17:43:45+00:00"
+  },
+  {
+   "title": "Imprimante multifonction Epson EcoTank ET-2911",
+   "price_raw": "149,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/imprimante-multifonction-epson-ecotank-et-2911-a-14999eur-3484022?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-multifonction-epson-ecotank-et-2911-a-14999eur-3484022",
+   "posted_at": "2026-12-11T22:23:35+00:00"
+  },
+  {
+   "title": "PC Portable 16\" Asus Rog Strix G16 STRIX-G16-G614PR-RV164W - AMD Ryzen 9 8940HX , RTX 5070 Ti, 16 GoDDR5, 512 Go SSD, Windows 11",
+   "price_raw": "1 959,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/asus-rog-strix-g16-strix-g16-g614pr-rv164w-16-pouces-amd-ryzen-9-8940hx-rtx-5070-ti-16-goddr5-512-go-ssd-windows-11clavier-azerty-3484008?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=asus-rog-strix-g16-strix-g16-g614pr-rv164w-16-pouces-amd-ryzen-9-8940hx-rtx-5070-ti-16-goddr5-512-go-ssd-windows-11clavier-azerty-3484008",
+   "posted_at": "2026-12-11T21:58:28+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1641,
+  "listings_seen": 1637,
   "models_with_reference": 68
  }
 }
