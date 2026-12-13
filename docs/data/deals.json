@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T12:08:00Z",
+ "generated_at": "2026-12-13T12:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 340,
-   "last_ok": "2026-12-13T12:08:00.680607+00:00"
+   "items": 341,
+   "last_ok": "2026-12-13T12:38:00.631560+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 359,
-   "last_ok": "2026-12-13T12:08:00.680607+00:00"
+   "items": 362,
+   "last_ok": "2026-12-13T12:38:00.631560+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-13T12:08:00.680607+00:00"
+   "items": 76,
+   "last_ok": "2026-12-13T12:38:00.631560+00:00"
   }
  },
  "watchlist": [
@@ -313,6 +313,23 @@
    "posted_at": "2026-12-06T17:57:59+00:00"
   },
   {
+   "title": "MSI B360M MORTAR",
+   "model": "MB:B360",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 89.0,
+   "shipping_eur": 8.99,
+   "effective_eur": 97.99,
+   "median_eur": 127.99,
+   "discount_pct": 23.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · celercards (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
+   "posted_at": "2026-11-23T23:43:58+00:00"
+  },
+  {
    "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
    "model": "MB:B450",
    "category": "MB",
@@ -382,6 +399,48 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Carte Graphique MSI NX8600 GTS",
+   "price_raw": "23.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/257896765585?_skw=carte+graphique&hash=item3c0bd85891:g:OroAAeSw6oRrHoy3",
+   "posted_at": "2026-12-13T12:24:09+00:00"
+  },
+  {
+   "title": "NVIDIA GeForce GTX 960 carte graphique DisplayPort HDMI DVI-D ventilateur",
+   "price_raw": "37.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/257896757107?_skw=carte+graphique&hash=item3c0bd83773:g:RdcAAeSwUCJrHosa",
+   "posted_at": "2026-12-13T12:10:26+00:00"
+  },
+  {
+   "title": "NVIDIA Quadro FX 380 carte graphique PCIe x16 2x DVI ventilateur dissipateur",
+   "price_raw": "22.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/257896766703?_skw=carte+graphique&hash=item3c0bd85cef:g:VAAAAeSwMytrHo7d",
+   "posted_at": "2026-12-13T12:26:18+00:00"
+  },
+  {
+   "title": "XFX NVIDIA GeForce 9600 GT carte graphique PCIe x16 2x DVI S-Video",
+   "price_raw": "26.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/257896756114?_skw=carte+graphique&hash=item3c0bd83392:g:rUIAAeSwFrFrHon8",
+   "posted_at": "2026-12-13T12:07:41+00:00"
+  },
+  {
+   "title": "MSI GeForce 7600 GT 512 Mo GDDR3 carte graphique PCIe x16 DVI VGA S-Video",
+   "price_raw": "25.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/257896768685?_skw=carte+graphique&hash=item3c0bd864ad:g:Op4AAeSw73FrHo8B",
+   "posted_at": "2026-12-13T12:28:15+00:00"
+  },
+  {
+   "title": "SAPPHIRE Radeon HD 6850 AMD carte graphique PCIe DisplayPort HDMI DVI",
+   "price_raw": "21.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/257896761663?_skw=carte+graphique&hash=item3c0bd8493f:g:kD0AAeSw78lrHouQ",
+   "posted_at": "2026-12-13T12:14:58+00:00"
+  },
   {
    "title": "Console Portable Lenovo Legion Go S AMD Ryzen Z1 Extreme 1To",
    "price_raw": "722,98€",
@@ -526,7 +585,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsT%2FcUOkfRB9fDHfqBrjQaMnr2dygnjatb0Eav%2BZT5pCytERAaj6galiz5OdFicFHHoN0SfvYIUsFz7zwqxgtfyM%2FPPw%2FPwAI8qUkHLjZpRYu2BXbtqteSk%2BEQyeutNl5pW88IE5gHxhEctQXaQ4HXthhiv0lckXpD3QGiKvCwpftw%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsSlrfmkPVviZyRGPH3BQnTlG3XYKa%2BkGd46UbsL2IrRSvOBSHPWJKLDyvTXXpmHqD%2B1o47WRTESlaaHV5x4VrTomWsnbg%2BpZcbvo8VMGLYKCaFG%2Bi%2FdGW0ji7GJWFaBbKB4nyPxENq5Vo%2Bh4uX%2Bu916htG%2BCTrbzKR43hCL1WDQCg%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -572,13 +631,6 @@
    "posted_at": "2026-12-12T17:06:49+00:00"
   },
   {
-   "title": ".Carte Graphique Gtx 950 MSI Dual Fan 6xpin Ok",
-   "price_raw": "75.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168922659947?_skw=carte+graphique&hash=item2754933c6b:g:OW0AAeSwy-xrHVy5",
-   "posted_at": "2026-12-12T14:42:47+00:00"
-  },
-  {
    "title": "PNY Quadro P1000 4Go GDDR5 Carte Graphique Low Profile",
    "price_raw": "68.30 EUR",
    "source": "ebay",
@@ -589,7 +641,7 @@
    "title": "Carte-mère Biostar A520MHP en AM4",
    "price_raw": "51.66 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33eTsSsoBQyv2EuhgQrHF6ysYMG7hJso2I30%2BQw5sYiIAMYl%2BzNWma9R%2Ft48TxGh2NWtQ4sRo8acexNBdzCP60SYk0IscDrQ3y6CyXS4p1eVC43G%2BShhzajpWdeKQIFii6jpKU7B%2F4R%2BLz8U8GGFTI%2FBdVBfgqC799YcdFRaWzX54w%3D%3D",
+   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33dT%2Bex%2BhFPCF%2Br9fSz4%2Bn0ryb6WiAKvtltSLmVWcJMEZ9r20725Lmla6N8uIjLFv7gkVds587xE0s7BfG6XgPrc4M1i15kO05WNr2FN4%2Bvr08hrl%2FfRMB8arOAp43%2FYHqxuAz%2F4EA8QxRmkK0w5ycrvUl34TNusij%2FS81LsEGhE7A%3D%3D",
    "posted_at": "2026-12-12T14:06:56+00:00"
   },
   {
@@ -696,45 +748,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/imprimante-multifonction-epson-ecotank-et-2911-a-14999eur-3484022?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-multifonction-epson-ecotank-et-2911-a-14999eur-3484022",
    "posted_at": "2026-12-11T22:23:35+00:00"
-  },
-  {
-   "title": "PC Portable 16\" Asus Rog Strix G16 STRIX-G16-G614PR-RV164W - AMD Ryzen 9 8940HX , RTX 5070 Ti, 16 GoDDR5, 512 Go SSD, Windows 11",
-   "price_raw": "1 959,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/asus-rog-strix-g16-strix-g16-g614pr-rv164w-16-pouces-amd-ryzen-9-8940hx-rtx-5070-ti-16-goddr5-512-go-ssd-windows-11clavier-azerty-3484008?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=asus-rog-strix-g16-strix-g16-g614pr-rv164w-16-pouces-amd-ryzen-9-8940hx-rtx-5070-ti-16-goddr5-512-go-ssd-windows-11clavier-azerty-3484008",
-   "posted_at": "2026-12-11T21:58:28+00:00"
-  },
-  {
-   "title": "SuperMicro X9SRI-F-B Serveur Carte Mère C602 DDR3 RAM Base LGA2011 Avec Ipmi 2.0",
-   "price_raw": "55.49 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168885380882?_skw=carte+m%C3%A8re&hash=item27525a6712:g:DVUAAeSwh-BrDYpi",
-   "posted_at": "2026-11-25T04:18:26+00:00"
-  },
-  {
-   "title": "PC Portable 14\" Asus Vivobook S14 - Snapdragon X, 8 Go RAM, 256 Go SSD",
-   "price_raw": "399€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-14-asus-vivobook-s14-snapdragon-x-8-go-ram-256-go-ssd-clavier-azerty-3483919?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-14-asus-vivobook-s14-snapdragon-x-8-go-ram-256-go-ssd-clavier-azerty-3483919",
-   "posted_at": "2026-12-11T18:33:09+00:00"
-  },
-  {
-   "title": "PC Portable 14\" Medion Signium 14 S1 - 2,8K OLED 120Hz, Intel Core 5-120U, RAM 16 Go, SSD 512 Go, Sans OS",
-   "price_raw": "549,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-medion-signium-14-s1-ecran-14-28k-oled-120hz-intel-core-5-120u-ram-16go-ssd-512-go-sans-windows-3483892?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-medion-signium-14-s1-ecran-14-28k-oled-120hz-intel-core-5-120u-ram-16go-ssd-512-go-sans-windows-3483892",
-   "posted_at": "2026-12-11T17:57:28+00:00"
-  },
-  {
-   "title": "Souris sans fil Logitech compacte G Pro X Superlight 2c SE Noir (15€ via ODR Logitech)",
-   "price_raw": "75€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-logitech-sans-fil-compacte-g-pro-x-superlight-2c-se-noir-15eur-via-odr-logitech-3483862?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-logitech-sans-fil-compacte-g-pro-x-superlight-2c-se-noir-15eur-via-odr-logitech-3483862",
-   "posted_at": "2026-12-11T17:11:33+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1634,
-  "models_with_reference": 69
+  "listings_seen": 1644,
+  "models_with_reference": 67
  }
 }
