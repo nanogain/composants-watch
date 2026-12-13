@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T16:08:00Z",
+ "generated_at": "2026-12-13T16:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 345,
-   "last_ok": "2026-12-13T16:08:00.674519+00:00"
+   "last_ok": "2026-12-13T16:38:00.747409+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 360,
-   "last_ok": "2026-12-13T16:08:00.674519+00:00"
+   "items": 362,
+   "last_ok": "2026-12-13T16:38:00.747409+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-13T16:08:00.674519+00:00"
+   "items": 56,
+   "last_ok": "2026-12-13T16:38:00.747409+00:00"
   }
  },
  "watchlist": [
@@ -330,6 +330,23 @@
    "posted_at": "2026-12-06T17:57:59+00:00"
   },
   {
+   "title": "MSI B360M MORTAR",
+   "model": "MB:B360",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 89.0,
+   "shipping_eur": 8.99,
+   "effective_eur": 97.99,
+   "median_eur": 127.99,
+   "discount_pct": 23.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · celercards (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
+   "posted_at": "2026-11-23T23:43:58+00:00"
+  },
+  {
    "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
    "model": "MB:B450",
    "category": "MB",
@@ -487,7 +504,7 @@
    "title": "Carte mère Lenovo Thinkpad L380 / L380 YOGA intel core i3-8GEN DDR4",
    "price_raw": "80.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/376850316164?_skw=carte+m%C3%A8re&hash=item57be077b84:g:7YwAAeSw0RxpYQnb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lbjbqblEgQEZTArWMz0RNL%2FgDbF9JArA9oH8L8xhdXwn%2B2cLJmZcl4bL25Rr9oxDlKeyi%2B2fUKoK9SGNXwfWbZSoThhvc%2BPt9XpfSsG5YNER42MUx8lv0XR6H3OJwOd0joN%2BkfxXFKxNi0nSLEyp2a4zEMOxU6KVHe1iMFGKx6NsIuRroWluWE6bkwb9VoY%2Fak5mn6vYHXAmx0I2WNGiABCALw5Lg2n9d9jkkC5RanvYoc8gPk1vn0mlvHmSBcUP9OH1%2FL9OVXXcecy275%2BLYU",
+   "url": "https://www.ebay.fr/itm/376850316164?_skw=carte+m%C3%A8re&hash=item57be077b84:g:7YwAAeSw0RxpYQnb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lbjbqblEgQEZTArWMz0RNL%2FgDbF9JArA9oH8L8xhdXwn%2B2cLJmZcl4bL25Rr9oxDlKeyi%2B2fUKoK9SGNXwfWbZSoThhvc%2BPt9XpfSsG5YNER42MUx8lv0XR6H3OJwOd0jibN7U%2B8%2BmmxxfcnbLFcF%2BGdfNvYz2z6qM3EiDn4%2FrnFDLT4cje8F9flR7aNp4sC83uwLGIc71ht%2FikMMfM0WkeDiieFBYaN9Dg5ovMaDLzpLezcisv3pAj3GZFvcj4bYam5RGw%2F4UXJCXA1uhjVND",
    "posted_at": "2026-01-09T14:05:54+00:00"
   },
   {
@@ -655,7 +672,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsRYNFu3XtkWzOGwbsWmxHHAlHvTvT%2FlzVm79ymA7oft1HXL72PUhNhtmjW9wnYjOp%2F31HMaKGbvun8WcHpRIFAXkM5afsvBv1hVjcgNnOJg1AdyCFXhbzjncgrsjJd4wtkNZaKvk8fHH9%2FbA%2B5G73qtZju%2FYCSlx6i3RFqdo9Aktw%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsSDkWRNphR1qIUw%2FU1JkldjwOXfPdrDcu4YZchDauHaAG%2FNEQ7kIw9ZnTyugHjT%2FfAxMJTMOFKWCjIbMItj08uuy%2FFe0mQqc4o0abKqeuEkK9tYLrtGP0FgDU6YNyPfee5PDIkpjqhIxqe2OERs8B5NBLI56MQ35nFTrvCF%2F8dx4A%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -711,7 +728,7 @@
    "title": "Carte-mère Biostar A520MHP en AM4",
    "price_raw": "51.66 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33f2SJcZKzubQ8Cpo8Z6s1Fxs9%2FrBqWuvBMkB3wonXojxL1TmtUd6B5IuqstUtKo2V6LD%2BZEN5oeJaIn2N0uVtoTgSgGrEmicmHWpal21cy5QcNMnSBHn9Kh0nUtsT6G1cOWPQsYbITFztWxYXL0Cli3NeB1edBfwcj7OG19c8fU3Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33frC9%2Ffom0btK1HrGyWBnVrKdysfcdBFbbM5qq4lPpRGfktghA35GOM7H%2BJG8bri40XGJAPm%2BtTcDv6O7D4AfhoAJkBzg19yazDvjSwCm3HAitFS%2FNZuJy%2B7YqweZz0%2FlpmAV4X7Nc5xjJctnLTXqIJWKIpcZSime0EeKQRuMFR1w%3D%3D",
    "posted_at": "2026-12-12T14:06:56+00:00"
   },
   {
@@ -751,7 +768,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1652,
-  "models_with_reference": 68
+  "listings_seen": 1646,
+  "models_with_reference": 70
  }
 }
