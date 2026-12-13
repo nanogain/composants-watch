@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T15:38:00Z",
+ "generated_at": "2026-12-13T16:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 345,
-   "last_ok": "2026-12-13T15:38:00.623151+00:00"
+   "last_ok": "2026-12-13T16:08:00.674519+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 364,
-   "last_ok": "2026-12-13T15:38:00.623151+00:00"
+   "items": 360,
+   "last_ok": "2026-12-13T16:08:00.674519+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
    "items": 80,
-   "last_ok": "2026-12-13T15:38:00.623151+00:00"
+   "last_ok": "2026-12-13T16:08:00.674519+00:00"
   }
  },
  "watchlist": [
@@ -90,23 +90,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/880195210112?_skw=ddr4&hash=itemccefb90b80:g:87YAAeSwZ3JrGHf1",
    "posted_at": "2026-12-10T14:51:26+00:00"
-  },
-  {
-   "title": "Carte graphique SOYO AMD RX580 8 go GDDR5",
-   "model": "GPU:RX 580",
-   "category": "GPU",
-   "condition": "new",
-   "price_eur": 92.02,
-   "shipping_eur": null,
-   "effective_eur": 92.02,
-   "median_eur": 164.99,
-   "discount_pct": 44.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "AliExpress",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/carte-graphique-soyo-amd-rx580-8-go-gddr5-3484987?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-graphiques&utm_content=carte-graphique-soyo-amd-rx580-8-go-gddr5-3484987",
-   "posted_at": "2026-12-13T11:52:59+00:00"
   },
   {
    "title": "Asus B150M-C Intel B150 Carte Mère LGA Socle 1151 DDR4 Matx Skylake Kaby Lake",
@@ -192,6 +175,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 64.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 64.99,
+   "median_eur": 95.64,
+   "discount_pct": 32.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
   },
   {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
@@ -330,23 +330,6 @@
    "posted_at": "2026-12-06T17:57:59+00:00"
   },
   {
-   "title": "MSI B360M MORTAR",
-   "model": "MB:B360",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 89.0,
-   "shipping_eur": 8.99,
-   "effective_eur": 97.99,
-   "median_eur": 127.99,
-   "discount_pct": 23.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · celercards (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
-   "posted_at": "2026-11-23T23:43:58+00:00"
-  },
-  {
    "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
    "model": "MB:B450",
    "category": "MB",
@@ -416,6 +399,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "SSD Externe Netac - 2To, USB 3.2 (Vendeur tiers)",
+   "price_raw": "195,69€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/netac-ssd-externe-2to-usb-32-3485124?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=netac-ssd-externe-2to-usb-32-3485124",
+   "posted_at": "2026-12-13T15:40:45+00:00"
+  },
   {
    "title": "Batterie Externe EcoFlow Rapid Pro X - 27650mAh, 99.54Wh, 300W, Câble 140W Rétractable, Écran LCD",
    "price_raw": "159,99€",
@@ -497,7 +487,7 @@
    "title": "Carte mère Lenovo Thinkpad L380 / L380 YOGA intel core i3-8GEN DDR4",
    "price_raw": "80.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/376850316164?_skw=carte+m%C3%A8re&hash=item57be077b84:g:7YwAAeSw0RxpYQnb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lbjbqblEgQEZTArWMz0RNL%2FgDbF9JArA9oH8L8xhdXwn%2B2cLJmZcl4bL25Rr9oxDlKeyi%2B2fUKoK9SGNXwfWbZSoThhvc%2BPt9XpfSsG5YNER42MUx8lv0XR6H3OJwOd0joN0TBwTt%2F2iaQMKVy1tyHVRoOlU7YSufoV1jcQ4f2OKk1maGyxrcYN0hxAHsfNP8oJ1JNuEEj5AgETtfH3MqyDt%2BXNWrYZIAJH4NuV%2FHHZ9LZVRtdsfB9UAlTaJhBIuNUliwyqpBpGrTqtzOovNDz",
+   "url": "https://www.ebay.fr/itm/376850316164?_skw=carte+m%C3%A8re&hash=item57be077b84:g:7YwAAeSw0RxpYQnb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lbjbqblEgQEZTArWMz0RNL%2FgDbF9JArA9oH8L8xhdXwn%2B2cLJmZcl4bL25Rr9oxDlKeyi%2B2fUKoK9SGNXwfWbZSoThhvc%2BPt9XpfSsG5YNER42MUx8lv0XR6H3OJwOd0joN%2BkfxXFKxNi0nSLEyp2a4zEMOxU6KVHe1iMFGKx6NsIuRroWluWE6bkwb9VoY%2Fak5mn6vYHXAmx0I2WNGiABCALw5Lg2n9d9jkkC5RanvYoc8gPk1vn0mlvHmSBcUP9OH1%2FL9OVXXcecy275%2BLYU",
    "posted_at": "2026-01-09T14:05:54+00:00"
   },
   {
@@ -665,7 +655,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsTMVWQ%2F%2BkCLqV6%2BdU%2FH2ra429jjVPmVZCw0bPleAk3WpKkiid9%2BR9oGZ9er8%2Bn3ADsn%2FL7aEt5pgEAM3xV0sWN%2B4wBSQThHe5RtGKFtPFETrP%2FJA%2FVX5QmAqq%2Fh0tyBDhqzvEc5zf2Log1uTDYfVyJXBAzx7rtpAqStzDK2UHtzWQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsRYNFu3XtkWzOGwbsWmxHHAlHvTvT%2FlzVm79ymA7oft1HXL72PUhNhtmjW9wnYjOp%2F31HMaKGbvun8WcHpRIFAXkM5afsvBv1hVjcgNnOJg1AdyCFXhbzjncgrsjJd4wtkNZaKvk8fHH9%2FbA%2B5G73qtZju%2FYCSlx6i3RFqdo9Aktw%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -721,7 +711,7 @@
    "title": "Carte-mère Biostar A520MHP en AM4",
    "price_raw": "51.66 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33cEes1WoViiRjsBdju1b9j1ljCtgvFfiO81kHMQt%2Fa6B1DITM4WY%2F%2BFLk%2FEhDEYFZnPq%2FQT7hQBtDHfyYhuoypbOTjt1CdPagZ9MPNmnzz6mt2j7nrFg5nU7AxlTK0Q%2BtGc%2B75PhCBh9O4e4Vtdi8oSQvfSLWsoVwKBqq7j4Q7t4Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33f2SJcZKzubQ8Cpo8Z6s1Fxs9%2FrBqWuvBMkB3wonXojxL1TmtUd6B5IuqstUtKo2V6LD%2BZEN5oeJaIn2N0uVtoTgSgGrEmicmHWpal21cy5QcNMnSBHn9Kh0nUtsT6G1cOWPQsYbITFztWxYXL0Cli3NeB1edBfwcj7OG19c8fU3Q%3D%3D",
    "posted_at": "2026-12-12T14:06:56+00:00"
   },
   {
@@ -758,17 +748,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/bundle-souris-razer-deathadder-essential-2021-goliathus-mobile-stealth-ed-3484349?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=bundle-souris-razer-deathadder-essential-2021-goliathus-mobile-stealth-ed-3484349",
    "posted_at": "2026-12-12T12:24:37+00:00"
-  },
-  {
-   "title": "❄️ Ventirad BeQuiet! Pure Rock Pro 3 Double Tour 250W TDP CPU Intel AMD",
-   "price_raw": "42.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168922454330?_skw=ventirad&hash=item275490193a:g:4AEAAeSwqg9rHThR",
-   "posted_at": "2026-12-12T12:06:15+00:00"
   }
  ],
  "stats": {
   "listings_seen": 1652,
-  "models_with_reference": 70
+  "models_with_reference": 68
  }
 }
