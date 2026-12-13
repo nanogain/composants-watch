@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T14:38:00Z",
+ "generated_at": "2026-12-13T15:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 341,
-   "last_ok": "2026-12-13T14:38:00.648213+00:00"
+   "items": 343,
+   "last_ok": "2026-12-13T15:08:00.678402+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 358,
-   "last_ok": "2026-12-13T14:38:00.648213+00:00"
+   "items": 361,
+   "last_ok": "2026-12-13T15:08:00.678402+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 77,
-   "last_ok": "2026-12-13T14:38:00.648213+00:00"
+   "items": 2,
+   "last_ok": "2026-12-13T15:08:00.678402+00:00"
   }
  },
  "watchlist": [
@@ -192,6 +192,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/disque-dur-nvme-patriot-p300-m2-2000-go-pci-express-30-3481656?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=disque-dur-nvme-patriot-p300-m2-2000-go-pci-express-30-3481656",
    "posted_at": "2026-12-09T06:59:19+00:00"
+  },
+  {
+   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 20.76,
+   "shipping_eur": 0.0,
+   "effective_eur": 20.76,
+   "median_eur": 29.48,
+   "discount_pct": 29.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · rajasud22 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
+   "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
    "title": "SSD Interne FORESEE 128 Go M.2 2280 SATA III - S326F128G / FSGGCSC-128G - Testé",
@@ -366,7 +383,56 @@
  ],
  "unclassified": [
   {
-   "title": "SSD externe VERBATIM 1To Vx500",
+   "title": "Commutateur Switch USB 3.0 UGREEN 2 PC - 2 Entrées / 2 Sorties, 5 Gbit/s, Coque Alu (Vendeur tiers)",
+   "price_raw": "26,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/commutateur-switch-usb-30-ugreen-2-pc-2-entrees-2-sorties-5-gbits-coque-alu-vendeur-tiers-3485084?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=commutateur-switch-usb-30-ugreen-2-pc-2-entrees-2-sorties-5-gbits-coque-alu-vendeur-tiers-3485084",
+   "posted_at": "2026-12-13T15:04:47+00:00"
+  },
+  {
+   "title": "Souris sans fil Logitech MX Master 4 - Mac, Noire (via ODR de 15€)",
+   "price_raw": "68,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-logitech-mx-master-4-mac-noire-via-odr-de-15eur-3485086?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-logitech-mx-master-4-mac-noire-via-odr-de-15eur-3485086",
+   "posted_at": "2026-12-13T14:53:49+00:00"
+  },
+  {
+   "title": "Processeur AMD FX 4170 Black Edition parfaitement fonctionnel.",
+   "price_raw": "36.06 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/940166410721?_skw=processeur&hash=itemdae648f1e1:g:Qh8AAeSw5UBrHq5R",
+   "posted_at": "2026-12-13T14:48:49+00:00"
+  },
+  {
+   "title": "Processeur AMD FX 4100 Black Edition parfaitement fonctionnel.",
+   "price_raw": "15.08 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/940166428087?_skw=processeur&hash=itemdae64935b7:g:RL0AAeSw2PNrHrCL",
+   "posted_at": "2026-12-13T14:58:10+00:00"
+  },
+  {
+   "title": "Lot 2x 4Go Micron MT18JSF51272AZ-1G6K1ZE DDR3 ECC PC3-12800E HP ProLiant",
+   "price_raw": "21.39 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198865674694?_skw=ddr4&hash=item2e4d5161c6:g:97sAAeSwtwlrHq61",
+   "posted_at": "2026-12-13T14:42:09+00:00"
+  },
+  {
+   "title": "ASUS P5Q PREMIUM carte mère ATX LGA775 DDR2 4 slots Ethernet USB 2.0",
+   "price_raw": "46.47 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/117567662929?_skw=carte+m%C3%A8re&hash=item1b5f942b51:g:3boAAeSwJF9rHqv6",
+   "posted_at": "2026-12-13T14:38:37+00:00"
+  },
+  {
+   "title": "Noctua ventirad CPU double tour beige/marron avec ventilateurs + kit fixation",
+   "price_raw": "38.64 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/117567663488?_skw=ventirad&hash=item1b5f942d80:g:WJ4AAeSw0r1rHq4R",
+   "posted_at": "2026-12-13T14:40:27+00:00"
+  },
+  {
+   "title": "SSD Externe VERBATIM Vx500 - 1To",
    "price_raw": "139,98€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-externe-verbatim-1to-vx500-3485064?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ssd-externe-verbatim-1to-vx500-3485064",
@@ -383,7 +449,7 @@
    "title": "Carte mère Lenovo Thinkpad L380 / L380 YOGA intel core i3-8GEN DDR4",
    "price_raw": "80.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/376850316164?_skw=carte+m%C3%A8re&hash=item57be077b84:g:7YwAAeSw0RxpYQnb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lbjbqblEgQEZTArWMz0RNL%2FgDbF9JArA9oH8L8xhdXwn%2B2cLJmZcl4bL25Rr9oxDlKeyi%2B2fUKoK9SGNXwfWbZSoThhvc%2BPt9XpfSsG5YNER42MUx8lv0XR6H3OJwOd0iy3OtJ3bQ0fZ7e1MugGtb0RwAgdSujhQFT3Y6bY2Cn8aXGW9j6RETSCwFv8OryoqgpbNnx9m7iXCi0mHsxKyJPKHXUltd22TFLkKmlKnh15S3MgiNS2cDZehKmdT7gvzHU6UMUob%2F9P%2FIn%2FQ32Z%2FPs",
+   "url": "https://www.ebay.fr/itm/376850316164?_skw=carte+m%C3%A8re&hash=item57be077b84:g:7YwAAeSw0RxpYQnb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lbjbqblEgQEZTArWMz0RNL%2FgDbF9JArA9oH8L8xhdXwn%2B2cLJmZcl4bL25Rr9oxDlKeyi%2B2fUKoK9SGNXwfWbZSoThhvc%2BPt9XpfSsG5YNER42MUx8lv0XR6H3OJwOd0i8H6kq5StQvxSIEByfFxHxDcIwgs0qlZ6tS8P0wXJGwKnlIUAMLMVfZnMudLpmkYxC3cAcybIPolsXw3udAzj9%2FTl6RlC0F6VSAW12fGUcxeRKyiqpt2gUPxDLG0evC1HeKzLqwa8rzwH0SbBy9T45",
    "posted_at": "2026-01-09T14:05:54+00:00"
   },
   {
@@ -551,7 +617,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsTYZ%2F9Q9Txly%2FtSyZNCdpg1Bgaro%2Fg917ealCAfYxW8TXiXrYZPUKAR9o3CB9YSqnM7azSTqMMW4hZBPP%2F7GpTgWSvbTIIh%2FpEW5sQGbZoUr3b2TjKHzhssfAZ8ADRtBAxRXhIoxeT33297O5CeBYrWR0BUrzLDj0DZeUlPs%2F%2B7GA%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsS9jw46BVAfglGcaunR1sRnZ7It3V9YPerJeYt5O3sWspEWSxCj0vtTndBth2pK0Pb2z8IiZZIYxZn55qMcznjW0KDSpcyhlcpTa5%2B9U%2FJyb5at542i95hA5c5Z7yE9WuG22izIc0xzd2a0NmjRfWJ9XG1mlUJvNgHp0qPhTT9m%2FA%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -607,7 +673,7 @@
    "title": "Carte-mère Biostar A520MHP en AM4",
    "price_raw": "51.66 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33dwdElkzPi6NbKBuZ9AoDg24WHFk%2BQbAHl6SbOva1Xue5p3%2B1%2Bg6ltFP8FVs7PlqHbSk2VYMzfi10DucdHd%2BiyBu%2FyfDHFzVtDyPIrKHTywqtE08S3R4mvpavPU0T2UtfYCbRBrEw9clbp%2FNDS2Tvtfr5RvZKhX8O1C5TM8rqkbqQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33dPOTsCeQpFxaUWGVL8aKLx3y9n%2FMs4aibUup3IRPiSxuBZzMipIiNeep7JinlcRs39hlX13Km3zrQT6RNhhaCEK5Oc8mMgy6TthAyGhp8BSyi5S1j3sV0uJnVYZBcduIVJ19S76XYFuemOacGZmLgF5R7pt7oEvSY0CEuS6Vv7zg%3D%3D",
    "posted_at": "2026-12-12T14:06:56+00:00"
   },
   {
@@ -665,59 +731,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/237243985399?_skw=boitier+pc&hash=item373cd7edf7:g:nHQAAeSwcJ5rHS3r",
    "posted_at": "2026-12-12T11:23:05+00:00"
-  },
-  {
-   "title": "Tablette Apple iPad Air 11 Pouces (M4) - 128 GO Gris Sideral (via remise au panier)",
-   "price_raw": "679€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/apple-ipad-air-11-pouces-m4-128-go-gris-sideral-3484304?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=apple-ipad-air-11-pouces-m4-128-go-gris-sideral-3484304",
-   "posted_at": "2026-12-12T10:50:23+00:00"
-  },
-  {
-   "title": "Mémoire Samsung 32GB DDR4 PC4-2400T ECC Registered RDIMM M393A4K40BB1-CRC0Q",
-   "price_raw": "99.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960302623642?_skw=ddr4&hash=itemdf967f2b9a:g:vXcAAeSwpJBrGUJ-",
-   "posted_at": "2026-12-12T09:54:01+00:00"
-  },
-  {
-   "title": "Imprimante 3D Bambu Lab P2S + AMS 2 Pro Combo",
-   "price_raw": "599€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-3d-bambu-lab-p2s-ams-2-pro-combo-3484236?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-3d-bambu-lab-p2s-ams-2-pro-combo-3484236",
-   "posted_at": "2026-12-12T09:36:04+00:00"
-  },
-  {
-   "title": "PC Portable 16\" Gigabyte Gaming A16 PRO DXHG4DECC4SH - IPS WQXGA 165Hz, I7 240H, 32 Go Ram, 1 To SSD, RTX 5070 Ti, Win 11, QWERTZ",
-   "price_raw": "2 015,80€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-16-gigabyte-gaming-a16-pro-dxhg4decc4sh-ips-wqxga-165hz-i7-240h-32-go-ram-1-to-ssd-rtx-5070-ti-win-11-qwertz-3484213?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-16-gigabyte-gaming-a16-pro-dxhg4decc4sh-ips-wqxga-165hz-i7-240h-32-go-ram-1-to-ssd-rtx-5070-ti-win-11-qwertz-3484213",
-   "posted_at": "2026-12-12T08:53:32+00:00"
-  },
-  {
-   "title": "CARTE MERE µATX ASUS PRIME A320M-K SOCKET AM4 / RYZEN / DDR 4 / SSD M2 + I/O",
-   "price_raw": "51.56 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960302239098?_skw=carte+m%C3%A8re&hash=itemdf96794d7a:g:rWEAAeSw9XNrHPZU",
-   "posted_at": "2026-12-12T07:36:26+00:00"
-  },
-  {
-   "title": "Tapis de Souris Gentlemates XXL",
-   "price_raw": "12,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tapis-de-souris-razer-gentlemates-3484143?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tapis-de-souris-razer-gentlemates-3484143",
-   "posted_at": "2026-12-12T07:11:35+00:00"
-  },
-  {
-   "title": "Lot de 3 Écrans PC 19 Pouces avec Support de Bureau – Triple Écran – Câbles Incl",
-   "price_raw": "128.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147274671216?_skw=%C3%A9cran+pc&hash=item224a412470:g:cO8AAeSwxsxrHoKj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n5EviYOx6usdRB%2FKavJ75H5fTHUSoQCNBugNfuuXxNrENanytvaa7zLXVVmJ9%2F9se2liYzz2FK03fRLGr3D2dwF2nPmzmuJcU%2BKVppsR15UcwjR%2BbSGPE8GujZWY6qJI%2BaxfZJZlqizo2RPXWSvrXcZsn%2BWmss3ingf25BkOyy%2Ba41rvuolNQQtRxdHMUHAkj2hZARiQVaDhj872kscHjhUhntLUlmsIYh5oAItTo0I435Y6hQ5JC98X7lCIO05BkCAt%2B9LQLYFrVtS5JSS3ON5nELrVJWkXgFFOHm9VNqVQ%3D%3D",
-   "posted_at": "2026-04-23T17:43:45+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1642,
-  "models_with_reference": 68
+  "listings_seen": 1650,
+  "models_with_reference": 67
  }
 }
