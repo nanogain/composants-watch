@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-13T23:08:00Z",
+ "generated_at": "2026-12-13T23:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 343,
-   "last_ok": "2026-12-13T23:08:00.631766+00:00"
+   "last_ok": "2026-12-13T23:38:00.628114+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 356,
-   "last_ok": "2026-12-13T23:08:00.631766+00:00"
+   "items": 357,
+   "last_ok": "2026-12-13T23:38:00.628114+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 77,
-   "last_ok": "2026-12-13T23:08:00.631766+00:00"
+   "items": 55,
+   "last_ok": "2026-12-13T23:38:00.628114+00:00"
   }
  },
  "watchlist": [
@@ -56,6 +56,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-h810m-h-micro-atx-chipset-intel-h810-ddr4-3481142?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=carte-mere-gigabyte-h810m-h-micro-atx-chipset-intel-h810-ddr4-3481142",
    "posted_at": "2026-12-08T13:12:17+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 43.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 43.99,
+   "median_eur": 95.64,
+   "discount_pct": 54.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "Carte Mere Gigabyte B840M DS3H - Processeurs AMD Ryzen 9000, VRM 8+2+2 Phases, jusqu'à 8200 MHz DDR5, 2xPCIe 4.0 M.2, LAN 2.5GbE, USB 3.2",
@@ -141,23 +158,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 64.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 64.99,
-   "median_eur": 95.64,
-   "discount_pct": 32.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
   },
   {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
@@ -332,6 +332,13 @@
  ],
  "unclassified": [
   {
+   "title": "Mémoire RAM DDR5 Crucial 8Go 5600Mhz SO-DIMM CL46 (CT8G56C46S5) pour PC portable",
+   "price_raw": "115.09 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840218531447?_skw=ddr5&hash=itemc3a0ed5677:g:hjgAAeSw3vtqjgOb",
+   "posted_at": "2026-12-13T22:56:45+00:00"
+  },
+  {
    "title": "Boîtier Raspberry Pi 4B Miuzei avec ventilateur et alimentation USB-C",
    "price_raw": "30.99 EUR",
    "source": "ebay",
@@ -349,7 +356,7 @@
    "title": "DELL gx1 motherboard 512Mb RAM Pc133 Pentium III Slot 1 Riser card Pci/ISA",
    "price_raw": "65.18 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801011106192?_skw=carte+m%C3%A8re&hash=itemba7ffb8190:g:ybMAAeSwr7ZrFYN2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lwbNADkoBLP8QQkd7FQtBdPpU6GHPqhZ1NTo3NzzpEbca%2FS7wM8EeK4D8Ay0qCixrNDbepZksdmT0WdYHzMT5pUyYUf1RH5uyVK92tpyq3OXyYGbRiU937F%2BqSBdKb%2BZGivHkoZ1ksC%2FEpnUpBNhcBP5mOJro3oiT9Mxf6Abw9nD3owoQ7axXRKyH9iCqR%2FWeaN6xbfeYVzSd4vh3qX7bp7Ej6LXh54wvQ8myZxWrP8nrN63X69k2aCP9txvqPJhA4Ivf8kmu1PYHi3gQhjd8C6I7qXa4vJwb2q1UQC%2Bfi2Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/801011106192?_skw=carte+m%C3%A8re&hash=itemba7ffb8190:g:ybMAAeSwr7ZrFYN2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lwbNADkoBLP8QQkd7FQtBdPpU6GHPqhZ1NTo3NzzpEbca%2FS7wM8EeK4D8Ay0qCixrNDbepZksdmT0WdYHzMT5pUyYUf1RH5uyVK92tpyq3OXyYGbRiU937F%2BqSBdKb%2BZHrCwKjB6W17VKpJoMaO7rSroEKd2ZtEyxtGdoDlxEODCCWQJlT7OArHQyurL9wFWNmC%2FWCagEVXTUtTPWxr47UfT3AwZcBOVs%2FuDlhl1R5jMkn7Qw2m9jkYdyYVvcRuB30xqpCIg%2FL5iEz2Vb24Fr95ZnpnOfWQU9mwj8PZrH5kQ%3D%3D",
    "posted_at": "2026-12-06T15:54:59+00:00"
   },
   {
@@ -370,7 +377,7 @@
    "title": "Micron / Samsung 8Go DDR4 SDRAM SO-DIMM 260 broches PC4-3200AA M471A1G44AB0-CWE",
    "price_raw": "57.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267871743571?_skw=ddr4&hash=item3e5e666e53:g:-9MAAeSwfGZrHvN5&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7ngJDA2f0EG2oKeeYqqaOvLUnlScG%2F8GckKfxHoIfRKAQNpw1shWiedP5Y%2BIHyDPYZwIof9GCWR9kWKWxwDEnjEEeJf5qJ2%2F37ttNUrbjfuscT%2FRk%2FzXm%2ByOS1YHQ9dYSn9BriIbI2zEMzgZm8Wz6kXDpW%2FM4dIfK8KmDJN8H9Gp%2B%2BkpkVWJZyZxpqifpplSFirBNI45ki1U5TEOqbbFvOQDwj6Bnj7o1zLYIlzUTrUWRZ6Y0B9Ws%2BiJ1OEXKg7vmqym%2BP2xV7pMf%2Fp9W59%2FHTA",
+   "url": "https://www.ebay.fr/itm/267871743571?_skw=ddr4&hash=item3e5e666e53:g:-9MAAeSwfGZrHvN5&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7ngJDA2f0EG2oKeeYqqaOvLUnlScG%2F8GckKfxHoIfRKAQNpw1shWiedP5Y%2BIHyDPYZwIof9GCWR9kWKWxwDEnjEEeJf5qJ2%2F37ttNUrbjfuscT%2FRk%2FzXm%2ByOS1YHQ9dYSlGbTJ7GFOskp7rlTWsyKoEK863QNBYXx%2Fke514rUU05GXnrtD9M0uHhOJKCFCst%2Bbyq%2Bfpc5sdxaY%2F6IldptYRSGkQmlNgMlKOKTldbp6Rxer4ILWiJXgENrTZJDHDi3yWqcE7hKsiGxEWnEfWQ%2FKd",
    "posted_at": "2026-12-13T19:39:40+00:00"
   },
   {
@@ -391,7 +398,7 @@
    "title": "Processeur CPU Intel Xeon E3-1231 V3 SR1R5 3.4Ghz LGA1150 PC",
    "price_raw": "19.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147723586319?_skw=processeur&hash=item2265030b0f:g:HdcAAeSwmDdrHtYd",
+   "url": "https://www.ebay.fr/itm/147723586319?_skw=processeur&hash=item2265030b0f:g:48YAAeSwJx5rHypR",
    "posted_at": "2026-12-11T05:21:52+00:00"
   },
   {
@@ -545,7 +552,7 @@
    "title": "LOGITECH  Clavier d’ordinateur noir français K200- disposition Azerty",
    "price_raw": "17.75 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37b515RiJPVkWLzpA7PWLoWYi06W9DFqaXPKpw2Q7LO9awoaqZKBsAA2ST56RbgTH%2Bn%2BMYZI%2B1I%2FtDXO5ah4rcNN3xRg8WFArf24lcLnITCXKL1vg9rX5UC4n3hdbxL%2FUBiQjgQUS9%2FKnBKC0LMtUvQlxaRc9qVdjjuc2v%2BtnRM8Nw%3D%3D",
+   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37bV%2FZTZSDltqQubctKQx9VKzhVkVwbixIH2yrJjOGuUENP3bMHU2nyDcvnhvrwekpdYnsJZOoWwydxmFVsxWKP1TsXMcCIL1fe6iWTKeYZSPTHkM2AshXo4PIzQw15dDsZKm8c7RqMUdxXYcFnGVaEPzD3fCGpsjI%2FCCxna%2FXvWVA%3D%3D",
    "posted_at": "2026-12-13T11:11:48+00:00"
   },
   {
@@ -582,13 +589,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tablette-tcl-nxtpaper-11-plus-115-22k-120-hz-8-go-ram-256-go-android-15-8000-mah-3484889?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-tcl-nxtpaper-11-plus-115-22k-120-hz-8-go-ram-256-go-android-15-8000-mah-3484889",
    "posted_at": "2026-12-13T09:11:52+00:00"
-  },
-  {
-   "title": "PC Portable 13\" Apple MacBook Air - Puce M5, 16 Go RAM, SSD 512 Go, Plusieurs coloris (via 250€ sur la carte de fidélité)",
-   "price_raw": "1 049,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-13-apple-macbook-air-puce-m5-16-go-ram-ssd-512-go-plusieurs-coloris-via-250eur-sur-la-carte-de-fidelite-3484820?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-13-apple-macbook-air-puce-m5-16-go-ram-ssd-512-go-plusieurs-coloris-via-250eur-sur-la-carte-de-fidelite-3484820",
-   "posted_at": "2026-12-13T06:19:38+00:00"
   },
   {
    "title": "Serveur NAS Synology DS223J - 2 baies, SATA 6Gb/s, RAID 1, RAM 1 Go",
@@ -633,6 +633,13 @@
    "posted_at": "2026-12-12T22:10:22+00:00"
   },
   {
+   "title": "Processeurs Intel nombreuses références disponibles",
+   "price_raw": "45.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/277315036703?_skw=processeur&hash=item409143a61f:g:Ut4AAeSwpTFolcj1",
+   "posted_at": "2025-08-08T15:07:34+00:00"
+  },
+  {
    "title": "PC Portable 14\" Lenovo IdeaPad Slim 3 - Core 3, 8 Go Ram, 256 Go SSD",
    "price_raw": "429,99€",
    "source": "dealabs",
@@ -643,7 +650,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsQmOU6suhkIszhJRe2NTNMSzRB%2BPK2qpUdVkRvL2TWrIroAjVa%2F1wR9RAEyAdR8%2FYmSoLRwONq%2B330exoQF4iB3Loc%2F7bUmZyN06AycItABMY%2FKWZVlEC8DrP6jAqUpNxanvuhOARAUOWnVBDuc%2F9HwUZNG1dL%2BFgQ%2FIz4bG%2BkG%2BQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsQaMaRt0qvWjQ3E%2FC6UzplwQg1DdwMI6Qg4SXQhXRakvRdhSBBXwgteLER9748U%2BnsM1TgljSIvr%2BEiIO5mdValIo2qbONED3KoV300daiIChYzpzbKTzVAQ70u2xDianf%2B6vvMQwGKttuhrU6s08e4c99gIGqPa7DdWoxJB7mA5Q%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -673,17 +680,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/samsung-galaxy-tab-s12-ultra-256go-adherents-macif-3484507?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=samsung-galaxy-tab-s12-ultra-256go-adherents-macif-3484507",
    "posted_at": "2026-12-12T16:46:04+00:00"
-  },
-  {
-   "title": "Carte graphique Gigabyte GTX 1050 Ti OC Low Profile 4 Go GDDR5 GV-N105TOC-4GL",
-   "price_raw": "47.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/117566709296?_skw=carte+graphique&hash=item1b5f859e30:g:Mb4AAeSwcJ5rHYGd",
-   "posted_at": "2026-12-12T17:24:46+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1639,
+  "listings_seen": 1637,
   "models_with_reference": 63
  }
 }
