@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T08:38:00Z",
+ "generated_at": "2026-12-14T09:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 341,
-   "last_ok": "2026-12-14T08:38:00.679768+00:00"
+   "last_ok": "2026-12-14T09:08:00.677813+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 375,
-   "last_ok": "2026-12-14T08:38:00.679768+00:00"
+   "last_ok": "2026-12-14T09:08:00.677813+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 3,
-   "last_ok": "2026-12-14T08:38:00.679768+00:00"
+   "items": 80,
+   "last_ok": "2026-12-14T09:08:00.677813+00:00"
   }
  },
  "watchlist": [
@@ -347,23 +347,6 @@
    "posted_at": "2026-11-26T18:40:22+00:00"
   },
   {
-   "title": "SSD Lite-On CV8 128 Go M.2 2280 SATA CV8-8E128-HP - testé, formaté",
-   "model": "SSD:SATA-128Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 8.99,
-   "shipping_eur": 4.99,
-   "effective_eur": 13.98,
-   "median_eur": 16.8,
-   "discount_pct": 16.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · g2u-shop (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820476966303?_skw=ssd&hash=itembf083cf59f:g:lSkAAeSwCw5rHv3L",
-   "posted_at": "2026-12-13T20:19:46+00:00"
-  },
-  {
    "title": "PC Tout-en-un 23.8\" Asus V400 AiO V440VA-WPC0540 - Intel Core 5 210H 8Go DDR5 512Go SSD Graphics Free DOS Blanc",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -473,7 +456,7 @@
    "title": "ASUS TUF Gaming VG279QM5A Écran PC Gamer 27\" Fast IPS 240Hz Full HD",
    "price_raw": "201.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkq%2Frx9J4AZ5w4jMKhrO7FdDubdIxUQzdu%2BVmf0Nnj%2Bj%2FP%2BQNXDb%2B6ide59%2BkO9RdHJVHTlQRJli9mVPrGCuhnQ9yblrqi3t%2BU4ZBxmx8%2Bwu133eY9X0wwl8HB7Yw4HZXffrUeXmELluRlYQPjvFyQumrD4ZyyxX5%2F4QoKJ3luvMMg%3D%3D",
+   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkpuRty%2BAEPzAx9FXOceoehsarrVGZ5fIXP2JiBe9WD0rq8uB1kIw%2F0ga2Y92geUXW74juaq392QkYKli3x8tFbiDm7%2Bpc6y6dnON%2BuPrWRIADDJSvHTFBwpAa20ugLWRLQJaLIF5HXEqn6gkqok0EGmuyvhwgaClvEd9%2FMyAEK9IQ%3D%3D",
    "posted_at": "2026-12-12T12:50:01+00:00"
   },
   {
@@ -503,6 +486,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/307195440567?_skw=%C3%A9cran+pc&hash=item4786466db7:g:vXAAAeSwnEBrDf8f",
    "posted_at": "2026-09-23T21:50:58+00:00"
+  },
+  {
+   "title": "carte graphique ASUS Radeon HD 5450 neuf scellé",
+   "price_raw": "37.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307333578553?_skw=carte+graphique&hash=item478e823f39:g:WNoAAeSwJOdrHvHA",
+   "posted_at": "2026-12-13T19:34:11+00:00"
   },
   {
    "title": "Sac à Dos Eastpak Tutor 39L Grand Multi-Poches pour Laptop 16\"",
@@ -641,7 +631,7 @@
    "title": "LOGITECH  Clavier d’ordinateur noir français K200- disposition Azerty",
    "price_raw": "17.75 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37Y%2Fs7QAPsMQZZVdqCWTBW6j7lyKmMfVNvMD2NGLy%2BF1LUb7ZdyZnJ2Zi1lTxLfpU%2FFbwsQdgT0fJGu2zUyT8Q%2BHBV9VM3Vpv3Zg8sgrhdv5HZK7TlkSXSQce1LfT9DtFsBa%2F%2BwL2yjh2DGDe02Qug6jRtFrWQeFZSUS28kIYuaUQA%3D%3D",
+   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37awE2V2RZTtYATnF5nFOr8aP0YdFrnM%2FS2FgqSTdUNen%2FLvQAQW1n6dfp1TdDXphqSzyTi5gGdq4O5u4m75DP8L9TpZmUAQBLxXaDCd5YFnB1bOz5%2F5H5G9waQUbDWH7SReL14SkrqzYgxan24EgOfEkHMoS4883X3UDc8Ue6AmJw%3D%3D",
    "posted_at": "2026-12-13T11:11:48+00:00"
   },
   {
@@ -732,7 +722,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsR%2BhUW9V2GJmyBSVy42hByuOD5U5oT0S79C9WjF2iWt2NBbAt62r98uqvsZMj9ThwfsJ%2Bd%2FNRylLWFZwwKPXo2gVxWN51LAMeLoXY2Z5Klemq1SQGpoi3ebAIxbk3dr%2Brfdwb2rbRh9SKV4jTL%2FKGfnxLSZZ%2FYAo%2B3%2BSijaR10scg%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsSWF7UkoyYlhjKgWxxCHMDLrsh4uqw02YLV9vB9zPC1NafXtvW3%2F0FJvh1tXpBlmJywJnw85IXI14U4581Sm97yWu73JpOw%2Bst%2F7IgZJqWkw5LKGt%2B1NLtx4Tz%2FD5Cr1LG7EV%2FefC7x1CpV6kjQR2%2F3n2v5zEk6SdG4DkdqmvOYxA%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -741,17 +731,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/velo-tout-chemin-enfant-btwin-500-24-pouces-9-a-12-ans-beige-3484589?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=velo-tout-chemin-enfant-btwin-500-24-pouces-9-a-12-ans-beige-3484589",
    "posted_at": "2026-12-12T19:08:20+00:00"
-  },
-  {
-   "title": "PC Portable 15\" Macbook Air M5 - 16 Go RAM, SSD 512 Go (via remise au panier)",
-   "price_raw": "1 423€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/macbook-air-m5-15-pouces-3484578?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=macbook-air-m5-15-pouces-3484578",
-   "posted_at": "2026-12-12T18:56:54+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1605,
+  "listings_seen": 1604,
   "models_with_reference": 66
  }
 }
