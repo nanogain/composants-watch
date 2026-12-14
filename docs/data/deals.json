@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T01:08:00Z",
+ "generated_at": "2026-12-14T01:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 344,
-   "last_ok": "2026-12-14T01:08:00.679740+00:00"
+   "last_ok": "2026-12-14T01:38:00.627513+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 359,
-   "last_ok": "2026-12-14T01:08:00.679740+00:00"
+   "items": 357,
+   "last_ok": "2026-12-14T01:38:00.627513+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
    "items": 0,
-   "last_ok": "2026-12-14T01:08:00.679740+00:00"
+   "last_ok": "2026-12-14T01:38:00.627513+00:00"
   }
  },
  "watchlist": [
@@ -56,23 +56,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-h810m-h-micro-atx-chipset-intel-h810-ddr4-3481142?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=carte-mere-gigabyte-h810m-h-micro-atx-chipset-intel-h810-ddr4-3481142",
    "posted_at": "2026-12-08T13:12:17+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 43.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 43.99,
-   "median_eur": 95.64,
-   "discount_pct": 54.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "Carte Mere Gigabyte B840M DS3H - Processeurs AMD Ryzen 9000, VRM 8+2+2 Phases, jusqu'à 8200 MHz DDR5, 2xPCIe 4.0 M.2, LAN 2.5GbE, USB 3.2",
@@ -332,18 +315,18 @@
  ],
  "unclassified": [
   {
+   "title": "ASUS TUF Gaming VG279QM5A Écran PC Gamer 27\" Fast IPS 240Hz Full HD",
+   "price_raw": "201.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkohrkQM18liZLRzouWugmYsPEbxvwT4Xp2PBsMcYJO7ckALshTIjo2D0g8XQ2%2F1yJ3BLyotjcyS2mS4Blc%2FdBKSTSkCSPIxaarJ7EcxYl4BnlMVKnWXT3%2BgSXjML6DNNjHH2uCZdp%2BDBDwy5ZZ3ORWI0Y6CuX4CSj%2BvZMhgT5ISUg%3D%3D",
+   "posted_at": "2026-12-12T12:50:01+00:00"
+  },
+  {
    "title": "Lot de 2 Claviers AZERTY / USB Logitech Deluxe 250",
    "price_raw": "19.99 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/880203914637?_skw=clavier&hash=itemccf03ddd8d:g:E2QAAeSw1JprHzNs",
    "posted_at": "2026-12-14T00:12:42+00:00"
-  },
-  {
-   "title": "ProCom PMK-16KF 0000-02-1266 Clavier Pavé à 16 Touches Câblé Noir",
-   "price_raw": "191.60 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407431625796?_skw=clavier&hash=item5edcd13c44:g:r-MAAeSwMVhqTjnM",
-   "posted_at": "2026-12-14T00:33:29+00:00"
   },
   {
    "title": "PC Portable 15\" Apple MacBook Air - Puce M5, 16 Go SSD, 1 To Bleu ciel",
@@ -360,10 +343,17 @@
    "posted_at": "2026-12-13T23:04:51+00:00"
   },
   {
+   "title": "SSD M.2 NVMe PCIe 4.0 2To 4To 7300 Mo/s Disque Dur Interne Gen4 PS5 PC Portable",
+   "price_raw": "414.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137999338999?_skw=ssd&hash=item202166cdf7:g:3OIAAeSwr1prG08l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kvSPkelw8xS%2FjCa39s%2B4L3Bj%2BPUJKQ8YZn%2BUVNKxMSTE%2FLD%2BJooVemRLL5T46DiUpaaWAjOl6OyZhsqf%2FNY114Tl0yIsKv8uBwWoVFjPZwERPBJxUzwDh9q%2F9C5nC5grvBjw2ffg7MGyuhQmXecQzc4eZm4CDTpuWceEwFzBHAZXpPRiB%2FXPxeiHURDx3hAQ34z1VqNEDF8AS3Ztky9EjItviZW20TPaL%2FsQEz7rTEamp3YgTa72VfWzq0Olkn6SG1Uf6xV2hJqjnvb7ftNa7d",
+   "posted_at": "2026-12-11T01:17:23+00:00"
+  },
+  {
    "title": "DELL gx1 motherboard 512Mb RAM Pc133 Pentium III Slot 1 Riser card Pci/ISA",
    "price_raw": "65.18 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801011106192?_skw=carte+m%C3%A8re&hash=itemba7ffb8190:g:ybMAAeSwr7ZrFYN2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lwbNADkoBLP8QQkd7FQtBdPpU6GHPqhZ1NTo3NzzpEbca%2FS7wM8EeK4D8Ay0qCixrNDbepZksdmT0WdYHzMT5pUyYUf1RH5uyVK92tpyq3OXyYGbRiU937F%2BqSBdKb%2BZFr%2BXq4eCRV9pJZt5AQijaHDHpmPZtV%2B6eTuJj4%2FB8BY3RppIcAG9Icobqa2Yp2g1r5vXmbLVznaHkw3NgrYg78bJxLHCjRklQ97ZMDpGpleCYiospximg52LKfbfqILWXI3JszddZBJ%2BOIBSr35CyM%2FjbCb1UTRG7FMc89x%2FkE%2Fg%3D%3D",
+   "url": "https://www.ebay.fr/itm/801011106192?_skw=carte+m%C3%A8re&hash=itemba7ffb8190:g:ybMAAeSwr7ZrFYN2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lwbNADkoBLP8QQkd7FQtBdPpU6GHPqhZ1NTo3NzzpEbca%2FS7wM8EeK4D8Ay0qCixrNDbepZksdmT0WdYHzMT5pUyYUf1RH5uyVK92tpyq3OXyYGbRiU937F%2BqSBdKb%2BZH6fvxA3egIP4vy3TrwdEFXyIfWH7Y4xrCfK0ZhpH7BmSF9InSgcTnhbA8pj3a9Bh8k%2FEi06umfuK8%2FmYIfldJx%2FcFiZ8amGQxki0MbFwWYnrw5b9LkUbUq8JhOg2rzIzEgGHOQT6lyTm1pJlJBbQbR%2FREPAtcqQCfJqc0jZYLq6A%3D%3D",
    "posted_at": "2026-12-06T15:54:59+00:00"
   },
   {
@@ -372,13 +362,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/307195440567?_skw=%C3%A9cran+pc&hash=item4786466db7:g:vXAAAeSwnEBrDf8f",
    "posted_at": "2026-09-23T21:50:58+00:00"
-  },
-  {
-   "title": "Ecran Tactile Portable Gaming 15,6\" 1920x1080p Extension PC Smartphone Xbox PS5",
-   "price_raw": "189.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227660641399?_skw=%C3%A9cran+pc&hash=item3501a1b477:g:41UAAeSwRkVrHvtY&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k0S%2By5Xz1CfokVdXawSsSu1e9f926X6C2DLfHZEYXdrv9geZfV2BPNLICfnZtj4SbbKOUhQ41vtjGyQITMXAT1MMCGX0v5m5PZwXHm86UjQUyRvgNd1Vh5wOXCCOyCpTFl%2BrIQHO2WgW2gBti9S5baoAaYlFiyp8YgEutdKuStvUbjLXqGFewan8zyXm45FlPQCIHB2dUIdk5DVTLU3Yczx0mlYiS%2FbQBgGOfksLmAK7MZ9h0BBSP20n%2BkFSoP7UfktY6fKsNwfZvIJNMc09Hn0IviyaGbTsr7OZcAnNWQ%2FQ%3D%3D",
-   "posted_at": "2026-12-13T20:12:01+00:00"
   },
   {
    "title": "carte graphique ASUS Radeon HD 5450 SILENT neuf",
@@ -391,7 +374,7 @@
    "title": "Micron / Samsung 8Go DDR4 SDRAM SO-DIMM 260 broches PC4-3200AA M471A1G44AB0-CWE",
    "price_raw": "57.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267871743571?_skw=ddr4&hash=item3e5e666e53:g:-9MAAeSwfGZrHvN5&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7ngJDA2f0EG2oKeeYqqaOvLUnlScG%2F8GckKfxHoIfRKAQNpw1shWiedP5Y%2BIHyDPYZwIof9GCWR9kWKWxwDEnjEEeJf5qJ2%2F37ttNUrbjfuscT%2FRk%2FzXm%2ByOS1YHQ9dYSk9T101AZkDegMuOM512g%2FXeaxldqUmLfRxV%2FwNqEUkpeFfeF6q0JelxW6u8a%2Fwh7ScESMy7%2Bh2TGObstDc%2BOv9SqHgFcA8x9ap09uteon8qya9s4ZmTAgWSO4JuwnEqSwtGXbmByfE1IMdgwPpxi7R",
+   "url": "https://www.ebay.fr/itm/267871743571?_skw=ddr4&hash=item3e5e666e53:g:-9MAAeSwfGZrHvN5&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7ngJDA2f0EG2oKeeYqqaOvLUnlScG%2F8GckKfxHoIfRKAQNpw1shWiedP5Y%2BIHyDPYZwIof9GCWR9kWKWxwDEnjEEeJf5qJ2%2F37ttNUrbjfuscT%2FRk%2FzXm%2ByOS1YHQ9dYSnYTllQ%2FEFHmh3gt7z6nrGKdtaAjA4k1bX36XNXT1ipDw2Rs0UgXOtOmkgQPPkAKXPi554i2ik%2FyabiwW0UMbG7BYNe3Bini4M7mtWMzhfK0v1Ev3Bh2eKxsX4oOjTE8OCXBxbeYrx50m9naf4FVTkv",
    "posted_at": "2026-12-13T19:39:40+00:00"
   },
   {
@@ -535,13 +518,6 @@
    "posted_at": "2026-12-13T12:10:26+00:00"
   },
   {
-   "title": "NVIDIA Quadro FX 380 carte graphique PCIe x16 2x DVI ventilateur dissipateur",
-   "price_raw": "22.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257896766703?_skw=carte+graphique&hash=item3c0bd85cef:g:VAAAAeSwMytrHo7d",
-   "posted_at": "2026-12-13T12:26:18+00:00"
-  },
-  {
    "title": "Console Portable Lenovo Legion Go S AMD Ryzen Z1 Extreme 1To",
    "price_raw": "722,98€",
    "source": "dealabs",
@@ -559,7 +535,7 @@
    "title": "LOGITECH  Clavier d’ordinateur noir français K200- disposition Azerty",
    "price_raw": "17.75 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37YxErPOJ%2FlGqlAQHR2sfQz9nKPScyNaj0NcQsQWSxiLnTjSoTgK%2BmOPZda7GjP3uICQSKZQCwrwSZzE8BT%2B%2BpSvCo%2Bavl7tFejDaHqM0%2Bs1umyB%2FEk2qijtfBXPrsjK8BXs5sHyQ6bEq2iwxwWS3Dx3v7ZPPJFxTJ3L0rqwoU%2FfIg%3D%3D",
+   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37Z3yaiDjpm1ZkWafJQxyZqQM9OmN22Lu192F9MYdOpsncT9pEgw8KRBcizm8mhmELCO2mgtAnOullMclWdlf0Ia6VCAKTAqFtX30pd59PuhfjQiPhhOpgIpOooFUGwkg2rZAjdMhTLd55lrPe4dvHqLpLWfWBUnLl8NPhyWKn5u9w%3D%3D",
    "posted_at": "2026-12-13T11:11:48+00:00"
   },
   {
@@ -650,7 +626,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsRBfDvkJVKLYnaxnqDbu5F%2FJqZVoIRH2HowGQFqtT7mJcDFYZ%2FrkYJysbxvD1fx0j1NdknKPQgA7BMpv5oCPp9fjzJcCXZrw5euXMhMrfpR%2B14dtAkLrkREViKoNXDzxhQRXaLSandH073Btj7EjeKvDxCoUwnRvk8OZQC8hyEhBQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsRcmX%2FCQ6bVci2eicGn2YjEdFmsbc0MqujpDDiaKrzPA8RQ7DH8VHh9y7C5fqNAlpFF0kUg0I%2Bkb8KR1CyQIzSk0Xqz5%2FBMASOP3ZMScsqVVknhpNswWbkTGM8ltJNAuS5vtINBCEUV0MtEuGk5UZox4yT0NH3%2FAJaSqMcui6xJVw%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -680,6 +656,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/samsung-galaxy-tab-s12-ultra-256go-adherents-macif-3484507?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=samsung-galaxy-tab-s12-ultra-256go-adherents-macif-3484507",
    "posted_at": "2026-12-12T16:46:04+00:00"
+  },
+  {
+   "title": "Carte graphique Gigabyte GTX 1050 Ti OC Low Profile 4 Go GDDR5 GV-N105TOC-4GL",
+   "price_raw": "47.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/117566709296?_skw=carte+graphique&hash=item1b5f859e30:g:Mb4AAeSwcJ5rHYGd",
+   "posted_at": "2026-12-12T17:24:46+00:00"
   }
  ],
  "stats": {
