@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T08:08:00Z",
+ "generated_at": "2026-12-14T08:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 342,
-   "last_ok": "2026-12-14T08:08:00.635390+00:00"
+   "items": 341,
+   "last_ok": "2026-12-14T08:38:00.679768+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 373,
-   "last_ok": "2026-12-14T08:08:00.635390+00:00"
+   "items": 375,
+   "last_ok": "2026-12-14T08:38:00.679768+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-14T08:08:00.635390+00:00"
+   "items": 3,
+   "last_ok": "2026-12-14T08:38:00.679768+00:00"
   }
  },
  "watchlist": [
@@ -73,23 +73,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117",
    "posted_at": "2026-12-13T15:34:18+00:00"
-  },
-  {
-   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 83.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 83.99,
-   "median_eur": 149.99,
-   "discount_pct": 44.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
-   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Asus B150M-C Intel B150 Carte Mère LGA Socle 1151 DDR4 Matx Skylake Kaby Lake",
@@ -160,23 +143,6 @@
    "posted_at": "2026-12-09T06:59:19+00:00"
   },
   {
-   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 20.76,
-   "shipping_eur": 0.0,
-   "effective_eur": 20.76,
-   "median_eur": 29.48,
-   "discount_pct": 29.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · rajasud22 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
-   "posted_at": "2026-09-12T22:24:41+00:00"
-  },
-  {
    "title": "SSD Interne FORESEE 128 Go M.2 2280 SATA III - S326F128G / FSGGCSC-128G - Testé",
    "model": "SSD:SATA-128Go",
    "category": "SSD",
@@ -192,6 +158,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/900160668149?_skw=ssd&hash=itemd195c1c1f5:g:DjAAAeSwD5RrGsUT",
    "posted_at": "2026-12-10T15:28:33+00:00"
+  },
+  {
+   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 20.76,
+   "shipping_eur": 0.0,
+   "effective_eur": 20.76,
+   "median_eur": 29.2,
+   "discount_pct": 28.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · rajasud22 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
+   "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
    "title": "Barrette mémoire RAM 16 Go DDR4 3200 MHz – Samsung / SK Hynix – SO-DIMM",
@@ -313,6 +296,23 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
+   "title": "Disque Dur SSD 256Gb Transcend 2.5\"",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 23.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 23.99,
+   "median_eur": 29.2,
+   "discount_pct": 17.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · ppiteso_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860232284151?_skw=ssd&hash=itemc849d6f7f7:g:MxkAAeSw73FrH6Nq",
+   "posted_at": "2026-12-14T08:07:50+00:00"
+  },
+  {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
    "model": "MB:B550",
    "category": "MB",
@@ -364,23 +364,6 @@
    "posted_at": "2026-12-13T20:19:46+00:00"
   },
   {
-   "title": "Samsung PM991 NVMe SSD interne M.2 256 Go MZ9LQ256HAJD-000D1 0MMJYX",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 21.5,
-   "shipping_eur": 3.47,
-   "effective_eur": 24.97,
-   "median_eur": 29.48,
-   "discount_pct": 15.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · pomartinet (100,0 %, 75 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307303654165?_skw=ssd&hash=item478cb9a315:g:8WcAAeSwgAVrCLD4",
-   "posted_at": "2026-11-26T22:24:03+00:00"
-  },
-  {
    "title": "PC Tout-en-un 23.8\" Asus V400 AiO V440VA-WPC0540 - Intel Core 5 210H 8Go DDR5 512Go SSD Graphics Free DOS Blanc",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -416,6 +399,41 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Hub USB C Orico 7 en 1 avec boîtier SSD M.2 NVMe de 8 to (vendeur tiers)",
+   "price_raw": "51,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/orico-hub-usb-c-7-en-1-avec-boitier-ssd-m2-nvme-de-8-to-3485549?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=orico-hub-usb-c-7-en-1-avec-boitier-ssd-m2-nvme-de-8-to-3485549",
+   "posted_at": "2026-12-14T08:19:44+00:00"
+  },
+  {
+   "title": "Souris Filaire Corsair Scimitar RGB Elite",
+   "price_raw": "59,95€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/souris-corsair-scimitar-filaire-3485557?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-corsair-scimitar-filaire-3485557",
+   "posted_at": "2026-12-14T08:27:42+00:00"
+  },
+  {
+   "title": "Liseuse Amazon Kindle Paperwhite, modèle 2024 - Écran antireflets de 7\", 16 Go, Sans publicités, Noir",
+   "price_raw": "154,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/amazon-kindle-paperwhite-modele-2024-ecran-antireflets-de-7-et-autonomie-de-plusieurs-semaines-16-go-sans-publicites-noir-3485539?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=amazon-kindle-paperwhite-modele-2024-ecran-antireflets-de-7-et-autonomie-de-plusieurs-semaines-16-go-sans-publicites-noir-3485539",
+   "posted_at": "2026-12-14T08:09:33+00:00"
+  },
+  {
+   "title": "Carte graphique Gigabyte GTX 1050 Ti OC Low Profile 4 Go GDDR5 GV-N105TOC-4GL",
+   "price_raw": "39.18 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/117568524669?_skw=carte+graphique&hash=item1b5fa1517d:g:Mb4AAeSwcJ5rHYGd",
+   "posted_at": "2026-12-14T08:34:13+00:00"
+  },
+  {
+   "title": "🚀 RAM Serveur DDR4 ECC 128Go Lot 8x Samsung 16Go PC4-2400T RDIMM 🚀",
+   "price_raw": "556.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840219627110?_skw=ddr4&hash=itemc3a0fe0e66:g:AyoAAeSwjpxpmJur",
+   "posted_at": "2026-12-14T08:33:20+00:00"
+  },
   {
    "title": "Sèche-Filament Creality Space Pi X4 - avec 1 Bobine d'1 Kg de Filament PETG, pour Imprimante 3D",
    "price_raw": "137,95€",
@@ -455,7 +473,7 @@
    "title": "ASUS TUF Gaming VG279QM5A Écran PC Gamer 27\" Fast IPS 240Hz Full HD",
    "price_raw": "201.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkpSeWr8fMrA2YIh9RO5R6JWoFvBMDF0EGm6Wi3Pxv7diaJ0bdrNKihS6M82YiDPixTPC162%2FmpO9CqeZV95qsu0H%2BAZWGEQG%2BYaW1Tjmz9A9ElJUUPPSxFZnq7vVpPS%2BRHfRqTIkSIPDM1ELrX3FdY7u87DaiG98w6TG4yE1uorVQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkq%2Frx9J4AZ5w4jMKhrO7FdDubdIxUQzdu%2BVmf0Nnj%2Bj%2FP%2BQNXDb%2B6ide59%2BkO9RdHJVHTlQRJli9mVPrGCuhnQ9yblrqi3t%2BU4ZBxmx8%2Bwu133eY9X0wwl8HB7Yw4HZXffrUeXmELluRlYQPjvFyQumrD4ZyyxX5%2F4QoKJ3luvMMg%3D%3D",
    "posted_at": "2026-12-12T12:50:01+00:00"
   },
   {
@@ -464,6 +482,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/apple-macbook-air-15-pouces-puce-m5-cpu-10-coeurs-gpu-10-coeurs-ram-16-go-ssd-1-to-bleu-ciel-3485394?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=apple-macbook-air-15-pouces-puce-m5-cpu-10-coeurs-gpu-10-coeurs-ram-16-go-ssd-1-to-bleu-ciel-3485394",
    "posted_at": "2026-12-14T00:06:48+00:00"
+  },
+  {
+   "title": "Mémoire RAM DDR5 Crucial 8Go 5600Mhz SO-DIMM CL46 (CT8G56C46S5) pour PC portable",
+   "price_raw": "115.09 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840218531447?_skw=ddr5&hash=itemc3a0ed5677:g:hjgAAeSw3vtqjgOb",
+   "posted_at": "2026-12-13T22:56:45+00:00"
   },
   {
    "title": "Barrette RAM Samsung 4 Go DDR4 2666 MHz SO-DIMM PC portable M471A5244CB0-CTD",
@@ -478,13 +503,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/307195440567?_skw=%C3%A9cran+pc&hash=item4786466db7:g:vXAAAeSwnEBrDf8f",
    "posted_at": "2026-09-23T21:50:58+00:00"
-  },
-  {
-   "title": "carte graphique ASUS Radeon HD 5450 neuf scellé",
-   "price_raw": "37.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307333578553?_skw=carte+graphique&hash=item478e823f39:g:WNoAAeSwJOdrHvHA",
-   "posted_at": "2026-12-13T19:34:11+00:00"
   },
   {
    "title": "Sac à Dos Eastpak Tutor 39L Grand Multi-Poches pour Laptop 16\"",
@@ -623,7 +641,7 @@
    "title": "LOGITECH  Clavier d’ordinateur noir français K200- disposition Azerty",
    "price_raw": "17.75 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37YPzpD0x7CgUeoRIcaER1P9SWUnOh6NgL5M853wZeeFOqt67%2B9%2B2zyeWSiFeL1P%2Bwk43zemU8hAHrauZDdciLSkX7ak4sh2wsaDmz%2FDrsk45YUjiWWAYNRwhmUB%2FZR40uccn1ORGJ4bXrZoS0HB9VxUAjw%2FjrLNPeTwnP5qwsKNLA%3D%3D",
+   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37Y%2Fs7QAPsMQZZVdqCWTBW6j7lyKmMfVNvMD2NGLy%2BF1LUb7ZdyZnJ2Zi1lTxLfpU%2FFbwsQdgT0fJGu2zUyT8Q%2BHBV9VM3Vpv3Zg8sgrhdv5HZK7TlkSXSQce1LfT9DtFsBa%2F%2BwL2yjh2DGDe02Qug6jRtFrWQeFZSUS28kIYuaUQA%3D%3D",
    "posted_at": "2026-12-13T11:11:48+00:00"
   },
   {
@@ -714,7 +732,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsTV1UHL9Db%2BGNmrj1l031KtaEtiEjqDa4YLMCRApyDlzO0pzeZIoLANPc65cCMNybJrbAX0PPchH%2BZQVM1OQ9Dh9ESFYuZm7EmqHYv88EIls1PPPgBSceJwq1vsLsqt9IpMLJGcBCvAw82hGMcZFV0RbpySRlBDexLZP--44BXtNw%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsR%2BhUW9V2GJmyBSVy42hByuOD5U5oT0S79C9WjF2iWt2NBbAt62r98uqvsZMj9ThwfsJ%2Bd%2FNRylLWFZwwKPXo2gVxWN51LAMeLoXY2Z5Klemq1SQGpoi3ebAIxbk3dr%2Brfdwb2rbRh9SKV4jTL%2FKGfnxLSZZ%2FYAo%2B3%2BSijaR10scg%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -730,45 +748,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/macbook-air-m5-15-pouces-3484578?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=macbook-air-m5-15-pouces-3484578",
    "posted_at": "2026-12-12T18:56:54+00:00"
-  },
-  {
-   "title": "Tablette 12,3\" Honor Magic Pad 4 - 12/256 Go + Clavier Honor Smart Keyboard + Stylet Honor Magic Pencil 4s",
-   "price_raw": "539,91€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-honor-magicpad-4-12go256go-oled-165hz-clavier-et-stylet-offerts-53991eur-3484519?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-honor-magicpad-4-12go256go-oled-165hz-clavier-et-stylet-offerts-53991eur-3484519",
-   "posted_at": "2026-12-12T17:08:22+00:00"
-  },
-  {
-   "title": "[MACIF/The Corner Boursorama] Tablette 14,6\" Samsung Galaxy Tab S12 Ultra 256Go (Via ODR Samsung de 250€)",
-   "price_raw": "841,55€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/samsung-galaxy-tab-s12-ultra-256go-adherents-macif-3484507?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=samsung-galaxy-tab-s12-ultra-256go-adherents-macif-3484507",
-   "posted_at": "2026-12-12T16:46:04+00:00"
-  },
-  {
-   "title": "Carte graphique Gigabyte GTX 1050 Ti OC Low Profile 4 Go GDDR5 GV-N105TOC-4GL",
-   "price_raw": "47.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/117566709296?_skw=carte+graphique&hash=item1b5f859e30:g:Mb4AAeSwcJ5rHYGd",
-   "posted_at": "2026-12-12T17:24:46+00:00"
-  },
-  {
-   "title": "Lot 2*SSD Crucial BX500Go neufs, scellés",
-   "price_raw": "78.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287795427894?_skw=ssd&hash=item4301f1ba36:g:I6EAAeSwiE1rHX63",
-   "posted_at": "2026-12-12T17:06:49+00:00"
-  },
-  {
-   "title": "PNY Quadro P1000 4Go GDDR5 Carte Graphique Low Profile",
-   "price_raw": "68.30 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801035129156?_skw=carte+graphique&hash=itemba816a1144:g:zZwAAeSwNrZpF3Xs",
-   "posted_at": "2026-12-12T14:49:07+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1603,
+  "listings_seen": 1605,
   "models_with_reference": 66
  }
 }
