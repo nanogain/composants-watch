@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T07:08:00Z",
+ "generated_at": "2026-12-14T07:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 343,
-   "last_ok": "2026-12-14T07:08:00.677498+00:00"
+   "items": 342,
+   "last_ok": "2026-12-14T07:38:00.679452+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 370,
-   "last_ok": "2026-12-14T07:08:00.677498+00:00"
+   "items": 374,
+   "last_ok": "2026-12-14T07:38:00.679452+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 66,
-   "last_ok": "2026-12-14T07:08:00.677498+00:00"
+   "items": 4,
+   "last_ok": "2026-12-14T07:38:00.679452+00:00"
   }
  },
  "watchlist": [
@@ -313,6 +313,23 @@
    "posted_at": "2026-11-20T13:57:09+00:00"
   },
   {
+   "title": "SSD 512gb SK hynix 2.5\" sata 3",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 44.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 44.0,
+   "median_eur": 53.22,
+   "discount_pct": 17.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · go35700 (100,0 %, 90 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
+   "posted_at": "2026-11-26T18:40:22+00:00"
+  },
+  {
    "title": "SSD Lite-On CV8 128 Go M.2 2280 SATA CV8-8E128-HP - testé, formaté",
    "model": "SSD:SATA-128Go",
    "category": "SSD",
@@ -383,6 +400,13 @@
  ],
  "unclassified": [
   {
+   "title": "Sèche-Filament Creality Space Pi X4 - avec 1 Bobine d'1 Kg de Filament PETG, pour Imprimante 3D",
+   "price_raw": "137,95€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/creality-space-pi-x4-1kg-petg-3485497?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=creality-space-pi-x4-1kg-petg-3485497",
+   "posted_at": "2026-12-14T07:08:55+00:00"
+  },
+  {
    "title": "Ecouteurs sans fil Sony Pulse Explore - Blanc & Noir, pour PS5, PC, Mac & Appareils Mobiles",
    "price_raw": "139,99€",
    "source": "dealabs",
@@ -411,17 +435,10 @@
    "posted_at": "2026-12-14T05:13:56+00:00"
   },
   {
-   "title": "Ram So-dimm DDR4 - 4 à 8Go",
-   "price_raw": "16.15 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840194965592?_skw=ddr4&hash=itemc39f85c058:g:UR4AAeSww29rFEmd",
-   "posted_at": "2026-12-05T17:45:15+00:00"
-  },
-  {
    "title": "ASUS TUF Gaming VG279QM5A Écran PC Gamer 27\" Fast IPS 240Hz Full HD",
    "price_raw": "201.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkqv4F7lRPmHD%2B7vwdKhusvuXEvf10WrZehlX6t%2FxjzfKavYaX07ForScR63hMSY26mEMyRKL7KCG3R%2Fqhr%2F3ZSrG%2BT%2B3rOIdZ%2BxvXNfQlQVGW0rEqzuHkZVguzLkmDFY%2FjMURTzthpa6BF7WjqvUQw4e9t0i6g58uDQmAjoWwe9sw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkrl2%2Fa3uEZO7zJa80Ol6glmIeDkCQj8ZlZJaZND8PJ7VOt1OaP71hepUVBknthvga5sp67Fn4JsBYwn%2FUojZJOIO1ZttSIOmH628MqJvX5q9VjbtOHtaDX7Yp4uiXKesIq7ns7EHzOq4LvGXdsiTT14m1%2BzY%2Bwf%2FRiNEpP3P4iAtg%3D%3D",
    "posted_at": "2026-12-12T12:50:01+00:00"
   },
   {
@@ -596,7 +613,7 @@
    "title": "LOGITECH  Clavier d’ordinateur noir français K200- disposition Azerty",
    "price_raw": "17.75 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37YC0WiyzDBZo3S654OO1b7wOT88U1icrKUxSBuhNO8ynhdHCqY96zE8i%2FRSpIjazTXgqE%2F7PZfF5OxrbQihaCZ2AQqD2RtsnBzlDuxMQgABTR314pr%2Fe7TeSLFli67vD0fvQ0Fot2n6BX1W%2BSo%2FUP0Fw0IwF9neLunT2WfhTYTj7Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37ZVBKZJlAphU6tcm8Sfy%2BSNJGoTdT5NzMK%2FHf1dNf3CqOLeBpKcSe1FX8TgmMwwNlOTt8GghqKXVm3Ug1e%2BzbpzkiaYU9nm0clej%2FrNoD5Vl0V3FpGIQsbsIGl32WJuZ33ZPqcaSEEgButIJH%2B4bJ7qF2I3JR6cNEF%2BoLlUITI7ng%3D%3D",
    "posted_at": "2026-12-13T11:11:48+00:00"
   },
   {
@@ -645,7 +662,7 @@
    "title": "Moniteur externe Viltrox DC-550 Pro 2 (vendeur tiers)",
    "price_raw": "235€",
    "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/moniteur-externe-viltrox-dc-550-pro-2-3484805?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=moniteur-externe-viltrox-dc-550-pro-2-3484805",
+   "url": "https://www.dealabs.com/bons-plans/moniteur-externe-viltrox-dc-550-pro-2-3484805?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=moniteur-externe-viltrox-dc-550-pro-2-3484805",
    "posted_at": "2026-12-13T04:49:44+00:00"
   },
   {
@@ -687,7 +704,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsSRKYUTIBMov%2BUvXDmBFCTPmX6%2BMjCUidCwepbNSXIGXd2Rzgp4Ksq6sMY%2BJ95Zqk0wYAN7qIDiFL1wkJVOMXu1GuaTtl9V4adFRecshI81%2BJXf8morWCTQGhOnnsuShtqnXNPHniV4O%2BKZRaq%2Bee0HjixTbtndeVvcqFWjp98d7g%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsSTLDdNvYhyTIbl11bnTno31ExBX%2FMNfPMZRzFJN7nS64BmM2P082%2FOQdfyfbQR3X%2FNUahC0gEm7lTun0ZoFJM83fEJ6WmJtGOS2ab9ReL5sYt%2BCypByGg8RgTccrOiiyPmwmd2wSzpaW1EOdez5LSA%2FVthmXzrI7mKHu2qGPZPew%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -734,7 +751,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1601,
-  "models_with_reference": 64
+  "listings_seen": 1603,
+  "models_with_reference": 66
  }
 }
