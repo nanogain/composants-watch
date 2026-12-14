@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T18:38:00Z",
+ "generated_at": "2026-12-14T19:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 340,
-   "last_ok": "2026-12-14T18:38:00.702272+00:00"
+   "items": 339,
+   "last_ok": "2026-12-14T19:08:00.619657+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 360,
-   "last_ok": "2026-12-14T18:38:00.702272+00:00"
+   "items": 361,
+   "last_ok": "2026-12-14T19:08:00.619657+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 74,
-   "last_ok": "2026-12-14T18:38:00.702272+00:00"
+   "items": 1,
+   "last_ok": "2026-12-14T19:08:00.619657+00:00"
   }
  },
  "watchlist": [
@@ -245,6 +245,23 @@
    "posted_at": "2026-12-08T20:37:19+00:00"
   },
   {
+   "title": "SSD 512gb SK hynix 2.5\" sata 3",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 44.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 44.0,
+   "median_eur": 55.48,
+   "discount_pct": 20.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · go35700 (100,0 %, 90 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
+   "posted_at": "2026-11-26T18:40:22+00:00"
+  },
+  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -262,23 +279,6 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
-   "title": "SK hynix SC401 512 Go SSD 2,5\" SATA III 7mm - Occasion testé",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 42.3,
-   "shipping_eur": 3.0,
-   "effective_eur": 45.3,
-   "median_eur": 55.48,
-   "discount_pct": 18.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · loumii (99,0 %, 121 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407379980331?_skw=ssd&hash=item5ed9bd302b:g:KzwAAeSwqqFq50xE",
-   "posted_at": "2026-11-21T20:54:35+00:00"
-  },
-  {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
    "model": "MB:B550",
    "category": "MB",
@@ -290,7 +290,7 @@
    "discount_pct": 17.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 634 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -349,18 +349,18 @@
  ],
  "unclassified": [
   {
+   "title": "Refroidisseur liquide AIO Thermaltake TH420 V2 Ultra ARGB Sync Snow Edition, Watercooling - Blanc",
+   "price_raw": "69,90€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/refroidisseur-liquide-aio-thermaltake-th420-v2-ultra-argb-sync-snow-edition-watercooling-blanc-3485959?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=refroidisseur-liquide-aio-thermaltake-th420-v2-ultra-argb-sync-snow-edition-watercooling-blanc-3485959",
+   "posted_at": "2026-12-14T18:45:14+00:00"
+  },
+  {
    "title": "Corsair Dominator Platinum RGB DDR5 32 Go (2x16) 5600 DIMM CMT32GX5M2X5600C36",
    "price_raw": "394.30 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/307335111309?_skw=ddr5&hash=item478e99a28d:g:oSAAAeSwyIlrIC~M",
    "posted_at": "2026-12-14T18:08:22+00:00"
-  },
-  {
-   "title": "Carte Mère MSI MS-179B1 i7-6700HQ GTX 1060 pour GE72VR 6RF Apache Pro MS-179B",
-   "price_raw": "155.66 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377732656100?_skw=carte+m%C3%A8re&hash=item57f29eebe4:g:WPkAAeSwWSBrIDFX",
-   "posted_at": "2026-12-14T18:11:47+00:00"
   },
   {
    "title": "Imprimante multifonction Epson EcoTank ET-2920",
@@ -583,7 +583,7 @@
    "title": "ASUS TUF Gaming VG279QM5A Écran PC Gamer 27\" Fast IPS 240Hz Full HD",
    "price_raw": "201.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkpbtcJsUc6fINVL6%2BP2ymUEF%2BxrHQVADRHQvBFyxZ16cFppLwZ6DLjwisFGbb%2BtsyijJyZyffNhD0qz4hG959okewjvXZD4LI3jzkTpPgyB1BabVp%2FRVileBJTqdikeGnhy3aB5zuJI2U%2BkI23%2FB317wGPAWny3WYZO%2FtWJUgkvZA%3D%3D",
+   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkpEa4%2F2WN4YVfXJCwKnbv6Z%2B%2FGFrsnu%2B4nTwUb59DD9Nfd%2FH7KT2iNTF49S%2FLVEwzB2gZkAw950Pj6Ndgb%2FpbGs75HA2KNj1J8N00hI2dpxFz%2BiBFu81zE21h3pRfEkf9DKzVDpbIYjx5z0auKB%2Bpra8L7le%2F6KNln71pc1h9Bz4g%3D%3D",
    "posted_at": "2026-12-12T12:50:01+00:00"
   },
   {
@@ -597,14 +597,14 @@
    "title": "Mémoire RAM DDR5 Crucial 8Go 5600Mhz SO-DIMM CL46 (CT8G56C46S5) pour PC portable",
    "price_raw": "115.09 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840218531447?_skw=ddr5&hash=itemc3a0ed5677:g:hjgAAeSw3vtqjgOb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nBJlFbiQKXTowUCyzIwusYunKJrnX6%2Fx4bknhqlX46qoXSSbrxf7i65FGDO%2BGfn3vaAJDWtjJRt%2FJtrifQJR%2BDYzQ4tNSpy0Ut6XX4PjJJ93aaOrZFdCj9GzYhe%2BGx7qK%2Fjq16ho2DbFfmQWCLT%2BrcCmtYUMKBcYRBszuJV1QS39%2BJQaJiuK3vwEsSPxZ%2FqJkVYJSf9zpW5uEC78aSwBRxQiT5cQgcAsTcTuPL2XSZ%2Bw7QspBELd65GfxBvcsNoCixPYGJp%2BzNuxER2rt0YvUe",
+   "url": "https://www.ebay.fr/itm/840218531447?_skw=ddr5&hash=itemc3a0ed5677:g:hjgAAeSw3vtqjgOb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nBJlFbiQKXTowUCyzIwusYunKJrnX6%2Fx4bknhqlX46qoXSSbrxf7i65FGDO%2BGfn3vaAJDWtjJRt%2FJtrifQJR%2BDYzQ4tNSpy0Ut6XX4PjJJ93aaOrZFdCj9GzYhe%2BGx7qIdONmoMH2%2Bm1tdVbm0q5Mddl3yIDhSNKxrvGYujgUs%2Bi%2B0crB2gdkmbdzDSQCuUSGl0DTSMMNUC5XqBa%2F1VencexHZdLD%2F5MOBVxVANsP9A5rdBR%2BZUOGYNZ26uyU6Uk76dSfdGrGdL%2BkDl8%2FyqLOE",
    "posted_at": "2026-12-13T22:56:45+00:00"
   },
   {
    "title": "DELL gx1 motherboard 512Mb RAM Pc133 Pentium III Slot 1 Riser card Pci/ISA",
    "price_raw": "65.18 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801011106192?_skw=carte+m%C3%A8re&hash=itemba7ffb8190:g:ybMAAeSwr7ZrFYN2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lwbNADkoBLP8QQkd7FQtBdPpU6GHPqhZ1NTo3NzzpEbca%2FS7wM8EeK4D8Ay0qCixrNDbepZksdmT0WdYHzMT5pUyYUf1RH5uyVK92tpyq3OXyYGbRiU937F%2BqSBdKb%2BZEDn8vnm2MQzwrt185eXgHUMF050T19ibW%2BdfZ4Zq8n%2BJQQiuNqQ91s6XeJMuekvOeZLAVNPsOP2VMFJoNmtR9YHLh5KrgQuG3Qf0BZqVWXGwjYOcvYvWKNbJiDk1rXJNWUWsqvENY3FT%2FmguKZkmqVMzOUEUS8dRtU2ZNBEJ3hjw%3D%3D",
+   "url": "https://www.ebay.fr/itm/801011106192?_skw=carte+m%C3%A8re&hash=itemba7ffb8190:g:ybMAAeSwr7ZrFYN2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lwbNADkoBLP8QQkd7FQtBdPpU6GHPqhZ1NTo3NzzpEbca%2FS7wM8EeK4D8Ay0qCixrNDbepZksdmT0WdYHzMT5pUyYUf1RH5uyVK92tpyq3OXyYGbRiU937F%2BqSBdKb%2BZFcxgqxtKuVMRDQNC%2FZcCa22PCaiuTNDEpKpxX%2B1J%2BkNooO46j7zgWExinwdSPiSM2WmeI2%2BeKQfzN75E5Y0e7RtaYDjYg8CrJ5FD7m8ittB%2F3JoSW53EmTCPcmyRWFb%2BNFHkBfW6fw7FyASXcJuFYB2PNo6bg1BQggn%2ByRrRSLTA%3D%3D",
    "posted_at": "2026-12-06T15:54:59+00:00"
   },
   {
@@ -700,7 +700,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1613,
-  "models_with_reference": 65
+  "listings_seen": 1616,
+  "models_with_reference": 68
  }
 }
