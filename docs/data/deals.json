@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T17:08:00Z",
+ "generated_at": "2026-12-14T17:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 339,
-   "last_ok": "2026-12-14T17:08:00.678521+00:00"
+   "last_ok": "2026-12-14T17:38:00.681940+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 374,
-   "last_ok": "2026-12-14T17:08:00.678521+00:00"
+   "items": 370,
+   "last_ok": "2026-12-14T17:38:00.681940+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-14T17:08:00.678521+00:00"
+   "items": 18,
+   "last_ok": "2026-12-14T17:38:00.681940+00:00"
   }
  },
  "watchlist": [
@@ -90,6 +90,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/asus-prime-b760m-a-wifi-lga-1700-ddr5-3485815?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=asus-prime-b760m-a-wifi-lga-1700-ddr5-3485815",
    "posted_at": "2026-12-14T14:43:59+00:00"
+  },
+  {
+   "title": "Crucial MX200 250 Go SSD interne 2,5\" SATA III CT250MX200SSD1",
+   "model": "SSD:SATA-250Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 21.66,
+   "shipping_eur": 2.78,
+   "effective_eur": 24.44,
+   "median_eur": 41.44,
+   "discount_pct": 41.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · unrulyjah (100,0 %, 67 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267872515527?_skw=ssd&hash=item3e5e7235c7:g:FQIAAeSweddrICVe",
+   "posted_at": "2026-12-14T17:21:34+00:00"
   },
   {
    "title": "Asus B150M-C Intel B150 Carte Mère LGA Socle 1151 DDR4 Matx Skylake Kaby Lake",
@@ -252,7 +269,7 @@
    "price_eur": 26.7,
    "shipping_eur": 2.78,
    "effective_eur": 29.48,
-   "median_eur": 36.88,
+   "median_eur": 36.91,
    "discount_pct": 20.1,
    "target_hit": false,
    "suspect": false,
@@ -290,7 +307,7 @@
    "discount_pct": 17.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 634 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -349,6 +366,20 @@
  ],
  "unclassified": [
   {
+   "title": "ECOTANK ET-2920",
+   "price_raw": "189€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ecotank-et-2920-3485920?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ecotank-et-2920-3485920",
+   "posted_at": "2026-12-14T17:35:25+00:00"
+  },
+  {
+   "title": "Carte mere GIGABYTE GA-A75M-UD2H REV 1.0 socket FM1",
+   "price_raw": "38.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227661881789?_skw=carte+m%C3%A8re&hash=item3501b4a1bd:g:PTcAAeSwoitrICPl",
+   "posted_at": "2026-12-14T17:14:51+00:00"
+  },
+  {
    "title": "Imprimante HP Smart Tank 5105 Sans fil All-in-One Couleur",
    "price_raw": "139,90€",
    "source": "dealabs",
@@ -363,32 +394,11 @@
    "posted_at": "2026-12-14T16:54:20+00:00"
   },
   {
-   "title": "Carte mere GIGABYTE GA-880GA-UD3H REV 2.2 socket AM3",
-   "price_raw": "60.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227661874900?_skw=carte+m%C3%A8re&hash=item3501b486d4:g:G1EAAOSwjV9fq-S6",
-   "posted_at": "2026-12-14T17:04:55+00:00"
-  },
-  {
    "title": "Ecran PC 27\" Lenovo Legion Pro - Full HD, WLED (via 20€ sur la carte)",
    "price_raw": "109,90€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/lenovo-ecran-legion-27-pouces-pro-gaming-24-de-remise-20eur-de-cagnotte-3485868?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=lenovo-ecran-legion-27-pouces-pro-gaming-24-de-remise-20eur-de-cagnotte-3485868",
    "posted_at": "2026-12-14T16:25:04+00:00"
-  },
-  {
-   "title": "Samsung 16 Go (2x8 Go) DDR4 DIMM PC4-3200AA 288 broches M378A1G44BB0-CWE",
-   "price_raw": "115.10 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880205775907?_skw=ddr4&hash=itemccf05a4423:g:2d8AAeSwza5rIBYi",
-   "posted_at": "2026-12-14T16:17:29+00:00"
-  },
-  {
-   "title": "BRIDGE clavier filaire USB AZERTY français noir ultra confort portable",
-   "price_raw": "9.73 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/117490671349?_skw=clavier&hash=item1b5afd5ef5:g:604AAeSw4wxq4Q9b&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7m1llel%2BvWKdHQk0nHzSWAZ%2FGLpO0ERYYV0YHYiNEOAFhlTbEnEaJOsWqPNjZCqsJaGGgwFAu%2BtXymXyceB%2BB3xFugXeu7oKYuFvaMUiwGJMO89mzb7IbF9yPBNgvIq36%2FLTOzIW%2FHWP5jT7TWSiyrY9N30NmXNYGxf1Pu6iE5L06T9KWI8eQKXTNjFJozKgRlUi5s9CaGLSV%2BhMMeWoKGr1xXMByxzJJARUZ7K9R0UIHiwciSfkSyqGKpiLh%2FWQCGKnf%2BLoSXWahJg%2BkWH%2FpR5",
-   "posted_at": "2026-10-27T20:56:51+00:00"
   },
   {
    "title": "PC portable 15,6\" HP VICTUS 15-fa2044nf - FHD IPS 144Hz, i5-14500HX, RTX 4050 6 Go, 16Go DDR5, 512 Go SSD, 70 Wh (Sans OS)",
@@ -534,7 +544,7 @@
    "title": "Barrette RAM PC Portable SQP 8 Go DDR4 2666 MHz SO-DIMM PC4-21300S Testée OK",
    "price_raw": "25.13 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227661354472?_skw=ddr4&hash=item3501ac95e8:g:m~gAAeSwlgRrH7rY&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nQyf%2FihlPIvhsgx6ZhpYf7Y%2BVbkkiz85azO0RvVflMn3AiuiJvddoSSaKrulYlshnIRD1eVWDJiMYdrNbsMn0puVFXrdtnPEpxET%2BVQqeBkjTldmBT2AIcBSZiRU%2B1V59mq5sjPi7q0BkpO5T62kHJ8NT71Zmuf%2BBQWxTsDZsQZZsnRzlGWebBqu6RCZDKjG1eNpKkqh00SW9UQQECuAFFwawHCTsLHGCrE7%2FoSnAI1LBVCInVRAsIbXoCJ10ITnJX5HUNFSP6Geab7RUMkAy3",
+   "url": "https://www.ebay.fr/itm/227661354472?_skw=ddr4&hash=item3501ac95e8:g:m~gAAeSwlgRrH7rY&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nQyf%2FihlPIvhsgx6ZhpYf7Y%2BVbkkiz85azO0RvVflMn3AiuiJvddoSSaKrulYlshnIRD1eVWDJiMYdrNbsMn0puVFXrdtnPEpxET%2BVQqeBkjTldmBT2AIcBSZiRU%2B1V5%2BENt0trYciRNyo9VirnyBaFn6OnATGyD3uoI5I9%2FbxcSS%2FNMr4SALsqqstohQv9Jd0AVT3L9cM1I2AHLPIzctmSrbH9lPgG%2F8FrEYDIXDlIXGdqBvY1i%2BEQYa2HkYeXZHKLIVqlnzL5LhYrBX8hrEA",
    "posted_at": "2026-12-14T09:47:33+00:00"
   },
   {
@@ -604,7 +614,7 @@
    "title": "ASUS TUF Gaming VG279QM5A Écran PC Gamer 27\" Fast IPS 240Hz Full HD",
    "price_raw": "201.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkpohAA%2Be6P21ic%2BkDWA3qYIlCXGsshU9XG9U1mRKGRvg%2FLbUKG5aAwR2TRg6aEINAIQycCFrlzaAF1q7aT76xwU8AwMPbZndEV%2BqwshL%2F9lsa6sKqCBId%2BY3VPeq5sbc1ZXa4UcDZrHYygeWtPhIF4%2F2wsjqOci8MI6Dm5i%2BY1Fcg%3D%3D",
+   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkoB7cSlhSR1AQg2MqjuLrd7YAczipQgKJrkWvmyFLkfzkG93andQXnAS%2BeiokAxqRYGUyCf4YOhsSx756bg8E67U7KZ7WO1HB6oxFiBrDb589foFy7RPLOrYQ1nmDDLxL4ok56%2B2wLXcPevuUoyTbEkw2ppKDYPxB1wMmQGKScwLQ%3D%3D",
    "posted_at": "2026-12-12T12:50:01+00:00"
   },
   {
@@ -615,17 +625,10 @@
    "posted_at": "2026-12-14T00:06:48+00:00"
   },
   {
-   "title": "Mémoire RAM DDR5 Crucial 8Go 5600Mhz SO-DIMM CL46 (CT8G56C46S5) pour PC portable",
-   "price_raw": "115.09 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840218531447?_skw=ddr5&hash=itemc3a0ed5677:g:hjgAAeSw3vtqjgOb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nBJlFbiQKXTowUCyzIwusYunKJrnX6%2Fx4bknhqlX46qoXSSbrxf7i65FGDO%2BGfn3vaAJDWtjJRt%2FJtrifQJR%2BDYzQ4tNSpy0Ut6XX4PjJJ93aaOrZFdCj9GzYhe%2BGx7qJcbtlvMNkQUqWuy4YqGw2f10btPuUN7DV6OxYyln75SBCSRjQ06EhhkivT--geEDTp1PRJu2CceVMklte3eS6Erpn6qf%2BhI%2Fqf%2BzSBplW2smF1GHqRFTpa%2BJnwFpMAySbqdN1bkQi021H9CstxgQit",
-   "posted_at": "2026-12-13T22:56:45+00:00"
-  },
-  {
    "title": "DELL gx1 motherboard 512Mb RAM Pc133 Pentium III Slot 1 Riser card Pci/ISA",
    "price_raw": "65.18 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801011106192?_skw=carte+m%C3%A8re&hash=itemba7ffb8190:g:ybMAAeSwr7ZrFYN2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lwbNADkoBLP8QQkd7FQtBdPpU6GHPqhZ1NTo3NzzpEbca%2FS7wM8EeK4D8Ay0qCixrNDbepZksdmT0WdYHzMT5pUyYUf1RH5uyVK92tpyq3OXyYGbRiU937F%2BqSBdKb%2BZFLXsZUfjuiIod3SK7KFl8lK4QcWg7cGMzSAeiLxKZkhU%2Fwec%2Bj11LWRr5XVmDmJSEnsRECSbqwnqW%2B%2B5smNfN84xKmmViNx58wWycldf0WXZI6MYIntS%2Bh1SaXHp%2F%2BYrmFyv0DbgfzJrgOpLyYzUCy1quKBnK54cKcCR9W6OaMIw%3D%3D",
+   "url": "https://www.ebay.fr/itm/801011106192?_skw=carte+m%C3%A8re&hash=itemba7ffb8190:g:ybMAAeSwr7ZrFYN2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lwbNADkoBLP8QQkd7FQtBdPpU6GHPqhZ1NTo3NzzpEbca%2FS7wM8EeK4D8Ay0qCixrNDbepZksdmT0WdYHzMT5pUyYUf1RH5uyVK92tpyq3OXyYGbRiU937F%2BqSBdKb%2BZEEhqzrAOleVmzrF53TihcEFf06WyQXLjH9CZwrTx%2BxWvakCOOaoqCtx%2FCKSvoonMx6gGPUZLRTDETftMWixp85kZjV1izfTVwNIh4e02t41uDmnYFRZYe%2Bs5bYfq8AHH%2FdbwabK5xUycgtMftSAWm1AmbhhWdpuDnrnv7b0gXzug%3D%3D",
    "posted_at": "2026-12-06T15:54:59+00:00"
   },
   {
@@ -697,10 +700,24 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/commutateur-switch-usb-30-ugreen-2-pc-2-entrees-2-sorties-5-gbits-coque-alu-vendeur-tiers-3485084?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=commutateur-switch-usb-30-ugreen-2-pc-2-entrees-2-sorties-5-gbits-coque-alu-vendeur-tiers-3485084",
    "posted_at": "2026-12-13T15:04:47+00:00"
+  },
+  {
+   "title": "Souris sans fil Logitech MX Master 4 - Mac, Noire (via ODR de 15€)",
+   "price_raw": "68,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-logitech-mx-master-4-mac-noire-via-odr-de-15eur-3485086?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-logitech-mx-master-4-mac-noire-via-odr-de-15eur-3485086",
+   "posted_at": "2026-12-13T14:53:49+00:00"
+  },
+  {
+   "title": "Processeur AMD FX 4100 Black Edition parfaitement fonctionnel.",
+   "price_raw": "15.08 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/940166428087?_skw=processeur&hash=itemdae64935b7:g:RL0AAeSw2PNrHrCL",
+   "posted_at": "2026-12-13T14:58:10+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1606,
+  "listings_seen": 1607,
   "models_with_reference": 67
  }
 }
