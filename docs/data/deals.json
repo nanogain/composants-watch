@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T01:38:00Z",
+ "generated_at": "2026-12-14T02:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 344,
-   "last_ok": "2026-12-14T01:38:00.627513+00:00"
+   "last_ok": "2026-12-14T02:08:00.675825+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 357,
-   "last_ok": "2026-12-14T01:38:00.627513+00:00"
+   "items": 361,
+   "last_ok": "2026-12-14T02:08:00.675825+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-14T01:38:00.627513+00:00"
+   "items": 73,
+   "last_ok": "2026-12-14T02:08:00.675825+00:00"
   }
  },
  "watchlist": [
@@ -124,6 +124,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 64.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 64.99,
+   "median_eur": 95.64,
+   "discount_pct": 32.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
   },
   {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
@@ -318,7 +335,7 @@
    "title": "ASUS TUF Gaming VG279QM5A Écran PC Gamer 27\" Fast IPS 240Hz Full HD",
    "price_raw": "201.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkohrkQM18liZLRzouWugmYsPEbxvwT4Xp2PBsMcYJO7ckALshTIjo2D0g8XQ2%2F1yJ3BLyotjcyS2mS4Blc%2FdBKSTSkCSPIxaarJ7EcxYl4BnlMVKnWXT3%2BgSXjML6DNNjHH2uCZdp%2BDBDwy5ZZ3ORWI0Y6CuX4CSj%2BvZMhgT5ISUg%3D%3D",
+   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkoPJ3kLKKQaoNTJ43mj8%2FKd6QKSz6S7vo9IKImbrdLdQLuZpHpHS4MjhmCAunHXQYbytvaX4%2BbLmLTPoKCT8qqW2XkBAng4VxubMp7%2BJ7qVgCfXU2RzFfILhdtw34218qh4OsMN1vtolGBPbLr%2FSsQqDt5NvnzFrB%2FrQV0Z45Sw3A%3D%3D",
    "posted_at": "2026-12-12T12:50:01+00:00"
   },
   {
@@ -343,17 +360,10 @@
    "posted_at": "2026-12-13T23:04:51+00:00"
   },
   {
-   "title": "SSD M.2 NVMe PCIe 4.0 2To 4To 7300 Mo/s Disque Dur Interne Gen4 PS5 PC Portable",
-   "price_raw": "414.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137999338999?_skw=ssd&hash=item202166cdf7:g:3OIAAeSwr1prG08l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kvSPkelw8xS%2FjCa39s%2B4L3Bj%2BPUJKQ8YZn%2BUVNKxMSTE%2FLD%2BJooVemRLL5T46DiUpaaWAjOl6OyZhsqf%2FNY114Tl0yIsKv8uBwWoVFjPZwERPBJxUzwDh9q%2F9C5nC5grvBjw2ffg7MGyuhQmXecQzc4eZm4CDTpuWceEwFzBHAZXpPRiB%2FXPxeiHURDx3hAQ34z1VqNEDF8AS3Ztky9EjItviZW20TPaL%2FsQEz7rTEamp3YgTa72VfWzq0Olkn6SG1Uf6xV2hJqjnvb7ftNa7d",
-   "posted_at": "2026-12-11T01:17:23+00:00"
-  },
-  {
    "title": "DELL gx1 motherboard 512Mb RAM Pc133 Pentium III Slot 1 Riser card Pci/ISA",
    "price_raw": "65.18 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801011106192?_skw=carte+m%C3%A8re&hash=itemba7ffb8190:g:ybMAAeSwr7ZrFYN2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lwbNADkoBLP8QQkd7FQtBdPpU6GHPqhZ1NTo3NzzpEbca%2FS7wM8EeK4D8Ay0qCixrNDbepZksdmT0WdYHzMT5pUyYUf1RH5uyVK92tpyq3OXyYGbRiU937F%2BqSBdKb%2BZH6fvxA3egIP4vy3TrwdEFXyIfWH7Y4xrCfK0ZhpH7BmSF9InSgcTnhbA8pj3a9Bh8k%2FEi06umfuK8%2FmYIfldJx%2FcFiZ8amGQxki0MbFwWYnrw5b9LkUbUq8JhOg2rzIzEgGHOQT6lyTm1pJlJBbQbR%2FREPAtcqQCfJqc0jZYLq6A%3D%3D",
+   "url": "https://www.ebay.fr/itm/801011106192?_skw=carte+m%C3%A8re&hash=itemba7ffb8190:g:ybMAAeSwr7ZrFYN2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lwbNADkoBLP8QQkd7FQtBdPpU6GHPqhZ1NTo3NzzpEbca%2FS7wM8EeK4D8Ay0qCixrNDbepZksdmT0WdYHzMT5pUyYUf1RH5uyVK92tpyq3OXyYGbRiU937F%2BqSBdKb%2BZHI1ijX5WuLlNyrF%2FtJU%2FupPPsTaacOh6peUFWYcGSRaDoNBbqQYWIY%2FOPbfx%2FqWUJfAhE33JkITXUSRBIWXRohkMur7Y7blwsYtBsIXGMvW0znZXvreMgXOkvG2MOPOZANj%2FPHU6tIn4%2BJnl8WEv7O0ruMCF1xoz%2FWwIoe4TIe8Q%3D%3D",
    "posted_at": "2026-12-06T15:54:59+00:00"
   },
   {
@@ -369,13 +379,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/307333581489?_skw=carte+graphique&hash=item478e824ab1:g:wWMAAeSwt4NrHvNg",
    "posted_at": "2026-12-13T19:38:07+00:00"
-  },
-  {
-   "title": "Micron / Samsung 8Go DDR4 SDRAM SO-DIMM 260 broches PC4-3200AA M471A1G44AB0-CWE",
-   "price_raw": "57.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267871743571?_skw=ddr4&hash=item3e5e666e53:g:-9MAAeSwfGZrHvN5&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7ngJDA2f0EG2oKeeYqqaOvLUnlScG%2F8GckKfxHoIfRKAQNpw1shWiedP5Y%2BIHyDPYZwIof9GCWR9kWKWxwDEnjEEeJf5qJ2%2F37ttNUrbjfuscT%2FRk%2FzXm%2ByOS1YHQ9dYSnYTllQ%2FEFHmh3gt7z6nrGKdtaAjA4k1bX36XNXT1ipDw2Rs0UgXOtOmkgQPPkAKXPi554i2ik%2FyabiwW0UMbG7BYNe3Bini4M7mtWMzhfK0v1Ev3Bh2eKxsX4oOjTE8OCXBxbeYrx50m9naf4FVTkv",
-   "posted_at": "2026-12-13T19:39:40+00:00"
   },
   {
    "title": "carte graphique ASUS Radeon HD 5450 neuf scellé",
@@ -535,7 +538,7 @@
    "title": "LOGITECH  Clavier d’ordinateur noir français K200- disposition Azerty",
    "price_raw": "17.75 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37Z3yaiDjpm1ZkWafJQxyZqQM9OmN22Lu192F9MYdOpsncT9pEgw8KRBcizm8mhmELCO2mgtAnOullMclWdlf0Ia6VCAKTAqFtX30pd59PuhfjQiPhhOpgIpOooFUGwkg2rZAjdMhTLd55lrPe4dvHqLpLWfWBUnLl8NPhyWKn5u9w%3D%3D",
+   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37b%2FIa9uzInE9x29yd4P6z%2BNmbqUkt053NV5pWvfrafh%2FGQcBLo9D7ZRI9p8nHs3tCYWCagYrmNc4gHS96l7VtJo%2B2dMzZSkO3c%2FdZwUmTvPJ0OaP47RlJry3bMmm0yWmqEbJ49arAaXfEbqvUOV3B3%2B4NZilCjiaOp7rYde0ZLLNA%3D%3D",
    "posted_at": "2026-12-13T11:11:48+00:00"
   },
   {
@@ -626,7 +629,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsRcmX%2FCQ6bVci2eicGn2YjEdFmsbc0MqujpDDiaKrzPA8RQ7DH8VHh9y7C5fqNAlpFF0kUg0I%2Bkb8KR1CyQIzSk0Xqz5%2FBMASOP3ZMScsqVVknhpNswWbkTGM8ltJNAuS5vtINBCEUV0MtEuGk5UZox4yT0NH3%2FAJaSqMcui6xJVw%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsTcpXMvWr%2BVriG31Xp5h485cpdnQV426%2FGSZ6MMsjlhBF%2FJJJM%2FB6kjCr44bTNdSaZtaumXYa9zfp15MHJJ8JByPOEM2w5p4jH3qwuXP7xCUjO%2BS4mxx4yNIWqxTmo7%2FgHFg3arTBuCOZU7unB4rcBslP1m%2Fm6XWEUieOwx4iad%2Bw%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -663,10 +666,24 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/117566709296?_skw=carte+graphique&hash=item1b5f859e30:g:Mb4AAeSwcJ5rHYGd",
    "posted_at": "2026-12-12T17:24:46+00:00"
+  },
+  {
+   "title": "Lot 2*SSD Crucial BX500Go neufs, scellés",
+   "price_raw": "78.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287795427894?_skw=ssd&hash=item4301f1ba36:g:I6EAAeSwiE1rHX63",
+   "posted_at": "2026-12-12T17:06:49+00:00"
+  },
+  {
+   "title": "PNY Quadro P1000 4Go GDDR5 Carte Graphique Low Profile",
+   "price_raw": "68.30 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801035129156?_skw=carte+graphique&hash=itemba816a1144:g:zZwAAeSwNrZpF3Xs",
+   "posted_at": "2026-12-12T14:49:07+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1622,
-  "models_with_reference": 63
+  "listings_seen": 1618,
+  "models_with_reference": 64
  }
 }
