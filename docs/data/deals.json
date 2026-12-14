@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T15:38:00Z",
+ "generated_at": "2026-12-14T16:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 338,
-   "last_ok": "2026-12-14T15:38:00.675743+00:00"
+   "last_ok": "2026-12-14T16:08:00.676379+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 380,
-   "last_ok": "2026-12-14T15:38:00.675743+00:00"
+   "items": 374,
+   "last_ok": "2026-12-14T16:08:00.676379+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 77,
-   "last_ok": "2026-12-14T15:38:00.675743+00:00"
+   "items": 78,
+   "last_ok": "2026-12-14T16:08:00.676379+00:00"
   }
  },
  "watchlist": [
@@ -92,6 +92,23 @@
    "posted_at": "2026-12-14T14:43:59+00:00"
   },
   {
+   "title": "PNY SSD 960 GB CS 900",
+   "model": "SSD:NVMe-960Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 79.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 79.0,
+   "median_eur": 144.63,
+   "discount_pct": 45.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · pnytechnologies (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206769371939?_skw=ssd&hash=item30246a3b23:g:uO0AAeSwrnxp1M0c",
+   "posted_at": "2026-12-14T15:48:43+00:00"
+  },
+  {
    "title": "Asus B150M-C Intel B150 Carte Mère LGA Socle 1151 DDR4 Matx Skylake Kaby Lake",
    "model": "MB:B150",
    "category": "MB",
@@ -150,7 +167,7 @@
    "price_eur": 209.9,
    "shipping_eur": null,
    "effective_eur": 209.9,
-   "median_eur": 299.9,
+   "median_eur": 299.94,
    "discount_pct": 30.0,
    "target_hit": false,
    "suspect": false,
@@ -245,23 +262,6 @@
    "posted_at": "2026-12-08T20:37:19+00:00"
   },
   {
-   "title": "SSD 512gb SK hynix 2.5\" sata 3",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 44.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 44.0,
-   "median_eur": 55.48,
-   "discount_pct": 20.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · go35700 (100,0 %, 90 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
-   "posted_at": "2026-11-26T18:40:22+00:00"
-  },
-  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -307,7 +307,7 @@
    "discount_pct": 17.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 634 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -365,6 +365,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "PC portable 15,6\" HP VICTUS 15-fa2044nf - FHD IPS 144Hz, i5-14500HX, RTX 4050 6 Go, 16Go DDR5, 512 Go SSD, 70 Wh (Sans OS)",
+   "price_raw": "949,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-156-hp-victus-15-fa2044nf-fhd-ips-144hz-i5-14500hx-rtx-4050-6-go-16go-ddr5-512-go-ssd-70-wh-sans-os-3485850?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-156-hp-victus-15-fa2044nf-fhd-ips-144hz-i5-14500hx-rtx-4050-6-go-16go-ddr5-512-go-ssd-70-wh-sans-os-3485850",
+   "posted_at": "2026-12-14T15:40:07+00:00"
+  },
   {
    "title": "PC portable 16\" Samsung Galaxy Book 6 - WUXGA IPS (1920 x 1200), Core Ultra 5 325, 16Go RAM, 512Go SSD, 61,2 Wh, Win 11 (via ODR 100€)",
    "price_raw": "800€",
@@ -429,13 +436,6 @@
    "posted_at": "2026-12-14T14:02:54+00:00"
   },
   {
-   "title": "Intel Optane 16GB Ssd M.2 Nvme Pcie 3.0 X2 2280 Qlc 3D Nand Disque D'état Solide",
-   "price_raw": "120.01 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138007739308?_skw=ssd&hash=item2021e6fbac:g:5LcAAeSwbRdrH~Py",
-   "posted_at": "2026-12-14T13:49:43+00:00"
-  },
-  {
    "title": "Baskets New Balance 2002R Light Raspberry - Du 36 au 45,5",
    "price_raw": "75€",
    "source": "dealabs",
@@ -455,13 +455,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287798132769?_skw=carte+m%C3%A8re&hash=item43021b0021:g:H~EAAeSwkjlrCbz5",
    "posted_at": "2026-12-14T13:21:25+00:00"
-  },
-  {
-   "title": "Carte mère Gigabyte GA-Z97X-Gaming 5 Intel Z97 socket LGA1150 DDR3 ATX en boîte",
-   "price_raw": "129.95 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287798132840?_skw=carte+m%C3%A8re&hash=item43021b0068:g:O-gAAeSwTiBrFB05",
-   "posted_at": "2026-12-14T13:21:38+00:00"
   },
   {
    "title": "[Prime] Refroidissement PC AIO Corsair Nautilus 360 RS LCD - pour CPU, 1851/1700, AMD AM5/AM4, Blanc, avec 3 Ventilateurs RS120",
@@ -523,7 +516,7 @@
    "title": "Barrette RAM PC Portable SQP 8 Go DDR4 2666 MHz SO-DIMM PC4-21300S Testée OK",
    "price_raw": "25.13 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227661354472?_skw=ddr4&hash=item3501ac95e8:g:m~gAAeSwlgRrH7rY&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nQyf%2FihlPIvhsgx6ZhpYf7Y%2BVbkkiz85azO0RvVflMn3AiuiJvddoSSaKrulYlshnIRD1eVWDJiMYdrNbsMn0puVFXrdtnPEpxET%2BVQqeBkjTldmBT2AIcBSZiRU%2B1V59pNHoUocfwQCKEMG%2FbmK%2FZdvAcZ49pBmoT3O6NBlc3MBP4dVxgiUfc5StQ87yWHb1AIytgjgYdxSdDpU%2B7BpoOWjW3u7QdpDBTKRcVKe3sCrUTmHz2JFIjjvv9J6XXO45yUOKJ4Mnk%2B4ATGlMg3jyL",
+   "url": "https://www.ebay.fr/itm/227661354472?_skw=ddr4&hash=item3501ac95e8:g:m~gAAeSwlgRrH7rY&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nQyf%2FihlPIvhsgx6ZhpYf7Y%2BVbkkiz85azO0RvVflMn3AiuiJvddoSSaKrulYlshnIRD1eVWDJiMYdrNbsMn0puVFXrdtnPEpxET%2BVQqeBkjTldmBT2AIcBSZiRU%2B1V5%2BuTS4u3kzvhC9dQ72dQUf%2F0bkXIClahr1vJCiYffIaA8sMy0k13TzmbIcaAPebq8AtiWcfGR2PMjRr0kP4xstUxhce08J9OB2bbX6EJBsyR%2FgGlsmrKxOLQ3nKjfkQyJPs2glSu5e02onAdgsVDA1H",
    "posted_at": "2026-12-14T09:47:33+00:00"
   },
   {
@@ -600,7 +593,7 @@
    "title": "ASUS TUF Gaming VG279QM5A Écran PC Gamer 27\" Fast IPS 240Hz Full HD",
    "price_raw": "201.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkqtbwiPH4UfQMaYJVlazBKkLCY7qyKhN1YmDUBhY1JG%2BuIJ01N9sc%2F71p6%2FGMrjECM5KsE4FUEsqL1EMWLXRYJe71mqYfuqZD9UPyg3HbXhdgI8BpZAjNghsdeH71BdemTcH2S644sXW3hEKaSxyAAFjBHHw%2BrNgR%2FDFwbZ%2Fp%2BJHQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkojS3QqMf3A39yl4USCbdjcYMGX3qE077eu44eCSQ5Dqlkn9Q5gUhFrTJbfmLJh3VMmVEgqM59dlfYc80V%2B4PuSnTvcVk8CHco%2FxgXRbz4g9T%2Bk8nbgXLJYA3q8gkTSGhrd2kmLoZuximDwnq0%2BqUmA1vKy69BZ%2Fa3seJu3yA6%2FfQ%3D%3D",
    "posted_at": "2026-12-12T12:50:01+00:00"
   },
   {
@@ -621,7 +614,7 @@
    "title": "DELL gx1 motherboard 512Mb RAM Pc133 Pentium III Slot 1 Riser card Pci/ISA",
    "price_raw": "65.18 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801011106192?_skw=carte+m%C3%A8re&hash=itemba7ffb8190:g:ybMAAeSwr7ZrFYN2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lwbNADkoBLP8QQkd7FQtBdPpU6GHPqhZ1NTo3NzzpEbca%2FS7wM8EeK4D8Ay0qCixrNDbepZksdmT0WdYHzMT5pUyYUf1RH5uyVK92tpyq3OXyYGbRiU937F%2BqSBdKb%2BZESXt%2FRzv0nIc4Dw2IDv%2F00G8Tnqj%2Fwmrlyx%2B9Hi5ygum75%2FQe1F%2F8pxumDrn6c0XkRyX9fURHW6txlWeLk96MxHd8Dhnc9pwdxV0zst5UUWdJF8SfWhKO8Q5%2BRDWWZMKHirxwd1kNldosk6GBXw38rtovESB3m9f0mbV8Np3wugA%3D%3D",
+   "url": "https://www.ebay.fr/itm/801011106192?_skw=carte+m%C3%A8re&hash=itemba7ffb8190:g:ybMAAeSwr7ZrFYN2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lwbNADkoBLP8QQkd7FQtBdPpU6GHPqhZ1NTo3NzzpEbca%2FS7wM8EeK4D8Ay0qCixrNDbepZksdmT0WdYHzMT5pUyYUf1RH5uyVK92tpyq3OXyYGbRiU937F%2BqSBdKb%2BZEp787erLhOyIMPZDkjWXo2dJFTNiuVJpkdMpGMj25RT1bBUAOW9%2FKmnWDHU1N14aMiwLVrx4VF5qu8u84wX3EfbWxln0%2FLQv4d7bGwb9bjK4AiMStOihtWuKyjZVDYM1CqgK9bjAErTv5ekVi8pCragYQZDktnFTphCB%2B6vf9a7g%3D%3D",
    "posted_at": "2026-12-06T15:54:59+00:00"
   },
   {
@@ -714,10 +707,17 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/117567663488?_skw=ventirad&hash=item1b5f942d80:g:WJ4AAeSw0r1rHq4R",
    "posted_at": "2026-12-13T14:40:27+00:00"
+  },
+  {
+   "title": "SSD Externe VERBATIM Vx500 - 1To",
+   "price_raw": "139,98€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ssd-externe-verbatim-1to-vx500-3485064?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ssd-externe-verbatim-1to-vx500-3485064",
+   "posted_at": "2026-12-13T14:31:02+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1602,
-  "models_with_reference": 67
+  "listings_seen": 1600,
+  "models_with_reference": 68
  }
 }
