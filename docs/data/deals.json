@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T06:38:00Z",
+ "generated_at": "2026-12-14T07:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 344,
-   "last_ok": "2026-12-14T06:38:00.669742+00:00"
+   "items": 343,
+   "last_ok": "2026-12-14T07:08:00.677498+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 371,
-   "last_ok": "2026-12-14T06:38:00.669742+00:00"
+   "items": 370,
+   "last_ok": "2026-12-14T07:08:00.677498+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 31,
-   "last_ok": "2026-12-14T06:38:00.669742+00:00"
+   "items": 66,
+   "last_ok": "2026-12-14T07:08:00.677498+00:00"
   }
  },
  "watchlist": [
@@ -133,8 +133,8 @@
    "price_eur": 209.9,
    "shipping_eur": null,
    "effective_eur": 209.9,
-   "median_eur": 299.38,
-   "discount_pct": 29.9,
+   "median_eur": 299.9,
+   "discount_pct": 30.0,
    "target_hit": false,
    "suspect": false,
    "merchant": "Alternate",
@@ -262,23 +262,6 @@
    "posted_at": "2026-11-23T23:43:58+00:00"
   },
   {
-   "title": "Disque dur SSD Kingston NV2 1 To/Tb NVMe M.2 PCIe 4.0 - SNV2S/1000G",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 94.29,
-   "shipping_eur": 2.78,
-   "effective_eur": 97.07,
-   "median_eur": 125.24,
-   "discount_pct": 22.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · rastaman83440 (99,1 %, 1 838 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198866396402?_skw=ssd&hash=item2e4d5c64f2:g:XvkAAeSwzjZrHxCf",
-   "posted_at": "2026-12-13T21:40:39+00:00"
-  },
-  {
    "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
    "model": "MB:B450",
    "category": "MB",
@@ -400,7 +383,28 @@
  ],
  "unclassified": [
   {
-   "title": "Liseuse eBook AMAZON kindle paperwhite SE 2026 vert 32gb",
+   "title": "Ecouteurs sans fil Sony Pulse Explore - Blanc & Noir, pour PS5, PC, Mac & Appareils Mobiles",
+   "price_raw": "139,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-sony-pulse-explore-blanc-et-noir-pour-ps5-pc-mac-et-appareils-mobiles-sac-3485487?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ecouteurs-sans-fil-sony-pulse-explore-blanc-et-noir-pour-ps5-pc-mac-et-appareils-mobiles-sac-3485487",
+   "posted_at": "2026-12-14T06:48:04+00:00"
+  },
+  {
+   "title": "Samsung M425R2GA3EB0-CWM0L 16GB 1Rx8 PC5-5600B DDR5 SODIMM Laptop Memory RAM  b",
+   "price_raw": "176.46 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267872110929?_skw=ddr5&hash=item3e5e6c0951:g:73gAAeSwLotrH5PL",
+   "posted_at": "2026-12-14T07:00:02+00:00"
+  },
+  {
+   "title": "SK Hynix 16Gb LAPTOP  RAM PC5-5600B 1Rx8 DDR5 Laptop Memory HMCG78AGBSA095N",
+   "price_raw": "176.46 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267872112469?_skw=ddr5&hash=item3e5e6c0f55:g:fvwAAeSwVlJrH5Ql",
+   "posted_at": "2026-12-14T07:02:00+00:00"
+  },
+  {
+   "title": "Liseuse eBook Amazon Kindle Paperwhite SE 2026, vert, 32 Go",
    "price_raw": "219,99€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/liseuse-ebook-amazon-kindle-paperwhite-se-2026-vert-32gb-3485459?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=liseuse-ebook-amazon-kindle-paperwhite-se-2026-vert-32gb-3485459",
@@ -417,7 +421,7 @@
    "title": "ASUS TUF Gaming VG279QM5A Écran PC Gamer 27\" Fast IPS 240Hz Full HD",
    "price_raw": "201.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkrW4XZIuEe8xw03h1rGiivozmoRe64B52T9jpH9uGErertwPSkUgKsrTvy2hGZy5s072yQT3ICgQGUCMgchk03BcAwYDW%2B4SrMGyLB9Rb4kFioQ0I4Jq%2FzKtH0%2FL13Utc4M9IWLz3kH3b4emDL4apRW6juv9%2F1hKeeH5aQBV31vqg%3D%3D",
+   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkqv4F7lRPmHD%2B7vwdKhusvuXEvf10WrZehlX6t%2FxjzfKavYaX07ForScR63hMSY26mEMyRKL7KCG3R%2Fqhr%2F3ZSrG%2BT%2B3rOIdZ%2BxvXNfQlQVGW0rEqzuHkZVguzLkmDFY%2FjMURTzthpa6BF7WjqvUQw4e9t0i6g58uDQmAjoWwe9sw%3D%3D",
    "posted_at": "2026-12-12T12:50:01+00:00"
   },
   {
@@ -592,7 +596,7 @@
    "title": "LOGITECH  Clavier d’ordinateur noir français K200- disposition Azerty",
    "price_raw": "17.75 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37bOaKiqRbYFtaboDAj3AVJAPtCUl7NsFcsHHhRfXUysC0haBHtSMDZ4IHl8Y36bTzcBiexYZE5McKQbFLeZJi0S7YEZVlWm2dPhac7ZBBSRF%2BTOkyypvEBbMNIseQhwc2ER8Wih4BTB3%2BiSho7lJEa4POcHXffDGsJJvRBlAzn%2FBg%3D%3D",
+   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37YC0WiyzDBZo3S654OO1b7wOT88U1icrKUxSBuhNO8ynhdHCqY96zE8i%2FRSpIjazTXgqE%2F7PZfF5OxrbQihaCZ2AQqD2RtsnBzlDuxMQgABTR314pr%2Fe7TeSLFli67vD0fvQ0Fot2n6BX1W%2BSo%2FUP0Fw0IwF9neLunT2WfhTYTj7Q%3D%3D",
    "posted_at": "2026-12-13T11:11:48+00:00"
   },
   {
@@ -683,7 +687,7 @@
    "title": "Thermalright AXP90-X53 ventirad CPU low profile 53 mm PWM 92 mm AM4/AM5 LGA1700",
    "price_raw": "47.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsRC1CtgvpPxqXYgppP4NniIQ06iooP7ZcaRzMh0nKLKhnDD4aYJM82YNeOcqboMCwRbpUQS9NoQFvmO%2Bk733gHQL5YxaaN00B66TymbxgNty2jCnDZPguQuountMVXZvYr0lpPMF6NUnLifXLuxuXk0HQttYuvyzYD9p%2Fddpffc7g%3D%3D",
+   "url": "https://www.ebay.fr/itm/920248191733?_skw=ventirad&hash=itemd643110af5:g:pB8AAeSwnqJrHaU9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mzkTfHeWgsNQnHPi0XSuJiVeuBktI3KHcvdq4j5UcDUjmmTtXNaGJPjkkpgP%2BIb4CyUafqcPUFjf5GG0WELjU6z8V6wFE%2ByRXm03z8xPyNkyTY1Rc4oL50ECE05FjcxsSRKYUTIBMov%2BUvXDmBFCTPmX6%2BMjCUidCwepbNSXIGXd2Rzgp4Ksq6sMY%2BJ95Zqk0wYAN7qIDiFL1wkJVOMXu1GuaTtl9V4adFRecshI81%2BJXf8morWCTQGhOnnsuShtqnXNPHniV4O%2BKZRaq%2Bee0HjixTbtndeVvcqFWjp98d7g%3D%3D",
    "posted_at": "2026-12-12T19:50:10+00:00"
   },
   {
@@ -727,31 +731,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287795427894?_skw=ssd&hash=item4301f1ba36:g:I6EAAeSwiE1rHX63",
    "posted_at": "2026-12-12T17:06:49+00:00"
-  },
-  {
-   "title": "PNY Quadro P1000 4Go GDDR5 Carte Graphique Low Profile",
-   "price_raw": "68.30 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801035129156?_skw=carte+graphique&hash=itemba816a1144:g:zZwAAeSwNrZpF3Xs",
-   "posted_at": "2026-12-12T14:49:07+00:00"
-  },
-  {
-   "title": "Carte-mère Biostar A520MHP en AM4",
-   "price_raw": "51.66 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801035056655?_skw=carte+m%C3%A8re&hash=itemba8168f60f:g:IEoAAeSw1pNrHVK6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lEbH4n0ARNx7%2FMddUSg7xOCl9cfVdXI0OVs9PF1RdMR%2FNlaPp0qp7pk6FIrPpWtR2vvP89or8MA6OGjlu383idB01hanW68h9%2Br99Wf3NuLIAiio56dspVVGLr%2BihC33doslPWjyUSQiLe3Nus8L2XZuGpE5L3pSjzIGrsO%2F9hmKRq7R4KyjCiTfGS0quNUaIDIYJz472%2FUiyt46KaEDPYPwztbDQYzm1mLztnpGthLbS95UyJzAEVheBvj0DNpL6voGH%2BQuWrXGc9LAnXTrxfMtMIMHqS8UzvLwgRa5X1Uw%3D%3D",
-   "posted_at": "2026-12-12T14:06:56+00:00"
-  },
-  {
-   "title": "Tablette Apple 11\" Ipad air - 512 Go, lumière stellaire",
-   "price_raw": "985,83€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ipad-air-11-512go-lumiere-stellaire-3484401?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ipad-air-11-512go-lumiere-stellaire-3484401",
-   "posted_at": "2026-12-12T13:06:38+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1605,
+  "listings_seen": 1601,
   "models_with_reference": 64
  }
 }
