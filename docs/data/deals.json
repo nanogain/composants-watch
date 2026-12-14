@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T10:08:00Z",
+ "generated_at": "2026-12-14T10:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 341,
-   "last_ok": "2026-12-14T10:08:00.634599+00:00"
+   "items": 340,
+   "last_ok": "2026-12-14T10:38:00.644995+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 369,
-   "last_ok": "2026-12-14T10:08:00.634599+00:00"
+   "items": 373,
+   "last_ok": "2026-12-14T10:38:00.644995+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 34,
-   "last_ok": "2026-12-14T10:08:00.634599+00:00"
+   "items": 64,
+   "last_ok": "2026-12-14T10:38:00.644995+00:00"
   }
  },
  "watchlist": [
@@ -73,6 +73,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117",
    "posted_at": "2026-12-13T15:34:18+00:00"
+  },
+  {
+   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 83.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 83.99,
+   "median_eur": 149.99,
+   "discount_pct": 44.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
+   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Asus B150M-C Intel B150 Carte Mère LGA Socle 1151 DDR4 Matx Skylake Kaby Lake",
@@ -262,23 +279,6 @@
    "posted_at": "2026-11-23T23:43:58+00:00"
   },
   {
-   "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
-   "model": "MB:B450",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 53.24,
-   "shipping_eur": 0.0,
-   "effective_eur": 53.24,
-   "median_eur": 68.44,
-   "discount_pct": 22.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · alpha38 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960231379225?_skw=carte+m%C3%A8re&hash=itemdf92401119:g:WF0AAeSwxIZrF-au",
-   "posted_at": "2026-11-22T22:16:21+00:00"
-  },
-  {
    "title": "SSD 512gb SK hynix 2.5\" sata 3",
    "model": "SSD:SATA-512Go",
    "category": "SSD",
@@ -347,38 +347,21 @@
    "posted_at": "2026-11-20T13:57:09+00:00"
   },
   {
-   "title": "Disque Dur SSD 256Gb Transcend 2.5\"",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
+   "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
+   "model": "MB:B450",
+   "category": "MB",
    "condition": "used",
-   "price_eur": 23.99,
+   "price_eur": 53.24,
    "shipping_eur": 0.0,
-   "effective_eur": 23.99,
-   "median_eur": 28.68,
-   "discount_pct": 16.4,
+   "effective_eur": 53.24,
+   "median_eur": 64.0,
+   "discount_pct": 16.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · ppiteso_0 (pro)",
+   "merchant": "eBay · alpha38 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860232284151?_skw=ssd&hash=itemc849d6f7f7:g:MxkAAeSw73FrH6Nq",
-   "posted_at": "2026-12-14T08:07:50+00:00"
-  },
-  {
-   "title": "PC Tout-en-un 23.8\" Asus V400 AiO V440VA-WPC0540 - Intel Core 5 210H 8Go DDR5 512Go SSD Graphics Free DOS Blanc",
-   "model": "SSD:NVMe-512Go",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 468.0,
-   "shipping_eur": null,
-   "effective_eur": 468.0,
-   "median_eur": 552.21,
-   "discount_pct": 15.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "PcComponentes",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-tout-en-un-asus-v400-aio-v440va-wpc0540-intel-core-5-210h-8go-512go-ssd-graphics-238-free-dos-blanc-3482542?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-tout-en-un-asus-v400-aio-v440va-wpc0540-intel-core-5-210h-8go-512go-ssd-graphics-238-free-dos-blanc-3482542",
-   "posted_at": "2026-12-10T07:08:20+00:00"
+   "url": "https://www.ebay.fr/itm/960231379225?_skw=carte+m%C3%A8re&hash=itemdf92401119:g:WF0AAeSwxIZrF-au",
+   "posted_at": "2026-11-22T22:16:21+00:00"
   },
   {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
@@ -396,9 +379,33 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168913305508?_skw=RTX+4070+Super&hash=item2754047fa4:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-08T12:54:24+00:00"
+  },
+  {
+   "title": "Acer Predator GM7 512Go M.2 NVMe SSD PCIe 4.0",
+   "model": "SSD:NVMe-512Go",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 94.99,
+   "shipping_eur": null,
+   "effective_eur": 94.99,
+   "median_eur": 510.11,
+   "discount_pct": 81.4,
+   "target_hit": false,
+   "suspect": true,
+   "merchant": "Amazon",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/acer-predator-gm7-512go-m2-nvme-ssd-pcie-40-3485651?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=acer-predator-gm7-512go-m2-nvme-ssd-pcie-40-3485651",
+   "posted_at": "2026-12-14T10:37:42+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "Ensemble carte mère processeur MSI MS-G31M3-F uATX + Intel E5200 + 2Go DDR2",
+   "price_raw": "33.98 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267872232089?_skw=carte+m%C3%A8re&hash=item3e5e6de299:g:9gEAAeSw7NZrH8HP",
+   "posted_at": "2026-12-14T10:18:27+00:00"
+  },
   {
    "title": "Liseuse Amazon Kindle Colorsoft - 16 Go, Écran couleur 7\", Éclairage réglable, Autonomie jusqu'à 8 semaines",
    "price_raw": "164,99€",
@@ -410,14 +417,14 @@
    "title": "Barrette RAM PC Portable Samsung 8 Go DDR4 3200 MHz SO-DIMM M471A1K43DB1-CWE OK",
    "price_raw": "27.17 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227661357452?_skw=ddr4&hash=item3501aca18c:g:SJAAAeSwl9prH7wR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7naHwLnzcJMGMBf5VLoEHdRj2yP3vdDQ%2F29neusxWPu0GdOGAGNE48spq1%2BBHIvEYbUmt%2FSCL5Ru3ETphVzQZApAzIHdjmFXGleA9gStlkboK0e7yIkkEpG6Y7kgi3FAIkG7ETE6LRS%2BmmwRYPlAC78o8WzM%2F9tjjbhZX0oktG%2FP9fGM6KQYa%2F8PsmaD6WNVodOxJpNeCIlY%2B6kQMq7GR7ggge3ZdrRptWGSu%2FXsSUZl9v0TjunxGyfEeNl5BHjQ%2FA6WkrCCLWKUR3r3tJzdxCb",
+   "url": "https://www.ebay.fr/itm/227661357452?_skw=ddr4&hash=item3501aca18c:g:SJAAAeSwl9prH7wR&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7naHwLnzcJMGMBf5VLoEHdRj2yP3vdDQ%2F29neusxWPu0GdOGAGNE48spq1%2BBHIvEYbUmt%2FSCL5Ru3ETphVzQZApAzIHdjmFXGleA9gStlkboK0e7yIkkEpG6Y7kgi3FAIn%2BagEgXEfoxfgD58%2B3Sf14L%2FWjLvNBCMuT9CQfv9fcwijYMla6Yb0W2udczrZzqIDScIroOYfC9qMBudaep5kZVdhYVD0nYlIEGJMtALcy91VobJ5JJzpmVEFiqbUurPWsFUVjhjvkDAKw38rEj%2BiV",
    "posted_at": "2026-12-14T09:52:18+00:00"
   },
   {
    "title": "Barrette RAM PC Portable SQP 8 Go DDR4 2666 MHz SO-DIMM PC4-21300S Testée OK",
    "price_raw": "25.13 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227661354472?_skw=ddr4&hash=item3501ac95e8:g:m~gAAeSwlgRrH7rY&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nQyf%2FihlPIvhsgx6ZhpYf7Y%2BVbkkiz85azO0RvVflMn3AiuiJvddoSSaKrulYlshnIRD1eVWDJiMYdrNbsMn0puVFXrdtnPEpxET%2BVQqeBkjTldmBT2AIcBSZiRU%2B1V581IHnWDowyES5QsGskodor66loT5%2Bm4jyODrQU06tpUYZBL884iTWRSpIyCRS4QetboxhYAsXiC%2BONBAmvxFHPU%2BmO5V5UlAABriIQOJY%2FCDTnSWBLibhNtnR6l9o39JAuO9cuMBjw8InaH2lEqdvm",
+   "url": "https://www.ebay.fr/itm/227661354472?_skw=ddr4&hash=item3501ac95e8:g:m~gAAeSwlgRrH7rY",
    "posted_at": "2026-12-14T09:47:33+00:00"
   },
   {
@@ -501,7 +508,7 @@
    "title": "ASUS TUF Gaming VG279QM5A Écran PC Gamer 27\" Fast IPS 240Hz Full HD",
    "price_raw": "201.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkpWC0dFQ5DEHf1TagaaXpWn71%2Beg4gBhVpUyUNeWRH9dpeVyKqLhLbIy%2B5AYjtK9gAd7lo8newFQQnqL8vS0TE52GOxw1Ppi3r2BrPrWgAj%2FbVufCXEOdDmwhHPQ35B0niJpZgNtD8X%2FeQ5BUQfYSuQ3uWFFFoOmPifnWRpWAVRCQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkpO%2BZTIjKcqAxh8WuNqa81QEqXzOIXdz%2FeDNUO7EEeKUQvRx4a4o35A6kSpWuK9PpvI%2F%2BQTofgTIDxvA03IvYHGr5xm34Hk9KB%2BaySZQi9Aebbz8wXZ1pB1kZ8HMLcRIiNjJPfuX8arjtcgnRSrVz03TnqZB71GVMFL02R%2B%2FXHjLw%3D%3D",
    "posted_at": "2026-12-12T12:50:01+00:00"
   },
   {
@@ -512,25 +519,11 @@
    "posted_at": "2026-12-14T00:06:48+00:00"
   },
   {
-   "title": "Mémoire RAM DDR5 Crucial 8Go 5600Mhz SO-DIMM CL46 (CT8G56C46S5) pour PC portable",
-   "price_raw": "115.09 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840218531447?_skw=ddr5&hash=itemc3a0ed5677:g:hjgAAeSw3vtqjgOb",
-   "posted_at": "2026-12-13T22:56:45+00:00"
-  },
-  {
    "title": "iiyama G-MASTER GB2471HSU-W1 écran plat de PC 60,5 cm (23.8\") 1920 x 1080 pixels",
    "price_raw": "153.00 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/307195440567?_skw=%C3%A9cran+pc&hash=item4786466db7:g:vXAAAeSwnEBrDf8f",
    "posted_at": "2026-09-23T21:50:58+00:00"
-  },
-  {
-   "title": "carte graphique ASUS Radeon HD 5450 neuf scellé",
-   "price_raw": "37.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307333578553?_skw=carte+graphique&hash=item478e823f39:g:WNoAAeSwJOdrHvHA",
-   "posted_at": "2026-12-13T19:34:11+00:00"
   },
   {
    "title": "Sac à Dos Eastpak Tutor 39L Grand Multi-Poches pour Laptop 16\"",
@@ -669,7 +662,7 @@
    "title": "LOGITECH  Clavier d’ordinateur noir français K200- disposition Azerty",
    "price_raw": "17.75 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37YCjwPvmje%2FaNN1fmvlZBMojorvDvtxKfGDe8RcySPJmxi%2FEY0APtQ6e2kHogt4PCe4lNpywYdZjUvnsLPMc%2FjHySkAGsKilcNBVhw2vT7%2Fx%2BOz%2F6oFyMcXCTIhD6JiCdBMEtyqk1fmsSOyqv9b8JsuWNk3dqu1dmER8wIgsFzb8Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/960307043425?_skw=clavier&hash=itemdf96c29c61:g:zyYAAeSwReBrHntZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAIy4F%2FC1k1fjoQyPBwFmD%2Bsf9ImE22eATSydeVW6zsbtgLuNQ8%2BvjizNZP3YGHmQOu7YBEnwQ5MOWBsS3xDSXUQgsULLOO%2F3tHBGucFdYKEdlXaBf0HS64HgwjM8d37YrwvauxOUXOLj5cOonvGPk%2BagrFCcRszTzQIfwiipPJY3xiOdso4nTlZVIYlFx%2B652sML6%2FDRZY7c3TfhKB0WybU%2BoGsGhjO8SWamxk5RQaJP7fEkEksIQoxd5y9AVItpHhCOYEjKdlGF0kQvjQH6npb2xXlr7OtSWN8abMSUG3Q%3D%3D",
    "posted_at": "2026-12-13T11:11:48+00:00"
   },
   {
@@ -748,10 +741,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-156-hp-15-fc1000nfx-fhd-ryzen-3-7320u-ram-8go-stockage-512go-ssd-azerty-sans-os-3484720?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-156-hp-15-fc1000nfx-fhd-ryzen-3-7320u-ram-8go-stockage-512go-ssd-azerty-sans-os-3484720",
    "posted_at": "2026-12-12T22:10:22+00:00"
+  },
+  {
+   "title": "PC Portable 14\" Lenovo IdeaPad Slim 3 - Core 3, 8 Go Ram, 256 Go SSD",
+   "price_raw": "429,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/lenovo-ideapad-slim-3-pc-portable-oled-core-3-8go-256go-ssd-3484627?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=lenovo-ideapad-slim-3-pc-portable-oled-core-3-8go-256go-ssd-3484627",
+   "posted_at": "2026-12-12T20:02:43+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1602,
+  "listings_seen": 1605,
   "models_with_reference": 68
  }
 }
