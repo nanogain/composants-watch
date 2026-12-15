@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T01:38:00Z",
+ "generated_at": "2026-12-15T02:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-15T01:38:00.623931+00:00"
+   "last_ok": "2026-12-15T02:08:00.638253+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 368,
-   "last_ok": "2026-12-15T01:38:00.623931+00:00"
+   "items": 369,
+   "last_ok": "2026-12-15T02:08:00.638253+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-15T01:38:00.623931+00:00"
+   "items": 76,
+   "last_ok": "2026-12-15T02:08:00.638253+00:00"
   }
  },
  "watchlist": [
@@ -296,6 +296,23 @@
    "posted_at": "2026-12-11T11:32:41+00:00"
   },
   {
+   "title": "SSD 512gb SK hynix 2.5\" sata 3",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 44.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 44.0,
+   "median_eur": 55.48,
+   "discount_pct": 20.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · go35700 (100,0 %, 90 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
+   "posted_at": "2026-11-26T18:40:22+00:00"
+  },
+  {
    "title": "KIOXIA KBG50ZNS512G 512 Go SSD interne M.2 NVMe PCIe Gen4 x4",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -326,7 +343,7 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mAmiOmS6x%2BQJCSV06YcPSMqN7tHmZ8g%2BumDPemhO7F4vSYV8rcGKyQ0QYR9UT3owooffny7qp1hq0yXuv0ntHQdoxhvojg7GkcVezj3xpm6TgZCDs5FA0mEIEBzOuaXL%2FqLPR7xUNdIP6fW7TdGbMk8s3QN0K%2B077lSTTiyjN6bofE06qbWmdavZb%2FYPUdM0dVIwc0UBqrFQToHyFbPGe90JkUc%2BwpVa8emqzBcGrnI%2BJ8LbTPy62W1e9U26sVq86GR9gWFKd3e%2Bvqys6YSuz8Ba9C%2BboVUAN2wUfh%2BTaMPg%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mAmiOmS6x%2BQJCSV06YcPSMqN7tHmZ8g%2BumDPemhO7F4vSYV8rcGKyQ0QYR9UT3owooffny7qp1hq0yXuv0ntHQdoxhvojg7GkcVezj3xpm6TgZCDs5FA0mEIEBzOuaXL%2B1IMQ0XRqtiMEP0C7PXvgnmqsIEBUXhUnl1zz9D6CTW1ejVAqKXvVufX1o6OKOFcCmxjC%2FupKQxLo%2FGOW5u22rL1A58owONi%2BDx6GBdzccGibMPEoU9u1AtRuraVe9HN5f0Wv4iYlzRMtHz0vbf5%2FHnI4gBxCQj9cSYA9Dye1k0Q%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
   },
   {
@@ -358,7 +375,7 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 634 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -398,23 +415,6 @@
    "posted_at": "2026-12-08T12:54:24+00:00"
   },
   {
-   "title": "mSATA SSD (ORICO M200) 512Go",
-   "model": "SSD:NVMe-512Go",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 58.5,
-   "shipping_eur": 0.0,
-   "effective_eur": 58.5,
-   "median_eur": 468.0,
-   "discount_pct": 87.5,
-   "target_hit": false,
-   "suspect": true,
-   "merchant": "eBay · yooshop (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801043525359?_skw=ssd&hash=itemba81ea2eef:g:q44AAeSwV7drIJFk",
-   "posted_at": "2026-12-15T01:01:22+00:00"
-  },
-  {
    "title": "SSD Interne Acer Predator GM7 512 Go - M.2 NVMe SSD PCIe 4.0 (vendeur tiers)",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -434,11 +434,11 @@
  ],
  "unclassified": [
   {
-   "title": "Carte mere Foxconn P4M800P7MB-RS2H",
-   "price_raw": "59.99 EUR",
+   "title": "Intel Pentium 4 620 Processeur Socket 775 2,8 GHz SL8AB",
+   "price_raw": "9.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198869133766?_skw=carte+m%C3%A8re&hash=item2e4d8629c6:g:zS0AAeSw7q9rII-F",
-   "posted_at": "2026-12-15T00:56:57+00:00"
+   "url": "https://www.ebay.fr/itm/198869177018?_skw=processeur&hash=item2e4d86d2ba:g:2M4AAeSwcfZrIJgc",
+   "posted_at": "2026-12-15T01:35:03+00:00"
   },
   {
    "title": "Crucial Ballistix Sport LT 4 Go DDR4 2666 MHz CL16 – RAM PC Fixe",
@@ -493,7 +493,7 @@
    "title": "Mars Gaming MC-CORE Boîtier PC Blanc Tour Micro-ATX Verre Trempé RGB Face Avant",
    "price_raw": "31.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307334513047?_skw=boitier+pc&hash=item478e908197:g:1DsAAeSwzkZq-C6p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kNltcp2aFwe79ibh2XrOlouRoZa58prgEugIjLyQnZJxUUlQDxheaeri7wngwEbSBeEpIJs4vXVqGY3Ky8%2B8J5e8XdYlDEOFq70QEIBLiKmJLyBE%2FjCUdlz%2B6fIYC%2ByVOyUiPM377PrhHoltN5P0NelE2K5dLe5o3J5mlnh8wBsB7HrWC89St1Z94LTUMMXUQ5kKHzH%2BVeN1%2BFrZYQ8og%2B0Aji6oMgG05EJwV89%2B5%2BqmxiubwP6EEdZ92BTYVP4aK%2F6bt6L%2F%2BEJfl9kotppxz9Nfv0xR99ixL0lh34Nx3iow%3D%3D",
+   "url": "https://www.ebay.fr/itm/307334513047?_skw=boitier+pc&hash=item478e908197:g:1DsAAeSwzkZq-C6p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kNltcp2aFwe79ibh2XrOlouRoZa58prgEugIjLyQnZJxUUlQDxheaeri7wngwEbSBeEpIJs4vXVqGY3Ky8%2B8J5e8XdYlDEOFq70QEIBLiKmJLyBE%2FjCUdlz%2B6fIYC%2ByVMWFfIaWIQd47YnMGHQaU%2BN1YSKicd58Gl7BQZQL7TdnNNv2AlvZqkUPO3bcTMAKDvObDbnfCiTmbgG1Cux%2Bw95BQxlIw2oe0gf5y2aZZPhLFoSiHiyA2ET6%2FoHf8r0%2BE5g372AwOUrJh0LKW6eAAiVDL30t1C6Sv%2B8--eWuXLQlA%3D%3D",
    "posted_at": "2026-12-14T11:06:38+00:00"
   },
   {
@@ -738,7 +738,7 @@
    "title": "DELL gx1 motherboard 512Mb RAM Pc133 Pentium III Slot 1 Riser card Pci/ISA",
    "price_raw": "65.18 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801011106192?_skw=carte+m%C3%A8re&hash=itemba7ffb8190:g:ybMAAeSwr7ZrFYN2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lwbNADkoBLP8QQkd7FQtBdPpU6GHPqhZ1NTo3NzzpEbca%2FS7wM8EeK4D8Ay0qCixrNDbepZksdmT0WdYHzMT5pUyYUf1RH5uyVK92tpyq3OXyYGbRiU937F%2BqSBdKb%2BZEBewFXdVcwnQaavbR8CitJVoj0yLnTNcIPXD30QcisRQTN7GhCh91IkVYYIw%2BRm%2Blk1xnSuqRgiiWG5qLJ8MDtBLDQpx6BwbdZJ9N9vle1SrsjGKXuNGlrps9TsTNisSY9gBUkhO9Tfurb0FEeSoECnJwYDv2sIiEIkm1N4atYtw%3D%3D",
+   "url": "https://www.ebay.fr/itm/801011106192?_skw=carte+m%C3%A8re&hash=itemba7ffb8190:g:ybMAAeSwr7ZrFYN2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lwbNADkoBLP8QQkd7FQtBdPpU6GHPqhZ1NTo3NzzpEbca%2FS7wM8EeK4D8Ay0qCixrNDbepZksdmT0WdYHzMT5pUyYUf1RH5uyVK92tpyq3OXyYGbRiU937F%2BqSBdKb%2BZG0Mn80LhHQFMrx47I4nYUujS5QDrUEuB3H5agS9cbxaR37cy5ZfJZNxi3OWD5LDKofQXZb82qiRAsCEM0y1HnlVMCpUj4iaf1U2sjSEbkPlKchyBqCsSwSkMZ6eetEwvkUL7vsbtGl2GKiO7WRqz3TIyNFqPqbcGyBAXGHWDipmg%3D%3D",
    "posted_at": "2026-12-06T15:54:59+00:00"
   },
   {
@@ -752,7 +752,7 @@
    "title": "Ecran Tactile Portable Gaming 15,6\" 1920x1080p Extension PC Smartphone Xbox PS5",
    "price_raw": "189.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227660641399?_skw=%C3%A9cran+pc&hash=item3501a1b477:g:41UAAeSwRkVrHvtY&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k0S%2By5Xz1CfokVdXawSsSu1e9f926X6C2DLfHZEYXdrv9geZfV2BPNLICfnZtj4SbbKOUhQ41vtjGyQITMXAT1MMCGX0v5m5PZwXHm86UjQUyRvgNd1Vh5wOXCCOyCpTHJixy4s5%2BmG6i%2FPfVZ3h9hjOzF3eKV6GOK0F3RrO2fWFjOlKvyiSXw9tta5TSCusb%2FuXeHJT4jZyQE%2F24z8F5zZw%2BCQ3aSPWfyfBBWR%2BVf5txlOjRSlwKEb7hN1GUNT55YKm8%2Bh2AQSrLuJrELp%2B%2B3IVXprAvMoJ3vSy%2FfTKucwA%3D%3D",
+   "url": "https://www.ebay.fr/itm/227660641399?_skw=%C3%A9cran+pc&hash=item3501a1b477:g:41UAAeSwRkVrHvtY&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k0S%2By5Xz1CfokVdXawSsSu1e9f926X6C2DLfHZEYXdrv9geZfV2BPNLICfnZtj4SbbKOUhQ41vtjGyQITMXAT1MMCGX0v5m5PZwXHm86UjQUyRvgNd1Vh5wOXCCOyCpTHCXktHRpfJnsR4rGYeIbOhlZxzfKHQiFOOdmfK0EKb8%2BBwWLOAiePpYLpR4k90ZDwlPvV3WXN3PKYeh15E2EfI5usabT6bZdwhFDNW4dABVql%2BTFlHL0DLJ3zOalO%2BfAaZ1IjSSEpcB8xcVtTGULbIf1btbCdDUS3u56iZD%2FIyxg%3D%3D",
    "posted_at": "2026-12-13T20:12:01+00:00"
   },
   {
@@ -785,7 +785,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1560,
+  "listings_seen": 1559,
   "models_with_reference": 66
  }
 }
