@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T13:08:00Z",
+ "generated_at": "2026-12-15T13:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 333,
-   "last_ok": "2026-12-15T13:08:00.618816+00:00"
+   "last_ok": "2026-12-15T13:38:00.678172+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 389,
-   "last_ok": "2026-12-15T13:08:00.618816+00:00"
+   "items": 395,
+   "last_ok": "2026-12-15T13:38:00.678172+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 70,
-   "last_ok": "2026-12-15T13:08:00.618816+00:00"
+   "items": 7,
+   "last_ok": "2026-12-15T13:38:00.678172+00:00"
   }
  },
  "watchlist": [
@@ -58,23 +58,6 @@
    "posted_at": "2026-12-15T11:19:58+00:00"
   },
   {
-   "title": "Carte mère Gigabyte H810M H - Micro-ATX, Chipset Intel H810, DDR5",
-   "model": "MB:H810",
-   "category": "MB",
-   "condition": "new",
-   "price_eur": 53.32,
-   "shipping_eur": null,
-   "effective_eur": 53.32,
-   "median_eur": 122.05,
-   "discount_pct": 56.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "JoyBuy",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-h810m-h-micro-atx-chipset-intel-h810-ddr4-3481142?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=carte-mere-gigabyte-h810m-h-micro-atx-chipset-intel-h810-ddr4-3481142",
-   "posted_at": "2026-12-08T13:12:17+00:00"
-  },
-  {
    "title": "Carte Mere Gigabyte B840M DS3H - Processeurs AMD Ryzen 9000, VRM 8+2+2 Phases, jusqu'à 8200 MHz DDR5, 2xPCIe 4.0 M.2, LAN 2.5GbE, USB 3.2",
    "model": "MB:B840",
    "category": "MB",
@@ -90,23 +73,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117",
    "posted_at": "2026-12-13T15:34:18+00:00"
-  },
-  {
-   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 57.9,
-   "shipping_eur": 4.99,
-   "effective_eur": 62.89,
-   "median_eur": 128.24,
-   "discount_pct": 51.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kRw37jf7oKhFK3lP29FuZNTrCcqYWXfAAXTYB9ZQDBvC0537MSLE%2B%2BeipX5xH8szpmldtmvqFJh29OLCmUyQzkNi5VBkQJBkJQbr%2Bmw94HFAZnwp8%2B6n8ebbV9azrrOhD1IbCzx0fFeaZgWJZTH2S4qJgLQALrmaCpR0c6om0%2B0nBuXIx7EutUfXxajZ81XebD1yLSMpjtIiSi3lpNZ%2Fa9oGTuJpQBptIQa8eHRPQZOkdsY0ostv4YxLhohO07iEDlzAiKhTE5MN9U27nRkJHt",
-   "posted_at": "2026-11-30T23:02:32+00:00"
   },
   {
    "title": "Crucial MX200 250 Go SSD interne 2,5\" SATA III CT250MX200SSD1",
@@ -211,6 +177,23 @@
    "posted_at": "2026-12-09T06:59:19+00:00"
   },
   {
+   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 20.76,
+   "shipping_eur": 0.0,
+   "effective_eur": 20.76,
+   "median_eur": 28.68,
+   "discount_pct": 27.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · rajasud22 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
+   "posted_at": "2026-09-12T22:24:41+00:00"
+  },
+  {
    "title": "Ecran PC 24\" Samsung S33GF - Full HD, 100 Hz, 5 ms, Noir",
    "model": "MON:24-FHD-100Hz",
    "category": "MON",
@@ -296,23 +279,6 @@
    "posted_at": "2026-11-23T23:43:58+00:00"
   },
   {
-   "title": "SSD 512gb SK hynix 2.5\" sata 3",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 44.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 44.0,
-   "median_eur": 57.24,
-   "discount_pct": 23.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · go35700 (100,0 %, 90 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
-   "posted_at": "2026-11-26T18:40:22+00:00"
-  },
-  {
    "title": "Western Digital PC SN530 256 Go SSD interne M.2 PCIe SDAPTUW-256G-1001",
    "model": "SSD:NVMe-256Go",
    "category": "SSD",
@@ -343,7 +309,7 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mAmiOmS6x%2BQJCSV06YcPSMqN7tHmZ8g%2BumDPemhO7F4vSYV8rcGKyQ0QYR9UT3owooffny7qp1hq0yXuv0ntHQdoxhvojg7GkcVezj3xpm6TgZCDs5FA0mEIEBzOuaXL%2BKyI0khAWY5lrYLE4zme7EL4b%2BD5e%2F9GWCIV2f1Gcs0oUZM5aVQEldtWwwl994D4cheQPIfNxYm0kfRkE7V9so7H3zSeXL8haCu9ql%2BuM1mOsNwfEu2LmOX17md3V%2FdiVylgA9IT53NCNEscihhVENoLlBF5LMnMoO9CBy9ls3UA%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mAmiOmS6x%2BQJCSV06YcPSMqN7tHmZ8g%2BumDPemhO7F4vSYV8rcGKyQ0QYR9UT3owooffny7qp1hq0yXuv0ntHQdoxhvojg7GkcVezj3xpm6TgZCDs5FA0mEIEBzOuaXL%2F4X4wlzAvLh3zIN6isbq1bnpZJdRxwgedPZaaYjGRp0Y0n%2Bo5WESSqWhM7Pj2ZR8Ad2zTm9nZAFEQqSEOEaLTdInhcUCoBfH5N%2FDuMmW5q%2FZUv2xbmk9qZAnX32x8OZJvNG9fpyDwyajC5ClMWFmrX70X74ZaDa5cAVpQwsBQ6lw%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
   },
   {
@@ -434,11 +400,67 @@
  ],
  "unclassified": [
   {
-   "title": "Carte Graphique ATI Radeon HD 4850 De MSI connecteur 6pins Ok",
-   "price_raw": "15.00 EUR",
+   "title": "Carte Graphique Pro NVIDIA RTX A2000 6 Go GDDR6 ECC - 4x Mini DisplayPort",
+   "price_raw": "315.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/167186564377?_skw=carte+graphique&hash=item26ed188519:g:HhgAAOSw-A9nYows",
-   "posted_at": "2024-12-18T08:51:48+00:00"
+   "url": "https://www.ebay.fr/itm/147730587141?_skw=carte+graphique&hash=item22656dde05:g:j5EAAeSw8XZrIT2B",
+   "posted_at": "2026-12-15T13:20:50+00:00"
+  },
+  {
+   "title": "NVIDIA GeForce2 MX AGP DT501A Rev 1.12 carte graphique VGA PC rétro",
+   "price_raw": "16.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/257899288204?_skw=carte+graphique&hash=item3c0bfed68c:g:fdoAAOSwz1pm5C7e",
+   "posted_at": "2026-12-15T13:34:41+00:00"
+  },
+  {
+   "title": "Corsair Vengeance RGB DDR5 - 48 Go (2 x 24 Go) - 5200 MT/s C38 - Intel XMP 3.0 -",
+   "price_raw": "995.87 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/335608495631?_skw=ddr5&hash=item4e23d33e0f:g:Lu0AAeSw8OxrITYR",
+   "posted_at": "2024-10-07T20:12:08+00:00"
+  },
+  {
+   "title": "Écran PC Incurvé Samsung ViewFinity SA650 LS34A650UBUXEN 34\" UWQHD - 3440 x",
+   "price_raw": "353.68 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820484677641?_skw=%C3%A9cran+pc&hash=itembf08b2a009:g:nGIAAeSwU4ZrITym",
+   "posted_at": "2026-12-15T13:12:03+00:00"
+  },
+  {
+   "title": "Écran PC Gaming Portable ASUS ROG XG17AHPE 17\" FHD - Noir - Occasion avec",
+   "price_raw": "270.31 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820484675702?_skw=%C3%A9cran+pc&hash=itembf08b29876:g:DPYAAeSwFf5rITwx",
+   "posted_at": "2026-12-15T13:10:06+00:00"
+  },
+  {
+   "title": "Écran PC LG Ergo UltraFine 27UN880-B 27UN880- B.AEU 27\" 4K UHD - 3840 x 2160 /",
+   "price_raw": "208.80 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820484677411?_skw=%C3%A9cran+pc&hash=itembf08b29f23:g:7kAAAeSweGNrITyY",
+   "posted_at": "2026-12-15T13:11:49+00:00"
+  },
+  {
+   "title": "Écran PC Lenovo ThinkVision T24h-20 61F0GAT1EU 24\" QHD - Noir - Occasion avec",
+   "price_raw": "253.71 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820484676531?_skw=%C3%A9cran+pc&hash=itembf08b29bb3:g:wLAAAeSwvgJrITxX",
+   "posted_at": "2026-12-15T13:10:43+00:00"
+  },
+  {
+   "title": "Écran PC LG Ergo 27QN880-B 27QN880-B.AEU 27\" QHD - 2560 x 1440 / IPS - Noir -",
+   "price_raw": "250.08 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801045661150?_skw=%C3%A9cran+pc&hash=itemba820ac5de:g:WhoAAeSwzfhrITxx",
+   "posted_at": "2026-12-15T13:11:10+00:00"
+  },
+  {
+   "title": "Écran PC Samsung S27A800UJU LS27A800UJUXEN 27\" 4K UHD - Noir - Occasion avec",
+   "price_raw": "174.22 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820484675885?_skw=%C3%A9cran+pc&hash=itembf08b2992d:g:jmYAAeSw5cZrITw1",
+   "posted_at": "2026-12-15T13:10:10+00:00"
   },
   {
    "title": "Processeur Intel Pentium G870 SR057 3,10 GHz 2 cœurs LGA1155 3 Mo Intel HD",
@@ -483,15 +505,8 @@
    "posted_at": "2026-12-15T13:01:57+00:00"
   },
   {
-   "title": "Raspberry Pi Monitor 15,6\"  - Noir - Ecran PC Full HD 1080p - NEUF",
-   "price_raw": "104.69 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/158245549701?_skw=%C3%A9cran+pc&hash=item24d82b7685:g:58AAAeSwfZRqYOU~",
-   "posted_at": "2026-09-01T08:24:33+00:00"
-  },
-  {
    "title": "Intel Core i7 870 Cpu Processeur PC Bureau 4 Coeurs Lga 1156 2.93 GHz Ordinateur",
-   "price_raw": "9.99 EUR",
+   "price_raw": "999.99 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407435123618?_skw=processeur&hash=item5edd069ba2:g:bBEAAeSwEJdrIS~L",
    "posted_at": "2026-12-15T12:18:26+00:00"
@@ -696,8 +711,15 @@
    "title": "Mars Gaming MC-CORE Boîtier PC Blanc Tour Micro-ATX Verre Trempé RGB Face Avant",
    "price_raw": "31.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307334513047?_skw=boitier+pc&hash=item478e908197:g:1DsAAeSwzkZq-C6p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kNltcp2aFwe79ibh2XrOloAAWZTBWk5Y%2Bzk5EfiqHFflg0g75dR2Y%2FU7bs13873eOHy2s0uLP2BwT9%2FMkafyWfnTyTq6HOf0KK1lAMeKKn2KwIUVZaacosar8bllt0u8Qhf0agaq5s0qfPlZcfa7oZrljKXHbIfZINSD3Ho3b%2BF3Qe80YaTmoe0bGk8g6djdjHG2U8aoVMoTvXXLI07%2BAk%2BO0nMCH7vd4ImPfMHTxnozv77EPvkJqLzBvTwaTF4KqSHHpGksjXIKW0am03JFfIb2%2FWbZLxE1O0eY8Xy3NJtA%3D%3D",
+   "url": "https://www.ebay.fr/itm/307334513047?_skw=boitier+pc&hash=item478e908197:g:1DsAAeSwzkZq-C6p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kNltcp2aFwe79ibh2XrOloAAWZTBWk5Y%2Bzk5EfiqHFflg0g75dR2Y%2FU7bs13873eOHy2s0uLP2BwT9%2FMkafyWfnTyTq6HOf0KK1lAMeKKn2KwIUVZaacosar8bllt0u8Q%2FIhYJAY1r5LKXNl2HkOLUmBR30enWtPtR4lb3FEXH7wSy3M7hZ7ui%2BtnriBo%2B%2BUZXMETqgbgjKGeRm65f89c0%2FPa7Q2DDoryTDrV6fEiEjsSkBKaLZSvcCj4Ip462l8OpwxdXsY6gCCeHEgmsPCoOT2ccwtUHGQIf0i%2BtigzwRw%3D%3D",
    "posted_at": "2026-12-14T11:06:38+00:00"
+  },
+  {
+   "title": "Carte Graphique NVIDIA GTX 1050 2Go Low Profile (LP) - Origine HP - Rare / Sans ",
+   "price_raw": "59.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327508379709?_skw=carte+graphique&hash=item4c4105483d:g:GUMAAeSwrddrIE0M",
+   "posted_at": "2026-12-14T20:12:05+00:00"
   },
   {
    "title": "Sélection de liseuses Amazon Kindle en promotion",
@@ -726,66 +748,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-gamer-logitech-g-g203-filaire-noir-3485974?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-gamer-logitech-g-g203-filaire-noir-3485974",
    "posted_at": "2026-12-14T19:12:28+00:00"
-  },
-  {
-   "title": "Refroidisseur liquide AIO Thermaltake TH420 V2 Ultra ARGB Sync Snow Edition, Watercooling - Blanc",
-   "price_raw": "69,90€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/refroidisseur-liquide-aio-thermaltake-th420-v2-ultra-argb-sync-snow-edition-watercooling-blanc-3485959?utm_source=rss&utm_medium=rss&utm_campaign=group-watercooling&utm_content=refroidisseur-liquide-aio-thermaltake-th420-v2-ultra-argb-sync-snow-edition-watercooling-blanc-3485959",
-   "posted_at": "2026-12-14T18:45:14+00:00"
-  },
-  {
-   "title": "Imprimante multifonction Epson EcoTank ET-2920",
-   "price_raw": "189,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecotank-et-2920-3485920?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ecotank-et-2920-3485920",
-   "posted_at": "2026-12-14T17:35:25+00:00"
-  },
-  {
-   "title": "Imprimante HP Smart Tank 5105 Sans fil All-in-One Couleur",
-   "price_raw": "139,90€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/hp-smart-tank-5105-sans-fil-all-in-one-couleur-imprimante-copieur-scanner-3485901?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=hp-smart-tank-5105-sans-fil-all-in-one-couleur-imprimante-copieur-scanner-3485901",
-   "posted_at": "2026-12-14T16:58:13+00:00"
-  },
-  {
-   "title": "Ecran PC 27\" Lenovo Legion Pro - Full HD, WLED (via 20€ sur la carte)",
-   "price_raw": "109,90€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/lenovo-ecran-legion-27-pouces-pro-gaming-24-de-remise-20eur-de-cagnotte-3485868?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=lenovo-ecran-legion-27-pouces-pro-gaming-24-de-remise-20eur-de-cagnotte-3485868",
-   "posted_at": "2026-12-14T16:25:04+00:00"
-  },
-  {
-   "title": "PC portable 16\" Samsung Galaxy Book 6 - WUXGA IPS (1920 x 1200), Core Ultra 5 325, 16Go RAM, 512Go SSD, 61,2 Wh, Win 11 (via ODR 100€)",
-   "price_raw": "800€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-16-samsung-galaxy-book-6-wuxga-ips-1920-x-1200-core-ultra-5-325-16go-ram-512go-ssd-612-wh-win-11-via-odr-100eur-3485846?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-16-samsung-galaxy-book-6-wuxga-ips-1920-x-1200-core-ultra-5-325-16go-ram-512go-ssd-612-wh-win-11-via-odr-100eur-3485846",
-   "posted_at": "2026-12-14T15:30:23+00:00"
-  },
-  {
-   "title": "PC portable gaming 16\" ASUS TUF Gaming A16 TUF608 - WUXGA IPS, Ryzen 7 260, RTX 5060 8 Go (TGP 115W), 16 Go RAM DDR5, 512 Go SSD (Sans OS)",
-   "price_raw": "1 199,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-gaming-16-asus-tuf-gaming-a16-tuf608-wuxga-ips-ryzen-7-260-rtx-5060-8-go-tgp-115w-16-go-ram-ddr5-512-go-ssd-sans-os-3485844?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-gaming-16-asus-tuf-gaming-a16-tuf608-wuxga-ips-ryzen-7-260-rtx-5060-8-go-tgp-115w-16-go-ram-ddr5-512-go-ssd-sans-os-3485844",
-   "posted_at": "2026-12-14T15:28:18+00:00"
-  },
-  {
-   "title": "Lot 16 Go RAM DDR4 2666 MHz (2x8 Go) Samsung + Crucial PC4-21300 UDIMM PC fixe",
-   "price_raw": "68.30 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/117568948988?_skw=ddr4&hash=item1b5fa7cafc:g:XX8AAeSwAANrG-mZ",
-   "posted_at": "2026-12-14T15:18:49+00:00"
-  },
-  {
-   "title": "Souris sans fil Asus ROG Harpe II Ace Lava Red",
-   "price_raw": "99,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-asus-rog-harpe-ii-ace-lava-red-3485791?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-asus-rog-harpe-ii-ace-lava-red-3485791",
-   "posted_at": "2026-12-14T14:18:04+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1544,
-  "models_with_reference": 69
+  "listings_seen": 1562,
+  "models_with_reference": 66
  }
 }
