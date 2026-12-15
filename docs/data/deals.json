@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T14:08:00Z",
+ "generated_at": "2026-12-15T14:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 332,
-   "last_ok": "2026-12-15T14:08:00.685195+00:00"
+   "items": 331,
+   "last_ok": "2026-12-15T14:38:00.668612+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 390,
-   "last_ok": "2026-12-15T14:08:00.685195+00:00"
+   "last_ok": "2026-12-15T14:38:00.668612+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-15T14:08:00.685195+00:00"
+   "items": 18,
+   "last_ok": "2026-12-15T14:38:00.668612+00:00"
   }
  },
  "watchlist": [
@@ -73,23 +73,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117",
    "posted_at": "2026-12-13T15:34:18+00:00"
-  },
-  {
-   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 57.9,
-   "shipping_eur": 4.99,
-   "effective_eur": 62.89,
-   "median_eur": 128.24,
-   "discount_pct": 51.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kRw37jf7oKhFK3lP29FuZNTrCcqYWXfAAXTYB9ZQDBvC0537MSLE%2B%2BeipX5xH8szpmldtmvqFJh29OLCmUyQzkNi5VBkQJBkJQbr%2Bmw94HFAZnwp8%2B6n8ebbV9azrrOhBEtyBofZGgiUfPFRSbfPIahQYa85Ikg%2Bdb3H36%2FGDAv4ZzON7IWCajdUC%2BCj3TyvyyEcRdVosaq17ulUOCq9UqfbQoVqfnDrD8B%2BKT11F1%2FNLDvV%2BNH0oRjtVHW4HRC4flrLv6S2mo0PhFbnmnVQVo",
-   "posted_at": "2026-11-30T23:02:32+00:00"
   },
   {
    "title": "Crucial MX200 250 Go SSD interne 2,5\" SATA III CT250MX200SSD1",
@@ -326,7 +309,7 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mAmiOmS6x%2BQJCSV06YcPSMqN7tHmZ8g%2BumDPemhO7F4vSYV8rcGKyQ0QYR9UT3owooffny7qp1hq0yXuv0ntHQdoxhvojg7GkcVezj3xpm6TgZCDs5FA0mEIEBzOuaXL94ZA5klQUIXRW%2BMXcg%2BAMGkfq1HpEO0WUEmUtURp0oOXPAAnQty2JGPJVsluZx1I05vWXC%2BcQ61JERjxyfQSgDi23n23kDEy77odZFA59Le6rVG6fXHtszu1sfhVtt9wVkhtf4kCemWNCvPFm6hv2utd6KnhKFGywdSbL8y5xM%2Bw%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mAmiOmS6x%2BQJCSV06YcPSMqN7tHmZ8g%2BumDPemhO7F4vSYV8rcGKyQ0QYR9UT3owooffny7qp1hq0yXuv0ntHQdoxhvojg7GkcVezj3xpm6TgZCDs5FA0mEIEBzOuaXL%2Bt4IPyH8QZGatetzyz8DyAi%2Bdwx3QbNTusAYuZacT1na%2FCLwzPUyvgoTEeyBwyTnBXRjuPlmib1Nd8dyvDEbrb4THPjsJJyZFAmhdT%2F9OfyWk3FbKrGdeF9qi62ixd1DUyV8uYxHe%2FSLHaqg2jGzaFwMda3vnXZukq7M4O3lPm3w%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
   },
   {
@@ -358,7 +341,7 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 634 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -417,6 +400,13 @@
  ],
  "unclassified": [
   {
+   "title": "Disque SSD 128 Go démonté pour Apple MacBook Air 13\" et MacBook Pro Rétina 13\"",
+   "price_raw": "37.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801045887413?_skw=ssd&hash=itemba820e39b5:g:TrcAAeSwNz5rIU3j",
+   "posted_at": "2026-12-15T14:25:32+00:00"
+  },
+  {
    "title": "Chargeur USB-C UGREEN Zapix 65 W - GaN II, AVS/PPS, câble 1 m inclus, compatible MacBook, iPhone, Galaxy, Pixel (vendeur tiers)",
    "price_raw": "19,99€",
    "source": "dealabs",
@@ -450,13 +440,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/138009932908?_skw=ddr4&hash=item202208746c:g:0EEAAeSwcJ5rIUU4",
    "posted_at": "2026-12-15T13:52:40+00:00"
-  },
-  {
-   "title": "Delta Electronics DPS-300B-2 A Rev 02 alimentation ATX pour PC de bureau",
-   "price_raw": "24.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287799912312?_skw=alimentation+pc&hash=item4302362778:g:dqgAAOSwFnxmcriP",
-   "posted_at": "2026-12-15T13:42:07+00:00"
   },
   {
    "title": "LOGITECH MX KEYS S – CLAVIER SANS FIL RÉTROÉCLAIRÉ PALE GREY",
@@ -546,7 +529,7 @@
    "title": "Processeur AMD Phenom X3 8400 HD8400WCJ3BGD 2,1 GHz 3 cœurs Socket AM2+",
    "price_raw": "19.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287799837864?_skw=processeur&hash=item43023504a8:g:EAgAAOSwWJZnOzLB&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lgS3wAvXYpMjNIj%2FWlMtHn0TpO8phseDSCO%2BtZGLYkVEIbfaQHrtxxMGel1Sd2XDomgIJhMqA4mXvZO800AaP4X2hI5nCIdV6MnR5jWF0fbc%2FiWoVipMlDqBdWR06tl9Qx9c6f0bIdWegcXgGatmvR6tuaLv5oiVMURCuL5hfsvGuqa5j2Pq6F48avhGzRYEpAvICcF6b7eQT0csNnZ32gpIiDUUyPK1Gcf4LIAf263Ho1grbDN8O5M%2BeUu9J4xkDEF9yf0Rq1fBHfCOYpXwGXOcKULwSEW%2BZo6hCor8JQ4A%3D%3D",
+   "url": "https://www.ebay.fr/itm/287799837864?_skw=processeur&hash=item43023504a8:g:EAgAAOSwWJZnOzLB&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lgS3wAvXYpMjNIj%2FWlMtHn0TpO8phseDSCO%2BtZGLYkVEIbfaQHrtxxMGel1Sd2XDomgIJhMqA4mXvZO800AaP4X2hI5nCIdV6MnR5jWF0fbc%2FiWoVipMlDqBdWR06tl9ShI170xDa%2B6WcpT5p9gq%2Bc3Rqr6O7zB60%2FPyov%2BJk8jJ5NAeMHEZaLeILFSCvGzTK%2F4AdWWHYNxZWLE7d6QhD%2BeSF37CWXQCDeOC%2BTbIoIbH3JmPzqfa7YAVJXhb%2BG%2Btre4%2BmpyJnlVc3NkbRgTy7Q6kk%2FhVBq4GHGwZ%2FmIg831Q%3D%3D",
    "posted_at": "2026-12-15T12:38:56+00:00"
   },
   {
@@ -613,13 +596,6 @@
    "posted_at": "2026-12-15T10:44:54+00:00"
   },
   {
-   "title": "NEUF ROCCAT Clavier VULCAN 2 MAX Tactile BLANC DESTOCKAGE",
-   "price_raw": "149.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287799692244?_skw=clavier&hash=item430232cbd4:g:1gUAAOSw3oVoGgsy",
-   "posted_at": "2026-12-15T10:43:32+00:00"
-  },
-  {
    "title": "Écran PC 27\" Samsung Odyssey OLED G61SH - Ecran 240Hz, Noir, LS27HG612SUXEN",
    "price_raw": "342,37€",
    "source": "dealabs",
@@ -646,6 +622,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198869959266?_skw=clavier&hash=item2e4d92c262:g:JLEAAOSw~DRkgDoi",
    "posted_at": "2026-12-15T10:28:25+00:00"
+  },
+  {
+   "title": "NEUF ROCCAT Clavier Vulcan 2 Mécanique Titan II Tactile Switches BLANC DESTOCKAG",
+   "price_raw": "149.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287799637390?_skw=clavier&hash=item430231f58e:g:aOIAAOSwYQ1oGhEI",
+   "posted_at": "2026-12-15T10:20:08+00:00"
   },
   {
    "title": "Tablette IPad air 2026 M4 128Gb",
@@ -749,7 +732,7 @@
    "title": "Mars Gaming MC-CORE Boîtier PC Blanc Tour Micro-ATX Verre Trempé RGB Face Avant",
    "price_raw": "31.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307334513047?_skw=boitier+pc&hash=item478e908197:g:1DsAAeSwzkZq-C6p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kNltcp2aFwe79ibh2XrOloAAWZTBWk5Y%2Bzk5EfiqHFflg0g75dR2Y%2FU7bs13873eOHy2s0uLP2BwT9%2FMkafyWfnTyTq6HOf0KK1lAMeKKn2KwIUVZaacosar8bllt0u8TNlxUlc4NZmnQ2z%2F9R4oVo%2BSpVW9XbzQ%2BFR9hxmIXjTI7DLRV%2B%2FDjZ2W2Fjn3GmFrcjRpEfkFX%2B4bX1vO3HRHyloAnBgv9n4Akzk9hk3Tb9UashgjTvZCxw4Pf0jkzDFDCCh21dAXWZAAgIELxt2FUZbMb1Z6sMcUGgWVajgUmEA%3D%3D",
+   "url": "https://www.ebay.fr/itm/307334513047?_skw=boitier+pc&hash=item478e908197:g:1DsAAeSwzkZq-C6p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kNltcp2aFwe79ibh2XrOloAAWZTBWk5Y%2Bzk5EfiqHFflg0g75dR2Y%2FU7bs13873eOHy2s0uLP2BwT9%2FMkafyWfnTyTq6HOf0KK1lAMeKKn2KwIUVZaacosar8bllt0u8SGXwCCgXWqhzJwBKDe6qTLpiJmUV1hD339njru--46wS8xhoyC65xq7FosBUvRUiCQsXGMulpnvIfmYNMM8TMrmdrEAydirdL7DuRI%2FNMeo26OXoi5XLkEjriat1AQNT1U57cSVnBa%2FsXgjXoZ6qt8%2BZSuWZTp4dHu4Ut9U%2B5rqA%3D%3D",
    "posted_at": "2026-12-14T11:06:38+00:00"
   },
   {
@@ -768,7 +751,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1570,
+  "listings_seen": 1572,
   "models_with_reference": 67
  }
 }
