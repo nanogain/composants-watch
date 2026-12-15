@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T05:08:00Z",
+ "generated_at": "2026-12-15T05:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-15T05:08:00.686699+00:00"
+   "last_ok": "2026-12-15T05:38:00.634572+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 375,
-   "last_ok": "2026-12-15T05:08:00.686699+00:00"
+   "items": 379,
+   "last_ok": "2026-12-15T05:38:00.634572+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 76,
-   "last_ok": "2026-12-15T05:08:00.686699+00:00"
+   "items": 0,
+   "last_ok": "2026-12-15T05:38:00.634572+00:00"
   }
  },
  "watchlist": [
@@ -105,7 +105,7 @@
    "suspect": false,
    "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kRw37jf7oKhFK3lP29FuZNTrCcqYWXfAAXTYB9ZQDBvC0537MSLE%2B%2BeipX5xH8szpmldtmvqFJh29OLCmUyQzkNi5VBkQJBkJQbr%2Bmw94HFAZnwp8%2B6n8ebbV9azrrOhAEiyan5ORYp9WhEcwtgWOZ0CtKyaRT6yNMZDQODKZj%2B6KuqT3usysjMV45j9bNPztijCkh0HUj1Z%2BNgSyVP0skTmPWPw6H9e4sgyeRRymol1KGxA6Y%2B5rk05YaRMmmOebIYhRiCvNDZPMPnYWNDrZh",
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kRw37jf7oKhFK3lP29FuZNTrCcqYWXfAAXTYB9ZQDBvC0537MSLE%2B%2BeipX5xH8szpmldtmvqFJh29OLCmUyQzkNi5VBkQJBkJQbr%2Bmw94HFAZnwp8%2B6n8ebbV9azrrOhDjcMLaYc98nEl4Hf3BKwWbBA3Cq3hd9iEWaQPxVivjRhHQ6jYzK8%2FYgHahZC3wF8MvuQRRyLhwGV73TG8aBYTd5diyhHztFy2QofhkY6LjkzuiGniKaqQOphny%2FGsicVrEK%2BphnKx0JCSZ5coxfBde",
    "posted_at": "2026-11-30T23:02:32+00:00"
   },
   {
@@ -124,23 +124,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/asus-prime-b760m-a-wifi-lga-1700-ddr5-3485815?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=asus-prime-b760m-a-wifi-lga-1700-ddr5-3485815",
    "posted_at": "2026-12-14T14:43:59+00:00"
-  },
-  {
-   "title": "Crucial MX200 250 Go SSD interne 2,5\" SATA III CT250MX200SSD1",
-   "model": "SSD:SATA-250Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 21.66,
-   "shipping_eur": 2.78,
-   "effective_eur": 24.44,
-   "median_eur": 43.0,
-   "discount_pct": 43.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · unrulyjah (100,0 %, 67 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267872515527?_skw=ssd&hash=item3e5e7235c7:g:FQIAAeSweddrICVe",
-   "posted_at": "2026-12-14T17:21:34+00:00"
   },
   {
    "title": "Mémoire RAM Lexar DDR5 16Go (1x16Go) UDIMM 5600MHz CL46 (Vendeur Tiers)",
@@ -313,6 +296,23 @@
    "posted_at": "2026-12-11T11:32:41+00:00"
   },
   {
+   "title": "MSI B360M MORTAR",
+   "model": "MB:B360",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 89.0,
+   "shipping_eur": 8.99,
+   "effective_eur": 97.99,
+   "median_eur": 127.99,
+   "discount_pct": 23.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · celercards (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
+   "posted_at": "2026-11-23T23:43:58+00:00"
+  },
+  {
    "title": "SSD 512gb SK hynix 2.5\" sata 3",
    "model": "SSD:SATA-512Go",
    "category": "SSD",
@@ -360,7 +360,7 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mAmiOmS6x%2BQJCSV06YcPSMqN7tHmZ8g%2BumDPemhO7F4vSYV8rcGKyQ0QYR9UT3owooffny7qp1hq0yXuv0ntHQdoxhvojg7GkcVezj3xpm6TgZCDs5FA0mEIEBzOuaXL%2FuJ47SPwS%2B1Ejn3iUS98LroFcPjF4TU7fGcmbqe%2FNlORDHVJ3y9nKtDASHaHIDClcaiq%2B--ICom8A9676rfFNXYakKznfk5TmkFDl6zUjYrtczMlqlneQsgFZTKHVcCPjLAxztKoqYilQs7LjzMgmFAb%2FVDOdyCoiO5FkdQzUfsA%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mAmiOmS6x%2BQJCSV06YcPSMqN7tHmZ8g%2BumDPemhO7F4vSYV8rcGKyQ0QYR9UT3owooffny7qp1hq0yXuv0ntHQdoxhvojg7GkcVezj3xpm6TgZCDs5FA0mEIEBzOuaXL8hTkOT%2BTl%2BSajs%2BMf5Vtd5y8mLNrCsjXB4N5fYQjTbirsqG3gYarqibZ9ebzyJ%2F0KdlOF0fRbMXnIS%2FsCMFtIHbh1d2tToqQ7lnNFaEchwy3oDC6KUVzqXz5Ooi0t9NrGGYjXL4Qt75ndLD0nP5pkFSB%2BWECYf2UH1zJV6%2B3QyzQ%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
   },
   {
@@ -451,11 +451,46 @@
  ],
  "unclassified": [
   {
+   "title": "Intel Xeon E5-2637V3 4x 3.50GHz Socle 2011-3 4 Core Processeur Max. 3.70GHz CPU",
+   "price_raw": "11.95 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/237249167653?_skw=processeur&hash=item373d270125:g:EowAAOSwGFBi9PnM",
+   "posted_at": "2026-12-15T05:31:45+00:00"
+  },
+  {
+   "title": "RAM Samsung DDR4 DIMM 4GB PC4-2133P  M378A5143EB1-CPB",
+   "price_raw": "12.94 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327327718288?_skw=ddr4&hash=item4c36409b90:g:2HcAAeSw7F9qjzcu",
+   "posted_at": "2026-08-26T18:58:14+00:00"
+  },
+  {
+   "title": "Asus Carte mère Intel Core I3-3217U - 4Go RAM pour PC Portable X550CC testée ok",
+   "price_raw": "40.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206703177592?_skw=carte+m%C3%A8re&hash=item3020782f78:g:3wEAAeSwpj5q-cMY&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mRy7ySprRCyRapQ4b5Pqg4AsN41WWy0rZLTxW8BYHaeJzDDhSD8%2F7ZhayBjuHIpAUS0nAEMXMLdIgeV8OU6cd%2F2BvAOyp9cqtFyrYxkjA9pMKBqSo2PR5t92wmt7JP1%2FBoTVvXAnXJTTkcayFlSvvCExqvpvKCE4tNKMeb8%2FVPToyj1S%2B0duRwczxNdVhsjJf3kSEtzFgVx%2FhYLnggDvg30abWO9LXbaf5rDqRhind2naEdNw2Xxy9inpGq3AhaeuimngNdJ2ezUowL6g2zdVeoVEa%2BmByHABOHUuEiOiZMg%3D%3D",
+   "posted_at": "2026-11-15T14:36:09+00:00"
+  },
+  {
+   "title": "Boîtier PC Sharkoon AK6 RGB Blanc",
+   "price_raw": "82.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307334513065?_skw=boitier+pc&hash=item478e9081a9:g:8eUAAeSwxrlq-EwF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kQYzJoC4A2vPzcOtH3Chg5BV0oWmBi3l5P7Oi4Z0T7aiLJ%2FO%2BOPHuLhbw9fAOmuREidhG3nijXaFaNXTTKTEfnQ6ggGb7Lh41Hb665EDTf64tndiQNIamCVtUeetc8iLApXG%2FYL9GFxB%2BIsD8ECZtbo0tcUYMDGIP%2FHKZJp98t4MSNaR8jE8kiptiHv5WmBvLIhaymhTXId3TzTzxsq2f5qo96tvxEvRz9SspSoG6mI%2FGUlswhGqhHJpYozIfRIThFXFU%2BsJz5ffRHHGPpxuA0%2BA1cHCsAu3MLJzv6evKDhg%3D%3D",
+   "posted_at": "2026-12-14T11:06:38+00:00"
+  },
+  {
    "title": "Kingston Fury™ Beast DDR5 - 16 Go (1 x 16 Go) - 5200 MT/s C40 - Intel XMP 3.0 -",
    "price_raw": "398.74 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/335586734014?_skw=ddr5&hash=item4e22872fbe:g:WGcAAeSwPYprICin",
    "posted_at": "2024-09-23T18:43:04+00:00"
+  },
+  {
+   "title": "Boîtier PC mid-tour « aquarium » HYXN H3 Standard, noir (Défaut, Description)",
+   "price_raw": "75.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820110575253?_skw=boitier+pc&hash=itembef2664695:g:RbcAAeSwspRqorAJ",
+   "posted_at": "2026-09-10T13:27:00+00:00"
   },
   {
    "title": "KENSINGTON - Clavier Filaire Azerty Ultra Plat Advance Fit",
@@ -524,15 +559,8 @@
    "title": "Mars Gaming MC-CORE Boîtier PC Blanc Tour Micro-ATX Verre Trempé RGB Face Avant",
    "price_raw": "31.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307334513047?_skw=boitier+pc&hash=item478e908197:g:1DsAAeSwzkZq-C6p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kNltcp2aFwe79ibh2XrOlouRoZa58prgEugIjLyQnZJxUUlQDxheaeri7wngwEbSBeEpIJs4vXVqGY3Ky8%2B8J5e8XdYlDEOFq70QEIBLiKmJLyBE%2FjCUdlz%2B6fIYC%2ByVP3rACBgAFrUz2zVIysJ4WfZNl7aGhkR4SG5XmiXw3hjnrFt5Vd0Sdbu%2BarvxmlxerQJlgMS01OonTY7XXU1TqQB3WHtDBtHZ9v4rETP%2BwzGj537Wkxzgr%2Bd2d%2FfKXYdlX86IIuuZeYmlK7BYoDCS8BYfzD1LU2FUHPaWIFAWvAmg%3D%3D",
+   "url": "https://www.ebay.fr/itm/307334513047?_skw=boitier+pc&hash=item478e908197:g:1DsAAeSwzkZq-C6p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kNltcp2aFwe79ibh2XrOloAAWZTBWk5Y%2Bzk5EfiqHFflg0g75dR2Y%2FU7bs13873eOHy2s0uLP2BwT9%2FMkafyWfnTyTq6HOf0KK1lAMeKKn2KwIUVZaacosar8bllt0u8SFrcEcq27Cpsbj%2FqIong1wKl8PCTgk%2BJ01HAOAEPQVu9phFuvNijfiMXK5PPYNFr2HaIM4YxqOVxOMAYZOPHy45yPxdxE5pSbjdMi33xG69Qy5bU%2BDaEUOIj22niKON8SnZifjnN5YW3Y7dutsIssr1jLHRJVlL4GAVONoFZ%2Fdfw%3D%3D",
    "posted_at": "2026-12-14T11:06:38+00:00"
-  },
-  {
-   "title": "Carte Graphique NVIDIA GTX 1050 2Go Low Profile (LP) - Origine HP - Rare / Sans ",
-   "price_raw": "59.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327508379709?_skw=carte+graphique&hash=item4c4105483d:g:GUMAAeSwrddrIE0M",
-   "posted_at": "2026-12-14T20:12:05+00:00"
   },
   {
    "title": "Sélection de liseuses Amazon Kindle en promotion",
@@ -745,6 +773,13 @@
    "posted_at": "2026-12-14T06:48:04+00:00"
   },
   {
+   "title": "SK Hynix 16Gb LAPTOP  RAM PC5-5600B 1Rx8 DDR5 Laptop Memory HMCG78AGBSA095N",
+   "price_raw": "176.46 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267872112469?_skw=ddr5&hash=item3e5e6c0f55:g:fvwAAeSwVlJrH5Ql",
+   "posted_at": "2026-12-14T07:02:00+00:00"
+  },
+  {
    "title": "Liseuse eBook Amazon Kindle Paperwhite SE 2026, vert, 32 Go",
    "price_raw": "219,99€",
    "source": "dealabs",
@@ -752,57 +787,22 @@
    "posted_at": "2026-12-14T05:13:56+00:00"
   },
   {
-   "title": "ASUS TUF Gaming VG279QM5A Écran PC Gamer 27\" Fast IPS 240Hz Full HD",
-   "price_raw": "201.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287795064392?_skw=%C3%A9cran+pc&hash=item4301ec2e48:g:CAIAAeSwzN1rHULv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk%2BNQ7LqymZGtcFCle1qAyEzrD4t1n62nSlXNEolhYa7LqiYjuuPNAof5DP20NHKbD3vqChFV%2FXIPK%2BYgyiALjXMiFWSXhgDIH9%2FAhhInE%2FKW29gZXMoq8F9AttMIXPkqR%2BoxtX%2BoWMLoCWPWSNK6x7Yvgj88vJFH0VDvJwwJNN2ps%2F8d66jG8FdUmpqQN5r8O2EDfib3o3v%2BoFGU6LG%2BKIj02LBNeq5IYjZPyQ1nCNldlsSolxuy%2F3KN2anC6aLeyVCavtmbRYuDBNtYIUh%2F4stW93O6RJN47dWcrjPpB0A%3D%3D",
-   "posted_at": "2026-12-12T12:50:01+00:00"
-  },
-  {
    "title": "Mémoire RAM DDR5 Crucial 8Go 5600Mhz SO-DIMM CL46 (CT8G56C46S5) pour PC portable",
    "price_raw": "115.09 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840218531447?_skw=ddr5&hash=itemc3a0ed5677:g:hjgAAeSw3vtqjgOb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nBJlFbiQKXTowUCyzIwusYunKJrnX6%2Fx4bknhqlX46qoXSSbrxf7i65FGDO%2BGfn3vaAJDWtjJRt%2FJtrifQJR%2BDYzQ4tNSpy0Ut6XX4PjJJ93aaOrZFdCj9GzYhe%2BGx7qJSdo8uV9%2FzwUVMDkdZBdiT3fZedQAJgom5JPrcjGwySox4ruj%2FlMhBRRiitd6rFHHPXvndeHkI7b4U4do1kGo97a8vSfuG0xDVhTT4BXSNC0mFPaP0yQ4vlrGeO2KecybRE%2BP7U7kE0eOxEsv3bHQe",
+   "url": "https://www.ebay.fr/itm/840218531447?_skw=ddr5&hash=itemc3a0ed5677:g:hjgAAeSw3vtqjgOb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nBJlFbiQKXTowUCyzIwusYunKJrnX6%2Fx4bknhqlX46qoXSSbrxf7i65FGDO%2BGfn3vaAJDWtjJRt%2FJtrifQJR%2BDYzQ4tNSpy0Ut6XX4PjJJ93aaOrZFdCj9GzYhe%2BGx7qLXBmGs1a0aRa0T9K3%2F2hX8BaMq8qkUduohira%2BFy0iQlYjn3JM163bBDIirR8xBgHo1ZabX4EORZnHcI2MVKG6Q9AzRg8YPnhm%2Fw74cwJat4eemOFhPzTrZx9I9pWZNW1LK8d26ryIdMvqEdYDmNOT",
    "posted_at": "2026-12-13T22:56:45+00:00"
   },
   {
    "title": "SSD M.2 NVMe PCIe 4.0 2To 4To 7300 Mo/s Disque Dur Interne Gen4 PS5 PC Portable",
    "price_raw": "414.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137999338999?_skw=ssd&hash=item202166cdf7:g:3OIAAeSwr1prG08l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kvSPkelw8xS%2FjCa39s%2B4L3Bj%2BPUJKQ8YZn%2BUVNKxMSTE%2FLD%2BJooVemRLL5T46DiUpaaWAjOl6OyZhsqf%2FNY114Tl0yIsKv8uBwWoVFjPZwERPBJxUzwDh9q%2F9C5nC5grsJisGjf4UNLmT3NO12dfgEigwXvhJJMAN4ItYopYLBEpv70ANUYdG1e%2BmQW1Nci%2Fk3buRW6iYRewTxmPtRGEwuygCfY%2FmxiRLdYoNQ4Z82zNyoubfbTiQidoXZyyJ26x0t46qr6qiASso4%2Fp%2BKv8XX",
+   "url": "https://www.ebay.fr/itm/137999338999?_skw=ssd&hash=item202166cdf7:g:3OIAAeSwr1prG08l&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kvSPkelw8xS%2FjCa39s%2B4L3Bj%2BPUJKQ8YZn%2BUVNKxMSTE%2FLD%2BJooVemRLL5T46DiUpaaWAjOl6OyZhsqf%2FNY114Tl0yIsKv8uBwWoVFjPZwERPBJxUzwDh9q%2F9C5nC5grsck88X7SvwkAwSXXwDllPQfS7FNRn92f7O9X%2B6zZS0vSD6YJxv5R2Fcp5Mv3r98cmn5RIxatv2QzR90AkHSTf1zbiLFYCuRQgTKSgpAZMNBXQomXlfueTsYJrpTPNiYtyQ3gS%2BJlL2nNwUpmoOnobl",
    "posted_at": "2026-12-11T01:17:23+00:00"
-  },
-  {
-   "title": "DELL gx1 motherboard 512Mb RAM Pc133 Pentium III Slot 1 Riser card Pci/ISA",
-   "price_raw": "65.18 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801011106192?_skw=carte+m%C3%A8re&hash=itemba7ffb8190:g:ybMAAeSwr7ZrFYN2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lwbNADkoBLP8QQkd7FQtBdPpU6GHPqhZ1NTo3NzzpEbca%2FS7wM8EeK4D8Ay0qCixrNDbepZksdmT0WdYHzMT5pUyYUf1RH5uyVK92tpyq3OXyYGbRiU937F%2BqSBdKb%2BZEt7gQsJZEOUFLRXM1EQUvGpXlFuRIYJqxnVKdPFAfGPIAYnuxWFEK1129OGwpi%2FCtGvW%2FyucMyBLHH%2FlFbGKshKVscCUjAsiST%2FdWNTQBJepNLvbUVP%2FeU2dfafTgs8FgNQ8jPWB7lj42R2KvkQzxFMctrdxCIIuJthdzhcP6o1w%3D%3D",
-   "posted_at": "2026-12-06T15:54:59+00:00"
-  },
-  {
-   "title": "iiyama G-MASTER GB2471HSU-W1 écran plat de PC 60,5 cm (23.8\") 1920 x 1080 pixels",
-   "price_raw": "153.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307195440567?_skw=%C3%A9cran+pc&hash=item4786466db7:g:vXAAAeSwnEBrDf8f",
-   "posted_at": "2026-09-23T21:50:58+00:00"
-  },
-  {
-   "title": "Ecran Tactile Portable Gaming 15,6\" 1920x1080p Extension PC Smartphone Xbox PS5",
-   "price_raw": "189.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227660641399?_skw=%C3%A9cran+pc&hash=item3501a1b477:g:41UAAeSwRkVrHvtY&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k0S%2By5Xz1CfokVdXawSsSu1e9f926X6C2DLfHZEYXdrv9geZfV2BPNLICfnZtj4SbbKOUhQ41vtjGyQITMXAT1MMCGX0v5m5PZwXHm86UjQUyRvgNd1Vh5wOXCCOyCpTHnH%2Fe%2FUAezzbuLiqSJkzwIKbjpcy9NRM9Kn1lyJNc%2F97KdpxerBY1mdg0SamFylWLaBFlj6%2BHFHU6XLpKQR3K3XsPWI83jfw%2Bihuen6Z83Xu98Ieo1vgGUfsph6iTJTjpwl3AHtLx05ffszKLb9D0T6Cj8JFpo3qhO4%2BtlQdGamA%3D%3D",
-   "posted_at": "2026-12-13T20:12:01+00:00"
-  },
-  {
-   "title": "Sac à Dos Eastpak Tutor 39L Grand Multi-Poches pour Laptop 16\"",
-   "price_raw": "49€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/sac-a-dos-eastpak-tutor-39l-grand-multi-poches-pour-laptop-16-3485196?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=sac-a-dos-eastpak-tutor-39l-grand-multi-poches-pour-laptop-16-3485196",
-   "posted_at": "2026-12-13T17:54:57+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1557,
-  "models_with_reference": 72
+  "listings_seen": 1563,
+  "models_with_reference": 71
  }
 }
