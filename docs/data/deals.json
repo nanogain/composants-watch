@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T01:08:00Z",
+ "generated_at": "2026-12-15T01:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-15T01:08:00.636681+00:00"
+   "last_ok": "2026-12-15T01:38:00.623931+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 370,
-   "last_ok": "2026-12-15T01:08:00.636681+00:00"
+   "items": 368,
+   "last_ok": "2026-12-15T01:38:00.623931+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-15T01:08:00.636681+00:00"
+   "items": 1,
+   "last_ok": "2026-12-15T01:38:00.623931+00:00"
   }
  },
  "watchlist": [
@@ -177,6 +177,23 @@
    "posted_at": "2026-11-18T18:28:36+00:00"
   },
   {
+   "title": "SSD interne 2.5\" PNY CS900 - 500 Go",
+   "model": "SSD:NVMe-500Go",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 59.99,
+   "shipping_eur": null,
+   "effective_eur": 59.99,
+   "median_eur": 87.0,
+   "discount_pct": 31.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Amazon",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/disque-dur-pny-cs900-500go-ssd-interne-sata-iii-25-3481459?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=disque-dur-pny-cs900-500go-ssd-interne-sata-iii-25-3481459",
+   "posted_at": "2026-12-08T20:37:19+00:00"
+  },
+  {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
    "model": "SSD:NVMe-2To",
    "category": "SSD",
@@ -279,23 +296,6 @@
    "posted_at": "2026-12-11T11:32:41+00:00"
   },
   {
-   "title": "SSD interne 2.5\" PNY CS900 - 500 Go",
-   "model": "SSD:NVMe-500Go",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 59.99,
-   "shipping_eur": null,
-   "effective_eur": 59.99,
-   "median_eur": 79.0,
-   "discount_pct": 24.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/disque-dur-pny-cs900-500go-ssd-interne-sata-iii-25-3481459?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=disque-dur-pny-cs900-500go-ssd-interne-sata-iii-25-3481459",
-   "posted_at": "2026-12-08T20:37:19+00:00"
-  },
-  {
    "title": "KIOXIA KBG50ZNS512G 512 Go SSD interne M.2 NVMe PCIe Gen4 x4",
    "model": "SSD:NVMe-512Go",
    "category": "SSD",
@@ -326,7 +326,7 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mAmiOmS6x%2BQJCSV06YcPSMqN7tHmZ8g%2BumDPemhO7F4vSYV8rcGKyQ0QYR9UT3owooffny7qp1hq0yXuv0ntHQdoxhvojg7GkcVezj3xpm6TgZCDs5FA0mEIEBzOuaXL%2FHUVMfzkQC%2BKKkOfQ0%2Fhbco%2BegvrQU3TdI6dnnKqj%2F6c4gtT5sMXmfa8hJkdsJ0Nlq84Fvxpm5PTmGSHdObTwvTFICK982G6ho7cekcVyQb%2FOCSLPST%2FxA%2BvfrOPcextUQLr6UkOWUNkKfahO%2FkSZSHB8h40MjwrZ5i%2F1bht6gfA%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mAmiOmS6x%2BQJCSV06YcPSMqN7tHmZ8g%2BumDPemhO7F4vSYV8rcGKyQ0QYR9UT3owooffny7qp1hq0yXuv0ntHQdoxhvojg7GkcVezj3xpm6TgZCDs5FA0mEIEBzOuaXL%2FqLPR7xUNdIP6fW7TdGbMk8s3QN0K%2B077lSTTiyjN6bofE06qbWmdavZb%2FYPUdM0dVIwc0UBqrFQToHyFbPGe90JkUc%2BwpVa8emqzBcGrnI%2BJ8LbTPy62W1e9U26sVq86GR9gWFKd3e%2Bvqys6YSuz8Ba9C%2BboVUAN2wUfh%2BTaMPg%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
   },
   {
@@ -493,8 +493,15 @@
    "title": "Mars Gaming MC-CORE Boîtier PC Blanc Tour Micro-ATX Verre Trempé RGB Face Avant",
    "price_raw": "31.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307334513047?_skw=boitier+pc&hash=item478e908197:g:1DsAAeSwzkZq-C6p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kNltcp2aFwe79ibh2XrOlouRoZa58prgEugIjLyQnZJxUUlQDxheaeri7wngwEbSBeEpIJs4vXVqGY3Ky8%2B8J5e8XdYlDEOFq70QEIBLiKmJLyBE%2FjCUdlz%2B6fIYC%2ByVMPO61nKm60uwJUILSyj7WFTIcuE0tjAcpXSWdbtGQWabhNro5fj6z8ILLPcQ1qrKT%2FJSyTVtrZ%2FI6XyZA8LbOVpA6EKm6pbWkLsOnqal4QqI97VGSxjQsnCHCW7ziYIOArNVJxMrguute3eLXvgTBPpSAvSqU%2BqZjhHyhp6zzvWA%3D%3D",
+   "url": "https://www.ebay.fr/itm/307334513047?_skw=boitier+pc&hash=item478e908197:g:1DsAAeSwzkZq-C6p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kNltcp2aFwe79ibh2XrOlouRoZa58prgEugIjLyQnZJxUUlQDxheaeri7wngwEbSBeEpIJs4vXVqGY3Ky8%2B8J5e8XdYlDEOFq70QEIBLiKmJLyBE%2FjCUdlz%2B6fIYC%2ByVOyUiPM377PrhHoltN5P0NelE2K5dLe5o3J5mlnh8wBsB7HrWC89St1Z94LTUMMXUQ5kKHzH%2BVeN1%2BFrZYQ8og%2B0Aji6oMgG05EJwV89%2B5%2BqmxiubwP6EEdZ92BTYVP4aK%2F6bt6L%2F%2BEJfl9kotppxz9Nfv0xR99ixL0lh34Nx3iow%3D%3D",
    "posted_at": "2026-12-14T11:06:38+00:00"
+  },
+  {
+   "title": "Carte Graphique NVIDIA GTX 1050 2Go Low Profile (LP) - Origine HP - Rare / Sans ",
+   "price_raw": "59.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327508379709?_skw=carte+graphique&hash=item4c4105483d:g:GUMAAeSwrddrIE0M",
+   "posted_at": "2026-12-14T20:12:05+00:00"
   },
   {
    "title": "Sélection de liseuses Amazon Kindle en promotion",
@@ -728,17 +735,10 @@
    "posted_at": "2026-12-14T05:13:56+00:00"
   },
   {
-   "title": "Mémoire RAM DDR5 Crucial 8Go 5600Mhz SO-DIMM CL46 (CT8G56C46S5) pour PC portable",
-   "price_raw": "115.09 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840218531447?_skw=ddr5&hash=itemc3a0ed5677:g:hjgAAeSw3vtqjgOb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nBJlFbiQKXTowUCyzIwusYunKJrnX6%2Fx4bknhqlX46qoXSSbrxf7i65FGDO%2BGfn3vaAJDWtjJRt%2FJtrifQJR%2BDYzQ4tNSpy0Ut6XX4PjJJ93aaOrZFdCj9GzYhe%2BGx7qI5w33GYnj%2FK5DzzzCrUj4jFeqWqZSb6LckSmGVGrQ1qJTIq%2B7m39Nhf%2BIK5bX0OGxE4g2PzPSrM4ZmvgOLdFueHckCBNHEuz3gjkgzdHqLJiA8Z9WvWbN8HVIRVXqFh6kvQL0phaiNqv3qjTPyfyB1",
-   "posted_at": "2026-12-13T22:56:45+00:00"
-  },
-  {
    "title": "DELL gx1 motherboard 512Mb RAM Pc133 Pentium III Slot 1 Riser card Pci/ISA",
    "price_raw": "65.18 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801011106192?_skw=carte+m%C3%A8re&hash=itemba7ffb8190:g:ybMAAeSwr7ZrFYN2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lwbNADkoBLP8QQkd7FQtBdPpU6GHPqhZ1NTo3NzzpEbca%2FS7wM8EeK4D8Ay0qCixrNDbepZksdmT0WdYHzMT5pUyYUf1RH5uyVK92tpyq3OXyYGbRiU937F%2BqSBdKb%2BZGX25eaz6xK%2F60wIVRsoS%2FcqOQTD%2FplK7wTW3%2F%2BFHzcFU7U4Yz5K55zkZl3%2Fb%2Ft%2BEUvIuGzo6Qyy%2BHr0v2kGq12dAugLl5l7JIdPiTsxrRslWuGBT07RWYY2axknSbUi5TERZJqoM1%2B1v0%2BQh2Os4myQLc118DolYcxy0kIMjVd5w%3D%3D",
+   "url": "https://www.ebay.fr/itm/801011106192?_skw=carte+m%C3%A8re&hash=itemba7ffb8190:g:ybMAAeSwr7ZrFYN2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lwbNADkoBLP8QQkd7FQtBdPpU6GHPqhZ1NTo3NzzpEbca%2FS7wM8EeK4D8Ay0qCixrNDbepZksdmT0WdYHzMT5pUyYUf1RH5uyVK92tpyq3OXyYGbRiU937F%2BqSBdKb%2BZEBewFXdVcwnQaavbR8CitJVoj0yLnTNcIPXD30QcisRQTN7GhCh91IkVYYIw%2BRm%2Blk1xnSuqRgiiWG5qLJ8MDtBLDQpx6BwbdZJ9N9vle1SrsjGKXuNGlrps9TsTNisSY9gBUkhO9Tfurb0FEeSoECnJwYDv2sIiEIkm1N4atYtw%3D%3D",
    "posted_at": "2026-12-06T15:54:59+00:00"
   },
   {
@@ -752,7 +752,7 @@
    "title": "Ecran Tactile Portable Gaming 15,6\" 1920x1080p Extension PC Smartphone Xbox PS5",
    "price_raw": "189.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227660641399?_skw=%C3%A9cran+pc&hash=item3501a1b477:g:41UAAeSwRkVrHvtY&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k0S%2By5Xz1CfokVdXawSsSu1e9f926X6C2DLfHZEYXdrv9geZfV2BPNLICfnZtj4SbbKOUhQ41vtjGyQITMXAT1MMCGX0v5m5PZwXHm86UjQUyRvgNd1Vh5wOXCCOyCpTGT0Fo%2Bu9ki78P7u%2FKm%2BKnS%2BKGkHBNdS4mcVZ6G1yWVDU1aGKnyh0JPXtCBAEQBG0QViNGWSl3FUBOQtWZ8uESErRVi4dmxaGAddfLQzLlkau6lhZDjc6xLLexBkmqsCZHK7m0nLmPIJ2NhBMsLl14huDNsdFF7PYb%2F5a6n3SjUzw%3D%3D",
+   "url": "https://www.ebay.fr/itm/227660641399?_skw=%C3%A9cran+pc&hash=item3501a1b477:g:41UAAeSwRkVrHvtY&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k0S%2By5Xz1CfokVdXawSsSu1e9f926X6C2DLfHZEYXdrv9geZfV2BPNLICfnZtj4SbbKOUhQ41vtjGyQITMXAT1MMCGX0v5m5PZwXHm86UjQUyRvgNd1Vh5wOXCCOyCpTHJixy4s5%2BmG6i%2FPfVZ3h9hjOzF3eKV6GOK0F3RrO2fWFjOlKvyiSXw9tta5TSCusb%2FuXeHJT4jZyQE%2F24z8F5zZw%2BCQ3aSPWfyfBBWR%2BVf5txlOjRSlwKEb7hN1GUNT55YKm8%2Bh2AQSrLuJrELp%2B%2B3IVXprAvMoJ3vSy%2FfTKucwA%3D%3D",
    "posted_at": "2026-12-13T20:12:01+00:00"
   },
   {
@@ -786,6 +786,6 @@
  ],
  "stats": {
   "listings_seen": 1560,
-  "models_with_reference": 67
+  "models_with_reference": 66
  }
 }
