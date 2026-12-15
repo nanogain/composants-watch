@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T14:38:00Z",
+ "generated_at": "2026-12-15T15:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 331,
-   "last_ok": "2026-12-15T14:38:00.668612+00:00"
+   "items": 332,
+   "last_ok": "2026-12-15T15:08:00.631854+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 390,
-   "last_ok": "2026-12-15T14:38:00.668612+00:00"
+   "items": 388,
+   "last_ok": "2026-12-15T15:08:00.631854+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 18,
-   "last_ok": "2026-12-15T14:38:00.668612+00:00"
+   "items": 77,
+   "last_ok": "2026-12-15T15:08:00.631854+00:00"
   }
  },
  "watchlist": [
@@ -184,7 +184,7 @@
    "price_eur": 209.9,
    "shipping_eur": null,
    "effective_eur": 209.9,
-   "median_eur": 299.94,
+   "median_eur": 299.9,
    "discount_pct": 30.0,
    "target_hit": false,
    "suspect": false,
@@ -296,6 +296,23 @@
    "posted_at": "2026-10-21T12:50:15+00:00"
   },
   {
+   "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
+   "model": "RAM:DDR4-8Go-2400",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 26.7,
+   "shipping_eur": 2.78,
+   "effective_eur": 29.48,
+   "median_eur": 37.02,
+   "discount_pct": 20.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · letresup (100,0 %, 138 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
+   "posted_at": "2026-10-03T18:54:25+00:00"
+  },
+  {
    "title": "Tacens Anima APB650 Alimentation PC ATX 650W 80Plus Bronze Ventilateur 12cm",
    "model": "PSU:650W-Bronze",
    "category": "PSU",
@@ -309,25 +326,8 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mAmiOmS6x%2BQJCSV06YcPSMqN7tHmZ8g%2BumDPemhO7F4vSYV8rcGKyQ0QYR9UT3owooffny7qp1hq0yXuv0ntHQdoxhvojg7GkcVezj3xpm6TgZCDs5FA0mEIEBzOuaXL%2Bt4IPyH8QZGatetzyz8DyAi%2Bdwx3QbNTusAYuZacT1na%2FCLwzPUyvgoTEeyBwyTnBXRjuPlmib1Nd8dyvDEbrb4THPjsJJyZFAmhdT%2F9OfyWk3FbKrGdeF9qi62ixd1DUyV8uYxHe%2FSLHaqg2jGzaFwMda3vnXZukq7M4O3lPm3w%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mAmiOmS6x%2BQJCSV06YcPSMqN7tHmZ8g%2BumDPemhO7F4vSYV8rcGKyQ0QYR9UT3owooffny7qp1hq0yXuv0ntHQdoxhvojg7GkcVezj3xpm6TgZCDs5FA0mEIEBzOuaXL%2BwOl58pG8sN5hN3dopyVxah0qXtaCmlg19SE8jumMI6J8b72YuNSmNdpKWMO0FC8US9a%2FUTMokKXD--jPVeNYoY%2Bv9hQ2pVuwXh8rtUdx4znDm2bYOaVKEXK1ahRgT7lmB7RuB4JUbj%2F3xxstUi28tytYpSm7qb0jynPfnEuBkdw%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
-  },
-  {
-   "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
-   "model": "RAM:DDR4-8Go-2400",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 26.7,
-   "shipping_eur": 2.78,
-   "effective_eur": 29.48,
-   "median_eur": 36.94,
-   "discount_pct": 20.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 138 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
-   "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
@@ -400,11 +400,39 @@
  ],
  "unclassified": [
   {
-   "title": "Disque SSD 128 Go démonté pour Apple MacBook Air 13\" et MacBook Pro Rétina 13\"",
-   "price_raw": "37.50 EUR",
+   "title": "PC Portable 16\" Apple Macbook Pro - Liquid Retina XDR M5 Pro CPU 18 coeurs / GPU 20 coeurs, 48 Go RAM, SSD 1 To",
+   "price_raw": "3 399€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/apple-macbook-pro-16-liquid-retina-xdr-m5-pro-cpu-18-coeurs-gpu-20-coeurs-48-go-ram-ssd-1-to-argent-3486608?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=apple-macbook-pro-16-liquid-retina-xdr-m5-pro-cpu-18-coeurs-gpu-20-coeurs-48-go-ram-ssd-1-to-argent-3486608",
+   "posted_at": "2026-12-15T14:50:50+00:00"
+  },
+  {
+   "title": "Processeur I7-9700 3,00ghz Max 4,7ghz. avec ventilateur",
+   "price_raw": "94.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801045887413?_skw=ssd&hash=itemba820e39b5:g:TrcAAeSwNz5rIU3j",
-   "posted_at": "2026-12-15T14:25:32+00:00"
+   "url": "https://www.ebay.fr/itm/227663259460?_skw=processeur&hash=item3501c9a744:g:7iMAAeSwN~FrIVFy",
+   "posted_at": "2026-12-15T14:45:17+00:00"
+  },
+  {
+   "title": "Samsung kit 16 Go (2x8 Go) DDR4-2666 SO-DIMM RAM M471A1K43CB1-CTD PC portable",
+   "price_raw": "69.95 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287799958907?_skw=ddr4&hash=item430236dd7b:g:MnkAAeSw9LhrIVKq",
+   "posted_at": "2026-12-15T14:36:44+00:00"
+  },
+  {
+   "title": "Samsung 8 Go DDR4-2666 SO-DIMM RAM M471A1K43CB1-CTD mémoire PC portable",
+   "price_raw": "37.95 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287799958765?_skw=ddr4&hash=item430236dced:g:U1wAAeSwOBRrIVKJ",
+   "posted_at": "2026-12-15T14:36:40+00:00"
+  },
+  {
+   "title": "Ecran PC Xiaomi Mi Gaming Moniteur G27i 27\" Noir - Neuf",
+   "price_raw": "175.53 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801045920569?_skw=%C3%A9cran+pc&hash=itemba820ebb39:g:9~oAAeSwpi5rIVBQ",
+   "posted_at": "2026-12-15T14:35:57+00:00"
   },
   {
    "title": "Chargeur USB-C UGREEN Zapix 65 W - GaN II, AVS/PPS, câble 1 m inclus, compatible MacBook, iPhone, Galaxy, Pixel (vendeur tiers)",
@@ -435,13 +463,6 @@
    "posted_at": "2026-12-15T13:42:46+00:00"
   },
   {
-   "title": "SK hynix 8 Go DDR4 SDRAM SO-DIMM 260 broches PC4-2666V HMA81GS6JJR8N-VK",
-   "price_raw": "31.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138009932908?_skw=ddr4&hash=item202208746c:g:0EEAAeSwcJ5rIUU4",
-   "posted_at": "2026-12-15T13:52:40+00:00"
-  },
-  {
    "title": "LOGITECH MX KEYS S – CLAVIER SANS FIL RÉTROÉCLAIRÉ PALE GREY",
    "price_raw": "39.00 EUR",
    "source": "ebay",
@@ -461,13 +482,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147730587141?_skw=carte+graphique&hash=item22656dde05:g:j5EAAeSw8XZrIT2B",
    "posted_at": "2026-12-15T13:20:50+00:00"
-  },
-  {
-   "title": "Corsair Vengeance RGB DDR5 - 48 Go (2 x 24 Go) - 5200 MT/s C38 - Intel XMP 3.0 -",
-   "price_raw": "995.87 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/335608495631?_skw=ddr5&hash=item4e23d33e0f:g:Lu0AAeSw8OxrITYR",
-   "posted_at": "2024-10-07T20:12:08+00:00"
   },
   {
    "title": "Écran PC Incurvé Samsung ViewFinity SA650 LS34A650UBUXEN 34\" UWQHD - 3440 x",
@@ -522,14 +536,14 @@
    "title": "Processeur Intel Pentium G870 SR057 3,10 GHz 2 cœurs LGA1155 3 Mo Intel HD",
    "price_raw": "9.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257899248688?_skw=processeur&hash=item3c0bfe3c30:g:K9IAAOSwPHRic~4Q",
+   "url": "https://www.ebay.fr/itm/257899248688?_skw=processeur&hash=item3c0bfe3c30:g:K9IAAOSwPHRic~4Q&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mrxS0TzWenlHxC3rwDUpQ2PoYjQKd5%2BpFMI4a%2FwzpEaefVUSSzSa2mASQ8oPRYi%2Bkn35tZsx8pd5XyRefZGJ3BUnjjwbOele8bUQ%2Bobife6KZF188SL%2BXmJTwQBorGknTjHEL1GFaeFzBXtACnZEz7ohgmHsQGG0oqoeZJwqElNyIeEDWBfcqOSBiM3VlRNRP6FxA%2F8E83SFaynypu1Zu4T6cqdnQtXkUjcmNd7CHXhsR8wYHwGbZD8HLW%2FyOfU1RcFEDXCXa49RbQnVWdMwFQ",
    "posted_at": "2026-12-15T12:38:59+00:00"
   },
   {
    "title": "Processeur AMD Phenom X3 8400 HD8400WCJ3BGD 2,1 GHz 3 cœurs Socket AM2+",
    "price_raw": "19.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287799837864?_skw=processeur&hash=item43023504a8:g:EAgAAOSwWJZnOzLB&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lgS3wAvXYpMjNIj%2FWlMtHn0TpO8phseDSCO%2BtZGLYkVEIbfaQHrtxxMGel1Sd2XDomgIJhMqA4mXvZO800AaP4X2hI5nCIdV6MnR5jWF0fbc%2FiWoVipMlDqBdWR06tl9ShI170xDa%2B6WcpT5p9gq%2Bc3Rqr6O7zB60%2FPyov%2BJk8jJ5NAeMHEZaLeILFSCvGzTK%2F4AdWWHYNxZWLE7d6QhD%2BeSF37CWXQCDeOC%2BTbIoIbH3JmPzqfa7YAVJXhb%2BG%2Btre4%2BmpyJnlVc3NkbRgTy7Q6kk%2FhVBq4GHGwZ%2FmIg831Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/287799837864?_skw=processeur&hash=item43023504a8:g:EAgAAOSwWJZnOzLB&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lgS3wAvXYpMjNIj%2FWlMtHn0TpO8phseDSCO%2BtZGLYkVEIbfaQHrtxxMGel1Sd2XDomgIJhMqA4mXvZO800AaP4X2hI5nCIdV6MnR5jWF0fbc%2FiWoVipMlDqBdWR06tl9RpfhpPU%2B%2FPakD9HZ%2Bn%2FhgBoqE%2BbMhvfeO%2B8Ji0DASYI2WcDhbRL%2Fjh0I4aTnabNObGu8tgZXTMlaRlwK%2BKrNpAnfYQm22AHm7%2BpJvGPvAaUv%2B8OxOlxB2rx%2BdPzArX9%2FCnfRrCRDoquVeYmkl4bua22GgcKNF%2BBpqMGCw6jC5NnQ%3D%3D",
    "posted_at": "2026-12-15T12:38:56+00:00"
   },
   {
@@ -610,25 +624,11 @@
    "posted_at": "2026-12-15T10:14:45+00:00"
   },
   {
-   "title": "Écran PC Lenovo ThinkVision T32p-20 61F2GAT2EU 32\" UHD - 3840 x 2160 - Noir -",
-   "price_raw": "390.89 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801045102502?_skw=%C3%A9cran+pc&hash=itemba82023fa6:g:knYAAeSwgyFrIRM6",
-   "posted_at": "2026-12-15T10:15:19+00:00"
-  },
-  {
    "title": "NEUF - ROCCAT Clavier Vulcan 2 Mini Noir Lumineux RGB - DESTOCKAGE",
    "price_raw": "149.00 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198869959266?_skw=clavier&hash=item2e4d92c262:g:JLEAAOSw~DRkgDoi",
    "posted_at": "2026-12-15T10:28:25+00:00"
-  },
-  {
-   "title": "NEUF ROCCAT Clavier Vulcan 2 Mécanique Titan II Tactile Switches BLANC DESTOCKAG",
-   "price_raw": "149.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287799637390?_skw=clavier&hash=item430231f58e:g:aOIAAOSwYQ1oGhEI",
-   "posted_at": "2026-12-15T10:20:08+00:00"
   },
   {
    "title": "Tablette IPad air 2026 M4 128Gb",
@@ -673,18 +673,18 @@
    "posted_at": "2026-08-26T18:58:14+00:00"
   },
   {
+   "title": "Asus Carte mère Intel Core I3-3217U - 4Go RAM pour PC Portable X550CC testée ok",
+   "price_raw": "40.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206703177592?_skw=carte+m%C3%A8re&hash=item3020782f78:g:3wEAAeSwpj5q-cMY&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mRy7ySprRCyRapQ4b5Pqg4AsN41WWy0rZLTxW8BYHaeJzDDhSD8%2F7ZhayBjuHIpAUS0nAEMXMLdIgeV8OU6cd%2F2BvAOyp9cqtFyrYxkjA9pMKBqSo2PR5t92wmt7JP1%2FDa3PNvWmvJPTVflxde6wGBxwvROlRLUYzOKRpa93OMg0HB5QVwNi7TDnebBip5w%2FmYGuS8zRzjDzmMliVcF9akePGIjczuHHsEW2oVAotYLhN%2BzKEwdYNbTJBQ%2BAtUhnCLD3149usL4X17VZZTwOvCJ3T3lp6X7oIRED5KQ7Cxag%3D%3D",
+   "posted_at": "2026-11-15T14:36:09+00:00"
+  },
+  {
    "title": "Kingston Fury™ Beast DDR5 - 16 Go (1 x 16 Go) - 5200 MT/s C40 - Intel XMP 3.0 -",
    "price_raw": "398.74 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/335586734014?_skw=ddr5&hash=item4e22872fbe:g:X2cAAeSw2L5rITZX",
    "posted_at": "2024-09-23T18:43:04+00:00"
-  },
-  {
-   "title": "Boîtier PC mid-tour « aquarium » HYXN H3 Standard, noir (Défaut, Description)",
-   "price_raw": "75.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820110575253?_skw=boitier+pc&hash=itembef2664695:g:RbcAAeSwspRqorAJ",
-   "posted_at": "2026-09-10T13:27:00+00:00"
   },
   {
    "title": "KENSINGTON - Clavier Filaire Azerty Ultra Plat Advance Fit",
@@ -732,15 +732,8 @@
    "title": "Mars Gaming MC-CORE Boîtier PC Blanc Tour Micro-ATX Verre Trempé RGB Face Avant",
    "price_raw": "31.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307334513047?_skw=boitier+pc&hash=item478e908197:g:1DsAAeSwzkZq-C6p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kNltcp2aFwe79ibh2XrOloAAWZTBWk5Y%2Bzk5EfiqHFflg0g75dR2Y%2FU7bs13873eOHy2s0uLP2BwT9%2FMkafyWfnTyTq6HOf0KK1lAMeKKn2KwIUVZaacosar8bllt0u8SGXwCCgXWqhzJwBKDe6qTLpiJmUV1hD339njru--46wS8xhoyC65xq7FosBUvRUiCQsXGMulpnvIfmYNMM8TMrmdrEAydirdL7DuRI%2FNMeo26OXoi5XLkEjriat1AQNT1U57cSVnBa%2FsXgjXoZ6qt8%2BZSuWZTp4dHu4Ut9U%2B5rqA%3D%3D",
+   "url": "https://www.ebay.fr/itm/307334513047?_skw=boitier+pc&hash=item478e908197:g:1DsAAeSwzkZq-C6p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kNltcp2aFwe79ibh2XrOloAAWZTBWk5Y%2Bzk5EfiqHFflg0g75dR2Y%2FU7bs13873eOHy2s0uLP2BwT9%2FMkafyWfnTyTq6HOf0KK1lAMeKKn2KwIUVZaacosar8bllt0u8RUQ1II5pDzaQUL3ojs1hlW1qsh9FhezwsDKJoAOOvWVZkF%2BzdAwfS9i8hP84HsRMghZmKoysoRIeg6OdXVf9HKyW6FroLa4YqrDVEr%2FakZ7EjDFFnIVBA3EYXNPYE6Idc3RkTuCxXn1v9baByn8teu6v98U6b2DEiP3wNcn14WVQ%3D%3D",
    "posted_at": "2026-12-14T11:06:38+00:00"
-  },
-  {
-   "title": "Carte Graphique NVIDIA GTX 1050 2Go Low Profile (LP) - Origine HP - Rare / Sans ",
-   "price_raw": "59.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327508379709?_skw=carte+graphique&hash=item4c4105483d:g:GUMAAeSwrddrIE0M",
-   "posted_at": "2026-12-14T20:12:05+00:00"
   },
   {
    "title": "Sélection de liseuses Amazon Kindle en promotion",
@@ -748,10 +741,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/selection-de-liseuses-amazon-kindle-en-promotion-3486006?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=selection-de-liseuses-amazon-kindle-en-promotion-3486006",
    "posted_at": "2026-12-14T19:38:15+00:00"
+  },
+  {
+   "title": "Liseuse Amazon Kindle Paperwhite - 16 Go, version 2026, Graphite",
+   "price_raw": "174,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/liseuse-amazon-kindle-paperwhite-16-go-version-2026-graphite-3486007?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=liseuse-amazon-kindle-paperwhite-16-go-version-2026-graphite-3486007",
+   "posted_at": "2026-12-14T19:35:50+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1572,
+  "listings_seen": 1578,
   "models_with_reference": 67
  }
 }
