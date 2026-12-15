@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T04:08:00Z",
+ "generated_at": "2026-12-15T04:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 340,
-   "last_ok": "2026-12-15T04:08:00.686606+00:00"
+   "last_ok": "2026-12-15T04:38:00.666351+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 366,
-   "last_ok": "2026-12-15T04:08:00.686606+00:00"
+   "items": 373,
+   "last_ok": "2026-12-15T04:38:00.666351+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-15T04:08:00.686606+00:00"
+   "items": 12,
+   "last_ok": "2026-12-15T04:38:00.666351+00:00"
   }
  },
  "watchlist": [
@@ -343,7 +343,7 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mAmiOmS6x%2BQJCSV06YcPSMqN7tHmZ8g%2BumDPemhO7F4vSYV8rcGKyQ0QYR9UT3owooffny7qp1hq0yXuv0ntHQdoxhvojg7GkcVezj3xpm6TgZCDs5FA0mEIEBzOuaXL8T0Sd9jUPSvKW%2BF12p1avqbxfQHFr3PfHa4cRmbrlSoPh%2BNy0xIhuoj1%2FWn1QYn4m7WvjJG0vI%2FQ7OtE6j8DybV0iaJuUPdQiEGauHshYzGVeSEpDJ1M3RBhaglhpmn36mmGUIq%2B4TcYwXKwRb%2B2IoK7N1R%2Fh1pPrPIbQKYWuMdQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mAmiOmS6x%2BQJCSV06YcPSMqN7tHmZ8g%2BumDPemhO7F4vSYV8rcGKyQ0QYR9UT3owooffny7qp1hq0yXuv0ntHQdoxhvojg7GkcVezj3xpm6TgZCDs5FA0mEIEBzOuaXL%2FC4ZIgVjvev%2Bg513sKSS%2BWoYL85wwMpcRMVWSgGG0tglPJYpc48RZ1O97rdDXgEp0WkXd0xL41ZUa%2BbPL3tSqpTI5qtWTt8hjiODCJejdndNNpbWiY%2FhcYHN4SXfd32qnIq9i8pKemxFUi7cJ3gY5OrTNHf4tqUWzcOEvbfvpDdw%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
   },
   {
@@ -375,7 +375,7 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 634 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -434,8 +434,29 @@
  ],
  "unclassified": [
   {
+   "title": "Kingston Fury™ Beast DDR5 - 16 Go (1 x 16 Go) - 5200 MT/s C40 - Intel XMP 3.0 -",
+   "price_raw": "398.74 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/335586734014?_skw=ddr5&hash=item4e22872fbe:g:WGcAAeSwPYprICin",
+   "posted_at": "2024-09-23T18:43:04+00:00"
+  },
+  {
+   "title": "Boîtier PC mid-tour « aquarium » HYXN H3 Standard, noir (Défaut, Description)",
+   "price_raw": "75.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820110575253?_skw=boitier+pc&hash=itembef2664695:g:RbcAAeSwspRqorAJ",
+   "posted_at": "2026-09-10T13:27:00+00:00"
+  },
+  {
+   "title": "KENSINGTON - Clavier Filaire Azerty Ultra Plat Advance Fit",
+   "price_raw": "34.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/376269393115?_skw=clavier&hash=item579b674cdb:g:zQ4AAeSwBgRoLddN",
+   "posted_at": "2025-05-22T08:40:34+00:00"
+  },
+  {
    "title": "RAM PC Portable Samsung 8 Go DDR4 2666 MHz SO-DIMM (M471A1K43CB1-CTD)",
-   "price_raw": "28.00 EUR",
+   "price_raw": "30.00 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/307335682252?_skw=ddr4&hash=item478ea258cc:g:PM4AAeSwWTZrILJq",
    "posted_at": "2026-12-15T03:28:06+00:00"
@@ -493,7 +514,7 @@
    "title": "Mars Gaming MC-CORE Boîtier PC Blanc Tour Micro-ATX Verre Trempé RGB Face Avant",
    "price_raw": "31.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307334513047?_skw=boitier+pc&hash=item478e908197:g:1DsAAeSwzkZq-C6p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kNltcp2aFwe79ibh2XrOlouRoZa58prgEugIjLyQnZJxUUlQDxheaeri7wngwEbSBeEpIJs4vXVqGY3Ky8%2B8J5e8XdYlDEOFq70QEIBLiKmJLyBE%2FjCUdlz%2B6fIYC%2ByVN2FduGXP1AQrDl1NY9Z2LSOBg1ZR8mXdWZlUk%2FgwAkb5JwIlTm5C7TUwvkVewMM4DrgcCRh6HizdkjyX3gYzRIuLndEIvbkD4%2FDUjmHZo7RWZvDeE8ayJPJieWEWufiQL8WIiBae%2BVeOjcn58q03SRRGdFaUx1ejKTALb4MRwtbw%3D%3D",
+   "url": "https://www.ebay.fr/itm/307334513047?_skw=boitier+pc&hash=item478e908197:g:1DsAAeSwzkZq-C6p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kNltcp2aFwe79ibh2XrOlouRoZa58prgEugIjLyQnZJxUUlQDxheaeri7wngwEbSBeEpIJs4vXVqGY3Ky8%2B8J5e8XdYlDEOFq70QEIBLiKmJLyBE%2FjCUdlz%2B6fIYC%2ByVMeb54VXOn3F1Poc2IRwhHi4%2B10DnGLHcZla2hQ%2FQL9Rv4%2FntYZNGKHco%2FJkKWzwJIfcnPvGyEZ47tklrRmMq3KhhNH3Wro5JWES9geyRJT8x21QQ2urOLfCzRM%2B049M2nzksmVdLb%2FUU4FKeACeh53gP4xL4W4OXn5y5vF%2BG%2FLvA%3D%3D",
    "posted_at": "2026-12-14T11:06:38+00:00"
   },
   {
@@ -721,6 +742,13 @@
    "posted_at": "2026-12-14T05:13:56+00:00"
   },
   {
+   "title": "DELL gx1 motherboard 512Mb RAM Pc133 Pentium III Slot 1 Riser card Pci/ISA",
+   "price_raw": "65.18 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801011106192?_skw=carte+m%C3%A8re&hash=itemba7ffb8190:g:ybMAAeSwr7ZrFYN2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lwbNADkoBLP8QQkd7FQtBdPpU6GHPqhZ1NTo3NzzpEbca%2FS7wM8EeK4D8Ay0qCixrNDbepZksdmT0WdYHzMT5pUyYUf1RH5uyVK92tpyq3OXyYGbRiU937F%2BqSBdKb%2BZHzXK55vCerT%2FcvJ6NNu6dgm5qw7Azu1Ey%2BZQaAewcJL4H%2Ba6ZVPsyY6B3Yc1rc1PX%2BZrKaMSKiJihKbw5PuXxp8btWM2nV89GTMozZ1oZ5MM08boNhjHLtWSGVko1GBSi8%2FL%2Fvd%2FY6o%2BlrYfNMdFWF7wetmLC4lkBgN2VeButSug%3D%3D",
+   "posted_at": "2026-12-06T15:54:59+00:00"
+  },
+  {
    "title": "iiyama G-MASTER GB2471HSU-W1 écran plat de PC 60,5 cm (23.8\") 1920 x 1080 pixels",
    "price_raw": "153.00 EUR",
    "source": "ebay",
@@ -731,7 +759,7 @@
    "title": "Ecran Tactile Portable Gaming 15,6\" 1920x1080p Extension PC Smartphone Xbox PS5",
    "price_raw": "189.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227660641399?_skw=%C3%A9cran+pc&hash=item3501a1b477:g:41UAAeSwRkVrHvtY&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k0S%2By5Xz1CfokVdXawSsSu1e9f926X6C2DLfHZEYXdrv9geZfV2BPNLICfnZtj4SbbKOUhQ41vtjGyQITMXAT1MMCGX0v5m5PZwXHm86UjQUyRvgNd1Vh5wOXCCOyCpTEvBSoEyl7a8121kQFv3c6MnzOGYygMGMJlFGeUlEUlBMVtUA0L97dhrQaLilekpwv%2FkG1dr5eGnYm92SnwDQwLWhDs8xxDMfsuQrp7XMKzWwqhCYIG2iiN3s6eQXKsAH00%2BdaHW0HDOh%2FBns7ZAd6KmrvisDJTeJkUEJtAlyOOLQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/227660641399?_skw=%C3%A9cran+pc&hash=item3501a1b477:g:41UAAeSwRkVrHvtY&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k0S%2By5Xz1CfokVdXawSsSu1e9f926X6C2DLfHZEYXdrv9geZfV2BPNLICfnZtj4SbbKOUhQ41vtjGyQITMXAT1MMCGX0v5m5PZwXHm86UjQUyRvgNd1Vh5wOXCCOyCpTER7GBZZLYE59YUJIyt9%2BiUMmonaPbNmXss9BVaU01MhRz%2BGPaBrwuP%2Btl%2Bw%2BLYYxRg6TIVTElV3q24LkwGI2u7HfuaQ5jSLBJrvL9HVWcIec8NpvCQL3vWFoOUCk8ZOirwQelbm8Vzc46uwEIZoRr7CjxwT5L4%2FrrhIzNGmnoj5g%3D%3D",
    "posted_at": "2026-12-13T20:12:01+00:00"
   },
   {
@@ -754,38 +782,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-externe-portable-lenovo-ps6s-2-to-vendeur-tiers-darty-3485154?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ssd-externe-portable-lenovo-ps6s-2-to-vendeur-tiers-darty-3485154",
    "posted_at": "2026-12-13T16:43:19+00:00"
-  },
-  {
-   "title": "SSD Externe Netac - 2To, USB 3.2 (Vendeur tiers)",
-   "price_raw": "195,69€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/netac-ssd-externe-2to-usb-32-3485124?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=netac-ssd-externe-2to-usb-32-3485124",
-   "posted_at": "2026-12-13T15:40:45+00:00"
-  },
-  {
-   "title": "Batterie Externe EcoFlow Rapid Pro X - 27650mAh, 99.54Wh, 300W, Câble 140W Rétractable, Écran LCD",
-   "price_raw": "159,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/batterie-externe-300-w-ecoflow-rapid-pro-x-27-650-mah-ecran-lcd-app-format-avion-3485110?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=batterie-externe-300-w-ecoflow-rapid-pro-x-27-650-mah-ecran-lcd-app-format-avion-3485110",
-   "posted_at": "2026-12-13T15:25:22+00:00"
-  },
-  {
-   "title": "Écouteurs Intra-Auriculaires Lenovo Yoga TW ST - Bluetooth 5.0, IPX4, Commandes Tactiles",
-   "price_raw": "28,49€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecouteurs-intra-auriculaires-lenovo-yoga-tw-st-bluetooth-50-ipx4-commandes-tactiles-3485107?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ecouteurs-intra-auriculaires-lenovo-yoga-tw-st-bluetooth-50-ipx4-commandes-tactiles-3485107",
-   "posted_at": "2026-12-13T15:19:53+00:00"
-  },
-  {
-   "title": "Souris Silencieuse Bluetooth Lenovo Yoga Gris Lune - Multi-Appareils 3 PC, 4000 DPI",
-   "price_raw": "26€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-silencieuse-bluetooth-lenovo-yoga-gris-lune-multi-appareils-3-pc-4000-dpi-3485104?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-silencieuse-bluetooth-lenovo-yoga-gris-lune-multi-appareils-3-pc-4000-dpi-3485104",
-   "posted_at": "2026-12-13T15:17:04+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1551,
+  "listings_seen": 1556,
   "models_with_reference": 69
  }
 }
