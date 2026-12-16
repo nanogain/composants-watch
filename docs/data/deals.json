@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T06:08:00Z",
+ "generated_at": "2026-12-16T06:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 338,
-   "last_ok": "2026-12-16T06:08:00.626874+00:00"
+   "last_ok": "2026-12-16T06:38:00.675915+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 372,
-   "last_ok": "2026-12-16T06:08:00.626874+00:00"
+   "items": 369,
+   "last_ok": "2026-12-16T06:38:00.675915+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 75,
-   "last_ok": "2026-12-16T06:08:00.626874+00:00"
+   "items": 77,
+   "last_ok": "2026-12-16T06:38:00.675915+00:00"
   }
  },
  "watchlist": [
@@ -54,7 +54,7 @@
    "suspect": false,
    "merchant": "LDLC",
    "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-pc-acer-nitro-vg272u-w2-27-qhd-ips-240-hz-05-ms-3486455?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ecran-pc-acer-nitro-vg272u-w2-27-qhd-ips-240-hz-05-ms-3486455",
+   "url": "https://www.dealabs.com/bons-plans/ecran-pc-acer-nitro-vg272u-w2-27-qhd-ips-240-hz-05-ms-3486455?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-pc-acer-nitro-vg272u-w2-27-qhd-ips-240-hz-05-ms-3486455",
    "posted_at": "2026-12-15T11:19:58+00:00"
   },
   {
@@ -92,21 +92,21 @@
    "posted_at": "2026-12-16T02:07:33+00:00"
   },
   {
-   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 57.9,
-   "shipping_eur": 4.99,
-   "effective_eur": 62.89,
-   "median_eur": 128.24,
-   "discount_pct": 51.0,
+   "title": "Crucial MX200 250 Go SSD interne 2,5\" SATA III CT250MX200SSD1",
+   "model": "SSD:SATA-250Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 21.66,
+   "shipping_eur": 2.78,
+   "effective_eur": 24.44,
+   "median_eur": 43.0,
+   "discount_pct": 43.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
+   "merchant": "eBay · unrulyjah (100,0 %, 67 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JeakJ0ODWzW3PAG9tkQHWmUJQKIexQms9X76bwzeHHR6%2BOAiHRVC%2BVkQxcVfqdQozbllpS9KxGyXMtxShwtwbwilyjgMeYbgP9TiuYGpACm8KVsljR2zD%2BNe9M7RPZ2IL7SACQCMIO7GrzbphMh0jh5",
-   "posted_at": "2026-11-30T23:02:32+00:00"
+   "url": "https://www.ebay.fr/itm/267872515527?_skw=ssd&hash=item3e5e7235c7:g:FQIAAeSweddrICVe",
+   "posted_at": "2026-12-14T17:21:34+00:00"
   },
   {
    "title": "Mémoire RAM Lexar DDR5 16Go (1x16Go) UDIMM 5600MHz CL46 (Vendeur Tiers)",
@@ -296,23 +296,6 @@
    "posted_at": "2026-11-23T23:43:58+00:00"
   },
   {
-   "title": "SSD 512gb SK hynix 2.5\" sata 3",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 44.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 44.0,
-   "median_eur": 57.24,
-   "discount_pct": 23.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · go35700 (100,0 %, 90 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
-   "posted_at": "2026-11-26T18:40:22+00:00"
-  },
-  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -343,7 +326,7 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf9mjnqAWK4%2BzhsZ7rDEdiUmOFWKvVZaf9siYaUMsc4XTOz9CsIbTRrFLNJ9l%2FM4f%2BH4wEIDCouv9uVu3RZvIyjA9PzSKCsO0B0vKpYnH7HeADUY3gzlguZ352cfnccue%2BeDvjbJwXhBRbUKtsfU%2BkIjWNVsOaC8eFWPH1xoEfEPcg%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf849TMF0%2FyIgyyfDKDBniW3GqAJZpN%2FLuU%2FP40wSCKxvpsa%2FMoQ7%2FBBkfxovuj8etvb93t1jyKW%2FSUGF1D8zVU45NNsDQ34igrf3ywEJYsloTLJdaDYIpKe58OD%2BicYd4YNX6w5oS69%2FwZAkZ0XQG8bGXBMwiSg4TEjVdymfRoiyQ%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
   },
   {
@@ -399,6 +382,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Souris sans fil Logitech G502 X Lightspeed - pour PC ou Mac, Noir (Via 15€ d'ODR)",
+   "price_raw": "64,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/souris-gaming-sans-fil-logitech-g502-x-lightspeed-pour-pc-ou-mac-noir-via-15e-dodr-3486930?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-gaming-sans-fil-logitech-g502-x-lightspeed-pour-pc-ou-mac-noir-via-15e-dodr-3486930",
+   "posted_at": "2026-12-16T00:45:05+00:00"
+  },
   {
    "title": "PC fixe CSL Sprint 5642 : Ryzen 5 5500, RTX 5060, 16 Go, SSD 500 Go (sans Windows)",
    "price_raw": "1 079€",
@@ -480,15 +470,8 @@
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvl9usoNoUQ2HroPfnZxrKqNtcB3cD6dD9I0wjSpPuGCh5vCJggt3QnpBexCzDUNW3C%2FKpkYGR6AZqNpLttefWzAtionv%2BbYrkY18TFaWqgjOK7Xk4I5lGqkb8Sm1U7Kj90YIDZ19Oo%2B7%2Fe1KtC%2FS5%2Bzr3J%2BhX%2BhUNDJXbl36PT1rw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvm4jo4JCZy5veYWUPU0%2FicobFh%2BYndjA6NuX4sW9xiYtOvFoR60oQtzW3J9QFvKex50jRk2umxJu4LXoXULYRfTdaAzvBESjRwCt1hT6Orevh7hALKTR0cybcb8oEHMpWJqDaKlWXr9XEpB9K72TzK8%2BYuW8U6AqHRGsJf26t%2BhrQ%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
-  },
-  {
-   "title": "Alienware AW510K Clavier gaming mécanique RGB profil bas Cherry MX – Neuf",
-   "price_raw": "99.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840223596756?_skw=clavier&hash=itemc3a13aa0d4:g:Jb4AAeSwFuprIXRC",
-   "posted_at": "2026-12-15T17:09:23+00:00"
   },
   {
    "title": "SSD Externe Sandisk Extreme - 1 To, 2000Mo/s en lecture, 1700Mo/s en écriture",
@@ -510,6 +493,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267873313547?_skw=%C3%A9cran+pc&hash=item3e5e7e630b:g:ZJYAAeSwPLtrIWZv",
    "posted_at": "2026-12-15T16:12:34+00:00"
+  },
+  {
+   "title": " Apple - clavier bluetooth Magic keyboard - MLA22F/A - neuf",
+   "price_raw": "59.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY",
+   "posted_at": "2026-12-15T16:30:44+00:00"
   },
   {
    "title": "SSD Externe Lexar SL300 - USB-C, 512 Go",
@@ -540,6 +530,13 @@
    "posted_at": "2026-12-15T15:38:24+00:00"
   },
   {
+   "title": "Lot de 2 x Msi Z87-g45 Gaming Carte Mère Intel ATX Socket 1150  (dont 1 HS)",
+   "price_raw": "21.45 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267873301104?_skw=carte+m%C3%A8re&hash=item3e5e7e3270:g:sxYAAeSwc6drIWIh",
+   "posted_at": "2026-12-15T15:58:43+00:00"
+  },
+  {
    "title": "Tablette 12,1\" Poco Pad M1 - 8 Go RAM, 256 Go, 2,5K 120 Hz, Snapdragon 7s Gen 4, 12000 mAh (Version Globale)",
    "price_raw": "223,93€",
    "source": "dealabs",
@@ -552,6 +549,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tablette-87-samsung-galaxy-tab-a11-wifi-4-go-ram-64-go-5100-mah-3486620?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-87-samsung-galaxy-tab-a11-wifi-4-go-ram-64-go-5100-mah-3486620",
    "posted_at": "2026-12-15T15:08:59+00:00"
+  },
+  {
+   "title": "Moniteur PC 15\" Viewsonic CRT VGA rétrogaming vintage informatique",
+   "price_raw": "79.18 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198870411634?_skw=%C3%A9cran+pc&hash=item2e4d99a972:g:N1AAAeSwdhJqvi8c",
+   "posted_at": "2026-12-15T15:07:14+00:00"
   },
   {
    "title": "PC Portable 16\" Apple Macbook Pro - Liquid Retina XDR M5 Pro CPU 18 coeurs / GPU 20 coeurs, 48 Go RAM, SSD 1 To",
@@ -603,13 +607,6 @@
    "posted_at": "2026-12-15T13:36:30+00:00"
   },
   {
-   "title": "Carte Graphique Pro NVIDIA RTX A2000 6 Go GDDR6 ECC - 4x Mini DisplayPort",
-   "price_raw": "315.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147730587141?_skw=carte+graphique&hash=item22656dde05:g:j5EAAeSw8XZrIT2B",
-   "posted_at": "2026-12-15T13:20:50+00:00"
-  },
-  {
    "title": "Écran PC Incurvé Samsung ViewFinity SA650 LS34A650UBUXEN 34\" UWQHD - 3440 x",
    "price_raw": "353.68 EUR",
    "source": "ebay",
@@ -620,14 +617,14 @@
    "title": "Processeur Intel Pentium G870 SR057 3,10 GHz 2 cœurs LGA1155 3 Mo Intel HD",
    "price_raw": "9.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257899248688?_skw=processeur&hash=item3c0bfe3c30:g:K9IAAOSwPHRic~4Q&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKZdL9rcLpUT9naZa4HqYugZXO3286cjNExMcSjmudAiCEzPYzDy9tPwYLXR5qfJ9JAOmwhzdHh5nRcu55NST%2BAQ0D1dhTEvqUJVpQRrH%2FBRJLb1FrKGnuLwRQhiN7YS1ZVo%2FTL13uN2piKyzLXNU2iYNZIxU1oh8P%2BRv6B1zBOjOYM707ZUHRrccsNsrcpeBJ%2FGaKbylpSeFDCumQ6Kszwo6Ky0mcyeFPNR4x3kFgJzYj5Elp5e9jhPa3xQW5CKJ8DLTiN%2BaxFLVoDMYoFIY4S",
+   "url": "https://www.ebay.fr/itm/257899248688?_skw=processeur&hash=item3c0bfe3c30:g:K9IAAOSwPHRic~4Q&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKZdL9rcLpUT9naZa4HqYugZXO3286cjNExMcSjmudAiCEzPYzDy9tPwYLXR5qfJ9JAOmwhzdHh5nRcu55NST%2BAQ0D1dhTEvqUJVpQRrH%2FBRJLb1FrKGnuLwRQhiN7YS1bx9NjJUEXkCyFsZBVy1Fz0rEsEWNKh5JLAZBOARWdTDu9CUTArFgurvz5tukC4mJ51slffjQR5rNA9VvRKxAY4%2B7%2FhOYtpZDh3X0KDN9hIQM4agk6lriDS2Os1NJSLyayHjEIXPsCt4yRnULFRf9nL",
    "posted_at": "2026-12-15T12:38:59+00:00"
   },
   {
    "title": "Processeur AMD Phenom X3 8400 HD8400WCJ3BGD 2,1 GHz 3 cœurs Socket AM2+",
    "price_raw": "19.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287799837864?_skw=processeur&hash=item43023504a8:g:EAgAAOSwWJZnOzLB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKZJCCNJrsPTCFV5gAkxU36y0o%2FOSA5HHVe9Mq58hHbNNcmTvgveZ0O3FhpX6lcjtJxLxCcqly9%2BmpnbtIa0EWrsU3r%2B6keq9T1aRDHeLpa2tMERUwINht5bhH2zlyYIuwmBwPIzj%2B7tIjnKMwg%2FbfFQXsrEFcPdI9RCnuDa36Iv%2Fp3M%2BOx6IaqFmzv5SbnhQ9eUHW6%2B0L3m9yv%2BWH3oSSht1cziT98YOo8IwDYo%2Bx%2FKolCTIq0uckGfQjsPWKCyp8Qq7dB6Awf5kDhY6%2FSH77WCIaTvAL%2BwzDWk34Sl7tkzQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287799837864?_skw=processeur&hash=item43023504a8:g:EAgAAOSwWJZnOzLB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKZJCCNJrsPTCFV5gAkxU36y0o%2FOSA5HHVe9Mq58hHbNNcmTvgveZ0O3FhpX6lcjtJxLxCcqly9%2BmpnbtIa0EWrsU3r%2B6keq9T1aRDHeLpa2tMERUwINht5bhH2zlyYIuyzEvjUFRcUJjYT7ghggHPysgNHYvz4NmCdfWgDvdg5Ux2Gk1aoKVnVDlwwB5opAnPA%2FN91u8Bv8aQnpLs5CrwQQQgXQNo7wuCHD3HShsLMR6mya21UFKfM%2BsxC3LUwgw%2Fbt7VfCg5vFtWGzvf9drxMfutb38qsUqdG1DVSBR44fQ%3D%3D",
    "posted_at": "2026-12-15T12:38:56+00:00"
   },
   {
@@ -676,7 +673,7 @@
    "title": "SK hynix DDR5 SODIMM 16GB PC5-4800B-SA0-1010-XT",
    "price_raw": "169.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227662917249?_skw=ddr5&hash=item3501c46e81:g:H2MAAeSwvE9rFp2L&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIEL94ZORh26uUV4c9JbtsO00lcJg8LWWe80W1SG6jMulHI7V4AmwoMb1LQBkEDN2xzg7iDI3sGPQNX0sH8i8Zt357MHjRxIH3lmPERPm78XFR%2BC0khU5DANjs%2FshDsxF7kh6E9OiglY9cWIl1JVcZL9tK9yUZEZbvr5PhYiRw8VxYsP%2FdloLa%2Bjgije2NermbU5%2FUF4qyvkAUoEcum3z1KLQwnFm5hyZzCn%2BUWNHt587vl8TDOG06e93wVSZ5Wb%2F8Qg34PXu3Yupd2%2BAiBvN%2BC",
+   "url": "https://www.ebay.fr/itm/227662917249?_skw=ddr5&hash=item3501c46e81:g:H2MAAeSwvE9rFp2L",
    "posted_at": "2026-12-15T09:55:40+00:00"
   },
   {
@@ -734,24 +731,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-27-aoc-q27g4zr-25k-dalle-ips-1-ms-3486092?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-pc-27-aoc-q27g4zr-25k-dalle-ips-1-ms-3486092",
    "posted_at": "2026-12-14T21:42:37+00:00"
-  },
-  {
-   "title": "[Adhérents] Disque SSD externe Lenovo PS6S - 1 To",
-   "price_raw": "149,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/disque-ssd-externe-lenovo-ps6s-1-to-argent-et-orange-prix-adherent-3486073?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=disque-ssd-externe-lenovo-ps6s-1-to-argent-et-orange-prix-adherent-3486073",
-   "posted_at": "2026-12-14T21:12:41+00:00"
-  },
-  {
-   "title": "PNY SSD 500 G0",
-   "price_raw": "49.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206769383283?_skw=ssd&hash=item30246a6773:g:uO0AAeSwrnxp1M0c",
-   "posted_at": "2026-12-14T15:51:46+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1623,
-  "models_with_reference": 66
+  "listings_seen": 1622,
+  "models_with_reference": 67
  }
 }
