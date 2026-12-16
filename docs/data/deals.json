@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T22:08:00Z",
+ "generated_at": "2026-12-16T22:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 331,
-   "last_ok": "2026-12-16T22:08:00.679984+00:00"
+   "last_ok": "2026-12-16T22:38:00.618732+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 373,
-   "last_ok": "2026-12-16T22:08:00.679984+00:00"
+   "items": 377,
+   "last_ok": "2026-12-16T22:38:00.618732+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 3,
-   "last_ok": "2026-12-16T22:08:00.679984+00:00"
+   "items": 1,
+   "last_ok": "2026-12-16T22:38:00.618732+00:00"
   }
  },
  "watchlist": [
@@ -88,7 +88,7 @@
    "suspect": false,
    "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JcupnwLIsWkxkOiYVumYY8MFA8%2F2Tl4vzKmFELn%2F3o7K6mHTOxT01RBCdaxwDEsWyJTrVxwnQ30K7Gy0xo%2B2DC%2B2uOTMonsfOnwWHsHuJNOlmNTfD4A3HsrqDgHfiZuuJjODkelG77zKxhy5PWCRc5G",
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JdXKkDT%2FZZyTXCTR5Sp6wyxZmqJ7CQmCNANypzdxIo8Iyc9WHAgDb5jkvZUCi1yAINv8fwVwJ%2BCh%2FdpzXiaFjYQLaAqs6CyqU%2BlerGNx2ws2Xse49%2BA9IfmYO503V%2F45XwGQEZ%2BPhoZ3H5laK0zzDyg",
    "posted_at": "2026-11-30T23:02:32+00:00"
   },
   {
@@ -235,8 +235,8 @@
    "price_eur": 106.39,
    "shipping_eur": null,
    "effective_eur": 106.39,
-   "median_eur": 149.99,
-   "discount_pct": 29.1,
+   "median_eur": 149.94,
+   "discount_pct": 29.0,
    "target_hit": false,
    "suspect": false,
    "merchant": "AliExpress",
@@ -286,8 +286,8 @@
    "price_eur": 113.89,
    "shipping_eur": null,
    "effective_eur": 113.89,
-   "median_eur": 149.99,
-   "discount_pct": 24.1,
+   "median_eur": 149.94,
+   "discount_pct": 24.0,
    "target_hit": false,
    "suspect": false,
    "merchant": "Amazon.de",
@@ -311,6 +311,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960236293125?_skw=carte+m%C3%A8re&hash=itemdf928b0c05:g:GzUAAeSw~oZrBMUt",
    "posted_at": "2026-11-23T23:43:58+00:00"
+  },
+  {
+   "title": "Carte mère ASUS Prime Z790-P Intel Z790 socket LGA1700 DDR5 ATX PCIe 5.0 boîte",
+   "model": "MB:Z790",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 149.95,
+   "shipping_eur": 14.95,
+   "effective_eur": 164.9,
+   "median_eur": 214.9,
+   "discount_pct": 23.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · svee-gmbh (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287802219931?_skw=carte+m%C3%A8re&hash=item4302595d9b:g:Q~QAAeSwZRtrIwsg",
+   "posted_at": "2026-12-16T22:09:09+00:00"
   },
   {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
@@ -343,7 +360,7 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf9wNSJ9WlQT9NjvRNoYwXPrMuQa2vpqalV5jna4yL6kPybnZJ3uhRclooe3LO1b9Fscu9hz4QqfNiynx3RE3xDmABquvPNB48NSORA80DILoEG3P%2FI5VioAeUBNzjjPt94eS8a1K4KSK7x90mXH4WQDxbO%2BSeH2TLjKBBFbdxF5AQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf9jpNkiwfJW2eBpRgQSJgt7r0b7ynFnekVu3bry%2BnQD40HoWsWDopHxz2X6h8h0bTBNuvr9xJvzFRsl4XCog8ywh%2FPZ%2BtAYGKyPzZYmIoSQV1RfFxufTCdx2Q4q3U5ujcC3zUIyLNhpYGMw90p%2BXLl9xYTb1YP60PxtUk4ROV0rIQ%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
   },
   {
@@ -467,6 +484,41 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "PC Portable 15,3\" Apple MacBook Air (2026) - Puce M5, CPU, GPU 10 cœurs, 16 Go de RAM , 1 To de SSD, AZERTY, bleu ciel",
+   "price_raw": "1 699€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-apple-macbook-air-153-2026-puce-m5-cpugpu-10-coeurs-ram-16-go-ssd-1-to-azerty-bleu-ciel-3487636?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-apple-macbook-air-153-2026-puce-m5-cpugpu-10-coeurs-ram-16-go-ssd-1-to-azerty-bleu-ciel-3487636",
+   "posted_at": "2026-12-16T22:12:48+00:00"
+  },
+  {
+   "title": "SK hynix DDR5 SDRAM 16 Go SO-DIMM PC5-5600B HMCG78AGBSA095N BA",
+   "price_raw": "208.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/138012699010?_skw=ddr5&hash=item202232a982:g:fDsAAeSwuUNrIwxU",
+   "posted_at": "2026-12-16T22:11:35+00:00"
+  },
+  {
+   "title": "Samsung 32Go DDR5 SDRAM SO-DIMM PC5-4800B 1 module M425R4GA3BB0-CQK0D",
+   "price_raw": "322.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/138012699655?_skw=ddr5&hash=item202232ac07:g:5jgAAeSw0MNrIwy0",
+   "posted_at": "2026-12-16T22:13:00+00:00"
+  },
+  {
+   "title": "Lexar DDR5 SO-DIMM 48Go (2x24Go) 5600MT/s CL46 262p LD5S24G56C46ST",
+   "price_raw": "496.30 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/138012700892?_skw=ddr5&hash=item202232b0dc:g:9D0AAeSwBoRrIw0A",
+   "posted_at": "2026-12-16T22:14:14+00:00"
+  },
+  {
+   "title": "Carte mère ASUS Z9PA-D8C Double XEON",
+   "price_raw": "239.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/138012701909?_skw=carte+m%C3%A8re&hash=item202232b4d5:g:qyUAAeSw2~FrIwwr",
+   "posted_at": "2026-12-16T22:16:17+00:00"
+  },
   {
    "title": "carte graphique AMD Radeon HD6670 1Go",
    "price_raw": "26.70 EUR",
@@ -730,7 +782,7 @@
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvlenVqZ6muiykvj2gANGQ6MrtohqKVV3ziRuUg3UHJlV%2BxrCzKjWJQBfiPpShzWjeaNGWlORoL5RMqhy2dD9wSLlTWRkdU34z1iru%2B4%2BoWZ8drBByEgEp88tAHnJ%2FsF%2F5Z7U8AuXW9kAPpqUoxLLqe%2BfJQ8U8Ca3%2BGgIr9SqBnQrg%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvly7Cj%2BmfKSb%2B%2FmFicVC2HBB8izipqbmERbbo9nyfDUDmMFfMVC9ZzogsxITv2GkVms0CKuvUbPwQAiDznev0yMDXaopdlaFO%2FlRzz3Tfz0q8OQHab6jyhm%2B%2FyrQUC3KEOHLv78cZTAcEVW3JeKoFOTOYGYtSpgOEahu76T1JOfSw%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -751,7 +803,7 @@
    "title": "Apple - clavier Magic keyboard AZERTY - MLA22F/A - neuf",
    "price_raw": "59.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2FpkQhzB9Bw91LpH9JDRA99TS1X%2BJaw5K2JfVJQjDpD8OTkY5dZQ7O30jVRWgmLMIs8%2F%2BLJqhC3CxXUiDLvqQT%2BjGTPOJ2GlIJrv2LI%2BNCoVE4C2yvrCgki3myCmnm5P5chN8DoxIdYJHaRYT6gh8Mb2L",
+   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2Fpn4l638cOwWsWP2RW%2BuaPHFnqeU2zegE9z4V%2FVXqawpSSRAynSsFT%2F%2BNKxUkOznaqHKv0LiMyhTIewlBfM24MjzyYkJS3%2FGf6Qih5gIJQu1NGUcBVrvogh7raEXZQAfOM4mNkZyD13jCaXrH9rAc2cL",
    "posted_at": "2026-12-15T16:30:44+00:00"
   },
   {
@@ -781,45 +833,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267873301104?_skw=carte+m%C3%A8re&hash=item3e5e7e3270:g:sxYAAeSwc6drIWIh",
    "posted_at": "2026-12-15T15:58:43+00:00"
-  },
-  {
-   "title": "Tablette 12,1\" Poco Pad M1 - 8 Go RAM, 256 Go, 2,5K 120 Hz, Snapdragon 7s Gen 4, 12000 mAh (Version Globale)",
-   "price_raw": "223,93€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-121-poco-pad-m1-version-globale-8-go-ram-256-go-25k-120-hz-snapdragon-7s-gen-4-12000-mah-3486635?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-121-poco-pad-m1-version-globale-8-go-ram-256-go-25k-120-hz-snapdragon-7s-gen-4-12000-mah-3486635",
-   "posted_at": "2026-12-15T15:31:12+00:00"
-  },
-  {
-   "title": "Tablette 8,7\" Samsung Galaxy Tab A11 WiFi - 4 Go RAM, 64 Go, 5100 mAh",
-   "price_raw": "106,41€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-87-samsung-galaxy-tab-a11-wifi-4-go-ram-64-go-5100-mah-3486620?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-87-samsung-galaxy-tab-a11-wifi-4-go-ram-64-go-5100-mah-3486620",
-   "posted_at": "2026-12-15T15:08:59+00:00"
-  },
-  {
-   "title": "Moniteur PC 15\" Viewsonic CRT VGA rétrogaming vintage informatique",
-   "price_raw": "79.18 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198870411634?_skw=%C3%A9cran+pc&hash=item2e4d99a972:g:N1AAAeSwdhJqvi8c",
-   "posted_at": "2026-12-15T15:07:14+00:00"
-  },
-  {
-   "title": "Ecran PC Xiaomi Mi Gaming Moniteur G27i 27\" Noir - Neuf",
-   "price_raw": "175.53 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801045920569?_skw=%C3%A9cran+pc&hash=itemba820ebb39:g:9~oAAeSwpi5rIVBQ",
-   "posted_at": "2026-12-15T14:35:57+00:00"
-  },
-  {
-   "title": "Chargeur USB-C UGREEN Zapix 65 W - GaN II, AVS/PPS, câble 1 m inclus, compatible MacBook, iPhone, Galaxy, Pixel (vendeur tiers)",
-   "price_raw": "19,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/chargeur-usb-c-ugreen-zapix-65-w-gan-ii-avspps-cable-1-m-inclus-compatible-macbook-iphone-galaxy-pixel-vendeur-tiers-3486564?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=chargeur-usb-c-ugreen-zapix-65-w-gan-ii-avspps-cable-1-m-inclus-compatible-macbook-iphone-galaxy-pixel-vendeur-tiers-3486564",
-   "posted_at": "2026-12-15T13:58:17+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1623,
-  "models_with_reference": 65
+  "listings_seen": 1626,
+  "models_with_reference": 67
  }
 }
