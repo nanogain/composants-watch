@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T20:38:00Z",
+ "generated_at": "2026-12-16T21:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 330,
-   "last_ok": "2026-12-16T20:38:00.627558+00:00"
+   "items": 331,
+   "last_ok": "2026-12-16T21:08:00.656516+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 372,
-   "last_ok": "2026-12-16T20:38:00.627558+00:00"
+   "items": 370,
+   "last_ok": "2026-12-16T21:08:00.656516+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 49,
-   "last_ok": "2026-12-16T20:38:00.627558+00:00"
+   "items": 2,
+   "last_ok": "2026-12-16T21:08:00.656516+00:00"
   }
  },
  "watchlist": [
@@ -75,6 +75,23 @@
    "posted_at": "2026-12-13T15:34:18+00:00"
   },
   {
+   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
+   "model": "RAM:DDR4-8Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 57.9,
+   "shipping_eur": 4.99,
+   "effective_eur": 62.89,
+   "median_eur": 128.24,
+   "discount_pct": 51.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JdB8T4m8cLBu6%2FRVmQju7ih3hHk%2Bd%2BOkj1qmW8Q3uCSAx6hIEqQw%2BuX7ldXtYZxGJhOO3jSY5uv0BuX4WoBSh38EBKNiJe91W1KGkL3xE1EOjuFUyFvo4cF8oks1xF7eYcuvs5D%2FJwE%2FPOiRa3QWGpN",
+   "posted_at": "2026-11-30T23:02:32+00:00"
+  },
+  {
    "title": "Crucial MX200 250 Go SSD interne 2,5\" SATA III CT250MX200SSD1",
    "model": "SSD:SATA-250Go",
    "category": "SSD",
@@ -92,21 +109,55 @@
    "posted_at": "2026-12-16T16:03:58+00:00"
   },
   {
-   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
+   "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIF",
+   "model": "RAM:DDR4-16Go-3200",
+   "category": "RAM",
    "condition": "used",
-   "price_eur": 18.68,
+   "price_eur": 61.96,
    "shipping_eur": 0.0,
-   "effective_eur": 18.68,
-   "median_eur": 28.8,
-   "discount_pct": 35.1,
+   "effective_eur": 61.96,
+   "median_eur": 95.0,
+   "discount_pct": 34.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · rajasud22 (pro)",
+   "merchant": "eBay · sofinformatique (100,0 %, 475 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
-   "posted_at": "2026-09-12T22:24:41+00:00"
+   "url": "https://www.ebay.fr/itm/860239636033?_skw=ddr4&hash=itemc84a472641:g:jW0AAeSwgYprGGU2",
+   "posted_at": "2026-12-16T20:43:55+00:00"
+  },
+  {
+   "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIE",
+   "model": "RAM:DDR4-16Go-3200",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 63.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 63.0,
+   "median_eur": 95.0,
+   "discount_pct": 33.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · sofinformatique (100,0 %, 475 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860239644141?_skw=ddr4&hash=itemc84a4745ed:g:WMQAAeSwJF9rIvmi",
+   "posted_at": "2026-12-16T20:52:13+00:00"
+  },
+  {
+   "title": "RAM SK Hynix 16Go DDR4 3200MHz SO-DIMM 2Rx8 PC4-3200AA HMA82GS6DJR8N-XN",
+   "model": "RAM:DDR4-16Go-3200",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 63.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 63.0,
+   "median_eur": 95.0,
+   "discount_pct": 33.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · sofinformatique (100,0 %, 475 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860239633425?_skw=ddr4&hash=itemc84a471c11:g:Vm4AAeSw9WdrIvb~",
+   "posted_at": "2026-12-16T20:41:12+00:00"
   },
   {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
@@ -292,7 +343,7 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf9lo3njKiEGT%2BzhYAG%2F0YFLX07%2BpJljpdowHyXsHrBFG%2BZIHBD8yPJuN%2B2B9fO44CP5XC8Xr5BOIbOlpnfrqmzlxiPdpVPED%2BkCrOzwhzwGwzrUryDJvgKbunkKJPwKBKWSLY83xv6IQWFgFjI2%2BlUKRm%2Ba838o4dQ2Ucrw2vw1Ug%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf8xG5gVBf%2FsStUEblqB0J9m8xO7C0S9btLhwhVlRaNWm3xHWYpg8R2LJQEjp1d0Fiq4ly0eGPntGLiNgdd%2BWZxvMgKYcfHCvdrGG2o2ZDmDsHitShL3ooT5U9OG1PYnvU68YLkLrsSUVSX%2B1bxVcDxLoo83iK2E67G3N6Uk3CHGiA%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
   },
   {
@@ -434,6 +485,27 @@
  ],
  "unclassified": [
   {
+   "title": "PC portable 14\" Lenovo Yoga Slim 7i Aura Edition 14ILL10 - 14\" OLED, Ultra 5 226V, Arc 130V, 16 Go RAM, SSD 512 Go + Souris et Casque",
+   "price_raw": "849€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-lenovo-yoga-slim-7i-aura-edition-14ill10-14-oled-ultra-5-226v-arc-130v-16-go-ram-ssd-512-go-souris-et-casque-3487598?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-lenovo-yoga-slim-7i-aura-edition-14ill10-14-oled-ultra-5-226v-arc-130v-16-go-ram-ssd-512-go-souris-et-casque-3487598",
+   "posted_at": "2026-12-16T21:00:58+00:00"
+  },
+  {
+   "title": "Kit Watercooling ARGB MSI MAG Coreliquid E360 White",
+   "price_raw": "73,14€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/msi-mag-coreliquid-e360-white-kit-watercooling-argb-pour-cpu-intel-amd-large-plaque-froide-en-cuivre-ventilateurs-fdbmystic-light-3487581?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=msi-mag-coreliquid-e360-white-kit-watercooling-argb-pour-cpu-intel-amd-large-plaque-froide-en-cuivre-ventilateurs-fdbmystic-light-3487581",
+   "posted_at": "2026-12-16T20:42:49+00:00"
+  },
+  {
+   "title": "Samsung 16Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
+   "price_raw": "66.12 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860239637882?_skw=ddr4&hash=itemc84a472d7a:g:oyQAAeSwnsNqlBeO",
+   "posted_at": "2026-12-16T20:46:47+00:00"
+  },
+  {
    "title": "Processeur CPU serveur Intel Xeon Platinum 8160 SR3B0 24-Core 2.1GHz 33Mo LGA...",
    "price_raw": "39.99 EUR",
    "source": "ebay",
@@ -446,13 +518,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860239609158?_skw=ddr4&hash=itemc84a46bd46:g:c7AAAeSw00FrGGQB",
    "posted_at": "2026-12-16T20:25:56+00:00"
-  },
-  {
-   "title": "Mémoire vive Lexar DDR5 UDIMM 8 Go 5600 MT/s CL46 LEXAR",
-   "price_raw": "177.54 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880212371557?_skw=ddr5&hash=itemccf0bee865:g:6gcAAeSwdYxrIWIB",
-   "posted_at": "2026-12-16T19:54:22+00:00"
   },
   {
    "title": "* SAMSUNG Portable SSD T9 * 4TB * 4To * Disque dur externe * MU-PG4T0B/EU *",
@@ -546,20 +611,6 @@
    "posted_at": "2026-12-16T11:48:41+00:00"
   },
   {
-   "title": "Carte graphique NVIDIA GeForce 7600 GS 256 Mo DDR2 PCIe — Rétro Gaming XP!",
-   "price_raw": "49.58 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147731949553?_skw=carte+graphique&hash=item226582a7f1:g:xZAAAeSw7NZrIney",
-   "posted_at": "2026-12-16T11:37:56+00:00"
-  },
-  {
-   "title": "Samsung 16 Go (2x8 Go) DDR4 PC4-2400T DIMM 288 broches M378A1K43CB2-CRC",
-   "price_raw": "59.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900174492987?_skw=ddr4&hash=itemd19694b53b:g:RqYAAeSwJx5rInfT",
-   "posted_at": "2026-12-16T11:37:36+00:00"
-  },
-  {
    "title": "Souris sans fil Logitech Pro X Superlight 2c - 53g, Noir",
    "price_raw": "79,99€",
    "source": "dealabs",
@@ -600,6 +651,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/brother-dcp-l1640w-imprimante-laser-multifonction-3-en-1-impression-copie-scan-3487047?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=brother-dcp-l1640w-imprimante-laser-multifonction-3-en-1-impression-copie-scan-3487047",
    "posted_at": "2026-12-16T08:12:53+00:00"
+  },
+  {
+   "title": "Carte graphique MSI GeForce GTX 1050 Ti 4GT LP GDDR5 Low Profile VD6238 N2",
+   "price_raw": "103.66 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168930578285?_skw=carte+graphique&hash=item27550c0f6d:g:sVMAAeSwyQZrIkSu",
+   "posted_at": "2026-12-16T08:01:23+00:00"
   },
   {
    "title": "Souris sans fil Logitech G502 X Lightspeed - pour PC ou Mac, Noir (Via 15€ d'ODR)",
@@ -654,7 +712,7 @@
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvmp72zKH0UNsAPsI5FxwSCAqgAseMyjZWKFd2%2BosGYVuQHbXXzVYB8asmnsbFmpsgME%2FRFZmBSEimPejpHg0F8%2FLsq1eiBhWPYHXQ%2FeQLF9qU46066Ocvzwh36LcSTi1Hvj2iBzSKAYBlPCnMR8lDykOpA1d%2BN%2FMjoHPoN4Dl1laA%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvnWkhdI12CmNLrjGhkOYjczxkKmMaRFny5cfg0PVcXAeDyRI81hGQ%2BRes58n%2FjtH6Njp1OjVuFDsFakVDmaHQi3uDMCFIE6xJoIGulpqnaufjK%2BuEnw%2FjjUjW4L8a7fOc5TnWWrdIibuwiG2uCc%2BODBeHbyw2nN9g67mGsX%2BWP3QA%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -675,7 +733,7 @@
    "title": "Apple - clavier Magic keyboard AZERTY - MLA22F/A - neuf",
    "price_raw": "59.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2FpmL99BTI5A7%2F1tOjXBGXmR3Z9PCf8xv97JRTX87Nnp2d3%2FZrptnlv%2FSlibLmfDAqK11ugLgdfWqpsXv8DCLwYgXJh0ok6HEIfFKoaCZYrPVAddNK%2BoP3iCjp9HL2P%2BV8elnaVs%2FgLjVrqlzh0KmyPVr",
+   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2FpkJYBfmPlor7e3WUd46NJknI0h%2Ba0fWNLklGMWBtX1rYK2sT4UF9aRYKEOKVaOfmTEMWQ%2BRikUak6WfRjfAYtSH63SwkurFQnkS%2FAlXY4DeJwFy4tx2o%2FeDmrwGEQ3emOjh0ySRa6DvLUp2lY5BdKiB",
    "posted_at": "2026-12-15T16:30:44+00:00"
   },
   {
@@ -752,7 +810,7 @@
    "title": "Processeur AMD Phenom X3 8400 HD8400WCJ3BGD 2,1 GHz 3 cœurs Socket AM2+",
    "price_raw": "19.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287799837864?_skw=processeur&hash=item43023504a8:g:EAgAAOSwWJZnOzLB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKZJCCNJrsPTCFV5gAkxU36y0o%2FOSA5HHVe9Mq58hHbNNcmTvgveZ0O3FhpX6lcjtJxLxCcqly9%2BmpnbtIa0EWrsU3r%2B6keq9T1aRDHeLpa2tMERUwINht5bhH2zlyYIuxJijL2eoAH%2BIGoTRMAzHVS6hGrb4AU57%2FDuhlekqWZ0gt4EI0SbMt5bwG8IXNQpSG--u6vjTFgfHlBUihj8BnccFKE0NLmMNpSbNyikQwbvusCXCqQiwm29QX%2BOG0%2F7WM9F1Uz%2F3eKqCxSp6e155Wf7IRUBha%2B2y%2BwWwVlFgLjGA%3D%3D",
+   "url": "https://www.ebay.fr/itm/287799837864?_skw=processeur&hash=item43023504a8:g:EAgAAOSwWJZnOzLB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKZJCCNJrsPTCFV5gAkxU36y0o%2FOSA5HHVe9Mq58hHbNNcmTvgveZ0O3FhpX6lcjtJxLxCcqly9%2BmpnbtIa0EWrsU3r%2B6keq9T1aRDHeLpa2tMERUwINht5bhH2zlyYIuwi3Cav%2FZ3e27s%2BKJeTTB6T3%2FB7yNHYHB2tj8F8oc0pVYMi2DemfewKnOl%2F4M6DvuNpzzoxaAwWwkuWBmcxD9b5DfO2zQ4p26uvbk1ieBa7t3LYLRZvDatjD0ipdVLguke68RkrkKV4%2FfdbQolZ99Ho8G5DHpFXZBR%2Bu%2BmD7kdT5Q%3D%3D",
    "posted_at": "2026-12-15T12:38:56+00:00"
   },
   {
@@ -775,17 +833,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/logitech-g-pro-x-superlight-2-souris-gaming-sans-fil-noir-3486457?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=logitech-g-pro-x-superlight-2-souris-gaming-sans-fil-noir-3486457",
    "posted_at": "2026-12-15T11:22:03+00:00"
-  },
-  {
-   "title": "Carte mère SOYO B850ITX - Mini-ITX AM5 Ryzen 7000/8000/9000, DDR5, PCIe 5.0 x16, M.2 PCIe 5.0 + 4.0, Wi-Fi 6, LAN 2.5G, ARGB",
-   "price_raw": "84,84€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/carte-mere-soyo-b850itx-mini-itx-am5-ryzen-700080009000-ddr5-pcie-50-x16-m2-pcie-50-40-wi-fi-6-lan-25g-argb-3486435?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=carte-mere-soyo-b850itx-mini-itx-am5-ryzen-700080009000-ddr5-pcie-50-x16-m2-pcie-50-40-wi-fi-6-lan-25g-argb-3486435",
-   "posted_at": "2026-12-15T11:04:31+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1609,
-  "models_with_reference": 64
+  "listings_seen": 1614,
+  "models_with_reference": 65
  }
 }
