@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T03:08:00Z",
+ "generated_at": "2026-12-16T03:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 337,
-   "last_ok": "2026-12-16T03:08:00.666268+00:00"
+   "last_ok": "2026-12-16T03:38:00.627406+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 384,
-   "last_ok": "2026-12-16T03:08:00.666268+00:00"
+   "items": 382,
+   "last_ok": "2026-12-16T03:38:00.627406+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-16T03:08:00.666268+00:00"
+   "items": 78,
+   "last_ok": "2026-12-16T03:38:00.627406+00:00"
   }
  },
  "watchlist": [
@@ -58,23 +58,6 @@
    "posted_at": "2026-12-15T11:19:58+00:00"
   },
   {
-   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 57.9,
-   "shipping_eur": 4.99,
-   "effective_eur": 62.89,
-   "median_eur": 135.7,
-   "discount_pct": 53.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0Jd5ZZ%2Bw9AW2Wf09myqWgHdMeIl49ESJyH24HxqOPvNrvy7SqIQcqIz0Dzi27djpMfajbT4uxJSaUCaKcRTwtqb4pjql0GMXT%2BflbBI4F5DBh5CbshXSmxIZDIp8psNmO1qNFTXdddWOd0dANS3GBX1N",
-   "posted_at": "2026-11-30T23:02:32+00:00"
-  },
-  {
    "title": "Carte Mere Gigabyte B840M DS3H - Processeurs AMD Ryzen 9000, VRM 8+2+2 Phases, jusqu'à 8200 MHz DDR5, 2xPCIe 4.0 M.2, LAN 2.5GbE, USB 3.2",
    "model": "MB:B840",
    "category": "MB",
@@ -92,6 +75,23 @@
    "posted_at": "2026-12-13T15:34:18+00:00"
   },
   {
+   "title": "Samsung RAM 4 Go DDR4 2400 MHz PC4-19200 SO-DIMM",
+   "model": "RAM:DDR4-4Go-2400",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 9.9,
+   "shipping_eur": 0.0,
+   "effective_eur": 9.9,
+   "median_eur": 20.75,
+   "discount_pct": 52.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · scambiaphones (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198871493501?_skw=ddr4&hash=item2e4daa2b7d:g:WFcAAeSwrRRrIfIz",
+   "posted_at": "2026-12-16T02:07:33+00:00"
+  },
+  {
    "title": "Crucial MX200 250 Go SSD interne 2,5\" SATA III CT250MX200SSD1",
    "model": "SSD:SATA-250Go",
    "category": "SSD",
@@ -107,23 +107,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267872515527?_skw=ssd&hash=item3e5e7235c7:g:FQIAAeSweddrICVe",
    "posted_at": "2026-12-14T17:21:34+00:00"
-  },
-  {
-   "title": "Samsung RAM 4 Go DDR4 2400 MHz PC4-19200 SO-DIMM",
-   "model": "RAM:DDR4-4Go-2400",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 9.9,
-   "shipping_eur": 0.0,
-   "effective_eur": 9.9,
-   "median_eur": 17.22,
-   "discount_pct": 42.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · scambiaphones (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198871493501?_skw=ddr4&hash=item2e4daa2b7d:g:WFcAAeSwrRRrIfIz",
-   "posted_at": "2026-12-16T02:07:33+00:00"
   },
   {
    "title": "Mémoire RAM Lexar DDR5 16Go (1x16Go) UDIMM 5600MHz CL46 (Vendeur Tiers)",
@@ -343,7 +326,7 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf9H9w8W1oa14hLANqaA9%2FR%2FkQ8fyDe%2BtA2MFcFvyeIowqIRysvmBxhM4tqXm8r1LOyANRbJfMiTOZy3PAemjCOQGCWVM7WKWHRUI3QKQlC8WnKpzCC7EkEn8cQMmNmM7aTHkd9ywLFdGwMab5PsvWXOEGzkAKZgMUoilIY6PvSz%2Fg%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf9vh4LUEQqKF8Dw5gJvait0nvELmXZvsq36iD32KWtV57s%2Bepd%2BNPpbbTePxG%2BfUYjNdO44POLfMrkdVcnBrKkFK8uCaqnL5EGbWV1QHXpb%2B87ipNPbpbVVoDiVHlkq2F6snerxT%2BlyPwiW%2F6lhZvHakpeGpNWVSYO%2BFeD5A1ipvw%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
   },
   {
@@ -358,7 +341,7 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 634 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -459,7 +442,7 @@
    "title": "RAM Vengeance LPX 16GB 16go DDR4 RAM ",
    "price_raw": "89.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900172979856?_skw=ddr4&hash=itemd1967d9e90:g:wuIAAeSwAk9rIajG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJqo%2BFoK2bhj14nCFOolyE2kStAtSS0kaainuULzLLHiCTyhfjWXGXFb2kaudapStdOiSxCAGV3H32rz3kf5hkTdKJPutX2%2Fuc53uWO8fhZm%2FkQmGS%2BVK6J%2FErKOqk91RO4j93cur5GDOaerK1%2F%2BClSXSvjX--hUEnCxoTO8N2%2BfXtWmYHNq%2BJ56ZoJCaJvpQjx1%2Fb9%2BqmYpMaw4fGx3n7o%2FF%2BNeVB%2BxWXv1A7ZrBKsSKefCrDw90Bh171H%2F8wWUDq1FpIopFGUnWlvOnW7U8SC",
+   "url": "https://www.ebay.fr/itm/900172979856?_skw=ddr4&hash=itemd1967d9e90:g:wuIAAeSwAk9rIajG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJqo%2BFoK2bhj14nCFOolyE2kStAtSS0kaainuULzLLHiCTyhfjWXGXFb2kaudapStdOiSxCAGV3H32rz3kf5hkTdKJPutX2%2Fuc53uWO8fhZm%2FkQmGS%2BVK6J%2FErKOqk91RPwiMBylsQWu%2Bd5tw%2FEZhuzhBvHY1CGRVU4RMdUquzZplFGdB3f3ueAUk8h06ALbuxzeL09785NhzRy56tsUP%2Bf64RPXE5OVqghy--aG4tUC%2BjfMDiWTur5kHTdLDQ%2Bqfrz4aCOODjJjNO5y6YrS1E2",
    "posted_at": "2026-12-15T20:58:13+00:00"
   },
   {
@@ -480,7 +463,7 @@
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvkfKnpzjChEdkLoLvvVk4VVNZCtbksFIGx7RcwQk%2Bm1s%2Fq6jj6WnJKWMBqjUxq4IGLJRQkxX4nfrsJMiHPE%2FxDhpt%2Bo7zGPdAswrC6Q4BSTRWtBj8a08DAeceAMH28XFsIiF2imZUvae3MXSou2eRfs4maaAdWeinErbI3cafp0dA%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvmAEkd%2F9jsfHGbj96K2yxY5%2F51GYrCNNpHODamXZmEHx8o1%2FJfXV1P6bM%2BDIwn2HB1lS2mzgplCAlTHlDNJ1d2slFH2KJDVBJkuci5Dyus4%2BdsMoYDTsuooA7g5NsfDFvBXaAYYCVXEmi5Dp--CTEPQPqKI1rfqEi56TQqwFSjDtg%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -501,7 +484,7 @@
    "title": "Processeur Intel Celeron G1610 SR10K 2,60 GHz LGA1155 2 Mo CPU sans ventirad",
    "price_raw": "9.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800182078?_skw=processeur&hash=item43023a453e:g:xyoAAOSw9URhjpuE&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIUCMBB4bAfxp7nge7g3MkPLZVSVAQjNM8GCptd6ExbyrpR9q2LFtxv2qnpzuk6PxEe5xg3gd5X1bNWFAsqL00O936Z4%2B1CdoFgjcnZz6luAdywoA6MyqFYviBQEVAqPGseSQ9Ep9ckjfhxckQXlhzTyAFZH7EqZI4QkAdZj6xf7amV2RBf3ftMBbtQNPpmOrAybDvIHTRfR18131I3kOuJVj%2FhtNBQGHOaqLWh8LBivNWl6p7BtC2b2Jt0FRsEEgA3grtwbBBVEfabdgEGAzydcPUa7NKSCbpXGS2v7KTCuQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800182078?_skw=processeur&hash=item43023a453e:g:xyoAAOSw9URhjpuE",
    "posted_at": "2026-12-15T16:31:38+00:00"
   },
   {
@@ -627,14 +610,14 @@
    "title": "Processeur Intel Pentium G870 SR057 3,10 GHz 2 cœurs LGA1155 3 Mo Intel HD",
    "price_raw": "9.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257899248688?_skw=processeur&hash=item3c0bfe3c30:g:K9IAAOSwPHRic~4Q&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKZdL9rcLpUT9naZa4HqYugZXO3286cjNExMcSjmudAiCEzPYzDy9tPwYLXR5qfJ9JAOmwhzdHh5nRcu55NST%2BAQ0D1dhTEvqUJVpQRrH%2FBRJLb1FrKGnuLwRQhiN7YS1aodaCA6ePOTN01AB1TyBkWpEu4wMlfJ9x7WJ6yntuAB9L3P14ynFfipVnmQIgC0XQ%2BTqGA4hysQVXzlZveSkPy6yWqdLqWJMezX2kiIK0i5Epli0iquaG0AwFU92Zd%2FDtNPRbUYlNrKuQ8PK%2B12WSa",
+   "url": "https://www.ebay.fr/itm/257899248688?_skw=processeur&hash=item3c0bfe3c30:g:K9IAAOSwPHRic~4Q&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKZdL9rcLpUT9naZa4HqYugZXO3286cjNExMcSjmudAiCEzPYzDy9tPwYLXR5qfJ9JAOmwhzdHh5nRcu55NST%2BAQ0D1dhTEvqUJVpQRrH%2FBRJLb1FrKGnuLwRQhiN7YS1bF8uKGL99mYWU42Ko6H9ruUJ%2B6Agz4K9GZKI6zHsrViR7dCpwAhZRTWJKKCJmt3%2BZL4idSyptvnzYVEOjCn4hm0OeE%2B5YlnHoqk7i0nNRW2TGHe5h73VnS4tnBspui24J18pYV9U6X1pwblJDx2Wv6",
    "posted_at": "2026-12-15T12:38:59+00:00"
   },
   {
    "title": "Processeur AMD Phenom X3 8400 HD8400WCJ3BGD 2,1 GHz 3 cœurs Socket AM2+",
    "price_raw": "19.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287799837864?_skw=processeur&hash=item43023504a8:g:EAgAAOSwWJZnOzLB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKZJCCNJrsPTCFV5gAkxU36y0o%2FOSA5HHVe9Mq58hHbNNcmTvgveZ0O3FhpX6lcjtJxLxCcqly9%2BmpnbtIa0EWrsU3r%2B6keq9T1aRDHeLpa2tMERUwINht5bhH2zlyYIuw3xQFN8MHaE8zIx3l14FJNhfePoOp18NvLz%2FT9ZM5BTlEdo1jsu4li%2FCekEW7vnULW%2FdCFbHJWfYaPq5ljj5qotLEuTT%2FXeYlEDD24m3DQ%2BlFZ67MKuY1MTrWeX1xm0sonmk6AOhU7y%2FAa%2BaQhFNAHm44OzJHSUIfIpbHexGFRbA%3D%3D",
+   "url": "https://www.ebay.fr/itm/287799837864?_skw=processeur&hash=item43023504a8:g:EAgAAOSwWJZnOzLB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKZJCCNJrsPTCFV5gAkxU36y0o%2FOSA5HHVe9Mq58hHbNNcmTvgveZ0O3FhpX6lcjtJxLxCcqly9%2BmpnbtIa0EWrsU3r%2B6keq9T1aRDHeLpa2tMERUwINht5bhH2zlyYIuzAnlZcnmhiNVe064Q69hu3aS98i2CHtWa87RP5Y89lzgUY6CiyzkF6kOsPaAjPzbusGFcxMtYx2Wgt2JZf2CHnnja1UzJiXt5I1jbtM41swtbD7417IQSpU3gVAvdHEo0UL8MaO1oPBjQjFn0s2q8uZRRj37oq1h8NBGUfLKA3cw%3D%3D",
    "posted_at": "2026-12-15T12:38:56+00:00"
   },
   {
@@ -690,7 +673,7 @@
    "title": "SK hynix DDR5 SODIMM 16GB PC5-4800B-SA0-1010-XT",
    "price_raw": "169.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227662917249?_skw=ddr5&hash=item3501c46e81:g:H2MAAeSwvE9rFp2L&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIEL94ZORh26uUV4c9JbtsO00lcJg8LWWe80W1SG6jMulHI7V4AmwoMb1LQBkEDN2xzg7iDI3sGPQNX0sH8i8Zt357MHjRxIH3lmPERPm78XFR%2BC0khU5DANjs%2FshDsxF6Cyl4ntzjEceGdqyCwQyyc7w%2BGUhqtFYLTa6uzLZ3OzeVUCcoTIzoxs9JxspmR0NTQbPT6UzXay85W1AqurZkHmK%2B2M9Rglnf8Hp0S6HODDcfP0HuABqROtN%2FnWSbZe7fftcJxqW57bfifhtFUG7WH",
+   "url": "https://www.ebay.fr/itm/227662917249?_skw=ddr5&hash=item3501c46e81:g:H2MAAeSwvE9rFp2L&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIEL94ZORh26uUV4c9JbtsO00lcJg8LWWe80W1SG6jMulHI7V4AmwoMb1LQBkEDN2xzg7iDI3sGPQNX0sH8i8Zt357MHjRxIH3lmPERPm78XFR%2BC0khU5DANjs%2FshDsxF5jaduK57aUPUuHf8%2FV8xWC9YMG%2BnMzxtKTJwcIGH%2Bab9V24xfl1%2F1%2BanSFEkvttFAsVJpu5%2BPiVAISjRq5nnCbiG7GexHZXuKac0OHWhUF2T6P%2BwaKqDStoVzIERqWSLgSpSycx1SlHZl8py3wXstp",
    "posted_at": "2026-12-15T09:55:40+00:00"
   },
   {
@@ -718,7 +701,7 @@
    "title": "Asus Carte mère Intel Core I3-3217U - 4Go RAM pour PC Portable X550CC testée ok",
    "price_raw": "40.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206703177592?_skw=carte+m%C3%A8re&hash=item3020782f78:g:3wEAAeSwpj5q-cMY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKgXd5tLNSV%2Fz8RewhX1ZaRXIPKxKUzlxokg7EPDKu3KczA5Ke5NzW91Dh52aTTncWZlwr2I3Ayy2ZNwDfEgFhbnnX1hHKf2Bl6osjy%2B5udbtvDduf5g%2FzBItw2xC1dHq8v%2FwKrtqLsNJtFiLvR%2BGVSIT%2Fxm6YBrUhOs7T0aLVWI9nsQojRfWUItWevzMQZcySycYbyFtmpYq1MaaTZcoYtr%2BWR47W6Daq9QnxWoWwpN%2F7sNO4eEJTpZFLiYP63SNNMo%2BEzJcZLxgFnkRejsgQf2S6eyR2m788VkjzsaZaONw%3D%3D",
+   "url": "https://www.ebay.fr/itm/206703177592?_skw=carte+m%C3%A8re&hash=item3020782f78:g:3wEAAeSwpj5q-cMY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKgXd5tLNSV%2Fz8RewhX1ZaRXIPKxKUzlxokg7EPDKu3KczA5Ke5NzW91Dh52aTTncWZlwr2I3Ayy2ZNwDfEgFhbnnX1hHKf2Bl6osjy%2B5udbtvDduf5g%2FzBItw2xC1dHq912TSu69bZmtC40v2uSIOK%2B0uZpsRfmHJ2kb6ilgYjuKfkj6HhkxG9p41JHGKtdNbeRwovAe9S7n3Md0RlUTisqkpGnrBnmTcmylon%2FVk3ORHT%2Bm1QvAqFor%2FAHJFiv3LnNouy9gvnUNrcsTEDLzYNYiCPuhcBYHgOv10Ef13u9Q%3D%3D",
    "posted_at": "2026-11-15T14:36:09+00:00"
   },
   {
