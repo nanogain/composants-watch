@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T09:08:00Z",
+ "generated_at": "2026-12-16T09:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 337,
-   "last_ok": "2026-12-16T09:08:00.622902+00:00"
+   "items": 336,
+   "last_ok": "2026-12-16T09:38:00.685520+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 376,
-   "last_ok": "2026-12-16T09:08:00.622902+00:00"
+   "items": 374,
+   "last_ok": "2026-12-16T09:38:00.685520+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 3,
-   "last_ok": "2026-12-16T09:08:00.622902+00:00"
+   "items": 80,
+   "last_ok": "2026-12-16T09:38:00.685520+00:00"
   }
  },
  "watchlist": [
@@ -88,7 +88,7 @@
    "suspect": false,
    "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0Jd2phoc8%2Brk2v99yE8ZN5kMqP8L8h%2BXBcVPCKlGJYKdakmp1wfo2wNFLQFFkqEGeB1HRhgldbO7ea%2FObFs5UY%2BH%2BGBO5A1zSeTJmjfzBv3zGqIFJwP4Hcbd4dnCyxJoMCtF6wImCZ5SuzZIhPSgy%2Fyl",
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JenhCx%2F6TIQzo9Kk9OArAstvnijWAivuMysu9a45c3X7SxoosKLENvpB7N9FWdUx0an6CUEAuBwiQyR7nA%2BSJJt%2FDyI4Vu1YbnsW84T891e0%2FT%2BOsznc0pFU1gajJIztc7dri9XTbvT8SM7gazN2TPz",
    "posted_at": "2026-11-30T23:02:32+00:00"
   },
   {
@@ -175,6 +175,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168871515443?_skw=carte+m%C3%A8re&hash=item275186d533:g:FoYAAeSwSh5rIBev",
    "posted_at": "2026-11-18T18:28:36+00:00"
+  },
+  {
+   "title": "Alimentation PC Tacens Anima APB750 - 750W, ATX 3.1, 80 PLUS Bronze, non modulaire",
+   "model": "PSU:750W-Bronze",
+   "category": "PSU",
+   "condition": "new",
+   "price_eur": 38.17,
+   "shipping_eur": null,
+   "effective_eur": 38.17,
+   "median_eur": 54.99,
+   "discount_pct": 30.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Amazon",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/alimentation-pc-tacens-anima-apb750-750w-atx-31-80-plus-bronze-non-modulaire-3487099?utm_source=rss&utm_medium=rss&utm_campaign=group-alimentation-pc&utm_content=alimentation-pc-tacens-anima-apb750-750w-atx-31-80-plus-bronze-non-modulaire-3487099",
+   "posted_at": "2026-12-16T09:16:11+00:00"
   },
   {
    "title": "Ecran PC 24\" Samsung S33GF - Full HD, 100 Hz, 5 ms, Noir",
@@ -279,6 +296,23 @@
    "posted_at": "2026-11-23T23:43:58+00:00"
   },
   {
+   "title": "SSD 512gb SK hynix 2.5\" sata 3",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 44.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 44.0,
+   "median_eur": 57.24,
+   "discount_pct": 23.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · go35700 (100,0 %, 90 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
+   "posted_at": "2026-11-26T18:40:22+00:00"
+  },
+  {
    "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
    "model": "MB:B450",
    "category": "MB",
@@ -326,8 +360,25 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf%2B0t%2B1FOwGxBdI6QshVrOlxjUrYCDQp2dR9bVXuqThDy4OBewbJ2TgPl5arY9p4nub8Q5Dkysd21oVYjeSSOWVmXuToeHG9aswg1IRejlGGYlUdeTUcJpA5DpOxsyUtiAS6xmzALgnBWFfK299iI1MBADpsUL0AGddzcFEFMR7nHw%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf%2F7tj1Vj1FAlMMhBAD6yyHq%2BY1JNLK8z5tbLC1sMcMqrBNn7TcNfP58ybgPZF1R9a47wBs%2FQnJCNwCz46OcwZOV%2FubHNMMXU%2Bae%2FOpom1tLa4omnVx6n676ZBwYj4HOrOuHxWURFLOODThzRtChfWsQnpN0EbaUmVm%2BTwR%2FWm%2BF2Q%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
+  },
+  {
+   "title": "SK Hynix RAM 16Go DDR4 3200MHz PC4 /  SO-DIMM 1Rx8 HMAA2GS6CJR8N-XN",
+   "model": "RAM:DDR4-16Go-3200",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 74.0,
+   "shipping_eur": 2.3,
+   "effective_eur": 76.3,
+   "median_eur": 95.0,
+   "discount_pct": 19.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · electronic_907 (100,0 %, 98 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801048776706?_skw=ddr4&hash=itemba823a5002:g:K54AAeSwIJlrIlfV",
+   "posted_at": "2026-12-16T09:30:18+00:00"
   },
   {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
@@ -341,7 +392,7 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 634 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -379,26 +430,16 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/188462326595?_skw=ddr4&hash=item2be13ae343:g:jjwAAeSwknNqI8v9",
    "posted_at": "2026-06-03T17:31:59+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 29.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 29.99,
-   "median_eur": 103.29,
-   "discount_pct": 71.0,
-   "target_hit": false,
-   "suspect": true,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "TMKB T61SE Clavier Gamer AZERTY 60%, Switch Rouge Linéaire, Blanc | NEUF",
+   "price_raw": "18.81 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/138011518110?_skw=clavier&hash=item202220a49e:g:~A0AAeSwnqprIlfL",
+   "posted_at": "2026-12-16T09:23:10+00:00"
+  },
   {
    "title": "PC Portable 15\" MSI Venture 15 AI+ B3M-001FRY - Intel Core Ultra X7 358H, Intel Arc 390, RAM 16 Go LPDDR5x, SSD 512 Go, Windows 11",
    "price_raw": "1 299,99€",
@@ -470,13 +511,6 @@
    "posted_at": "2026-12-15T20:52:00+00:00"
   },
   {
-   "title": "RAM Vengeance LPX 16GB 16go DDR4 RAM ",
-   "price_raw": "89.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900172979856?_skw=ddr4&hash=itemd1967d9e90:g:wuIAAeSwAk9rIajG",
-   "posted_at": "2026-12-15T20:58:13+00:00"
-  },
-  {
    "title": "Souris sans fil Logitech G502 X Plus, noir",
    "price_raw": "79,99€",
    "source": "dealabs",
@@ -487,7 +521,7 @@
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvl8Z%2Fp1N4VBAhOJXELecnmuCNk9Qo4q%2FMZ9%2Bwkp6W5m5Y6BjUbZAFeiHRnTaFnyAPwH3DDwvyPSjb2VvSXIM%2F3gy1VyxTbHr9JxdCnUcMFsvn9dTOVDBJS2KaBj2rHxkk84%2F7BPRVlbDCAo6EHUcvGKZyxldjD5pn5iXc%2BHEXmhOw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvnrnc%2BVpn98Nht0G9AIX6OJaXQVWCta9BeNOu8Gqh4Lr0DprFEMzGnyxlV8Qmz6UE5t2nKVqLg1lVrkCY3WkJ7%2FmHkcXNLjFjMTdCXVy7xZV0vySVljeupQPW5NdbLHgGMtMomkFV3MXMqbw5xqlBPyLQG4nrj5%2BG5PdT5TvF7kWw%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -627,14 +661,14 @@
    "title": "Processeur Intel Pentium G870 SR057 3,10 GHz 2 cœurs LGA1155 3 Mo Intel HD",
    "price_raw": "9.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257899248688?_skw=processeur&hash=item3c0bfe3c30:g:K9IAAOSwPHRic~4Q&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKZdL9rcLpUT9naZa4HqYugZXO3286cjNExMcSjmudAiCEzPYzDy9tPwYLXR5qfJ9JAOmwhzdHh5nRcu55NST%2BAQ0D1dhTEvqUJVpQRrH%2FBRJLb1FrKGnuLwRQhiN7YS1YcgnFW9Y1%2BGAbzNV1REnhH7c8BfJ7z%2BvbHs1yarjmy5nJPsAnvQz5MenzQ1Fc%2B77yEW3juwabPAc0iLAuML1%2F5ArCbnGacvnlcHBC--J7BvR1YnQxXm273Hozc%2FxfmEpb9e0Pig0clpmLoFvQl41kd",
+   "url": "https://www.ebay.fr/itm/257899248688?_skw=processeur&hash=item3c0bfe3c30:g:K9IAAOSwPHRic~4Q&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKZdL9rcLpUT9naZa4HqYugZXO3286cjNExMcSjmudAiCEzPYzDy9tPwYLXR5qfJ9JAOmwhzdHh5nRcu55NST%2BAQ0D1dhTEvqUJVpQRrH%2FBRJLb1FrKGnuLwRQhiN7YS1bQ66jPo6p7b5JkBPqKPKmxEk%2F6jjnrVpn4cGf4pbAyp1JVqh9UMEnPQE5fsCf37%2Bl%2B%2BXyU%2BPSUlTgmxSt7Ae71OUroUo09il5%2FIAFGMP1P8WT2Sn7I2whE7hrPKgMai%2F1JRVEwL3vCPb0Yfokh3p5v",
    "posted_at": "2026-12-15T12:38:59+00:00"
   },
   {
    "title": "Processeur AMD Phenom X3 8400 HD8400WCJ3BGD 2,1 GHz 3 cœurs Socket AM2+",
    "price_raw": "19.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287799837864?_skw=processeur&hash=item43023504a8:g:EAgAAOSwWJZnOzLB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKZJCCNJrsPTCFV5gAkxU36y0o%2FOSA5HHVe9Mq58hHbNNcmTvgveZ0O3FhpX6lcjtJxLxCcqly9%2BmpnbtIa0EWrsU3r%2B6keq9T1aRDHeLpa2tMERUwINht5bhH2zlyYIuyOOpVFB68xTAC10CVTTvZX2IyPlaKSK%2BtU6zkwgAuwTJgkrPUflxhPsaR6Fsswh0lQ50iOyCNMZVv%2FgEC1MrSKugBxWT%2FWpBaYA2iMfED2wUjig2ozN0w8vrofnx0b%2BEPPUXBLPqXg%2FhN5U9KhnHaa8p8FnsdTZCa3%2BEwGIpB4Fw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287799837864?_skw=processeur&hash=item43023504a8:g:EAgAAOSwWJZnOzLB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKZJCCNJrsPTCFV5gAkxU36y0o%2FOSA5HHVe9Mq58hHbNNcmTvgveZ0O3FhpX6lcjtJxLxCcqly9%2BmpnbtIa0EWrsU3r%2B6keq9T1aRDHeLpa2tMERUwINht5bhH2zlyYIuyQNl%2BBuu5KcuRj1a1XYStVK9JGFO%2BURABsgUr%2Bq%2FzLZkgWjDEjyqHyZAAJ5HO00mFw4aiuThRbHwvrxOsq7AkzfdP7ZBHFKbLsd9VgIdRsqJIeA8Ztc6YKs6K0H%2FnJyCg%2BOvuOxFTpsxj3A8OLVOzW63LtLQotc%2Bd0hZuO%2FglpfA%3D%3D",
    "posted_at": "2026-12-15T12:38:56+00:00"
   },
   {
@@ -751,7 +785,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1615,
-  "models_with_reference": 66
+  "listings_seen": 1611,
+  "models_with_reference": 68
  }
 }
