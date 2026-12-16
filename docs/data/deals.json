@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T22:38:00Z",
+ "generated_at": "2026-12-16T23:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 331,
-   "last_ok": "2026-12-16T22:38:00.618732+00:00"
+   "items": 332,
+   "last_ok": "2026-12-16T23:08:00.628998+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 377,
-   "last_ok": "2026-12-16T22:38:00.618732+00:00"
+   "items": 379,
+   "last_ok": "2026-12-16T23:08:00.628998+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-16T22:38:00.618732+00:00"
+   "items": 80,
+   "last_ok": "2026-12-16T23:08:00.628998+00:00"
   }
  },
  "watchlist": [
@@ -73,23 +73,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117",
    "posted_at": "2026-12-13T15:34:18+00:00"
-  },
-  {
-   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 57.9,
-   "shipping_eur": 4.99,
-   "effective_eur": 62.89,
-   "median_eur": 128.24,
-   "discount_pct": 51.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JdXKkDT%2FZZyTXCTR5Sp6wyxZmqJ7CQmCNANypzdxIo8Iyc9WHAgDb5jkvZUCi1yAINv8fwVwJ%2BCh%2FdpzXiaFjYQLaAqs6CyqU%2BlerGNx2ws2Xse49%2BA9IfmYO503V%2F45XwGQEZ%2BPhoZ3H5laK0zzDyg",
-   "posted_at": "2026-11-30T23:02:32+00:00"
   },
   {
    "title": "Crucial MX200 250 Go SSD interne 2,5\" SATA III CT250MX200SSD1",
@@ -235,7 +218,7 @@
    "price_eur": 106.39,
    "shipping_eur": null,
    "effective_eur": 106.39,
-   "median_eur": 149.94,
+   "median_eur": 149.9,
    "discount_pct": 29.0,
    "target_hit": false,
    "suspect": false,
@@ -286,7 +269,7 @@
    "price_eur": 113.89,
    "shipping_eur": null,
    "effective_eur": 113.89,
-   "median_eur": 149.94,
+   "median_eur": 149.9,
    "discount_pct": 24.0,
    "target_hit": false,
    "suspect": false,
@@ -330,6 +313,23 @@
    "posted_at": "2026-12-16T22:09:09+00:00"
   },
   {
+   "title": "SSD 512gb SK hynix 2.5\" sata 3",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 44.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 44.0,
+   "median_eur": 55.48,
+   "discount_pct": 20.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · go35700 (100,0 %, 90 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
+   "posted_at": "2026-11-26T18:40:22+00:00"
+  },
+  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -360,7 +360,7 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf9jpNkiwfJW2eBpRgQSJgt7r0b7ynFnekVu3bry%2BnQD40HoWsWDopHxz2X6h8h0bTBNuvr9xJvzFRsl4XCog8ywh%2FPZ%2BtAYGKyPzZYmIoSQV1RfFxufTCdx2Q4q3U5ujcC3zUIyLNhpYGMw90p%2BXLl9xYTb1YP60PxtUk4ROV0rIQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf%2FFaTF67znSg0phwEEAgbwM%2BPrF4gAxknM8Xxnwz%2BVUg%2FXtArc3qoRjPWRKalk4Vhq1UDdFVbQNbAhAx6svU3WVWyoQDXPIbmP7Oi%2FCEv0Wjbi%2FTiilJZSO5BITcRHn1HRsB85NePoWqoOVW2Z264PFlWDWfnAuSHDxQMABZzvsMg%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
   },
   {
@@ -449,23 +449,6 @@
    "posted_at": "2026-12-07T17:44:07+00:00"
   },
   {
-   "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
-   "model": "GPU:RTX 4070 Super",
-   "category": "GPU",
-   "condition": "used",
-   "price_eur": 30.86,
-   "shipping_eur": 6.0,
-   "effective_eur": 36.86,
-   "median_eur": 599.0,
-   "discount_pct": 93.8,
-   "target_hit": true,
-   "suspect": true,
-   "merchant": "eBay · tchillk (100,0 %, 449 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168913305508?_skw=RTX+4070+Super&hash=item2754047fa4:g:tPEAAeSwXNVrGAPx",
-   "posted_at": "2026-12-08T12:54:24+00:00"
-  },
-  {
    "title": "Barrette mémoire PNY 8Go Performance DDR4-3200 CL22 (MN8GSD43200-TB)",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -484,6 +467,20 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "PC de bureau PcCom Lite AMD Ryzen 5 8400F 16GB 1TB SSD RX 9060 XT Windows 11 Home",
+   "price_raw": "1 281€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-de-bureau-pccom-lite-amd-ryzen-5-8400f-16gb-1tb-ssd-rx-9060-xt-windows-11-home-3487660?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-de-bureau-pccom-lite-amd-ryzen-5-8400f-16gb-1tb-ssd-rx-9060-xt-windows-11-home-3487660",
+   "posted_at": "2026-12-16T23:05:07+00:00"
+  },
+  {
+   "title": "ADATA DDR5 - Kit - 16 Go : 2 x 8 Go - DIMM 288-PIN",
+   "price_raw": "481.28 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227665270636?_skw=ddr5&hash=item3501e8576c:g:T5kAAeSwvU1rIrkZ",
+   "posted_at": "2026-12-16T22:47:24+00:00"
+  },
   {
    "title": "PC Portable 15,3\" Apple MacBook Air (2026) - Puce M5, CPU, GPU 10 cœurs, 16 Go de RAM , 1 To de SSD, AZERTY, bleu ciel",
    "price_raw": "1 699€",
@@ -511,13 +508,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/138012700892?_skw=ddr5&hash=item202232b0dc:g:9D0AAeSwBoRrIw0A",
    "posted_at": "2026-12-16T22:14:14+00:00"
-  },
-  {
-   "title": "Carte mère ASUS Z9PA-D8C Double XEON",
-   "price_raw": "239.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138012701909?_skw=carte+m%C3%A8re&hash=item202232b4d5:g:qyUAAeSw2~FrIwwr",
-   "posted_at": "2026-12-16T22:16:17+00:00"
   },
   {
    "title": "carte graphique AMD Radeon HD6670 1Go",
@@ -723,13 +713,6 @@
    "posted_at": "2026-12-16T08:12:53+00:00"
   },
   {
-   "title": "Carte graphique MSI GeForce GTX 1050 Ti 4GT LP GDDR5 Low Profile VD6238 N2",
-   "price_raw": "103.66 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168930578285?_skw=carte+graphique&hash=item27550c0f6d:g:sVMAAeSwyQZrIkSu",
-   "posted_at": "2026-12-16T08:01:23+00:00"
-  },
-  {
    "title": "Souris sans fil Logitech G502 X Lightspeed - pour PC ou Mac, Noir (Via 15€ d'ODR)",
    "price_raw": "64,99€",
    "source": "dealabs",
@@ -782,7 +765,7 @@
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvly7Cj%2BmfKSb%2B%2FmFicVC2HBB8izipqbmERbbo9nyfDUDmMFfMVC9ZzogsxITv2GkVms0CKuvUbPwQAiDznev0yMDXaopdlaFO%2FlRzz3Tfz0q8OQHab6jyhm%2B%2FyrQUC3KEOHLv78cZTAcEVW3JeKoFOTOYGYtSpgOEahu76T1JOfSw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvnQ4uYzH9Ti%2B6Gb6CICtF%2FiSA8WJGLPMnl3ZRNHH6fZHEpH0sIdZY2aP7hDT5okUCS4x8vw9qgvdrcm0l92gvA0jxCBlboLjPudPO%2BCOyemF1yDObQiiXU%2FzOfapPzQXSzx7U7VCY8vYYqyX6w5y9Im%2FRPksSbLZBD6IJhGtrDewQ%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -803,7 +786,7 @@
    "title": "Apple - clavier Magic keyboard AZERTY - MLA22F/A - neuf",
    "price_raw": "59.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2Fpn4l638cOwWsWP2RW%2BuaPHFnqeU2zegE9z4V%2FVXqawpSSRAynSsFT%2F%2BNKxUkOznaqHKv0LiMyhTIewlBfM24MjzyYkJS3%2FGf6Qih5gIJQu1NGUcBVrvogh7raEXZQAfOM4mNkZyD13jCaXrH9rAc2cL",
+   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2FpnpRwgFpJNH7kihASV5R32Y66k0oiM13%2FA0sQlMMcQ7HmV4o0PuZqeuE2Bsq2R2LNwsONGlF%2BXfh3BIXoydXyE82PvObGVzezKqCiXvu61QJ%2BHh62Lp1cZ6f5imq1iuUpv3SXcMLbyLgeRaypxPLS1Z",
    "posted_at": "2026-12-15T16:30:44+00:00"
   },
   {
@@ -836,7 +819,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1626,
-  "models_with_reference": 67
+  "listings_seen": 1622,
+  "models_with_reference": 65
  }
 }
