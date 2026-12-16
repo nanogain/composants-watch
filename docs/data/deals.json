@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T15:38:00Z",
+ "generated_at": "2026-12-16T16:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 330,
-   "last_ok": "2026-12-16T15:38:00.619783+00:00"
+   "items": 331,
+   "last_ok": "2026-12-16T16:08:00.671203+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 375,
-   "last_ok": "2026-12-16T15:38:00.619783+00:00"
+   "items": 377,
+   "last_ok": "2026-12-16T16:08:00.671203+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-16T15:38:00.619783+00:00"
+   "items": 76,
+   "last_ok": "2026-12-16T16:08:00.671203+00:00"
   }
  },
  "watchlist": [
@@ -58,23 +58,6 @@
    "posted_at": "2026-12-15T11:19:58+00:00"
   },
   {
-   "title": "Samsung 870 EVO 4TB SSD + ICY BOX IP66  USB-C 3.1 Gen 2 Enclosure",
-   "model": "SSD:NVMe-4To",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 450.0,
-   "shipping_eur": 8.0,
-   "effective_eur": 458.0,
-   "median_eur": 1013.27,
-   "discount_pct": 54.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · innopart (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237252472241?_skw=ssd&hash=item373d596db1:g:N7kAAeSwr-NrIqiJ",
-   "posted_at": "2026-12-16T15:09:00+00:00"
-  },
-  {
    "title": "Carte Mere Gigabyte B840M DS3H - Processeurs AMD Ryzen 9000, VRM 8+2+2 Phases, jusqu'à 8200 MHz DDR5, 2xPCIe 4.0 M.2, LAN 2.5GbE, USB 3.2",
    "model": "MB:B840",
    "category": "MB",
@@ -90,6 +73,40 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117",
    "posted_at": "2026-12-13T15:34:18+00:00"
+  },
+  {
+   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
+   "model": "RAM:DDR4-8Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 57.9,
+   "shipping_eur": 4.99,
+   "effective_eur": 62.89,
+   "median_eur": 128.24,
+   "discount_pct": 51.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JfYbBpYlNTUZ%2BWCWELs4NJnNlZiwJJ7KFO98KhKjkJkl6%2Fcgmgu73gjTEU9oDhYsdGkQriXraZyq3hASFRxAVhfnPnr9bLtgE2xRhLvpbJvJ095UJGj9ChrJ5AquWVUwiUg%2FWuXsI8dO8S9JszrA7B4",
+   "posted_at": "2026-11-30T23:02:32+00:00"
+  },
+  {
+   "title": "Crucial MX200 250 Go SSD interne 2,5\" SATA III CT250MX200SSD1",
+   "model": "SSD:SATA-250Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 21.66,
+   "shipping_eur": 2.78,
+   "effective_eur": 24.44,
+   "median_eur": 43.0,
+   "discount_pct": 43.2,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · unrulyjah (100,0 %, 67 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267874170165?_skw=ssd&hash=item3e5e8b7535:g:FQIAAeSweddrICVe",
+   "posted_at": "2026-12-16T16:03:58+00:00"
   },
   {
    "title": "Mémoire RAM Lexar DDR5 16Go (1x16Go) UDIMM 5600MHz CL46 (Vendeur Tiers)",
@@ -326,7 +343,7 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf%2B1RbYyr8Un23JT%2BVEdVp0LptzGKeZpzoB9Y19NpWK2g7fbRFCyusAnK%2BQc8wzbPE2avBa5iADIlesyCoJDqmtXmu7uogcoGEeGi%2FfsibZ0Dpp0r2Ht%2BZaUBNJfzFdJBQQq5zm%2ByrAQ43aIPJ0PMiUmdqKgmKSPEMdR0YL2yw0ynQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf%2FxdRBJO14vsiorFphJAWF15vjiVpXdnSA1vgCKqUudJm%2FzsZ30NQw7FJDu8AU95q6A2kMyf1FWzyAMn4o2nQojEoYmTLfdafgcCbUbBalBewHBgUUs9dU6PVGN5Bot96LuEaCT6h1zHRQrO3MR8D9lRgaDAGSotwgzL4%2BjMtCDeQ%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
   },
   {
@@ -362,6 +379,40 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/377723898034?_skw=ssd&hash=item57f21948b2:g:3Z4AAeSwBYNrBW8S",
    "posted_at": "2026-12-11T13:22:49+00:00"
+  },
+  {
+   "title": "Barrette DDR5 Sodimm Micron / Crucial 32Go (Gb) 5600Mhz CL46 (fabriquée 08/2025)",
+   "model": "RAM:DDR5-32Go-5600",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 329.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 329.0,
+   "median_eur": 398.49,
+   "discount_pct": 17.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · apoas79 (100,0 %, 99 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168929594014?_skw=ddr5&hash=item2754fd0a9e:g:NV0AAeSw73FrIaSb",
+   "posted_at": "2026-12-15T20:37:16+00:00"
+  },
+  {
+   "title": "Barrette DDR5 Sodimm Samsung 32Go (Gb) 5600Mhz CL46 (fabriquée semaine 35/2025)",
+   "model": "RAM:DDR5-32Go-5600",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 329.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 329.0,
+   "median_eur": 398.49,
+   "discount_pct": 17.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · apoas79 (100,0 %, 99 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168929587178?_skw=ddr5&hash=item2754fcefea:g:YXoAAeSwqRlrIaM4",
+   "posted_at": "2026-12-15T20:34:21+00:00"
   },
   {
    "title": "Carte mère Asus Tuf Gaming B850-E WiFi",
@@ -468,39 +519,32 @@
  ],
  "unclassified": [
   {
+   "title": "PC Portable 14\" Dell Pro 14 Essential PV14255 - AMD Ryzen 7 16 Go RAM 512 Go SSD Noir de charbon (Vendeur Tiers)",
+   "price_raw": "614,84€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-dell-pro-14-essential-pv14255-14-amd-ryzen-7-16-go-ram-512-go-ssd-noir-de-charbon-3487420?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-dell-pro-14-essential-pv14255-14-amd-ryzen-7-16-go-ram-512-go-ssd-noir-de-charbon-3487420",
+   "posted_at": "2026-12-16T16:04:11+00:00"
+  },
+  {
+   "title": "Crucial 8 Go DDR4-2133 RAM CT8G4DFS8213 UDIMM CL15 PC4-17000 PC de bureau",
+   "price_raw": "32.95 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287801802036?_skw=ddr4&hash=item430252fd34:g:jFQAAeSwX81rIq-h",
+   "posted_at": "2026-12-16T15:52:55+00:00"
+  },
+  {
+   "title": "Samsung 8 Go DDR4-2400 SO-DIMM RAM M471A1K43BB1-CRC mémoire PC portable",
+   "price_raw": "34.95 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287801801041?_skw=ddr4&hash=item430252f951:g:PaAAAeSwtnBrIq-W",
+   "posted_at": "2026-12-16T15:51:54+00:00"
+  },
+  {
    "title": "Mémoire vive serveur Samsung DDR4 2666 MHz ECC RDIMM 2Rx4 M393A4K40CB2-CTD...",
    "price_raw": "3513.56 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/880211825137?_skw=ddr4&hash=itemccf0b691f1:g:rMYAAeSwVJFrIq1i",
    "posted_at": "2026-12-16T15:25:20+00:00"
-  },
-  {
-   "title": "Mémoire vive serveur Samsung DDR4 2666 MHz ECC RDIMM 2Rx4 M393A4K40CB2-CTD...",
-   "price_raw": "906.13 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880211821978?_skw=ddr4&hash=itemccf0b6859a:g:b30AAeSwj6FrIqx0",
-   "posted_at": "2026-12-16T15:21:22+00:00"
-  },
-  {
-   "title": "Carte mere ASUS H81M-PLUS REV 1.04 SOCKET 1150",
-   "price_raw": "37.60 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227664824102?_skw=carte+m%C3%A8re&hash=item3501e18726:g:9Y4AAeSwxl9rIqoS",
-   "posted_at": "2026-12-16T15:11:54+00:00"
-  },
-  {
-   "title": "Carte mere ASUS H81/M70AD/DP_MB socket 1150",
-   "price_raw": "43.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227664820623?_skw=carte+m%C3%A8re&hash=item3501e1798f:g:t70AAeSwkqJrIqkz",
-   "posted_at": "2026-12-16T15:08:12+00:00"
-  },
-  {
-   "title": "Carte mere ASUS F2A85-M REV 1.02 SOCKET FM2",
-   "price_raw": "43.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227664818891?_skw=carte+m%C3%A8re&hash=item3501e172cb:g:OZkAAeSwUNNrIqh1",
-   "posted_at": "2026-12-16T15:06:30+00:00"
   },
   {
    "title": "Supermicro H12DSi-NT6 carte mère serveur double socket SP3 AMD EPYC 10GbE E-ATX",
@@ -555,7 +599,7 @@
    "title": "ASUS BE279QSK - Ecran PC 27'' FHD Dalle IPS - 16:9-1920x1080",
    "price_raw": "213.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860238388326?_skw=%C3%A9cran+pc&hash=itemc84a341c66:g:qGEAAeSwirRrImS-&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJZovluW%2Bpd8bCQteTvzZY9vQJfotX9EB%2BMJ6jG6rNM2DSyBmeJ7uXxE5ONXw6CX%2FiZdDfhjpGnAA1Tq5GV4WMUj8s6xp2fMDy64Y0RTWCRax5%2Fp4zVPoPt0ZTxV%2FwPaOIOtJrrKkh4hhgceS6tvQxic842MWxgborfCy9b61gtU2SuaLTkvaer4rik6zVE59NGRBHZ2tpQJSSWW2dcw%2F72oRNUxEeK421g302eTlpQioWlMRklS11cS7s2ihQ0gTA25YfiyNqCKehDqBu0ACfyyGPA%2B6rqpwhk30NsiOgxmQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/860238388326?_skw=%C3%A9cran+pc&hash=itemc84a341c66:g:qGEAAeSwirRrImS-&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJZovluW%2Bpd8bCQteTvzZY9vQJfotX9EB%2BMJ6jG6rNM2DSyBmeJ7uXxE5ONXw6CX%2FiZdDfhjpGnAA1Tq5GV4WMUj8s6xp2fMDy64Y0RTWCRax5%2Fp4zVPoPt0ZTxV%2FwPaOIVI4KtptrYa6EY7bZtjxct1c7d2rJ9%2BDCLC0wkoq74gi3EkEvFrwWGL6eCfaznKvaodWO9azIufyAhwedqiRpaK1HKB3gxLPpdPK68Xq40vhARK6QgmS%2BgvNuUMBpOdAxTI4GVaFYDlq0ZPFooBRpioQmPuk9yPfnFriDNxs05Xw%3D%3D",
    "posted_at": "2026-12-16T10:17:14+00:00"
   },
   {
@@ -646,7 +690,7 @@
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvkoor8r0RiIqAROeDHYFMbMlBh56Zp6QhbsRCrWcCiJhf0wx5SE%2BmRlHL7oLYARQyiy0HImeiB%2FwX0HqMZ9VXhYwfZEPYFNYGEzIwX4t%2Fh31hAhRCRt9BONok8kFRas35DAA8LkqHXKKFNwm1g%2Fg%2FMJvgrMmQEL8QBq7Iv3XcvJeA%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvnLf9jN6jGj9r9NtzI67iXI9HKXCqA9x6N5GzmX8nYhM%2BUt6yYe7dR5FrKebmrDfdf4qTrOOBFuI%2Baln6LuHqn3mmhw4SYz94RqOJ6MeOAQUyog3o7aHUer0XUIzcbu07kqH0l%2F6FGFUa6KzHDV22rcfDxYjN74XxHzwFOiZYQLSg%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -676,13 +720,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tablette-11-apple-ipad-air-11-m3-wifi-2025-256go-gris-sideral-3486652?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-11-apple-ipad-air-11-m3-wifi-2025-256go-gris-sideral-3486652",
    "posted_at": "2026-12-15T15:50:09+00:00"
-  },
-  {
-   "title": "Tablette Samsung Galaxy Tab A11+",
-   "price_raw": "177,69€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-samsung-galaxy-tab-a11-3486648?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-samsung-galaxy-tab-a11-3486648",
-   "posted_at": "2026-12-15T15:48:35+00:00"
   },
   {
    "title": "Tablette 11\" Xiaomi Redmi Pad 2 - 4 Go RAM, 128 Go, écran 2,5K 90 Hz, 9000 mAh, Version Globale",
@@ -765,7 +802,7 @@
    "title": "Processeur AMD Phenom X3 8400 HD8400WCJ3BGD 2,1 GHz 3 cœurs Socket AM2+",
    "price_raw": "19.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287799837864?_skw=processeur&hash=item43023504a8:g:EAgAAOSwWJZnOzLB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKZJCCNJrsPTCFV5gAkxU36y0o%2FOSA5HHVe9Mq58hHbNNcmTvgveZ0O3FhpX6lcjtJxLxCcqly9%2BmpnbtIa0EWrsU3r%2B6keq9T1aRDHeLpa2tMERUwINht5bhH2zlyYIuw7h6Ovwzh5wL86TYOq5xF1lPOdc7akhQPEEoaObVidruK3jR%2FE7A7dX6Yim%2FspAQC%2FH0aWE%2BGr8%2Bna5UPB139Ol7gu%2BvwYdzcdMEgwDYws64PnbcpoVRdJaqY%2FV8lh5fgCqZopD3lmHXLCso1QkmFKUmrePaEMExE8mW8efooI3Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/287799837864?_skw=processeur&hash=item43023504a8:g:EAgAAOSwWJZnOzLB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKZJCCNJrsPTCFV5gAkxU36y0o%2FOSA5HHVe9Mq58hHbNNcmTvgveZ0O3FhpX6lcjtJxLxCcqly9%2BmpnbtIa0EWrsU3r%2B6keq9T1aRDHeLpa2tMERUwINht5bhH2zlyYIuyGNrYD6g4QgaH5zUtaHhFcqOA5ss0zAremtTBrr4o3GntUv8PPH9%2B2b%2BYxb%2BwqKdMlzuZrbqdHfhVXbOSc3DK4yZ1nFxcG1mROvQ9C1%2Bzwr7%2FlbNk6whDMJBabFYUViYbSYpNhV%2B0YZQhOYGH6a6nKUIwGURyeDk9%2BzvhccDq2vA%3D%3D",
    "posted_at": "2026-12-15T12:38:56+00:00"
   },
   {
@@ -816,10 +853,24 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/227662917249?_skw=ddr5&hash=item3501c46e81:g:H2MAAeSwvE9rFp2L",
    "posted_at": "2026-12-15T09:55:40+00:00"
+  },
+  {
+   "title": "Souris sans fil Logitech G Pro X Superlight 2 SE - Blanc",
+   "price_raw": "75,05€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/logitech-g-pro-x-superlight-2-se-souris-gaming-sans-fil-3486340?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=logitech-g-pro-x-superlight-2-se-souris-gaming-sans-fil-3486340",
+   "posted_at": "2026-12-15T09:05:43+00:00"
+  },
+  {
+   "title": "Guitare Électrique Epiphone ES-335 Palissandre - Raspberry Tea Burst, avec Gig Bag",
+   "price_raw": "603€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/guitare-electrique-epiphone-es-335-palissandre-raspberry-tea-burst-gig-bag-inclus-3486241?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=guitare-electrique-epiphone-es-335-palissandre-raspberry-tea-burst-gig-bag-inclus-3486241",
+   "posted_at": "2026-12-15T07:22:22+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1620,
-  "models_with_reference": 64
+  "listings_seen": 1619,
+  "models_with_reference": 65
  }
 }
