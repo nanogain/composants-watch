@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T23:08:00Z",
+ "generated_at": "2026-12-16T23:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 332,
-   "last_ok": "2026-12-16T23:08:00.628998+00:00"
+   "last_ok": "2026-12-16T23:38:00.619306+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 379,
-   "last_ok": "2026-12-16T23:08:00.628998+00:00"
+   "items": 383,
+   "last_ok": "2026-12-16T23:38:00.619306+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-16T23:08:00.628998+00:00"
+   "items": 61,
+   "last_ok": "2026-12-16T23:38:00.619306+00:00"
   }
  },
  "watchlist": [
@@ -99,8 +99,8 @@
    "price_eur": 18.68,
    "shipping_eur": 0.0,
    "effective_eur": 18.68,
-   "median_eur": 28.8,
-   "discount_pct": 35.1,
+   "median_eur": 28.68,
+   "discount_pct": 34.9,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · rajasud22 (pro)",
@@ -360,7 +360,7 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf%2FFaTF67znSg0phwEEAgbwM%2BPrF4gAxknM8Xxnwz%2BVUg%2FXtArc3qoRjPWRKalk4Vhq1UDdFVbQNbAhAx6svU3WVWyoQDXPIbmP7Oi%2FCEv0Wjbi%2FTiilJZSO5BITcRHn1HRsB85NePoWqoOVW2Z264PFlWDWfnAuSHDxQMABZzvsMg%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf9sCohA2ehLUbSwD19y3FX1M8vJDKmul74ZYaQnoQpPyceGul3AxTPbNFtxpRwv4bu%2BGTWa6sSyJ%2Bk92aMwuA7NdlUlpgzYeWaQtDQRpw664Hx6zp4w0kjid%2B6rQCP7%2BwIJFIYt9H0MtpgnQOLutV2GbPlRN2ncVDGe%2Bxq5Nipn8g%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
   },
   {
@@ -379,6 +379,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
+  },
+  {
+   "title": "SSD UNION MEMORY 256GO M.2 2242 PCIe AM610 SSS0R27339 Utilisé",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 23.57,
+   "shipping_eur": 0.0,
+   "effective_eur": 23.57,
+   "median_eur": 28.68,
+   "discount_pct": 17.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · cabledvi (100,0 %, 615 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287522738452?_skw=ssd&hash=item42f1b0d114:g:OhQAAeSwUcpqfdRf",
+   "posted_at": "2026-08-13T14:28:29+00:00"
   },
   {
    "title": "SSD Kingston NV2 1 To NVMe M.2 PCIe 4.0 - SNV2S/1000G",
@@ -468,18 +485,18 @@
  ],
  "unclassified": [
   {
-   "title": "PC de bureau PcCom Lite AMD Ryzen 5 8400F 16GB 1TB SSD RX 9060 XT Windows 11 Home",
-   "price_raw": "1 281€",
+   "title": "Processeur CPU Intel Pentium G6400T SRH40 3.40Ghz FCLGA 1200 PC",
+   "price_raw": "39.95 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840226944165?_skw=processeur&hash=itemc3a16db4a5:g:gJwAAeSwYxdrIx6H",
+   "posted_at": "2026-12-16T23:28:04+00:00"
+  },
+  {
+   "title": "PC de Bureau PcCom Lite - AMD Ryzen 5 8400F, 16 Go de RAM, 1 To de SSD, RX 9060 XT, Windows 11 Home",
+   "price_raw": "1 281,87€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-de-bureau-pccom-lite-amd-ryzen-5-8400f-16gb-1tb-ssd-rx-9060-xt-windows-11-home-3487660?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-de-bureau-pccom-lite-amd-ryzen-5-8400f-16gb-1tb-ssd-rx-9060-xt-windows-11-home-3487660",
    "posted_at": "2026-12-16T23:05:07+00:00"
-  },
-  {
-   "title": "ADATA DDR5 - Kit - 16 Go : 2 x 8 Go - DIMM 288-PIN",
-   "price_raw": "481.28 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227665270636?_skw=ddr5&hash=item3501e8576c:g:T5kAAeSwvU1rIrkZ",
-   "posted_at": "2026-12-16T22:47:24+00:00"
   },
   {
    "title": "PC Portable 15,3\" Apple MacBook Air (2026) - Puce M5, CPU, GPU 10 cœurs, 16 Go de RAM , 1 To de SSD, AZERTY, bleu ciel",
@@ -557,13 +574,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/msi-mag-coreliquid-e360-white-kit-watercooling-argb-pour-cpu-intel-amd-large-plaque-froide-en-cuivre-ventilateurs-fdbmystic-light-3487581?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=msi-mag-coreliquid-e360-white-kit-watercooling-argb-pour-cpu-intel-amd-large-plaque-froide-en-cuivre-ventilateurs-fdbmystic-light-3487581",
    "posted_at": "2026-12-16T20:42:49+00:00"
-  },
-  {
-   "title": "Samsung 16Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
-   "price_raw": "66.12 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860239637882?_skw=ddr4&hash=itemc84a472d7a:g:oyQAAeSwnsNqlBeO",
-   "posted_at": "2026-12-16T20:46:47+00:00"
   },
   {
    "title": "Processeur CPU serveur Intel Xeon Platinum 8160 SR3B0 24-Core 2.1GHz 33Mo LGA...",
@@ -765,7 +775,7 @@
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvnQ4uYzH9Ti%2B6Gb6CICtF%2FiSA8WJGLPMnl3ZRNHH6fZHEpH0sIdZY2aP7hDT5okUCS4x8vw9qgvdrcm0l92gvA0jxCBlboLjPudPO%2BCOyemF1yDObQiiXU%2FzOfapPzQXSzx7U7VCY8vYYqyX6w5y9Im%2FRPksSbLZBD6IJhGtrDewQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvlRgKx9wZFiWeg2l3zVWK3RJ30wsClNmr0IEojTNN5iwro1DwLoPy%2BwrBBMUX8HQlrS7NO3YkTBaHj%2F61H8BPOog%2BhCeXceOBb7kzGsGTroVqlRkhUHHVUI23XI00ly9SJTlbgYjFtf6RfU8fRyE0NSO0iJsO9yn77kwk7jTgYOJw%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -786,7 +796,7 @@
    "title": "Apple - clavier Magic keyboard AZERTY - MLA22F/A - neuf",
    "price_raw": "59.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2FpnpRwgFpJNH7kihASV5R32Y66k0oiM13%2FA0sQlMMcQ7HmV4o0PuZqeuE2Bsq2R2LNwsONGlF%2BXfh3BIXoydXyE82PvObGVzezKqCiXvu61QJ%2BHh62Lp1cZ6f5imq1iuUpv3SXcMLbyLgeRaypxPLS1Z",
+   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2Fpn6MxTE7CJNVpP0piDs6iWu1PWuTaHEn3R%2FSS%2Bb1uwtwcRKZRAe6hMPH0E5L1xD0X7paazF0AMAIAQ2QV7ZH6%2B4wHBp6k9M4Lh9MerOWTecKfFNamfsZr5zNK83pWWztVoME2k77a1j%2B2d7SrzDF12R",
    "posted_at": "2026-12-15T16:30:44+00:00"
   },
   {
@@ -816,10 +826,17 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267873301104?_skw=carte+m%C3%A8re&hash=item3e5e7e3270:g:sxYAAeSwc6drIWIh",
    "posted_at": "2026-12-15T15:58:43+00:00"
+  },
+  {
+   "title": "Tablette 12,1\" Poco Pad M1 - 8 Go RAM, 256 Go, 2,5K 120 Hz, Snapdragon 7s Gen 4, 12000 mAh (Version Globale)",
+   "price_raw": "223,93€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-121-poco-pad-m1-version-globale-8-go-ram-256-go-25k-120-hz-snapdragon-7s-gen-4-12000-mah-3486635?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-121-poco-pad-m1-version-globale-8-go-ram-256-go-25k-120-hz-snapdragon-7s-gen-4-12000-mah-3486635",
+   "posted_at": "2026-12-15T15:31:12+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1622,
-  "models_with_reference": 65
+  "listings_seen": 1625,
+  "models_with_reference": 66
  }
 }
