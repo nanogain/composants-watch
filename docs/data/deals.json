@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T19:08:00Z",
+ "generated_at": "2026-12-16T19:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 330,
-   "last_ok": "2026-12-16T19:08:00.657773+00:00"
+   "last_ok": "2026-12-16T19:38:00.679492+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 374,
-   "last_ok": "2026-12-16T19:08:00.657773+00:00"
+   "items": 371,
+   "last_ok": "2026-12-16T19:38:00.679492+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 2,
-   "last_ok": "2026-12-16T19:08:00.657773+00:00"
+   "items": 80,
+   "last_ok": "2026-12-16T19:38:00.679492+00:00"
   }
  },
  "watchlist": [
@@ -194,23 +194,6 @@
    "posted_at": "2026-12-15T10:05:03+00:00"
   },
   {
-   "title": "SK Hynix RAM 16Go DDR4 3200MHz PC4 /  SO-DIMM 1Rx8 HMAA2GS6CJR8N-XN",
-   "model": "RAM:DDR4-16Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 69.0,
-   "shipping_eur": 2.3,
-   "effective_eur": 71.3,
-   "median_eur": 95.0,
-   "discount_pct": 24.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · electronic_907 (100,0 %, 99 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801048776706?_skw=ddr4&hash=itemba823a5002:g:K54AAeSwIJlrIlfV",
-   "posted_at": "2026-12-16T09:30:18+00:00"
-  },
-  {
    "title": "Ecran PC 24\" Acer EK241YEbi - FHD IPS, 100Hz, 1ms, Comfyview, BlueLightShield, Flicker-Less",
    "model": "MON:24-FHD-100Hz",
    "category": "MON",
@@ -292,7 +275,7 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf832VFgiTxhAfBPvtTnNUI57Nup2Z4LRtmGCRGFfFkeEAAOIrPtSRzCJhF2jY5ESXlKxTiEPDlkuXt6T4CQdHjS%2F6qMVeZ2fK0XPUh0qbNqIqzxFfZJZFlR0RE3Fb2YBAnWHf4aykPDH0r0w1g%2FmKU4nBBjKkMqY0%2FfqoksZETt8w%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf%2BGjmosOJkpXSSg18cEBTgWxQJWuX2iNMmiEnBDQ4fm215VKYGIGq1O9m9trItGjaSVYD6Q3djI0UtCJt1AklTEt%2BjXDZWSqho0T6ZGPNiJHpdptpH7r5vAchnbDuNaNnjcq4xlu0lVy3jReJgINAADdxQNdIv0rMPPaUrjPu2cWQ%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
   },
   {
@@ -451,6 +434,27 @@
  ],
  "unclassified": [
   {
+   "title": "SK hynix 16Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx8 RAM PC Portable",
+   "price_raw": "59.88 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860239466362?_skw=ddr4&hash=itemc84a448f7a:g:0cIAAeSwMytrIuCz",
+   "posted_at": "2026-12-16T19:05:19+00:00"
+  },
+  {
+   "title": "* SAMSUNG Portable SSD T9 * 4TB * 4To * Disque dur externe * MU-PG4T0B/EU *",
+   "price_raw": "569.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880212281634?_skw=ssd&hash=itemccf0bd8922:g:WkYAAeSwfW9rIsBe",
+   "posted_at": "2026-12-16T19:06:08+00:00"
+  },
+  {
+   "title": "Water cooling Kraken elite 420 RGB LCD white NZXT",
+   "price_raw": "464.76 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/158098126414?_skw=watercooling&hash=item24cf61f64e:g:VXwAAeSwQw5qWepY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLCTaqr9RBvgnz%2BfPQMt9wP7aG%2B%2BgHR1QCKH2brVZrX%2B9PKHOdpOMOpZc20vS2Guz5H7CFGVhNUTsjS9vXbKPhisJos%2B203UbiZ3m%2F4MH5aUUXT7EJKSfMhKWe3QAySi%2FuhjEb9zFWK8Naj7pX4TpQt23Yx044hBpcxWTQSgNo70mHGZcYlsDkKefIaiwcgi6JYT1bP1wxmx6ycEFRJhLIlfs8ChTNazYuofaPMW8dpJy0PSCy%2BCNuIno59ZLl22vs%2BEzBpaaAGcevw7zZZKdN6pKvoDczRjoKKu6u3yUmjmA%3D%3D",
+   "posted_at": "2026-07-19T07:41:21+00:00"
+  },
+  {
    "title": "Pack de 5 Ventilateurs Arctic P12 Pro PST LN - 120 mm, PWM, silencieux (Vendeur Tiers)",
    "price_raw": "26,99€",
    "source": "dealabs",
@@ -514,13 +518,6 @@
    "posted_at": "2026-12-16T16:35:47+00:00"
   },
   {
-   "title": "PC Portable 14\" Dell Pro 14 Essential PV14255 - AMD Ryzen 7 16 Go RAM 512 Go SSD Noir de charbon (Vendeur Tiers)",
-   "price_raw": "614,84€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-dell-pro-14-essential-pv14255-14-amd-ryzen-7-16-go-ram-512-go-ssd-noir-de-charbon-3487420?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-dell-pro-14-essential-pv14255-14-amd-ryzen-7-16-go-ram-512-go-ssd-noir-de-charbon-3487420",
-   "posted_at": "2026-12-16T16:04:11+00:00"
-  },
-  {
    "title": "Alimentation PC FSP 500 W – 80 Plus Bronze – câbles gainés",
    "price_raw": "30.86 EUR",
    "source": "ebay",
@@ -559,7 +556,7 @@
    "title": "ASUS BE279QSK - Ecran PC 27'' FHD Dalle IPS - 16:9-1920x1080",
    "price_raw": "213.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860238388326?_skw=%C3%A9cran+pc&hash=itemc84a341c66:g:qGEAAeSwirRrImS-&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJZovluW%2Bpd8bCQteTvzZY9vQJfotX9EB%2BMJ6jG6rNM2DSyBmeJ7uXxE5ONXw6CX%2FiZdDfhjpGnAA1Tq5GV4WMUj8s6xp2fMDy64Y0RTWCRax5%2Fp4zVPoPt0ZTxV%2FwPaOLlK1YokeIbc4AfMS7ShP7XQO6i%2B4fBlMEjjZmLaN%2FiYKcljwmeqZ4fs4ciX0zSvA5c1eaCDTSdFk6Za3Q1n79qevs5jSEsFseatoEXa6T0cUnNWKXLpswF4TMdbk2wN3NRZ2%2BuCQwgq8ljZtZyPo86vEOOm6yfmys8isjVz29oOQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/860238388326?_skw=%C3%A9cran+pc&hash=itemc84a341c66:g:qGEAAeSwirRrImS-&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJZovluW%2Bpd8bCQteTvzZY9vQJfotX9EB%2BMJ6jG6rNM2DSyBmeJ7uXxE5ONXw6CX%2FiZdDfhjpGnAA1Tq5GV4WMUj8s6xp2fMDy64Y0RTWCRax5%2Fp4zVPoPt0ZTxV%2FwPaOIlm9WBwhFecUNFBV3MYqaQ0Ml0XZIiRoPN11yuha9CoGt8JiYfY1%2FVsCySTHl2vqrxlU1EtEWrih8seJvjZLYE3kKpG%2BBSDlHKSFyU%2Bewr1tR9rna4aAzcqrTdZkHF0TuRwEbzqkQjWRZdO4Ezhnz%2FfSI9FtgUIdVXjRK4kilKHA%3D%3D",
    "posted_at": "2026-12-16T10:17:14+00:00"
   },
   {
@@ -650,7 +647,7 @@
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvnELnLgVlk4UrwVYnYT5qCVtWdwbKVFeSudw1GIjbP9Fv0RwklsjLw73sjALzK6f8Zw9IXmqkok75hVe9XD%2FrUFq8dCaTC3YFcWegBfnz7RJ%2FWF3Joqv4VzZwYPKsjHaJjtXKrz24tMgw7avMCVSwYjfp%2FStlPkSGlhHB5k1JEjJw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvnnm%2B6Nve849qLv4owo0%2BoSL7yhX9a9fxpqGfKzA9eVTypT6rWe0lsxdr8lpElRLRiF8pVtclTVIx3xwFXuCwZT8%2FqeQ7NQNfRGh6KpVhmx4EdFq7z0qMy1Y4XHK715kA4D6GBYwSNHrhnyb1wt7XO7O2%2FIxNjdDLmPK62VPxEZOg%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -671,7 +668,7 @@
    "title": "Apple - clavier Magic keyboard AZERTY - MLA22F/A - neuf",
    "price_raw": "59.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2FpluxBeYZ0b8c3v6TOxrH4UAcXSMVJ%2BWqqf7mi5SAJSsoeqzYdXvZMc3VnPku7pHeaGCuIsg73Nmht%2BlIOJjvRUTLse9rAP5FzxA947KEcWKaRokfIaenYgCn4UDM9eV3z31bfue9LmvbRnAj4TAjrWt",
+   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2FpkXXAPb6WDw36%2BJTdA9r%2Ft3ySANGIhzPhtpW8wf3saDj9H9IRZEm6I5Qr1P3lDuTUvlwIZpQSgF8ie%2FMSU2ERUO4az2wAfcoSCzYC3KJqX2LPBeqpZbbCTcC5yUImpzBToebXG3%2BZ3S1QMQfCPyQJpr",
    "posted_at": "2026-12-15T16:30:44+00:00"
   },
   {
@@ -762,7 +759,7 @@
    "title": "Processeur AMD Phenom X3 8400 HD8400WCJ3BGD 2,1 GHz 3 cœurs Socket AM2+",
    "price_raw": "19.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287799837864?_skw=processeur&hash=item43023504a8:g:EAgAAOSwWJZnOzLB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKZJCCNJrsPTCFV5gAkxU36y0o%2FOSA5HHVe9Mq58hHbNNcmTvgveZ0O3FhpX6lcjtJxLxCcqly9%2BmpnbtIa0EWrsU3r%2B6keq9T1aRDHeLpa2tMERUwINht5bhH2zlyYIuxkSzrKWe3O5EZbWNZiV3I75uj25pleyq7wXOSmLC8rXjA62%2Bppdp3HTG1ITPw52kRleXq2rI3AXSyisQIEprncjEBiudsL%2FCDWoqQJR0SWAuCTlaJO2PDXYjvFFVUKaZCf4u7tYhbJfE2sAP4sNtOkFWPAosesuRMVbWBbGyn7zw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287799837864?_skw=processeur&hash=item43023504a8:g:EAgAAOSwWJZnOzLB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKZJCCNJrsPTCFV5gAkxU36y0o%2FOSA5HHVe9Mq58hHbNNcmTvgveZ0O3FhpX6lcjtJxLxCcqly9%2BmpnbtIa0EWrsU3r%2B6keq9T1aRDHeLpa2tMERUwINht5bhH2zlyYIuzZpOvLmpxerwfRo%2BNFJNXh1%2BpKD%2Few7L2p12z1wHVIusBIq4cZgr6fYqWeCTUNLIXK%2Fc%2BiX0D6Zh2BvtflsApi5XjFY5lon3IZuFPvPPeHuGOdAXNcBAwUG%2FGEx4VbZBuICncMwFelbUeaZG16kbXgQAxJbdZNVZ8v4HZMiG5Vjg%3D%3D",
    "posted_at": "2026-12-15T12:38:56+00:00"
   },
   {
@@ -785,24 +782,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-soyo-b850itx-mini-itx-am5-ryzen-700080009000-ddr5-pcie-50-x16-m2-pcie-50-40-wi-fi-6-lan-25g-argb-3486435?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=carte-mere-soyo-b850itx-mini-itx-am5-ryzen-700080009000-ddr5-pcie-50-x16-m2-pcie-50-40-wi-fi-6-lan-25g-argb-3486435",
    "posted_at": "2026-12-15T11:04:31+00:00"
-  },
-  {
-   "title": "Tablette tactile 11\" Xiaomi Redmi Pad 2 - 8 Go, 256 Go, Wi‑Fi 5, HyperOS (Vendeur tiers)é",
-   "price_raw": "178,88€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-tactile-xiaomi-redmi-pad-2-11-8-go256-go-wifi-5-hyperos-3486390?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-tactile-xiaomi-redmi-pad-2-11-8-go256-go-wifi-5-hyperos-3486390",
-   "posted_at": "2026-12-15T10:14:45+00:00"
-  },
-  {
-   "title": "Tablette IPad air 2026 M4 128Gb",
-   "price_raw": "715,44€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/apple-ipad-air-2026-m4-128gb-3486298?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=apple-ipad-air-2026-m4-128gb-3486298",
-   "posted_at": "2026-12-15T08:20:53+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1613,
-  "models_with_reference": 65
+  "listings_seen": 1609,
+  "models_with_reference": 64
  }
 }
