@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T14:08:00Z",
+ "generated_at": "2026-12-17T14:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 335,
-   "last_ok": "2026-12-17T14:08:00.677588+00:00"
+   "last_ok": "2026-12-17T14:38:00.692859+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 385,
-   "last_ok": "2026-12-17T14:08:00.677588+00:00"
+   "items": 382,
+   "last_ok": "2026-12-17T14:38:00.692859+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 51,
-   "last_ok": "2026-12-17T14:08:00.677588+00:00"
+   "items": 4,
+   "last_ok": "2026-12-17T14:38:00.692859+00:00"
   }
  },
  "watchlist": [
@@ -88,8 +88,25 @@
    "suspect": false,
    "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JcjWPsNZKjnbMroFYO413rnkWUStPlX%2BHVJbUyiXuPWMZJ2teXZ4Q6cIZB1%2BZyLhCP2InQmpS6yEC3B7NBsECMDDdUYgCmR2jJvYN6Hw7XpR92OBfhbluVtqsIbWRxf9FQq5fWXjxNeVCd7htQsILvY",
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0Je6KfdjWWs97zt8d1eb%2B6tT2SC1FWRFosYgb9pFynMhm8c59Xl4LCMEUnrN9DHh0u0ywoV1O9eL3HtRInRGd%2F4A%2FPxYy6gnBfqIOChBvesbkZjOfSaBlreJBXISbKYYiy8CS3oA8apk1txu4zFNabe2",
    "posted_at": "2026-11-30T23:02:32+00:00"
+  },
+  {
+   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 18.68,
+   "shipping_eur": 0.0,
+   "effective_eur": 18.68,
+   "median_eur": 28.68,
+   "discount_pct": 34.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · rajasud22 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
+   "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
    "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIF",
@@ -143,23 +160,6 @@
    "posted_at": "2026-12-01T16:50:29+00:00"
   },
   {
-   "title": "Alimentation PC Tacens Anima APB750 - 750W, ATX 3.1, 80 PLUS Bronze, non modulaire",
-   "model": "PSU:750W-Bronze",
-   "category": "PSU",
-   "condition": "new",
-   "price_eur": 38.17,
-   "shipping_eur": null,
-   "effective_eur": 38.17,
-   "median_eur": 56.99,
-   "discount_pct": 33.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/alimentation-pc-tacens-anima-apb750-750w-atx-31-80-plus-bronze-non-modulaire-3487099?utm_source=rss&utm_medium=rss&utm_campaign=group-alimentation-pc&utm_content=alimentation-pc-tacens-anima-apb750-750w-atx-31-80-plus-bronze-non-modulaire-3487099",
-   "posted_at": "2026-12-16T09:16:11+00:00"
-  },
-  {
    "title": "Asus B150M-C Intel B150 Carte Mère LGA Socle 1151 DDR4 Matx Skylake Kaby Lake",
    "model": "MB:B150",
    "category": "MB",
@@ -175,6 +175,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168871515443?_skw=carte+m%C3%A8re&hash=item275186d533:g:FoYAAeSwSh5rIBev",
    "posted_at": "2026-11-18T18:28:36+00:00"
+  },
+  {
+   "title": "Alimentation PC Tacens Anima APB750 - 750W, ATX 3.1, 80 PLUS Bronze, non modulaire",
+   "model": "PSU:750W-Bronze",
+   "category": "PSU",
+   "condition": "new",
+   "price_eur": 38.17,
+   "shipping_eur": null,
+   "effective_eur": 38.17,
+   "median_eur": 54.99,
+   "discount_pct": 30.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Amazon",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/alimentation-pc-tacens-anima-apb750-750w-atx-31-80-plus-bronze-non-modulaire-3487099?utm_source=rss&utm_medium=rss&utm_campaign=group-alimentation-pc&utm_content=alimentation-pc-tacens-anima-apb750-750w-atx-31-80-plus-bronze-non-modulaire-3487099",
+   "posted_at": "2026-12-16T09:16:11+00:00"
   },
   {
    "title": "SSD Interne M.2 NVMe CUSU CV3500Q - 1 To",
@@ -341,7 +358,7 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 634 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -394,7 +411,7 @@
    "suspect": false,
    "merchant": "eBay · neoretroshop (100,0 %, 361 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtbk1bA2qs%2BJprGIniDZjFwgXAGVeLvcMDTBAROs2vHrGvbUhiGstJy4Vv%2BN0FdxU4BCyOC1q0Ppaiw1wBTnQw1phmTtH2pZWwj%2B2o6aqO%2FWDjQRfhUEzOt702nxEP0sX5rR7kQhPMIxXqkbL2YcIBVU",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtb%2FIwioeMBYJ9jNGaeu%2Bcemqmq4xxwjGmz1Lngw2805Wc688YrR6W9KyukbRPoGRpPUKu27E5BaKeXghDYn6M0Iw6x7GgQynrwNNbl77iGXz9PD%2FcQ9nhx1FTtYeK6qZtgnVAPXi2Gpacwrwutt7WYU",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -451,24 +468,31 @@
  ],
  "unclassified": [
   {
-   "title": "Carte mère Dell Latitude 5400 Intel Core i5-8365U LA-G891P 03WM4C Testée",
-   "price_raw": "61.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801053420285?_skw=carte+m%C3%A8re&hash=itemba82812afd:g:LHQAAeSwM8RrI-uX",
-   "posted_at": "2026-12-17T14:03:21+00:00"
+   "title": "Thermomètre Intérieur Connecté WiFi TP-Link Kasa - Écran E-Ink 2.4\" KE110",
+   "price_raw": "31,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tp-link-kasa-thermometre-interieur-connecte-wifi-ecran-e-ink-24-ke110-3488094?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tp-link-kasa-thermometre-interieur-connecte-wifi-ecran-e-ink-24-ke110-3488094",
+   "posted_at": "2026-12-17T14:35:58+00:00"
   },
   {
-   "title": "Alimentation PC EFFITEK 850 watts ATX 3.1 Cybenetics GOLD PCIe 5.1 Ready...",
+   "title": "Kingston 8 Go DDR4 SDRAM SO-DIMM 260 broches 1 module KCP432SS6/8",
+   "price_raw": "26.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/117572275314?_skw=ddr4&hash=item1b5fda8c72:g:BbQAAeSw2J5rI-u3",
+   "posted_at": "2026-12-17T14:05:40+00:00"
+  },
+  {
+   "title": "Alimentation PC EFFITEK 850 watts ATX 3.1 Cybenetics GOLD PCIe 5.1 Ready vent...",
    "price_raw": "79.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377741291431?_skw=alimentation+pc&hash=item57f322afa7:g:p38AAeSwx7lrI9~N",
+   "url": "https://www.ebay.fr/itm/377741291431?_skw=alimentation+pc&hash=item57f322afa7:g:nkQAAeSw18Fq~GIB",
    "posted_at": "2026-12-17T12:52:42+00:00"
   },
   {
-   "title": "Alimentation PC EFFITEK 650 watts ATX 3.1 Cybenetics GOLD PCIe 5.1 Ready...",
+   "title": "Alimentation PC EFFITEK 650 watts ATX 3.1 Cybenetics GOLD PCIe 5.1 Ready vent...",
    "price_raw": "59.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377741207969?_skw=alimentation+pc&hash=item57f32169a1:g:DFAAAeSwfp5rI9Kg",
+   "url": "https://www.ebay.fr/itm/377741207969?_skw=alimentation+pc&hash=item57f32169a1:g:lCsAAeSwJzhq~F87",
    "posted_at": "2026-12-17T12:16:27+00:00"
   },
   {
@@ -505,13 +529,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/routeur-wi-fi-7-asus-rt-be55-4k-qam-mlo-port-wan-25g-quatre-ports-1g-3487837?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=routeur-wi-fi-7-asus-rt-be55-4k-qam-mlo-port-wan-25g-quatre-ports-1g-3487837",
    "posted_at": "2026-12-17T08:26:11+00:00"
-  },
-  {
-   "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
-   "price_raw": "172.30 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287802890691?_skw=ddr4&hash=item43026399c3:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJKvT75Zvx5fX87VFNho8QJECxyBgaEoRnWjT%2B953gjmSSiT1on%2B49Mbx%2BmmXGZvs8IBKGtE4BDeEojP9YsmqmkOxG6%2Bcq9zEMg5uK%2FQ73NLUAmXXQ7aJY9X0Z%2BrXworu%2BER8B3ku%2FAYyNcjdjsznRz1hhgWHhYMiamCjRLuzxC2YU3uLz5wfsXm1iqs3KkNYAvlz5c%2B8ZboAQWDW4EKubxLomEB5nz4sT2onq8ECo1KEG3aLQSUS5iSicKGtCY2KNvtzkdVBgdmO9IrhgRKfSL",
-   "posted_at": "2026-12-17T07:48:32+00:00"
   },
   {
    "title": "TUF Gaming VG249QM1A - Ecran PC Gamer Esport 23,8 FHD - Dalle IPS - 270Hz - 1ms",
@@ -699,7 +716,7 @@
    "title": "ASUS BE279QSK - Ecran PC 27'' FHD Dalle IPS - 16:9-1920x1080",
    "price_raw": "213.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860238388326?_skw=%C3%A9cran+pc&hash=itemc84a341c66:g:qGEAAeSwirRrImS-&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJZovluW%2Bpd8bCQteTvzZY9vQJfotX9EB%2BMJ6jG6rNM2DSyBmeJ7uXxE5ONXw6CX%2FiZdDfhjpGnAA1Tq5GV4WMUj8s6xp2fMDy64Y0RTWCRax5%2Fp4zVPoPt0ZTxV%2FwPaOLZNPSVPnaP0vIGdy43OlGGEz3CvWZiPMdl7skvpxstMKR3rsimkWDeLbt6IreIPNP2rNd2v42koyyKSdYOdfvJb9wU4MLnorUe9RAXoXlPshboCzzYFbusHrVuElKc2UG%2BNqpjiyIizAnfl0h8feHM1zlsQohO4Fe8TrW4UxlLng%3D%3D",
+   "url": "https://www.ebay.fr/itm/860238388326?_skw=%C3%A9cran+pc&hash=itemc84a341c66:g:qGEAAeSwirRrImS-&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJZovluW%2Bpd8bCQteTvzZY9vQJfotX9EB%2BMJ6jG6rNM2DSyBmeJ7uXxE5ONXw6CX%2FiZdDfhjpGnAA1Tq5GV4WMUj8s6xp2fMDy64Y0RTWCRax5%2Fp4zVPoPt0ZTxV%2FwPaOKBFEY9qQdDt27RUVJzg9W56AtnfL9H8hRPz9wMQMPl6p2Bm%2B2PkyEFrzvV7Iqp9MzWegYobaCxgOzKXTqK0VzKha01bGgXC7NFdP0F8GAPUHMuJR%2BDdefCS7klcb%2BNOSH1SbrlAGDlGaKPjx0vB3XZm96ZGDbjzdB5wjSgePIsMg%3D%3D",
    "posted_at": "2026-12-16T10:17:14+00:00"
   },
   {
@@ -722,13 +739,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860238324352?_skw=ddr4&hash=itemc84a332280:g:1hkAAeSwosBrIl7h",
    "posted_at": "2026-12-16T09:51:33+00:00"
-  },
-  {
-   "title": "Micron 8GB PC4-2666V-UA2-11 (MTA8ATF1G64AZ-2G6E1) DDR4",
-   "price_raw": "36.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377734609687?_skw=ddr4&hash=item57f2bcbb17:g:y7AAAeSw585q7gM3",
-   "posted_at": "2026-12-15T10:12:12+00:00"
   },
   {
    "title": "RAM SK hynix 8 Go DDR4 PC4-3200AA DIMM 288 broches - HMA81GU6DJR8N-XN",
@@ -797,12 +807,19 @@
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvmP3dZOk23ZGIy2TKmmh%2FiHvbpGY9wTTIHhyj7SFdkT8iWFp6cQQQ0nGub7cVzTZnJr3W39LH902pxB%2B1sn6Cr7JNixpqUdtOJDOEcQS3SSOaGrBDTeF79clj0L1HCENPWOoLsBMYqumaDId58ftXXrRzqX%2FL7UqRiRWcxy62ezXg%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvlu71iS8sTzA1PUIL0CfxblTIaqd0o5GgVN0ugO9%2FwUePvk1ULtytPImLexVn2y61f8roO28kNn0ueQcc0V0PBT6eJhnVVCQvi%2BEjiKbCQnLwXfsRnhE9EdFJRyHCZNhKXeimf5nx5xfkbgCgi2FV%2BjUQ22Nwnowppukl6dXLz0Rg%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
+  },
+  {
+   "title": "SSD Externe Sandisk Extreme - 1 To, 2000Mo/s en lecture, 1700Mo/s en écriture",
+   "price_raw": "225€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/sandisk-extreme-ssd-externe-2000mos-en-lecture-1700mos-en-ecriture-3486702?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=sandisk-extreme-ssd-externe-2000mos-en-lecture-1700mos-en-ecriture-3486702",
+   "posted_at": "2026-12-15T17:07:38+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1646,
-  "models_with_reference": 64
+  "listings_seen": 1644,
+  "models_with_reference": 63
  }
 }
