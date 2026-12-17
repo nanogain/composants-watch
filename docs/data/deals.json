@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T15:08:00Z",
+ "generated_at": "2026-12-17T15:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 335,
-   "last_ok": "2026-12-17T15:08:00.679557+00:00"
+   "last_ok": "2026-12-17T15:38:00.622336+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 384,
-   "last_ok": "2026-12-17T15:08:00.679557+00:00"
+   "last_ok": "2026-12-17T15:38:00.622336+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 4,
-   "last_ok": "2026-12-17T15:08:00.679557+00:00"
+   "items": 1,
+   "last_ok": "2026-12-17T15:38:00.622336+00:00"
   }
  },
  "watchlist": [
@@ -48,7 +48,7 @@
    "price_eur": 129.95,
    "shipping_eur": null,
    "effective_eur": 129.95,
-   "median_eur": 299.98,
+   "median_eur": 299.94,
    "discount_pct": 56.7,
    "target_hit": false,
    "suspect": false,
@@ -73,6 +73,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117",
    "posted_at": "2026-12-13T15:34:18+00:00"
+  },
+  {
+   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
+   "model": "RAM:DDR4-8Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 57.9,
+   "shipping_eur": 4.99,
+   "effective_eur": 62.89,
+   "median_eur": 128.24,
+   "discount_pct": 51.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JdlKTMNdcg7AipQmeK9bVL34b16mrYJ%2BIWBTfOmtCJdk%2BU8K13EaQkpnXzA4F8rMrP6oNJwEHrI0ih2Smx1rzpbmax2Oz%2FD0EVuPjAYSXzFz%2BURaeV6o9gtSGpwnVLSwZPLCLP5LHw8Yx4EbNCtyuoc",
+   "posted_at": "2026-11-30T23:02:32+00:00"
   },
   {
    "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
@@ -262,6 +279,23 @@
    "posted_at": "2026-11-23T23:43:58+00:00"
   },
   {
+   "title": "SSD 512gb SK hynix 2.5\" sata 3",
+   "model": "SSD:SATA-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 44.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 44.0,
+   "median_eur": 57.24,
+   "discount_pct": 23.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · go35700 (100,0 %, 90 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
+   "posted_at": "2026-11-26T18:40:22+00:00"
+  },
+  {
    "title": "RAM SK Hynix 16Go DDR4 2666MHz SO-DIMM 2Rx8 PC4-2666V",
    "model": "RAM:DDR4-16Go-2666",
    "category": "RAM",
@@ -277,23 +311,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860239459668?_skw=ddr4&hash=itemc84a447554:g:ETIAAeSwDJNrDecD",
    "posted_at": "2026-12-16T19:02:12+00:00"
-  },
-  {
-   "title": "SSD 512gb SK hynix 2.5\" sata 3",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 44.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 44.0,
-   "median_eur": 55.48,
-   "discount_pct": 20.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · go35700 (100,0 %, 90 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
-   "posted_at": "2026-11-26T18:40:22+00:00"
   },
   {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
@@ -392,9 +409,9 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 361 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtbJeV4Y8Ihtjnu94UE25z5BEsKFQ7gm4ZeqSo8AVobKwbsj%2BBIuDc6%2BuzS%2FDcX4VXvTXyjYSwMYqbpR1UEVS8R%2BEcRQHUgvSQfK0NDp9vKqU%2BX1Nfcvj4nnGuIo8qSJ3NDtmTbn6nuXkTcpIXRBqk5w",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZhGeNuaXgE8cLWZoCglSj9z42Qo0w5YyfFpayOgfrkv3%2BzpUMCCcfEVb13a%2BpSeAN%2BemJSBS%2FMnAvw3UzIUtdI6OETbpxKUpZxs9H9v%2FDH4PQCJiptLtIlqrPEwrXA0M%2BzCV2U5%2FuUI%2FOM9FkEPv4z",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -450,6 +467,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Samsung 16 Go DDR4 SO-DIMM PC4-3200AA 260 broches M471A2G43CB2-CWE",
+   "price_raw": "89.10 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206775494590?_skw=ddr4&hash=item3024c7a7be:g:HN0AAeSwjBZrI~-B",
+   "posted_at": "2026-12-17T15:30:44+00:00"
+  },
   {
    "title": "PC portable 18\" Alienware 18 Area-51 - Ultra 9 275HX, RTX 5080 GDDR7, 2,5K QHD+ 300Hz (vendeur Tiers)",
    "price_raw": "1 735,14€",
@@ -706,7 +730,7 @@
    "title": "ASUS BE279QSK - Ecran PC 27'' FHD Dalle IPS - 16:9-1920x1080",
    "price_raw": "213.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860238388326?_skw=%C3%A9cran+pc&hash=itemc84a341c66:g:qGEAAeSwirRrImS-&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJZovluW%2Bpd8bCQteTvzZY9vQJfotX9EB%2BMJ6jG6rNM2DSyBmeJ7uXxE5ONXw6CX%2FiZdDfhjpGnAA1Tq5GV4WMUj8s6xp2fMDy64Y0RTWCRax5%2Fp4zVPoPt0ZTxV%2FwPaOIbwwLR%2Bfq6E8%2FJyAzHYjynPR3V9QaF5Bv0WYWM2z%2BJJLcuXHucrRExlj5LcZN4WqmZ11kRBF0kGLoWp5n24Z15o9HMtH7OEGz6ZN7eB0Xt%2BYqzCjuFFMk%2F3OzOCJP3cTMxXy1%2BEri17JhebDOhjI1fSO867SEQH71JOGiJBng2JA%3D%3D",
+   "url": "https://www.ebay.fr/itm/860238388326?_skw=%C3%A9cran+pc&hash=itemc84a341c66:g:qGEAAeSwirRrImS-&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJZovluW%2Bpd8bCQteTvzZY9vQJfotX9EB%2BMJ6jG6rNM2DSyBmeJ7uXxE5ONXw6CX%2FiZdDfhjpGnAA1Tq5GV4WMUj8s6xp2fMDy64Y0RTWCRax5%2Fp4zVPoPt0ZTxV%2FwPaOJRHq2JUHUjQJCNOqJihZctG9uHnEGH677Q44e41qB1tJlWPKnWnFW9qyaybA3PK%2FHCCSWWX4%2FAEkMCrc11tAzH6N9pDEElUqpl358sHAvWQxj1ghIOToQ8xIVyEis1BVLyN3VTlLbG9y%2BMB6KR0w4RynDN4UjiBqQzAE3kLCoUPg%3D%3D",
    "posted_at": "2026-12-16T10:17:14+00:00"
   },
   {
@@ -792,17 +816,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/hp-510-ultra-fast-rechargeable-3486836?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=hp-510-ultra-fast-rechargeable-3486836",
    "posted_at": "2026-12-15T20:52:00+00:00"
-  },
-  {
-   "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
-   "price_raw": "79.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvltQjba36Ns2ZzhbMysAnbr4IGlZHir8sR1sNd1scue6%2FT7c5U8ugsAIhoGRRVVvcYbcDRVkiHTT3%2B5%2BESsCyqQz2Lxuvrmp2VVLnlB%2FmDjM6nt7RgYwkYwVxi3d82Rl9MGlXLLEWwTWM7dRQvqZ97KsTaGtWpYFe1mZ8xzodG%2FQQ%3D%3D",
-   "posted_at": "2026-12-15T17:58:21+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1642,
-  "models_with_reference": 63
+  "listings_seen": 1646,
+  "models_with_reference": 64
  }
 }
