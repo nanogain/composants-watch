@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T11:08:00Z",
+ "generated_at": "2026-12-17T11:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 336,
-   "last_ok": "2026-12-17T11:08:00.676687+00:00"
+   "items": 335,
+   "last_ok": "2026-12-17T11:38:00.686149+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 381,
-   "last_ok": "2026-12-17T11:08:00.676687+00:00"
+   "items": 384,
+   "last_ok": "2026-12-17T11:38:00.686149+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 28,
-   "last_ok": "2026-12-17T11:08:00.676687+00:00"
+   "items": 3,
+   "last_ok": "2026-12-17T11:38:00.686149+00:00"
   }
  },
  "watchlist": [
@@ -218,8 +218,8 @@
    "price_eur": 106.39,
    "shipping_eur": null,
    "effective_eur": 106.39,
-   "median_eur": 149.94,
-   "discount_pct": 29.0,
+   "median_eur": 149.99,
+   "discount_pct": 29.1,
    "target_hit": false,
    "suspect": false,
    "merchant": "AliExpress",
@@ -269,8 +269,8 @@
    "price_eur": 113.89,
    "shipping_eur": null,
    "effective_eur": 113.89,
-   "median_eur": 149.94,
-   "discount_pct": 24.0,
+   "median_eur": 149.99,
+   "discount_pct": 24.1,
    "target_hit": false,
    "suspect": false,
    "merchant": "Amazon.de",
@@ -347,23 +347,6 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
-   "title": "Tacens Anima APB650 Alimentation PC ATX 650W 80Plus Bronze Ventilateur 12cm",
-   "model": "PSU:650W-Bronze",
-   "category": "PSU",
-   "condition": "new",
-   "price_eur": 54.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 54.99,
-   "median_eur": 68.99,
-   "discount_pct": 20.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · hl-store-1 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf9vIyCiPzXtXHchlWOj7qQSyhwExXsa0I4UKZ7UhZ1LS7Jwkcbx%2Bb1lhJNUJ3AXDHK4jAYAglblpeXwlUDP1rh04FErOU%2F%2BW49ur%2BFGhi9yzNy2gDbIMECfqt73AKq%2FjAR9WitgG7qeYiefk2%2FEHjNi37rRMNkjGbv9WHUrZ4cnHQ%3D%3D",
-   "posted_at": "2026-11-30T09:39:39+00:00"
-  },
-  {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
    "model": "MB:B550",
    "category": "MB",
@@ -428,7 +411,7 @@
    "suspect": false,
    "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZuH9U8AmoldnmzDNQVH7%2F62IKOI2WXE1FtgYVKY3uhnmRMSnFXndOnqf7mdRexm0X3CK5UTa75agx5TLwYOQlXYbSkIdZ9BwaZQByRFxHp3xrHQT8YlI30rQjX3LETXUErFzpKx04k4BOH2boged9q",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZZgwJqr%2BQljXKASS4kSkpHIlzCwEn1epT4cRvixLypYETj2QMDIyf05SOlLjuWXJsBHIYXebfRZ1aXKhTiSSjegufceMC1PpNpYXStlrKjuk0I2dGP7K0%2BNODgv4VRRXQOeuaLSQlYK3qzqdKCV7e9",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -484,6 +467,27 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Alimentation ordinateur gamer 850 watts ATX 3.1 PCI 5.1 PC Power 80Plus...",
+   "price_raw": "65.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377741062123?_skw=alimentation+pc&hash=item57f31f2feb:g:96kAAeSw8YBrI8eS",
+   "posted_at": "2026-12-17T11:29:19+00:00"
+  },
+  {
+   "title": "Alimentation PC 850Watt ATX 3.1 PCI 5.1 GPU 12V-2x6 Câble 80Plus Argent 10...",
+   "price_raw": "79.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377741061974?_skw=alimentation+pc&hash=item57f31f2f56:g:J9cAAeSw9xRrI8eP",
+   "posted_at": "2026-12-17T11:29:17+00:00"
+  },
+  {
+   "title": "Alimentation PC 750Watt ATX 3.1 PCI 5.1 PC GPU 12V-2x6 Câble 80Plus...",
+   "price_raw": "69.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377741064369?_skw=alimentation+pc&hash=item57f31f38b1:g:QvAAAeSw9WdrI8ex",
+   "posted_at": "2026-12-17T11:29:49+00:00"
+  },
   {
    "title": "PC Portable 13\" Apple MacBook Neo Apple A18 Pro - 8Go Apple GPU SSD 256Go",
    "price_raw": "569€",
@@ -546,13 +550,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/orgsta-t001-imprimante-etiquettes-autocollante-expedition-dhl-etiqueteuse-50-feuilles-10x15-cm-etiquette-3487720?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=orgsta-t001-imprimante-etiquettes-autocollante-expedition-dhl-etiqueteuse-50-feuilles-10x15-cm-etiquette-3487720",
    "posted_at": "2026-12-17T02:12:31+00:00"
-  },
-  {
-   "title": "Processeur CPU serveur Intel Xeon Platinum 8260 SRF9H 24-Core 2.4GHz LGA3647",
-   "price_raw": "149.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/177556660616?_skw=processeur&hash=item295733a188:g:40oAAeSwbdBoywdE",
-   "posted_at": "2025-11-07T23:32:27+00:00"
   },
   {
    "title": "PC de Bureau PcCom Lite - AMD Ryzen 5 8400F, 16 Go de RAM, 1 To de SSD, RX 9060 XT, Windows 11 Home",
@@ -628,7 +625,7 @@
    "title": "Water cooling Kraken elite 420 RGB LCD white NZXT",
    "price_raw": "464.76 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/158098126414?_skw=watercooling&hash=item24cf61f64e:g:VXwAAeSwQw5qWepY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLCTaqr9RBvgnz%2BfPQMt9wP7aG%2B%2BgHR1QCKH2brVZrX%2B9PKHOdpOMOpZc20vS2Guz5H7CFGVhNUTsjS9vXbKPhisJos%2B203UbiZ3m%2F4MH5aUUXT7EJKSfMhKWe3QAySi%2FsioD%2FPrGhLXbLr2gowBsOgCb73Oyybrq1UXtWGWMEmJByPglX%2FPmSQ0uSwa1nJl1NcUvYHCMv%2FmsByaGEhlLE2bozm%2FjOb4p3IZCNgZUp%2FofYGQcrwn9fJPUmM4uEdd9yPYm9%2BLltjCiKjLaTeBK%2FCXbu0LJttIGoi%2FkxitEPlSQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/158098126414?_skw=watercooling&hash=item24cf61f64e:g:VXwAAeSwQw5qWepY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLCTaqr9RBvgnz%2BfPQMt9wP7aG%2B%2BgHR1QCKH2brVZrX%2B9PKHOdpOMOpZc20vS2Guz5H7CFGVhNUTsjS9vXbKPhisJos%2B203UbiZ3m%2F4MH5aUUXT7EJKSfMhKWe3QAySi%2Ftkrx3O7wAnGpEg4BrYjYvCA3LcGg7n0iUv6aLmq%2FA0r9rS1VwRX91nsxx0u2fNdhS7YE%2FPMcncmjOOosKMlmzYVqB6ZgkYgvjQFvQ3jyQS8eYzoPnYopWHDRORbJ7NqWcOYoR4z715iyJCGbdDZKsxnjFcFJ4p80WsEuisTkpChw%3D%3D",
    "posted_at": "2026-07-19T07:41:21+00:00"
   },
   {
@@ -726,7 +723,7 @@
    "title": "ASUS BE279QSK - Ecran PC 27'' FHD Dalle IPS - 16:9-1920x1080",
    "price_raw": "213.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860238388326?_skw=%C3%A9cran+pc&hash=itemc84a341c66:g:qGEAAeSwirRrImS-&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJZovluW%2Bpd8bCQteTvzZY9vQJfotX9EB%2BMJ6jG6rNM2DSyBmeJ7uXxE5ONXw6CX%2FiZdDfhjpGnAA1Tq5GV4WMUj8s6xp2fMDy64Y0RTWCRax5%2Fp4zVPoPt0ZTxV%2FwPaOKMve%2BfWvhDfd5X1wmN6QkRCdzJPc1QkNuSIqlMo52yfmR57eQnwWu9N203qi66pbxv5Fk2IsNPtbty0lf50%2BsbWTzxUj1C1hjX2NBSQIzmJZGBuxnMgk1B49jB2%2BMHHckApy1trVBxs1MI982RzwV1d4hFo24ZwTjrOWmsrWAUtQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/860238388326?_skw=%C3%A9cran+pc&hash=itemc84a341c66:g:qGEAAeSwirRrImS-&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJZovluW%2Bpd8bCQteTvzZY9vQJfotX9EB%2BMJ6jG6rNM2DSyBmeJ7uXxE5ONXw6CX%2FiZdDfhjpGnAA1Tq5GV4WMUj8s6xp2fMDy64Y0RTWCRax5%2Fp4zVPoPt0ZTxV%2FwPaOIWd4EUO7b2a2PPUXzHI%2BiNcH9NBFJ40NOMpbm1gwnCYqKBW7ovUzF0dVyF3A%2FQYYhpLKiBdMRAL282Vg2LI2dpQ8y67eeclNd4gI0Co5ZgYZiVAu1zPflcXkvWgk%2FcMExOyOm9ibDuNmL7hmvi%2FKIOQ%2BvKfN%2FuZZj%2BVBzrJXjRPQ%3D%3D",
    "posted_at": "2026-12-16T10:17:14+00:00"
   },
   {
@@ -810,7 +807,7 @@
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvmQp7PLDl9FUEeBMb%2BKD2ditl074OjggPvWG8Dyw%2BhZasXAk6kgRWupv93T9YowoHLBHz6d4t2FfxpPXaxMHT9WNKJ3RtZ%2BVqz7Qsak8msNTpc4HgUybTIs31ka3W8uYUTrAa%2Ba3kUjCH9PRCvjtkQibx2PJcgaX4ZLF5kbo%2BZkHw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvnaRQ8n6UYeOPw2h%2BqSOu0CHr1hKIxmVJhPXwGbOURBoJIBbZaDIRaVEsEZng%2Fx1yfcYg5qTzkqO%2Bx3boSeothx%2BGYKLMnSInrOzve6BgbNnZP4fvucv9d2brRYYGD8n6ySeLMZ9PlHz41L7cojka6jYNRCdNBru7XvfhSBTFheNg%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -819,24 +816,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/sandisk-extreme-ssd-externe-2000mos-en-lecture-1700mos-en-ecriture-3486702?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=sandisk-extreme-ssd-externe-2000mos-en-lecture-1700mos-en-ecriture-3486702",
    "posted_at": "2026-12-15T17:07:38+00:00"
-  },
-  {
-   "title": "Écran portable ARZOPA 14\" Full HD IPS – USB-C / HDMI – PC, Mac, Gaming",
-   "price_raw": "52.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267873313547?_skw=%C3%A9cran+pc&hash=item3e5e7e630b:g:ZJYAAeSwPLtrIWZv",
-   "posted_at": "2026-12-15T16:12:34+00:00"
-  },
-  {
-   "title": "Apple - clavier Magic keyboard AZERTY - MLA22F/A - neuf",
-   "price_raw": "59.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2Fpkz8HOPteexq6wY4QP5HF0eTjvYNy2k8b5ha4X6jaHkxn8Q3xWdhKlc2OUzGFvmZKQY0r0II5YU%2Fp6jZk1ECksYosArLBzQLy9pR71%2B4Ed57jz3gUwNUUxaNkK8t3DBDCspiMobuBj0FBiYAUym8Upg",
-   "posted_at": "2026-12-15T16:30:44+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1653,
-  "models_with_reference": 66
+  "listings_seen": 1655,
+  "models_with_reference": 65
  }
 }
