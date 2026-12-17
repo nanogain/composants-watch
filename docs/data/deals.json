@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T05:38:00Z",
+ "generated_at": "2026-12-17T06:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 334,
-   "last_ok": "2026-12-17T05:38:00.625102+00:00"
+   "last_ok": "2026-12-17T06:08:00.689573+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 389,
-   "last_ok": "2026-12-17T05:38:00.625102+00:00"
+   "items": 387,
+   "last_ok": "2026-12-17T06:08:00.689573+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-17T05:38:00.625102+00:00"
+   "items": 80,
+   "last_ok": "2026-12-17T06:08:00.689573+00:00"
   }
  },
  "watchlist": [
@@ -75,6 +75,23 @@
    "posted_at": "2026-12-13T15:34:18+00:00"
   },
   {
+   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
+   "model": "RAM:DDR4-8Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 57.9,
+   "shipping_eur": 4.99,
+   "effective_eur": 62.89,
+   "median_eur": 128.24,
+   "discount_pct": 51.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JdjqOjAEDW3GbEnxSzN7BSvhkKz%2BSpyo%2BE4TMhb1V67Sny%2FmEdLtU53yTKG%2BIWJzNshqjZFVFJPLxBeVdxAavPEQvge%2BwcGbzzaoIxTL2Wxp5X9vwFsnF1i%2FgiQOENgpPzvDT5a9hzibJXH1%2B0GLXzk",
+   "posted_at": "2026-11-30T23:02:32+00:00"
+  },
+  {
    "title": "Crucial MX200 250 Go SSD interne 2,5\" SATA III CT250MX200SSD1",
    "model": "SSD:SATA-250Go",
    "category": "SSD",
@@ -90,23 +107,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267874170165?_skw=ssd&hash=item3e5e8b7535:g:FQIAAeSweddrICVe",
    "posted_at": "2026-12-16T16:03:58+00:00"
-  },
-  {
-   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 18.68,
-   "shipping_eur": 0.0,
-   "effective_eur": 18.68,
-   "median_eur": 28.8,
-   "discount_pct": 35.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · rajasud22 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
-   "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
    "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIF",
@@ -343,7 +343,7 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf%2BWPKMRzKawGqkuJh2RUEtLSRxHDhzoBms%2FLTHR77Pq23ERZzzkkLroJUhzP1tUu9rd8xXhHSjkEI3Gk6EaXtrSzb9qlgSSTPwzC27qTOXld53D6HV7RPCJAQT9KytnOJGmxnevkVmCvMgTx2UvaJIkuafbqYq%2BhJGwTN%2B1jd9ivg%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf9XDd6ETI%2FwhuCkFK%2Bw4zWC3DyMTlgELC9U8TyzKXu67pxmo%2BddO4BBvgrLcrjY17CZp236PKmgd1QAriEGgvWB0ezSpF0jXQHuugmidh5pPJLk8WkU1de%2ByieIgfEzuD0NHIAvNpeM77OJNr2E791US8JKgGRI%2Bqo6ejLQEBwhhA%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
   },
   {
@@ -409,9 +409,9 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 361 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtaAAGgbodTNIB0uuJKMRnZfEzjSRVhTVyFRf%2FaD6OmESy%2B%2BuviKncZbUSG7jeAm%2FnSvp2Ft%2BvR2VjVN9VxrRZkPj8Qo58LF2ds2G7nU78owDypzgkUGWZo1NYgWMohzCH2ilBiqJVIQjI%2FWApOZJsBr",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZu%2FVirT4kqRhfzU%2BN6K6LvWzb2g3G82DO882gcrhTzWtZmGjr2YKroPKEArHvu7%2BqjyB5%2BMQJ1ZUVsl6gR8tM7nww65s4sK5mMiYYPS7EkfY0vZrd4S0O%2F5wTDLwY07GyuTF4s784M2soRDZ3mCfQ3",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -430,6 +430,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/366866267967?_skw=ssd&hash=item556aeeff3f:g:th0AAeSwdHFrFu-L",
    "posted_at": "2026-12-07T17:44:07+00:00"
+  },
+  {
+   "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
+   "model": "GPU:RTX 4070 Super",
+   "category": "GPU",
+   "condition": "used",
+   "price_eur": 30.86,
+   "shipping_eur": 6.0,
+   "effective_eur": 36.86,
+   "median_eur": 599.0,
+   "discount_pct": 93.8,
+   "target_hit": true,
+   "suspect": true,
+   "merchant": "eBay · tchillk (100,0 %, 449 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168932524513?_skw=RTX+4070+Super&hash=item275529c1e1:g:tPEAAeSwXNVrGAPx",
+   "posted_at": "2026-12-17T05:38:47+00:00"
   },
   {
    "title": "Barrette mémoire PNY 8Go Performance DDR4-3200 CL22 (MN8GSD43200-TB)",
@@ -463,6 +480,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/orgsta-t001-imprimante-etiquettes-autocollante-expedition-dhl-etiqueteuse-50-feuilles-10x15-cm-etiquette-3487720?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=orgsta-t001-imprimante-etiquettes-autocollante-expedition-dhl-etiqueteuse-50-feuilles-10x15-cm-etiquette-3487720",
    "posted_at": "2026-12-17T02:12:31+00:00"
+  },
+  {
+   "title": "Mémoire vive serveur Samsung DDR4 3200 MHz ECC RDIMM 1Rx8 M393A1K43DB2-CWE...",
+   "price_raw": "514.18 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880213159388?_skw=ddr4&hash=itemccf0caeddc:g:-64AAeSw8z1rIz3L",
+   "posted_at": "2026-12-17T01:41:28+00:00"
   },
   {
    "title": "Processeur CPU serveur Intel Xeon Platinum 8260 SRF9H 24-Core 2.4GHz LGA3647",
@@ -570,13 +594,6 @@
    "posted_at": "2026-12-16T20:25:56+00:00"
   },
   {
-   "title": "Water cooling Kraken elite 420 RGB LCD white NZXT",
-   "price_raw": "464.76 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/158098126414?_skw=watercooling&hash=item24cf61f64e:g:VXwAAeSwQw5qWepY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLCTaqr9RBvgnz%2BfPQMt9wP7aG%2B%2BgHR1QCKH2brVZrX%2B9PKHOdpOMOpZc20vS2Guz5H7CFGVhNUTsjS9vXbKPhisJos%2B203UbiZ3m%2F4MH5aUUXT7EJKSfMhKWe3QAySi%2FuLwDVTpmp%2FcwgDfvxYR3puvghcz0DCrkT%2BrVmyWZMlXLG3T8r0cITbjhMza5SzFc1qSQpLf3JzDlM%2Bk1XF8iEM97u4iv%2F%2BKrPWnjwsMPsNOtjBDhYgYBBUrmAr9MVQZX%2FYe0U2s54VRWlfgTPU59AHYXXUlgbV6uKubRt6X5cvAA%3D%3D",
-   "posted_at": "2026-07-19T07:41:21+00:00"
-  },
-  {
    "title": "Pack de 5 Ventilateurs Arctic P12 Pro PST LN - 120 mm, PWM, silencieux (Vendeur Tiers)",
    "price_raw": "26,99€",
    "source": "dealabs",
@@ -671,7 +688,7 @@
    "title": "ASUS BE279QSK - Ecran PC 27'' FHD Dalle IPS - 16:9-1920x1080",
    "price_raw": "213.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860238388326?_skw=%C3%A9cran+pc&hash=itemc84a341c66:g:qGEAAeSwirRrImS-&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJZovluW%2Bpd8bCQteTvzZY9vQJfotX9EB%2BMJ6jG6rNM2DSyBmeJ7uXxE5ONXw6CX%2FiZdDfhjpGnAA1Tq5GV4WMUj8s6xp2fMDy64Y0RTWCRax5%2Fp4zVPoPt0ZTxV%2FwPaOLT7TSQgNw2SiDUftPZ2Az4iM6rt%2BCWAj65jBhCZD8EcL5f3FCL1nIWjCcr%2BuXSMz4PZVtKYSEq3Cgs6wIgKXT%2FxWe7pgnJpFs4V94%2FEC12uctUOXmO7bOWmt5XK1PGaZm9FYgdptA2%2BdaWWDMx%2BNYH9CoEDQR6Q7Sts8r6WxoFyA%3D%3D",
+   "url": "https://www.ebay.fr/itm/860238388326?_skw=%C3%A9cran+pc&hash=itemc84a341c66:g:qGEAAeSwirRrImS-&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJZovluW%2Bpd8bCQteTvzZY9vQJfotX9EB%2BMJ6jG6rNM2DSyBmeJ7uXxE5ONXw6CX%2FiZdDfhjpGnAA1Tq5GV4WMUj8s6xp2fMDy64Y0RTWCRax5%2Fp4zVPoPt0ZTxV%2FwPaOLbnx0rahEhLeG7RtSlkzBXRQbXXB04OnUfXNgbIdF6O3bP5fyOs0THtYvihHHR9GOMZ%2BPSlinoZkIidREh9BPYsFRukRa1qpF%2F1uHBaBL%2BB7%2BrkHXNflk7C9HtL6WP3RLUenvVi74mhqZx%2BLc6QZmq3T%2Bsy7tBl3HVdHwp%2Fj0qWQ%3D%3D",
    "posted_at": "2026-12-16T10:17:14+00:00"
   },
   {
@@ -755,7 +772,7 @@
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvnlt7MNcUEDXKWZUjFSqMuQyKF1%2F5u99w%2FIVXgVZQfMU3xnPHMGtbfleo4TiPOMJe4ucPcIZT0Lb4MrWjnRlOiWcNkTZQq4PpN4U%2BP0ahL%2FgwLdFzFnNFHeRJkUuH4dwKsoM%2FW0S%2BO3bcw6Yf3SIpyrYmw6dI9jvea%2BO6JV5LEcyg%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvnBgSbrfhLbdHnwhSNj%2F92U7Zw3VIDNlzf0WAz5MdEpNA8is6Yh6uEVl%2FbAgsiEXkQ9OMt1fKmEo1C88JxNsvaV7xrtWe6De3Sr%2FQhSnBXV5njb9QVavg5ko5ORgk3pJNEqY182E%2Bw5ej4sSowe8tuC%2FZuRK%2Fb8y%2BZW6nX8rhSmBQ%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -783,7 +800,7 @@
    "title": "Apple - clavier Magic keyboard AZERTY - MLA22F/A - neuf",
    "price_raw": "59.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2Fpl5V5RO6IqYfwMuMrmcAuvnSujSGabYGHbvDX1qDyKKxLaFsPXfYBdQwnG1Y17F0y1Rxgl8tvSEdOLmQVf88TLWu83fPdb8TUY4WdUau%2FYB%2BIV%2BEjW4xIypGpXTg6v7SUhlUhDDjdaXUUX%2FX3CMAIow",
+   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2FplhDjaT5vIwvDl4pKjnbmeNk34jpzNAQWwWWml95i5f5y%2FDuPyJuWPBukjaVWvTgsdGOIz2f2CG3bb6My%2FyIychBiEjcxhGJD7zqC9V9w1w1XDAprKlZPtoooQGoZW6kK7nbyDHNrxP9s%2BfLHUs4lyE",
    "posted_at": "2026-12-15T16:30:44+00:00"
   },
   {
@@ -802,7 +819,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1668,
+  "listings_seen": 1667,
   "models_with_reference": 66
  }
 }
