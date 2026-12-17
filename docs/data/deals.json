@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T23:38:00Z",
+ "generated_at": "2026-12-17T00:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 332,
-   "last_ok": "2026-12-16T23:38:00.619306+00:00"
+   "last_ok": "2026-12-17T00:08:00.663684+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 383,
-   "last_ok": "2026-12-16T23:38:00.619306+00:00"
+   "items": 381,
+   "last_ok": "2026-12-17T00:08:00.663684+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 61,
-   "last_ok": "2026-12-16T23:38:00.619306+00:00"
+   "items": 47,
+   "last_ok": "2026-12-17T00:08:00.663684+00:00"
   }
  },
  "watchlist": [
@@ -99,8 +99,8 @@
    "price_eur": 18.68,
    "shipping_eur": 0.0,
    "effective_eur": 18.68,
-   "median_eur": 28.68,
-   "discount_pct": 34.9,
+   "median_eur": 28.8,
+   "discount_pct": 35.1,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · rajasud22 (pro)",
@@ -360,8 +360,25 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf9sCohA2ehLUbSwD19y3FX1M8vJDKmul74ZYaQnoQpPyceGul3AxTPbNFtxpRwv4bu%2BGTWa6sSyJ%2Bk92aMwuA7NdlUlpgzYeWaQtDQRpw664Hx6zp4w0kjid%2B6rQCP7%2BwIJFIYt9H0MtpgnQOLutV2GbPlRN2ncVDGe%2Bxq5Nipn8g%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf%2F1dgN7ANblterHZ92iY%2BYW1%2FeUb5GTRmIv7fuuPcC0fiilhmXbLBuPsXay239OfV%2BhBBqzeSKyuXw13UeHcBk1U%2BtVZmozWiKc3hwXVtkHaslPKcdeDvSotNQw6tqHosQNemedwiDu7be3gQkeouoCgrdnkmgwKPjgevd0Jo0pXw%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
+  },
+  {
+   "title": "SSD UNION MEMORY 256GO M.2 2242 PCIe AM610 SSS0R27339 Utilisé",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 23.57,
+   "shipping_eur": 0.0,
+   "effective_eur": 23.57,
+   "median_eur": 28.8,
+   "discount_pct": 18.2,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · cabledvi (100,0 %, 615 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287522738452?_skw=ssd&hash=item42f1b0d114:g:OhQAAeSwUcpqfdRf",
+   "posted_at": "2026-08-13T14:28:29+00:00"
   },
   {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
@@ -379,23 +396,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
-  },
-  {
-   "title": "SSD UNION MEMORY 256GO M.2 2242 PCIe AM610 SSS0R27339 Utilisé",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 23.57,
-   "shipping_eur": 0.0,
-   "effective_eur": 23.57,
-   "median_eur": 28.68,
-   "discount_pct": 17.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · cabledvi (100,0 %, 615 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287522738452?_skw=ssd&hash=item42f1b0d114:g:OhQAAeSwUcpqfdRf",
-   "posted_at": "2026-08-13T14:28:29+00:00"
   },
   {
    "title": "SSD Kingston NV2 1 To NVMe M.2 PCIe 4.0 - SNV2S/1000G",
@@ -485,13 +485,6 @@
  ],
  "unclassified": [
   {
-   "title": "Processeur CPU Intel Pentium G6400T SRH40 3.40Ghz FCLGA 1200 PC",
-   "price_raw": "39.95 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840226944165?_skw=processeur&hash=itemc3a16db4a5:g:gJwAAeSwYxdrIx6H",
-   "posted_at": "2026-12-16T23:28:04+00:00"
-  },
-  {
    "title": "PC de Bureau PcCom Lite - AMD Ryzen 5 8400F, 16 Go de RAM, 1 To de SSD, RX 9060 XT, Windows 11 Home",
    "price_raw": "1 281,87€",
    "source": "dealabs",
@@ -562,13 +555,6 @@
    "posted_at": "2026-12-16T21:10:26+00:00"
   },
   {
-   "title": "PC portable 14\" Lenovo Yoga Slim 7i Aura Edition 14ILL10 - 14\" OLED, Ultra 5 226V, Arc 130V, 16 Go RAM, SSD 512 Go + Souris et Casque",
-   "price_raw": "849€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-lenovo-yoga-slim-7i-aura-edition-14ill10-14-oled-ultra-5-226v-arc-130v-16-go-ram-ssd-512-go-souris-et-casque-3487598?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-lenovo-yoga-slim-7i-aura-edition-14ill10-14-oled-ultra-5-226v-arc-130v-16-go-ram-ssd-512-go-souris-et-casque-3487598",
-   "posted_at": "2026-12-16T21:00:58+00:00"
-  },
-  {
    "title": "Kit Watercooling ARGB MSI MAG Coreliquid E360 White",
    "price_raw": "73,14€",
    "source": "dealabs",
@@ -588,13 +574,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860239609158?_skw=ddr4&hash=itemc84a46bd46:g:c7AAAeSw00FrGGQB",
    "posted_at": "2026-12-16T20:25:56+00:00"
-  },
-  {
-   "title": "* SAMSUNG Portable SSD T9 * 4TB * 4To * Disque dur externe * MU-PG4T0B/EU *",
-   "price_raw": "569.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880212281634?_skw=ssd&hash=itemccf0bd8922:g:WkYAAeSwfW9rIsBe",
-   "posted_at": "2026-12-16T19:06:08+00:00"
   },
   {
    "title": "Pack de 5 Ventilateurs Arctic P12 Pro PST LN - 120 mm, PWM, silencieux (Vendeur Tiers)",
@@ -775,7 +754,7 @@
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvlRgKx9wZFiWeg2l3zVWK3RJ30wsClNmr0IEojTNN5iwro1DwLoPy%2BwrBBMUX8HQlrS7NO3YkTBaHj%2F61H8BPOog%2BhCeXceOBb7kzGsGTroVqlRkhUHHVUI23XI00ly9SJTlbgYjFtf6RfU8fRyE0NSO0iJsO9yn77kwk7jTgYOJw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvn7fYUtKL1m7%2BCAZTWjP%2BlqJq5jeLQDXmEvpBsPq88xPxDTLJV50nhobwJiuBCPPTnNuCKcMZJEIhZXtkauKx7m0V0%2BUQQiJXGCKKLsAzaBtVXd2lUmHKLR5ICKqsVFhwCPoY2c%2Bbl9zRdziUStmTMlaZVYEkuQyCxMSlKdlQBpHQ%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -796,7 +775,7 @@
    "title": "Apple - clavier Magic keyboard AZERTY - MLA22F/A - neuf",
    "price_raw": "59.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2Fpn6MxTE7CJNVpP0piDs6iWu1PWuTaHEn3R%2FSS%2Bb1uwtwcRKZRAe6hMPH0E5L1xD0X7paazF0AMAIAQ2QV7ZH6%2B4wHBp6k9M4Lh9MerOWTecKfFNamfsZr5zNK83pWWztVoME2k77a1j%2B2d7SrzDF12R",
+   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2Fpkbc6UuiDJvN9Bq25cKBXdqWG70D2kfQVHLTsfnKOvDT3n9O7SPYd0jkmtsIaHa47zmv66KFvmT6NR%2BVeUr2yb44qWzwOqSWOmcyocMADIssh8m0fnIfxcr57%2Bu5g7D2PBEVjFJRjZY9exzvuo%2FP%2F%2BO",
    "posted_at": "2026-12-15T16:30:44+00:00"
   },
   {
@@ -833,10 +812,31 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tablette-121-poco-pad-m1-version-globale-8-go-ram-256-go-25k-120-hz-snapdragon-7s-gen-4-12000-mah-3486635?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-121-poco-pad-m1-version-globale-8-go-ram-256-go-25k-120-hz-snapdragon-7s-gen-4-12000-mah-3486635",
    "posted_at": "2026-12-15T15:31:12+00:00"
+  },
+  {
+   "title": "Tablette 8,7\" Samsung Galaxy Tab A11 WiFi - 4 Go RAM, 64 Go, 5100 mAh",
+   "price_raw": "106,41€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-87-samsung-galaxy-tab-a11-wifi-4-go-ram-64-go-5100-mah-3486620?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-87-samsung-galaxy-tab-a11-wifi-4-go-ram-64-go-5100-mah-3486620",
+   "posted_at": "2026-12-15T15:08:59+00:00"
+  },
+  {
+   "title": "Moniteur PC 15\" Viewsonic CRT VGA rétrogaming vintage informatique",
+   "price_raw": "79.18 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198870411634?_skw=%C3%A9cran+pc&hash=item2e4d99a972:g:N1AAAeSwdhJqvi8c",
+   "posted_at": "2026-12-15T15:07:14+00:00"
+  },
+  {
+   "title": "Ecran PC Xiaomi Mi Gaming Moniteur G27i 27\" Noir - Neuf",
+   "price_raw": "175.53 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801045920569?_skw=%C3%A9cran+pc&hash=itemba820ebb39:g:9~oAAeSwpi5rIVBQ",
+   "posted_at": "2026-12-15T14:35:57+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1625,
+  "listings_seen": 1626,
   "models_with_reference": 66
  }
 }
