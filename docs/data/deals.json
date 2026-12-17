@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T16:38:00Z",
+ "generated_at": "2026-12-17T17:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 334,
-   "last_ok": "2026-12-17T16:38:00.663517+00:00"
+   "last_ok": "2026-12-17T17:08:00.675212+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 382,
-   "last_ok": "2026-12-17T16:38:00.663517+00:00"
+   "items": 381,
+   "last_ok": "2026-12-17T17:08:00.675212+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-17T16:38:00.663517+00:00"
+   "items": 76,
+   "last_ok": "2026-12-17T17:08:00.675212+00:00"
   }
  },
  "watchlist": [
@@ -73,40 +73,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117",
    "posted_at": "2026-12-13T15:34:18+00:00"
-  },
-  {
-   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 57.9,
-   "shipping_eur": 4.99,
-   "effective_eur": 62.89,
-   "median_eur": 128.24,
-   "discount_pct": 51.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JdHY5Kzzq4pjLWJFhpaCw0Lwbb0ggvL25htUzbSIQkBMUF6sjECedPnX1r%2BZKJp3N%2B96pLOlV4TWYpU5%2BFbnVuD068Vu4L7uvl3V%2Fq0bL3bkC5Ol9Mh2FSBNPmbxZEcsJ%2BuJuTDhIHllITN7f8H191S",
-   "posted_at": "2026-11-30T23:02:32+00:00"
-  },
-  {
-   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 18.68,
-   "shipping_eur": 0.0,
-   "effective_eur": 18.68,
-   "median_eur": 28.68,
-   "discount_pct": 34.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · rajasud22 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
-   "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
    "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIF",
@@ -358,10 +324,27 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 634 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
+  },
+  {
+   "title": "SSD Kingston NV2 1 To NVMe M.2 PCIe 4.0 - SNV2S/1000G",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 99.5,
+   "shipping_eur": 3.47,
+   "effective_eur": 102.97,
+   "median_eur": 123.63,
+   "discount_pct": 16.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · boubiz (100,0 %, 52 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377723898034?_skw=ssd&hash=item57f21948b2:g:3Z4AAeSwBYNrBW8S",
+   "posted_at": "2026-12-11T13:22:49+00:00"
   },
   {
    "title": "Carte mère Asus Tuf Gaming B850-E WiFi",
@@ -381,23 +364,6 @@
    "posted_at": "2026-12-14T17:42:25+00:00"
   },
   {
-   "title": "SSD Kingston NV2 1 To NVMe M.2 PCIe 4.0 - SNV2S/1000G",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 99.5,
-   "shipping_eur": 3.47,
-   "effective_eur": 102.97,
-   "median_eur": 121.78,
-   "discount_pct": 15.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · boubiz (100,0 %, 52 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377723898034?_skw=ssd&hash=item57f21948b2:g:3Z4AAeSwBYNrBW8S",
-   "posted_at": "2026-12-11T13:22:49+00:00"
-  },
-  {
    "title": "Micron 32 Go (2x16 Go) ECC SODIMM MTA18ASF2G72HZ DDR4 2400 MHz NAS Synology",
    "model": "RAM:DDR4-32Go-2400",
    "category": "RAM",
@@ -409,10 +375,27 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 361 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtb4vaDmT6YTl26HvSSP67EIpj7f5NK5Z6P9lVlfRVi3VO9ezLNcS5RVpUjo3pSC34uNH%2F3wCyH452URfSYnJON7pewWgh5948SOnoG3MwITKqqJ8MrQayRQD9DDn5FftyjNnvKfUbO7OCxXtEEiUSEE",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtYAPfv2mQjLq4QbBZPFG7cW8mR2YXNCCswlVUvZbGV73skpAG2L4bxc7Z5jd6A0LHo7vJbo12B6XiIabXKa5Ppem3Z82Hx%2Fff1WduryZ%2Fq1GMxFHhxZCdtVn3JZxwE2EwlaSoVHTQ3sDhBsDh0m6S2G",
    "posted_at": "2026-12-15T09:56:12+00:00"
+  },
+  {
+   "title": "SK hynix PC601 256 Go SSD interne M.2 NVMe PCIe Gen3 x4 HFS256GD9TNG-L2B0B",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 2.78,
+   "effective_eur": 24.28,
+   "median_eur": 28.68,
+   "discount_pct": 15.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · riss-mire (100,0 %, 57 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168911816408?_skw=ssd&hash=item2753edc6d8:g:5y8AAeSwzXNrFxH9",
+   "posted_at": "2026-12-07T20:08:30+00:00"
   },
   {
    "title": "SSD Kingston SA400S37/ 240 Go – SATA 2.5\"",
@@ -456,8 +439,8 @@
    "price_eur": 34.9,
    "shipping_eur": 0.0,
    "effective_eur": 34.9,
-   "median_eur": 128.24,
-   "discount_pct": 72.8,
+   "median_eur": 126.53,
+   "discount_pct": 72.4,
    "target_hit": false,
    "suspect": true,
    "merchant": "eBay · kokakujin (100,0 %, 264 avis)",
@@ -496,13 +479,6 @@
    "posted_at": "2026-12-17T15:53:13+00:00"
   },
   {
-   "title": "Samsung 16 Go DDR4 SO-DIMM PC4-3200AA 260 broches M471A2G43CB2-CWE",
-   "price_raw": "89.10 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206775494590?_skw=ddr4&hash=item3024c7a7be:g:HN0AAeSwjBZrI~-B",
-   "posted_at": "2026-12-17T15:30:44+00:00"
-  },
-  {
    "title": "PC portable 18\" Alienware 18 Area-51 - Ultra 9 275HX, RTX 5080 GDDR7, 2,5K QHD+ 300Hz (vendeur Tiers)",
    "price_raw": "1 735,14€",
    "source": "dealabs",
@@ -529,13 +505,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/117572275314?_skw=ddr4&hash=item1b5fda8c72:g:BbQAAeSw2J5rI-u3",
    "posted_at": "2026-12-17T14:05:40+00:00"
-  },
-  {
-   "title": "Alimentation PC EFFITEK 650 watts ATX 3.1 Cybenetics GOLD PCIe 5.1 Ready vent...",
-   "price_raw": "59.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377741207969?_skw=alimentation+pc&hash=item57f32169a1:g:lCsAAeSwJzhq~F87",
-   "posted_at": "2026-12-17T12:16:27+00:00"
   },
   {
    "title": "Alimentation ordinateur gamer 850 watts ATX 3.1 PCI 5.1 PC Power 80Plus...",
@@ -758,7 +727,7 @@
    "title": "ASUS BE279QSK - Ecran PC 27'' FHD Dalle IPS - 16:9-1920x1080",
    "price_raw": "213.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860238388326?_skw=%C3%A9cran+pc&hash=itemc84a341c66:g:qGEAAeSwirRrImS-&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJZovluW%2Bpd8bCQteTvzZY9vQJfotX9EB%2BMJ6jG6rNM2DSyBmeJ7uXxE5ONXw6CX%2FiZdDfhjpGnAA1Tq5GV4WMUj8s6xp2fMDy64Y0RTWCRax5%2Fp4zVPoPt0ZTxV%2FwPaOIO02lp93LoNd892%2FkPkGUaoggpQjccdzYDgGz9fk%2B%2BieNPPCqaZZJbxUJ5NfxSXIe5eIg2EDBsYikEnqs6Wu%2BUoarR9Yo75rm79CORzorolIH7yYsbYhxnHOzVzfY953faYiinvQ4toZQhTsL68gAbi3zK3Lh%2Fr3VBgVvMyyyaIA%3D%3D",
+   "url": "https://www.ebay.fr/itm/860238388326?_skw=%C3%A9cran+pc&hash=itemc84a341c66:g:qGEAAeSwirRrImS-&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJZovluW%2Bpd8bCQteTvzZY9vQJfotX9EB%2BMJ6jG6rNM2DSyBmeJ7uXxE5ONXw6CX%2FiZdDfhjpGnAA1Tq5GV4WMUj8s6xp2fMDy64Y0RTWCRax5%2Fp4zVPoPt0ZTxV%2FwPaOJcmsq6LCjF%2FvI%2F3JNEowfHsf4pNMl442Lcz189GghCMGn88RecaYHKct%2BusWhIVxVaVkwRYSaIbRWJ987RgEveG6WbZkeYPUxfz2ZiqLpkLoz2JAYM%2FTH7m5C7VLDP2%2F%2Bgk0sPtc9AA1nw7kIbzGuB00oMUApJQMoCBXNKi7br%2FA%3D%3D",
    "posted_at": "2026-12-16T10:17:14+00:00"
   },
   {
@@ -781,13 +750,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860238324352?_skw=ddr4&hash=itemc84a332280:g:1hkAAeSwosBrIl7h",
    "posted_at": "2026-12-16T09:51:33+00:00"
-  },
-  {
-   "title": "Micron 8GB PC4-2666V-UA2-11 (MTA8ATF1G64AZ-2G6E1) DDR4",
-   "price_raw": "36.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377734609687?_skw=ddr4&hash=item57f2bcbb17:g:y7AAAeSw585q7gM3",
-   "posted_at": "2026-12-15T10:12:12+00:00"
   },
   {
    "title": "RAM SK hynix 8 Go DDR4 PC4-3200AA DIMM 288 broches - HMA81GU6DJR8N-XN",
@@ -816,10 +778,31 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-gaming-sans-fil-logitech-g502-x-lightspeed-pour-pc-ou-mac-noir-via-15e-dodr-3486930?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-gaming-sans-fil-logitech-g502-x-lightspeed-pour-pc-ou-mac-noir-via-15e-dodr-3486930",
    "posted_at": "2026-12-16T00:45:05+00:00"
+  },
+  {
+   "title": "Carte graphique NVIDIA Quadro M4000 8GB GDDR5",
+   "price_raw": "95.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137627836359?_skw=carte+graphique&hash=item200b421fc7:g:U8YAAeSw-zVqgaf-",
+   "posted_at": "2026-08-16T12:09:19+00:00"
+  },
+  {
+   "title": "Liseuse 6\" Kobo Clara BW - 16 Go, E Ink Carta 1300, ComfortLight PRO, étanche (Vendeur tiers Darty)",
+   "price_raw": "134,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/liseuse-kobo-clara-bw-ecran-6-e-ink-carta-1300-comfortlight-pro-etanche-3486897?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=liseuse-kobo-clara-bw-ecran-6-e-ink-carta-1300-comfortlight-pro-etanche-3486897",
+   "posted_at": "2026-12-15T22:31:20+00:00"
+  },
+  {
+   "title": "PC portable 13,6\" MacBook Air M5 (2026) 16 Go / 512 Go à",
+   "price_raw": "1 199€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/macbook-air-m5-136-2026-16-go-512-go-a-1-199-eur-livraison-avant-noel-cdiscount-3486888?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=macbook-air-m5-136-2026-16-go-512-go-a-1-199-eur-livraison-avant-noel-cdiscount-3486888",
+   "posted_at": "2026-12-15T22:03:27+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1643,
-  "models_with_reference": 63
+  "listings_seen": 1636,
+  "models_with_reference": 64
  }
 }
