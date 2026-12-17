@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T00:08:00Z",
+ "generated_at": "2026-12-17T00:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 332,
-   "last_ok": "2026-12-17T00:08:00.663684+00:00"
+   "last_ok": "2026-12-17T00:38:00.665903+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 381,
-   "last_ok": "2026-12-17T00:08:00.663684+00:00"
+   "items": 384,
+   "last_ok": "2026-12-17T00:38:00.665903+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 47,
-   "last_ok": "2026-12-17T00:08:00.663684+00:00"
+   "items": 0,
+   "last_ok": "2026-12-17T00:38:00.665903+00:00"
   }
  },
  "watchlist": [
@@ -73,6 +73,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117",
    "posted_at": "2026-12-13T15:34:18+00:00"
+  },
+  {
+   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
+   "model": "RAM:DDR4-8Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 57.9,
+   "shipping_eur": 4.99,
+   "effective_eur": 62.89,
+   "median_eur": 128.24,
+   "discount_pct": 51.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0Jfbi3zTdJoA5C5AfT%2Bnrhmx1tniVugl0%2BFqyB7O6LTWOqCtuFtzys%2FzMEiMzlSHi20F7M9q1dpRjSYOeou0T8tx0IEJtKcRap9vH7Iuq6PKc%2FxLIltIaaiG%2BJgSk9vQncVNGz5MR1Ssr%2FOU6rYzpHEp",
+   "posted_at": "2026-11-30T23:02:32+00:00"
   },
   {
    "title": "Crucial MX200 250 Go SSD interne 2,5\" SATA III CT250MX200SSD1",
@@ -360,7 +377,7 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf%2F1dgN7ANblterHZ92iY%2BYW1%2FeUb5GTRmIv7fuuPcC0fiilhmXbLBuPsXay239OfV%2BhBBqzeSKyuXw13UeHcBk1U%2BtVZmozWiKc3hwXVtkHaslPKcdeDvSotNQw6tqHosQNemedwiDu7be3gQkeouoCgrdnkmgwKPjgevd0Jo0pXw%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf%2FS62i%2Bw9f7LRZb7%2FE%2BLOMGplHT0QE3d6TclpWOxxYEyfwUSMZ7L33d6RvkynGlgbvED1DDO0FjK%2BksrnQI6gAE7jzfxde1ehEJqnk3htdNOeOKjeCk4yv5vvmGYOVXVcGJzIzp%2Ba69ctpaFSFVGh7VdY7WT0pjZDip5Wpmk0PaUg%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
   },
   {
@@ -392,7 +409,7 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 634 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -484,6 +501,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Lot 2*SSD Crucial BX500Go neufs, scellés",
+   "price_raw": "83.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287802366260?_skw=ssd&hash=item43025b9934:g:I6EAAeSwiE1rHX63",
+   "posted_at": "2026-12-17T00:17:00+00:00"
+  },
   {
    "title": "PC de Bureau PcCom Lite - AMD Ryzen 5 8400F, 16 Go de RAM, 1 To de SSD, RX 9060 XT, Windows 11 Home",
    "price_raw": "1 281,87€",
@@ -754,7 +778,7 @@
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvn7fYUtKL1m7%2BCAZTWjP%2BlqJq5jeLQDXmEvpBsPq88xPxDTLJV50nhobwJiuBCPPTnNuCKcMZJEIhZXtkauKx7m0V0%2BUQQiJXGCKKLsAzaBtVXd2lUmHKLR5ICKqsVFhwCPoY2c%2Bbl9zRdziUStmTMlaZVYEkuQyCxMSlKdlQBpHQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvk%2BtJuyKHjnwd4uYvBXA1jrFq%2FdSPLUEYnt1LUouz592Dg3UUczNkjPAGMRhXAKSNBU7n07tEwAv7rGvau4QPkduhFPgGC%2BDTqr2GYkL8I3Bn4rV%2FOew0PR0KYtUAmjJylnhKU4PrSJP6aKUDa9W66DlmDbca8B3BBnQurEBoRLkw%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -775,7 +799,7 @@
    "title": "Apple - clavier Magic keyboard AZERTY - MLA22F/A - neuf",
    "price_raw": "59.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2Fpkbc6UuiDJvN9Bq25cKBXdqWG70D2kfQVHLTsfnKOvDT3n9O7SPYd0jkmtsIaHa47zmv66KFvmT6NR%2BVeUr2yb44qWzwOqSWOmcyocMADIssh8m0fnIfxcr57%2Bu5g7D2PBEVjFJRjZY9exzvuo%2FP%2F%2BO",
+   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2Fpke0g9UPX6O2WBBJCpkzLfbH406M9vZc8OGKoaB4teP1h2crYfGeHVfRfF%2Fhq31KPXx4OSWwA5hmE%2BJnkK8mAZGGbguF2kvh4oO15NMS%2BibT6NjJD%2BSrh5giZIs4OspNbTBxb7NLfXNL8r8JxouijGa",
    "posted_at": "2026-12-15T16:30:44+00:00"
   },
   {
@@ -826,17 +850,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198870411634?_skw=%C3%A9cran+pc&hash=item2e4d99a972:g:N1AAAeSwdhJqvi8c",
    "posted_at": "2026-12-15T15:07:14+00:00"
-  },
-  {
-   "title": "Ecran PC Xiaomi Mi Gaming Moniteur G27i 27\" Noir - Neuf",
-   "price_raw": "175.53 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801045920569?_skw=%C3%A9cran+pc&hash=itemba820ebb39:g:9~oAAeSwpi5rIVBQ",
-   "posted_at": "2026-12-15T14:35:57+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1626,
+  "listings_seen": 1621,
   "models_with_reference": 66
  }
 }
