@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T01:38:00Z",
+ "generated_at": "2026-12-17T02:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 332,
-   "last_ok": "2026-12-17T01:38:00.651696+00:00"
+   "last_ok": "2026-12-17T02:08:00.622515+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 390,
-   "last_ok": "2026-12-17T01:38:00.651696+00:00"
+   "items": 394,
+   "last_ok": "2026-12-17T02:08:00.622515+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 4,
-   "last_ok": "2026-12-17T01:38:00.651696+00:00"
+   "items": 0,
+   "last_ok": "2026-12-17T02:08:00.622515+00:00"
   }
  },
  "watchlist": [
@@ -75,23 +75,6 @@
    "posted_at": "2026-12-13T15:34:18+00:00"
   },
   {
-   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 57.9,
-   "shipping_eur": 4.99,
-   "effective_eur": 62.89,
-   "median_eur": 128.24,
-   "discount_pct": 51.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JcorFZ5u8L1IqBeeuEqKBvf984F7Kso2UcAnvAwdz4E2MUzR3%2FSm5OjrPRTmqh0LD3L1gWty6uyGUpbWc1WALKfRxhIoPhWmmynCHHPxUJcOLuhAUa9ZA2UUQiIUpTlAlHfDibz6jOH8h6w1fifT14j",
-   "posted_at": "2026-11-30T23:02:32+00:00"
-  },
-  {
    "title": "Crucial MX200 250 Go SSD interne 2,5\" SATA III CT250MX200SSD1",
    "model": "SSD:SATA-250Go",
    "category": "SSD",
@@ -124,57 +107,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
    "posted_at": "2026-09-12T22:24:41+00:00"
-  },
-  {
-   "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIF",
-   "model": "RAM:DDR4-16Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 61.96,
-   "shipping_eur": 0.0,
-   "effective_eur": 61.96,
-   "median_eur": 95.0,
-   "discount_pct": 34.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 476 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860239636033?_skw=ddr4&hash=itemc84a472641:g:jW0AAeSwgYprGGU2",
-   "posted_at": "2026-12-16T20:43:55+00:00"
-  },
-  {
-   "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIE",
-   "model": "RAM:DDR4-16Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 63.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 63.0,
-   "median_eur": 95.0,
-   "discount_pct": 33.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 476 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860239644141?_skw=ddr4&hash=itemc84a4745ed:g:WMQAAeSwJF9rIvmi",
-   "posted_at": "2026-12-16T20:52:13+00:00"
-  },
-  {
-   "title": "RAM SK Hynix 16Go DDR4 3200MHz SO-DIMM 2Rx8 PC4-3200AA HMA82GS6DJR8N-XN",
-   "model": "RAM:DDR4-16Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 63.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 63.0,
-   "median_eur": 95.0,
-   "discount_pct": 33.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 476 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860239633425?_skw=ddr4&hash=itemc84a471c11:g:Vm4AAeSw9WdrIvb~",
-   "posted_at": "2026-12-16T20:41:12+00:00"
   },
   {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
@@ -226,6 +158,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168871515443?_skw=carte+m%C3%A8re&hash=item275186d533:g:FoYAAeSwSh5rIBev",
    "posted_at": "2026-11-18T18:28:36+00:00"
+  },
+  {
+   "title": "64 Go (4 x 16 Go) de mémoire vive Micron DDR4 2400 MHz ECC RDIMM 2Rx8...",
+   "model": "RAM:DDR4-64Go-2400",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 276.99,
+   "shipping_eur": 15.0,
+   "effective_eur": 291.99,
+   "median_eur": 415.67,
+   "discount_pct": 29.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · itmarktbe (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880213161897?_skw=ddr4&hash=itemccf0caf7a9:g:4uMAAeSwyQ5rIz5c",
+   "posted_at": "2026-12-17T01:43:54+00:00"
   },
   {
    "title": "SSD Interne M.2 NVMe CUSU CV3500Q - 1 To",
@@ -360,7 +309,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 138 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJkfUA2Ark1PdTM3fUtu02bSg6JBGjY1zUCHCadtQveADs8st1B5RRvj1HvabZxzz2lOms5Ok4yfCXNV%2Bce9bCDRxjUxjEeEeBRs8h823vTgmgmhFyR1NIUOsOJmmEDp0qJvKusaGHpvBjQBou%2Fx6FlBwJi91BA%2FKbZsBv2gGUkiw4a6DTAb441NJ%2FFn3wmX1C5W1HuJRQrs%2BRzTu8OkybiAK%2FWI0%2FnDf%2F1%2FJNodcrw3LVqqQGsDWvux5AEPJ7HvD67p928gPdWuy1SEM2Lpomk",
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
@@ -377,59 +326,8 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf9S8Hb0vOqCdL1AGzuXpN6mjJnXq1mFN%2BtetKZVRuM7lpRGgrjft6fru5O2yl9oNdIftc6M49Pqh%2Fm5PdfqxUjMGkxE8yRv2EdOKaVWSCvT9wFhOUhlo1lIt24AL20BVdb31iVfopsPySsnUGAlpCFEmU%2FPnlYr3qEMonQiaOzDaA%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf86pbIKI7%2FWCS%2BGnw5lf2IYjFmBC%2Fr6gYcqvc4sMjZbmTzi4%2BPjAkip6Z8PY7YoZCbR4j7QejUHqf0Kq5GM%2FognoZisB3YkbVHZ5wAGuNts%2BG85f6tN1dY%2FHN5y5mOtW0MzG6TaSJXVsMxUOb%2BKUfaHuuW9e3XJK3kWyqP%2FzDQIaA%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
-  },
-  {
-   "title": "64Go (4x 16Go) SK Hynix DDR4 2933MHz ECC RDIMM 2Rx8 HMA82GR7DJR8N-WM Server RAM",
-   "model": "RAM:DDR4-64Go-2933",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 464.32,
-   "shipping_eur": 15.0,
-   "effective_eur": 479.32,
-   "median_eur": 592.52,
-   "discount_pct": 19.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · itmarktbe (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880213099947?_skw=ddr4&hash=itemccf0ca05ab:g:4kgAAeSwwdBrFzdF",
-   "posted_at": "2026-12-17T01:04:00+00:00"
-  },
-  {
-   "title": "64Go (4x 16Go) SK Hynix DDR4 2933MHz ECC RDIMM 2Rx8 HMA82GR7CJR8N-WM Server RAM",
-   "model": "RAM:DDR4-64Go-2933",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 464.32,
-   "shipping_eur": 15.0,
-   "effective_eur": 479.32,
-   "median_eur": 592.52,
-   "discount_pct": 19.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · itmarktbe (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880213099872?_skw=ddr4&hash=itemccf0ca0560:g:3JMAAeSwvE9rFzdF",
-   "posted_at": "2026-12-17T01:03:54+00:00"
-  },
-  {
-   "title": "64Go (4x 16Go) Micron DDR4 2933MHz ECC RDIMM 2Rx8 MTA18ASF2G72PDZ-2G9 Server RAM",
-   "model": "RAM:DDR4-64Go-2933",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 464.32,
-   "shipping_eur": 15.0,
-   "effective_eur": 479.32,
-   "median_eur": 592.52,
-   "discount_pct": 19.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · itmarktbe (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880213099124?_skw=ddr4&hash=itemccf0ca0274:g:AEcAAeSw6strFzdF",
-   "posted_at": "2026-12-17T01:03:12+00:00"
   },
   {
    "title": "SSD UNION MEMORY 256GO M.2 2242 PCIe AM610 SSS0R27339 Utilisé",
@@ -460,7 +358,7 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 634 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -535,6 +433,55 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Mémoire vive serveur Samsung DDR4 3200 MHz ECC RDIMM 1Rx8 M393A1K43DB2-CWE...",
+   "price_raw": "514.18 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880213159388?_skw=ddr4&hash=itemccf0caeddc:g:-64AAeSw8z1rIz3L",
+   "posted_at": "2026-12-17T01:41:28+00:00"
+  },
+  {
+   "title": "Mémoire vive serveur Samsung DDR4 3200 MHz ECC RDIMM 2Rx4 M393A8G40AB2-CWE...",
+   "price_raw": "3629.82 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880213159272?_skw=ddr4&hash=itemccf0caed68:g:eu4AAeSw5cZrIz3D",
+   "posted_at": "2026-12-17T01:41:21+00:00"
+  },
+  {
+   "title": "Mémoire vive serveur Samsung DDR4 2133 MHz ECC RDIMM 2Rx4 M393A4K40BB0-CPB...",
+   "price_raw": "2660.77 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880213159629?_skw=ddr4&hash=itemccf0caeecd:g:AdEAAeSwd7drI0GU",
+   "posted_at": "2026-12-17T01:41:41+00:00"
+  },
+  {
+   "title": "Mémoire RAM de 384 Go (24 x 16 Go) SK Hynix DDR4 3 200 MHz ECC RDIMM 2Rx8...",
+   "price_raw": "3462.30 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880213165031?_skw=ddr4&hash=itemccf0cb03e7:g:U6kAAeSwPkZrIz7J",
+   "posted_at": "2026-12-17T01:45:43+00:00"
+  },
+  {
+   "title": "Mémoire vive serveur Samsung DDR4 3200 MHz ECC RDIMM 2Rx4 M393A8G40BB4-CWE...",
+   "price_raw": "7111.48 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880213159644?_skw=ddr4&hash=itemccf0caeedc:g:94sAAeSw0j9rIz3Y",
+   "posted_at": "2026-12-17T01:41:42+00:00"
+  },
+  {
+   "title": "768 Go (12 x 64 Go) HPE SK Hynix DDR4 2 933 MHz LRDIMM HMAA8GL7CPR4N-WM...",
+   "price_raw": "6458.14 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880213159620?_skw=ddr4&hash=itemccf0caeec4:g:kncAAeSwt5ZrIz3W",
+   "posted_at": "2026-12-17T01:41:40+00:00"
+  },
+  {
+   "title": "Mémoire RAM de 768 Go (24 x 32 Go) SK Hynix DDR4 2 933 MHz ECC RDIMM 2Rx4...",
+   "price_raw": "6715.48 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880213159183?_skw=ddr4&hash=itemccf0caed0f:g:~poAAeSwCyxrIz2~",
+   "posted_at": "2026-12-17T01:41:17+00:00"
+  },
   {
    "title": "Processeur CPU serveur Intel Xeon Platinum 8260 SRF9H 24-Core 2.4GHz LGA3647",
    "price_raw": "149.00 EUR",
@@ -620,13 +567,6 @@
    "posted_at": "2026-01-10T00:38:53+00:00"
   },
   {
-   "title": "Water cooling Kraken elite 420 RGB LCD white NZXT",
-   "price_raw": "464.76 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/158098126414?_skw=watercooling&hash=item24cf61f64e:g:VXwAAeSwQw5qWepY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLCTaqr9RBvgnz%2BfPQMt9wP7aG%2B%2BgHR1QCKH2brVZrX%2B9PKHOdpOMOpZc20vS2Guz5H7CFGVhNUTsjS9vXbKPhisJos%2B203UbiZ3m%2F4MH5aUUXT7EJKSfMhKWe3QAySi%2FvEVFPnFOsREcGDB7U35tzUHLq5IqIXkxrTiHV5%2FmukU9OeGAOjUvEPl%2FSiMDpkci9SadBo07qizO0efwqGZKUGd9jtnliOgAPupikFrtNBymXx5mDiT3gFUba%2BRuC8mNZycyc%2FyGhI4pZiEfzf2BoYL%2Fh0FvCtrGVehi4z222PZg%3D%3D",
-   "posted_at": "2026-07-19T07:41:21+00:00"
-  },
-  {
    "title": "Pack de 5 Ventilateurs Arctic P12 Pro PST LN - 120 mm, PWM, silencieux (Vendeur Tiers)",
    "price_raw": "26,99€",
    "source": "dealabs",
@@ -674,13 +614,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/366886591299?_skw=ddr5&hash=item556c251b43:g:1OYAAeSwVv1q0MjB",
    "posted_at": "2026-12-16T17:28:44+00:00"
-  },
-  {
-   "title": "Mémoire DDR4 4 Go 1Rx16 PC4-2400T Samsung M378A5244CB0-CRC 4GB 4Go",
-   "price_raw": "21.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860239207987?_skw=ddr4&hash=itemc84a409e33:g:TpwAAeSwdxlrIsC7",
-   "posted_at": "2026-12-16T16:54:34+00:00"
   },
   {
    "title": "PC portable 14\" Lenovo Ideapad Slim 3 Gen 8 Amd - Ryzen 5, 16 Go RAM, 512 Go SSD, Sans Chargeur (Via Coupon)",
@@ -798,7 +731,7 @@
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvn8olCX6M7EHqyqH4MxTiEmC1%2FcHmqwtb8%2Fv144QnCUtw2pWe%2B5ctR919hUxOkyv9BqvSJ%2BfV2UKlFRNudHDp9CwkMmKbYURHGSNtzdHMlS14QYcmw3L4I9ExeKx6obI2bi%2BqkyZlGy1dP68wNSX1pJP9hm5PBdUwpWJKwBrOYCBQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvlZoD%2FSJiRm1DWpYrkA888HmVt2bqXQGg4fBpRwh%2BcyahiP6qmnsIeAwsml%2BA2iFLYEYef1mgYtrzY%2F9uzdshDYD9GiELUfUzeCJ0veHY%2BYmATIia%2FDRsYaMbdeGUWPnJF%2BAW6J%2FN9xsXO3gOIWIOCJDhXt5KM7r6ZrKZ1%2FMRUAEw%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -819,7 +752,7 @@
    "title": "Apple - clavier Magic keyboard AZERTY - MLA22F/A - neuf",
    "price_raw": "59.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2Fpky4p%2FYltsAQo0Y5uh0LbbtaJ%2By7i2n3pQDGTSEImFChtKWAxB1JWjNDLBmBoCmJBE%2FFi1ymVlDWBpqBX1blIlfzFsVxR81rjcaYEHX0Mf2tCF2cFxUeDjX0xoJvKM4s90RvmgU9UpX2trCqOkfAt5J",
+   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2FplvLu5E%2BuqWz2UlaLJTS2TRTSLGbhzYlrIGhgmy7SanN9QIt0ncukqzv5InPqZVPw53mOCwHFeehzUu%2BhrjXZTwZaneAvijmpzxNRfDDiPfQZ6OeJTrVye0FK%2FvG7g8vONtNA9x0jB4HDuB2z1KNMTx",
    "posted_at": "2026-12-15T16:30:44+00:00"
   },
   {
@@ -849,45 +782,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267873301104?_skw=carte+m%C3%A8re&hash=item3e5e7e3270:g:sxYAAeSwc6drIWIh",
    "posted_at": "2026-12-15T15:58:43+00:00"
-  },
-  {
-   "title": "Tablette 12,1\" Poco Pad M1 - 8 Go RAM, 256 Go, 2,5K 120 Hz, Snapdragon 7s Gen 4, 12000 mAh (Version Globale)",
-   "price_raw": "223,93€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-121-poco-pad-m1-version-globale-8-go-ram-256-go-25k-120-hz-snapdragon-7s-gen-4-12000-mah-3486635?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-121-poco-pad-m1-version-globale-8-go-ram-256-go-25k-120-hz-snapdragon-7s-gen-4-12000-mah-3486635",
-   "posted_at": "2026-12-15T15:31:12+00:00"
-  },
-  {
-   "title": "Tablette 8,7\" Samsung Galaxy Tab A11 WiFi - 4 Go RAM, 64 Go, 5100 mAh",
-   "price_raw": "106,41€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-87-samsung-galaxy-tab-a11-wifi-4-go-ram-64-go-5100-mah-3486620?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-87-samsung-galaxy-tab-a11-wifi-4-go-ram-64-go-5100-mah-3486620",
-   "posted_at": "2026-12-15T15:08:59+00:00"
-  },
-  {
-   "title": "Moniteur PC 15\" Viewsonic CRT VGA rétrogaming vintage informatique",
-   "price_raw": "79.18 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198870411634?_skw=%C3%A9cran+pc&hash=item2e4d99a972:g:N1AAAeSwdhJqvi8c",
-   "posted_at": "2026-12-15T15:07:14+00:00"
-  },
-  {
-   "title": "Ecran PC Xiaomi Mi Gaming Moniteur G27i 27\" Noir - Neuf",
-   "price_raw": "175.53 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801045920569?_skw=%C3%A9cran+pc&hash=itemba820ebb39:g:9~oAAeSwpi5rIVBQ",
-   "posted_at": "2026-12-15T14:35:57+00:00"
-  },
-  {
-   "title": "Chargeur USB-C UGREEN Zapix 65 W - GaN II, AVS/PPS, câble 1 m inclus, compatible MacBook, iPhone, Galaxy, Pixel (vendeur tiers)",
-   "price_raw": "19,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/chargeur-usb-c-ugreen-zapix-65-w-gan-ii-avspps-cable-1-m-inclus-compatible-macbook-iphone-galaxy-pixel-vendeur-tiers-3486564?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=chargeur-usb-c-ugreen-zapix-65-w-gan-ii-avspps-cable-1-m-inclus-compatible-macbook-iphone-galaxy-pixel-vendeur-tiers-3486564",
-   "posted_at": "2026-12-15T13:58:17+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1647,
-  "models_with_reference": 70
+  "listings_seen": 1673,
+  "models_with_reference": 72
  }
 }
