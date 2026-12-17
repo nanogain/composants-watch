@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T02:08:00Z",
+ "generated_at": "2026-12-17T02:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 332,
-   "last_ok": "2026-12-17T02:08:00.622515+00:00"
+   "items": 334,
+   "last_ok": "2026-12-17T02:38:00.706495+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 394,
-   "last_ok": "2026-12-17T02:08:00.622515+00:00"
+   "items": 386,
+   "last_ok": "2026-12-17T02:38:00.706495+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-17T02:08:00.622515+00:00"
+   "items": 80,
+   "last_ok": "2026-12-17T02:38:00.706495+00:00"
   }
  },
  "watchlist": [
@@ -31,7 +31,7 @@
    "best": {
     "price_eur": 857.9,
     "url": "https://www.ebay.fr/itm/377712782883?_skw=RTX+4070+Super&hash=item57f16fae23:g:DGMAAeSwJLZrFu0c",
-    "merchant": "eBay · boubiz (100,0 %, 51 avis)",
+    "merchant": "eBay · boubiz (100,0 %, 52 avis)",
     "source": "ebay"
    },
    "median_30d": null,
@@ -109,6 +109,57 @@
    "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
+   "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIF",
+   "model": "RAM:DDR4-16Go-3200",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 61.96,
+   "shipping_eur": 0.0,
+   "effective_eur": 61.96,
+   "median_eur": 95.0,
+   "discount_pct": 34.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · sofinformatique (100,0 %, 476 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860239636033?_skw=ddr4&hash=itemc84a472641:g:jW0AAeSwgYprGGU2",
+   "posted_at": "2026-12-16T20:43:55+00:00"
+  },
+  {
+   "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIE",
+   "model": "RAM:DDR4-16Go-3200",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 63.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 63.0,
+   "median_eur": 95.0,
+   "discount_pct": 33.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · sofinformatique (100,0 %, 476 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860239644141?_skw=ddr4&hash=itemc84a4745ed:g:WMQAAeSwJF9rIvmi",
+   "posted_at": "2026-12-16T20:52:13+00:00"
+  },
+  {
+   "title": "RAM SK Hynix 16Go DDR4 3200MHz SO-DIMM 2Rx8 PC4-3200AA HMA82GS6DJR8N-XN",
+   "model": "RAM:DDR4-16Go-3200",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 63.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 63.0,
+   "median_eur": 95.0,
+   "discount_pct": 33.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · sofinformatique (100,0 %, 476 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860239633425?_skw=ddr4&hash=itemc84a471c11:g:Vm4AAeSw9WdrIvb~",
+   "posted_at": "2026-12-16T20:41:12+00:00"
+  },
+  {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
    "model": "PSU:550W",
    "category": "PSU",
@@ -184,7 +235,7 @@
    "price_eur": 106.39,
    "shipping_eur": null,
    "effective_eur": 106.39,
-   "median_eur": 149.9,
+   "median_eur": 149.94,
    "discount_pct": 29.0,
    "target_hit": false,
    "suspect": false,
@@ -235,7 +286,7 @@
    "price_eur": 113.89,
    "shipping_eur": null,
    "effective_eur": 113.89,
-   "median_eur": 149.9,
+   "median_eur": 149.94,
    "discount_pct": 24.0,
    "target_hit": false,
    "suspect": false,
@@ -309,7 +360,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 138 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJkfUA2Ark1PdTM3fUtu02bSg6JBGjY1zUCHCadtQveADs8st1B5RRvj1HvabZxzz2lOms5Ok4yfCXNV%2Bce9bCDRxjUxjEeEeBRs8h823vTgmgmhFyR1NIUOsOJmmEDp0qJvKusaGHpvBjQBou%2Fx6FlBwJi91BA%2FKbZsBv2gGUkiw4a6DTAb441NJ%2FFn3wmX1C5W1HuJRQrs%2BRzTu8OkybiAK%2FWI0%2FnDf%2F1%2FJNodcrw3LVqqQGsDWvux5AEPJ7HvD67p928gPdWuy1SEM2Lpomk",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
@@ -326,7 +377,7 @@
    "suspect": false,
    "merchant": "eBay · hl-store-1 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf86pbIKI7%2FWCS%2BGnw5lf2IYjFmBC%2Fr6gYcqvc4sMjZbmTzi4%2BPjAkip6Z8PY7YoZCbR4j7QejUHqf0Kq5GM%2FognoZisB3YkbVHZ5wAGuNts%2BG85f6tN1dY%2FHN5y5mOtW0MzG6TaSJXVsMxUOb%2BKUfaHuuW9e3XJK3kWyqP%2FzDQIaA%3D%3D",
+   "url": "https://www.ebay.fr/itm/407399227542?_skw=alimentation+pc&hash=item5edae2e096:g:5E8AAeSwdwtrDURQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIkQYGjEQdVJFir6U8Lxh2QlhdcopXFGxm0K%2F9vmwmgsA5zLjyVj86ZEcu%2BWEiHuog395z8KUblyyB3IQe%2FFBRu7xeUxQOKFph6aMSvdrx%2F1bg6rirHmS1cez0k0ty0Zf%2BgozTDJWaFYwuqZowQfdEbuNxAjJMM88qE11bzq--MK2e1NInahcfVhtsa2RAeFvCGsM7MjLFFGyH21H0kmmhUIAiDzK1it7fmeh4Ja6KBhnjzBOAVYTG7ZrXgY5MrjJv2juwKo3C%2BKTRvpCMqNOwVfQoITSqPB6MGet1yvVwwug%3D%3D",
    "posted_at": "2026-11-30T09:39:39+00:00"
   },
   {
@@ -358,7 +409,7 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 634 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -375,7 +426,7 @@
    "discount_pct": 16.7,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · boubiz (100,0 %, 51 avis)",
+   "merchant": "eBay · boubiz (100,0 %, 52 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/377723898034?_skw=ssd&hash=item57f21948b2:g:3Z4AAeSwBYNrBW8S",
    "posted_at": "2026-12-11T13:22:49+00:00"
@@ -430,57 +481,39 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/366866267967?_skw=ssd&hash=item556aeeff3f:g:th0AAeSwdHFrFu-L",
    "posted_at": "2026-12-07T17:44:07+00:00"
+  },
+  {
+   "title": "Barrette mémoire PNY 8Go Performance DDR4-3200 CL22 (MN8GSD43200-TB)",
+   "model": "RAM:DDR4-8Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 34.9,
+   "shipping_eur": 0.0,
+   "effective_eur": 34.9,
+   "median_eur": 128.24,
+   "discount_pct": 72.8,
+   "target_hit": false,
+   "suspect": true,
+   "merchant": "eBay · kokakujin (100,0 %, 264 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/188462326595?_skw=ddr4&hash=item2be13ae343:g:jjwAAeSwknNqI8v9",
+   "posted_at": "2026-06-03T17:31:59+00:00"
   }
  ],
  "unclassified": [
   {
-   "title": "Mémoire vive serveur Samsung DDR4 3200 MHz ECC RDIMM 1Rx8 M393A1K43DB2-CWE...",
-   "price_raw": "514.18 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880213159388?_skw=ddr4&hash=itemccf0caeddc:g:-64AAeSw8z1rIz3L",
-   "posted_at": "2026-12-17T01:41:28+00:00"
+   "title": "Polaroid - Pack Hi-Print 3x3 (7,6 cm x 7,6 cm) Imprimante Photo Bluetooth de Poche Blanche + 60 Feuilles",
+   "price_raw": "118,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/polaroid-pack-hi-print-3x3-76-cm-x-76-cm-imprimante-photo-bluetooth-de-poche-blanche-60-feuilles-3487728?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=polaroid-pack-hi-print-3x3-76-cm-x-76-cm-imprimante-photo-bluetooth-de-poche-blanche-60-feuilles-3487728",
+   "posted_at": "2026-12-17T02:30:09+00:00"
   },
   {
-   "title": "Mémoire vive serveur Samsung DDR4 3200 MHz ECC RDIMM 2Rx4 M393A8G40AB2-CWE...",
-   "price_raw": "3629.82 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880213159272?_skw=ddr4&hash=itemccf0caed68:g:eu4AAeSw5cZrIz3D",
-   "posted_at": "2026-12-17T01:41:21+00:00"
-  },
-  {
-   "title": "Mémoire vive serveur Samsung DDR4 2133 MHz ECC RDIMM 2Rx4 M393A4K40BB0-CPB...",
-   "price_raw": "2660.77 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880213159629?_skw=ddr4&hash=itemccf0caeecd:g:AdEAAeSwd7drI0GU",
-   "posted_at": "2026-12-17T01:41:41+00:00"
-  },
-  {
-   "title": "Mémoire RAM de 384 Go (24 x 16 Go) SK Hynix DDR4 3 200 MHz ECC RDIMM 2Rx8...",
-   "price_raw": "3462.30 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880213165031?_skw=ddr4&hash=itemccf0cb03e7:g:U6kAAeSwPkZrIz7J",
-   "posted_at": "2026-12-17T01:45:43+00:00"
-  },
-  {
-   "title": "Mémoire vive serveur Samsung DDR4 3200 MHz ECC RDIMM 2Rx4 M393A8G40BB4-CWE...",
-   "price_raw": "7111.48 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880213159644?_skw=ddr4&hash=itemccf0caeedc:g:94sAAeSw0j9rIz3Y",
-   "posted_at": "2026-12-17T01:41:42+00:00"
-  },
-  {
-   "title": "768 Go (12 x 64 Go) HPE SK Hynix DDR4 2 933 MHz LRDIMM HMAA8GL7CPR4N-WM...",
-   "price_raw": "6458.14 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880213159620?_skw=ddr4&hash=itemccf0caeec4:g:kncAAeSwt5ZrIz3W",
-   "posted_at": "2026-12-17T01:41:40+00:00"
-  },
-  {
-   "title": "Mémoire RAM de 768 Go (24 x 32 Go) SK Hynix DDR4 2 933 MHz ECC RDIMM 2Rx4...",
-   "price_raw": "6715.48 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880213159183?_skw=ddr4&hash=itemccf0caed0f:g:~poAAeSwCyxrIz2~",
-   "posted_at": "2026-12-17T01:41:17+00:00"
+   "title": "ORGSTA T001 Imprimante étiquettes Autocollante Expedition DHL Etiqueteuse + 50 feuilles 10x15 cm Etiquette",
+   "price_raw": "39,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/orgsta-t001-imprimante-etiquettes-autocollante-expedition-dhl-etiqueteuse-50-feuilles-10x15-cm-etiquette-3487720?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=orgsta-t001-imprimante-etiquettes-autocollante-expedition-dhl-etiqueteuse-50-feuilles-10x15-cm-etiquette-3487720",
+   "posted_at": "2026-12-17T02:12:31+00:00"
   },
   {
    "title": "Processeur CPU serveur Intel Xeon Platinum 8260 SRF9H 24-Core 2.4GHz LGA3647",
@@ -539,6 +572,13 @@
    "posted_at": "2026-12-16T22:00:31+00:00"
   },
   {
+   "title": "Micron 8Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx16 RAM PC Portable",
+   "price_raw": "34.92 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860239712156?_skw=ddr4&hash=itemc84a484f9c:g:dt8AAeSwPqVrAxIZ",
+   "posted_at": "2026-12-16T21:34:15+00:00"
+  },
+  {
    "title": "Occasion: PC Portable 14\" Dell Latitude 3420 - Intel Core i3-11e Gen, 16Go RAM DDR4, 256Go SSD, Windows 11 Home (remarkt.fr)",
    "price_raw": "169€",
    "source": "dealabs",
@@ -565,6 +605,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/177761377957?_skw=processeur&hash=item2963675ea5:g:GnAAAeSwPlxnpo0M",
    "posted_at": "2026-01-10T00:38:53+00:00"
+  },
+  {
+   "title": "Samsung 16Go DDR4 2666MHz SO-DIMM PC4-2666V 2Rx8 RAM PC Portable",
+   "price_raw": "66.12 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860239609158?_skw=ddr4&hash=itemc84a46bd46:g:c7AAAeSw00FrGGQB",
+   "posted_at": "2026-12-16T20:25:56+00:00"
   },
   {
    "title": "Pack de 5 Ventilateurs Arctic P12 Pro PST LN - 120 mm, PWM, silencieux (Vendeur Tiers)",
@@ -614,6 +661,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/366886591299?_skw=ddr5&hash=item556c251b43:g:1OYAAeSwVv1q0MjB",
    "posted_at": "2026-12-16T17:28:44+00:00"
+  },
+  {
+   "title": "Mémoire DDR4 4 Go 1Rx16 PC4-2400T Samsung M378A5244CB0-CRC 4GB 4Go",
+   "price_raw": "21.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860239207987?_skw=ddr4&hash=itemc84a409e33:g:TpwAAeSwdxlrIsC7",
+   "posted_at": "2026-12-16T16:54:34+00:00"
   },
   {
    "title": "PC portable 14\" Lenovo Ideapad Slim 3 Gen 8 Amd - Ryzen 5, 16 Go RAM, 512 Go SSD, Sans Chargeur (Via Coupon)",
@@ -731,7 +785,7 @@
    "title": "Alimentation ATX 750W PCIe SATA Gaming PC Serveur Molex 24 Broches",
    "price_raw": "79.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvlZoD%2FSJiRm1DWpYrkA888HmVt2bqXQGg4fBpRwh%2BcyahiP6qmnsIeAwsml%2BA2iFLYEYef1mgYtrzY%2F9uzdshDYD9GiELUfUzeCJ0veHY%2BYmATIia%2FDRsYaMbdeGUWPnJF%2BAW6J%2FN9xsXO3gOIWIOCJDhXt5KM7r6ZrKZ1%2FMRUAEw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274862?_skw=alimentation+pc&hash=item43023bafae:g:5zgAAeSwbvhp~ZOa&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJnhl74TNjgz6cQTFki%2FhRaskb1QOZ5eWBDM3Wf9O%2Fo1W4rD8z8zq%2BwQJVMjQA1C7qfHwAAj0IU8NwGKsKnKmAwaNDdFDpadLT78yLVB5v8Wq%2BfV%2FSK2C7u83dD9XnFdvleAfQh6IHfqB51lAJw%2Fqns%2Be4XLk1zbvzG0%2BNLbZdSXj%2Bga6aZJjtJQNOskNZbnt5fTPTs%2BtnkMVK7D3PU2dLh7wJ0jhZ1u%2BIGELsY6FDl3cW%2FdQChOv%2B0moUJ88GKILwQpHIezrCGto759ILe3wHVwe7pun7sdAsG%2BeNsJx5uJA%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -752,7 +806,7 @@
    "title": "Apple - clavier Magic keyboard AZERTY - MLA22F/A - neuf",
    "price_raw": "59.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2FplvLu5E%2BuqWz2UlaLJTS2TRTSLGbhzYlrIGhgmy7SanN9QIt0ncukqzv5InPqZVPw53mOCwHFeehzUu%2BhrjXZTwZaneAvijmpzxNRfDDiPfQZ6OeJTrVye0FK%2FvG7g8vONtNA9x0jB4HDuB2z1KNMTx",
+   "url": "https://www.ebay.fr/itm/138010203447?_skw=clavier&hash=item20220c9537:g:oSIAAeSwUuZrIWmY&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiI%2BOfXCaE5Hm5s75ygySKsgDpL0vEAtMDbaat1wBUYNlwtDZ1KDi%2FXuMM6xBVMLRSSWUmzQMiXsgQP9emfPpaHEBtoEqcY3ryRJWkQI0naBZ0VM6KRloyon9B19S%2BCY%2FplhucOAhyp7RMVEmHCAWOLzMwkhVo9n8dXBB8EJUcina0wWXnlB5EDQ53RDxqdKr2At110QvSWbj6llKkaUZhpZlpWOcezs%2FNqJIMn%2Bdu00UTOceOOVd--iq2uYcyneFMLXaCD0JnjX%2BEGiCqdxswCt",
    "posted_at": "2026-12-15T16:30:44+00:00"
   },
   {
@@ -782,10 +836,24 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267873301104?_skw=carte+m%C3%A8re&hash=item3e5e7e3270:g:sxYAAeSwc6drIWIh",
    "posted_at": "2026-12-15T15:58:43+00:00"
+  },
+  {
+   "title": "Tablette 12,1\" Poco Pad M1 - 8 Go RAM, 256 Go, 2,5K 120 Hz, Snapdragon 7s Gen 4, 12000 mAh (Version Globale)",
+   "price_raw": "223,93€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-121-poco-pad-m1-version-globale-8-go-ram-256-go-25k-120-hz-snapdragon-7s-gen-4-12000-mah-3486635?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-121-poco-pad-m1-version-globale-8-go-ram-256-go-25k-120-hz-snapdragon-7s-gen-4-12000-mah-3486635",
+   "posted_at": "2026-12-15T15:31:12+00:00"
+  },
+  {
+   "title": "Tablette 8,7\" Samsung Galaxy Tab A11 WiFi - 4 Go RAM, 64 Go, 5100 mAh",
+   "price_raw": "106,41€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-87-samsung-galaxy-tab-a11-wifi-4-go-ram-64-go-5100-mah-3486620?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-87-samsung-galaxy-tab-a11-wifi-4-go-ram-64-go-5100-mah-3486620",
+   "posted_at": "2026-12-15T15:08:59+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1673,
-  "models_with_reference": 72
+  "listings_seen": 1671,
+  "models_with_reference": 71
  }
 }
