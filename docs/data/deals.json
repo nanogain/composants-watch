@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T12:38:00Z",
+ "generated_at": "2026-12-17T13:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 335,
-   "last_ok": "2026-12-17T12:38:00.677163+00:00"
+   "items": 336,
+   "last_ok": "2026-12-17T13:08:00.674151+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 382,
-   "last_ok": "2026-12-17T12:38:00.677163+00:00"
+   "items": 384,
+   "last_ok": "2026-12-17T13:08:00.674151+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 79,
-   "last_ok": "2026-12-17T12:38:00.677163+00:00"
+   "items": 1,
+   "last_ok": "2026-12-17T13:08:00.674151+00:00"
   }
  },
  "watchlist": [
@@ -75,21 +75,21 @@
    "posted_at": "2026-12-13T15:34:18+00:00"
   },
   {
-   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 57.9,
-   "shipping_eur": 4.99,
-   "effective_eur": 62.89,
-   "median_eur": 128.24,
-   "discount_pct": 51.0,
+   "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 18.68,
+   "shipping_eur": 0.0,
+   "effective_eur": 18.68,
+   "median_eur": 28.68,
+   "discount_pct": 34.9,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
+   "merchant": "eBay · rajasud22 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0Jc32EGngpnCMzlC8jK3uzhB1gxSzfSCSEi3%2FLzwK8XtRfyDV5Exx%2BXjb5xMltCbQqQ6M4mIYYdyk5H4mck2bsfuxY6A2815UKVMEsx0MPBkj4spNoFJXHLeSHScANi%2FGFLA0ycxVnhwOLhi0fXpSv4s",
-   "posted_at": "2026-11-30T23:02:32+00:00"
+   "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
+   "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
    "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIF",
@@ -211,6 +211,23 @@
    "posted_at": "2026-12-15T10:05:03+00:00"
   },
   {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 69.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 69.99,
+   "median_eur": 95.64,
+   "discount_pct": 26.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
+  },
+  {
    "title": "Ecran PC 24\" Acer EK241YEbi - FHD IPS, 100Hz, 1ms, Comfyview, BlueLightShield, Flicker-Less",
    "model": "MON:24-FHD-100Hz",
    "category": "MON",
@@ -296,23 +313,6 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
-   "title": "Samsung PM871a SSD interne M.2 SATA III 256 Go MZ-NLN256A MZNLN256HMHQ-000H1",
-   "model": "SSD:SATA-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 19.07,
-   "shipping_eur": 2.78,
-   "effective_eur": 21.85,
-   "median_eur": 27.05,
-   "discount_pct": 19.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · boiteachiner (100,0 %, 243 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327510283328?_skw=ssd&hash=item4c41225440:g:Ew4AAeSwPqFrIcn3",
-   "posted_at": "2026-12-15T23:16:35+00:00"
-  },
-  {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
    "model": "MB:B550",
    "category": "MB",
@@ -324,7 +324,7 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 634 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -377,7 +377,7 @@
    "suspect": false,
    "merchant": "eBay · neoretroshop (100,0 %, 361 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtbndqTpXTNs10RdYrXqcai38rjPZ8B8jcYj%2BgXWzcD%2FANCwJgmuP04jnqdQCBErzoKKgL1VmnJvVh8O89jNZhwoy9AV1oEPfg7EXCt0MHykTCOXUj3OhlrIoHtVvHf8%2FTwbuiEoupthMyMscN%2B5ZE%2BU",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtaZjpUWUTzhsr99EEbHZ1%2FFxYHaCZFdPJTzJzn67dlOd%2B7%2BxQr0F78K9z8fUermubKn7xZzjVc6C4JTv9ciRitRpypIKB4d5G0BYmUOInEirWDf9Euz4uCTBv872MGzYeWNFNqsu8VeLyr5sn%2BvZgSQ",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -433,6 +433,20 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Carte Mère Dell Inspiron 13 5391 P114G i5-10210U 8 Go",
+   "price_raw": "99.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840228579117?_skw=carte+m%C3%A8re&hash=itemc3a186a72d:g:vNYAAeSwRz9rI9eN",
+   "posted_at": "2026-12-17T12:38:36+00:00"
+  },
+  {
+   "title": "Alimentation PC EFFITEK 850 watts ATX 3.1 Cybenetics GOLD PCIe 5.1 Ready...",
+   "price_raw": "79.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377741291431?_skw=alimentation+pc&hash=item57f322afa7:g:P00AAeSw5GlrI9sc",
+   "posted_at": "2026-12-17T12:52:42+00:00"
+  },
   {
    "title": "Alimentation PC EFFITEK 650 watts ATX 3.1 Cybenetics GOLD PCIe 5.1 Ready...",
    "price_raw": "59.90 EUR",
@@ -495,6 +509,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/routeur-wi-fi-7-asus-rt-be55-4k-qam-mlo-port-wan-25g-quatre-ports-1g-3487837?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=routeur-wi-fi-7-asus-rt-be55-4k-qam-mlo-port-wan-25g-quatre-ports-1g-3487837",
    "posted_at": "2026-12-17T08:26:11+00:00"
+  },
+  {
+   "title": "TUF Gaming VG249QM1A - Ecran PC Gamer Esport 23,8 FHD - Dalle IPS - 270Hz - 1ms",
+   "price_raw": "150.36 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820491798366?_skw=%C3%A9cran+pc&hash=itembf091f475e:g:sOUAAeSwCyxrI4T~",
+   "posted_at": "2026-12-17T06:45:16+00:00"
   },
   {
    "title": "Imprimante à Étiquettes et Rubans Phomemo P15 (Via Remise Panier)",
@@ -672,13 +693,6 @@
    "posted_at": "2026-12-16T11:48:41+00:00"
   },
   {
-   "title": "Carte graphique NVIDIA GeForce 7600 GS 256 Mo DDR2 PCIe — Rétro Gaming XP!",
-   "price_raw": "49.58 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147731949553?_skw=carte+graphique&hash=item226582a7f1:g:xZAAAeSw7NZrIney",
-   "posted_at": "2026-12-16T11:37:56+00:00"
-  },
-  {
    "title": "Souris sans fil Logitech Pro X Superlight 2c - 53g, Noir",
    "price_raw": "79,99€",
    "source": "dealabs",
@@ -689,7 +703,7 @@
    "title": "ASUS BE279QSK - Ecran PC 27'' FHD Dalle IPS - 16:9-1920x1080",
    "price_raw": "213.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860238388326?_skw=%C3%A9cran+pc&hash=itemc84a341c66:g:qGEAAeSwirRrImS-&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJZovluW%2Bpd8bCQteTvzZY9vQJfotX9EB%2BMJ6jG6rNM2DSyBmeJ7uXxE5ONXw6CX%2FiZdDfhjpGnAA1Tq5GV4WMUj8s6xp2fMDy64Y0RTWCRax5%2Fp4zVPoPt0ZTxV%2FwPaOI5sz%2BAt45YwxZboxuohUdAyX7GbmQYQXOtWr%2FX%2FaR6ER17TSfHIrx0znoNBXbNAUHMev%2Fl3%2F3i2LFrCZanaAfeHA52STTjqKJZ0H4C4Zir9s8Wtf62%2F8DbUvNxQFRd%2FVUQDHZFOdoI%2FY2gxtyyGboc0rFFKE31YtpglrrT3bTJOA%3D%3D",
+   "url": "https://www.ebay.fr/itm/860238388326?_skw=%C3%A9cran+pc&hash=itemc84a341c66:g:qGEAAeSwirRrImS-&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJZovluW%2Bpd8bCQteTvzZY9vQJfotX9EB%2BMJ6jG6rNM2DSyBmeJ7uXxE5ONXw6CX%2FiZdDfhjpGnAA1Tq5GV4WMUj8s6xp2fMDy64Y0RTWCRax5%2Fp4zVPoPt0ZTxV%2FwPaOKiSxS1yhX5aOv1MDQ7Kx9s6nrhLIiikOrZRbRk9euBoSbdHBso%2BnJ4SFhr3sDCBAKaN2RstdqkybZjpjCiqHeI0830JkplV3Vcq%2FdWrFEn7%2B7RuhFkmBPfHWrfPIYmEiqHQ6ZxO1MieosiXViY9RcP9uloGxWt2vwG%2FIbOtof3ow%3D%3D",
    "posted_at": "2026-12-16T10:17:14+00:00"
   },
   {
@@ -712,13 +726,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860238324352?_skw=ddr4&hash=itemc84a332280:g:1hkAAeSwosBrIl7h",
    "posted_at": "2026-12-16T09:51:33+00:00"
-  },
-  {
-   "title": "Micron 8GB PC4-2666V-UA2-11 (MTA8ATF1G64AZ-2G6E1) DDR4",
-   "price_raw": "36.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377734609687?_skw=ddr4&hash=item57f2bcbb17:g:y7AAAeSw585q7gM3",
-   "posted_at": "2026-12-15T10:12:12+00:00"
   },
   {
    "title": "RAM SK hynix 8 Go DDR4 PC4-3200AA DIMM 288 broches - HMA81GU6DJR8N-XN",
@@ -775,17 +782,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ugreen-nasync-dxp4800-pro-3486850?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=ugreen-nasync-dxp4800-pro-3486850",
    "posted_at": "2026-12-15T21:16:15+00:00"
-  },
-  {
-   "title": "Souris sans Fil Rechargeable HP 510 Ultra-Fast",
-   "price_raw": "17,70€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/hp-510-ultra-fast-rechargeable-3486836?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=hp-510-ultra-fast-rechargeable-3486836",
-   "posted_at": "2026-12-15T20:52:00+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1660,
-  "models_with_reference": 65
+  "listings_seen": 1655,
+  "models_with_reference": 64
  }
 }
