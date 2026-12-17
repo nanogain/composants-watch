@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T20:08:00Z",
+ "generated_at": "2026-12-17T20:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 331,
-   "last_ok": "2026-12-17T20:08:00.634845+00:00"
+   "items": 330,
+   "last_ok": "2026-12-17T20:38:00.630604+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 383,
-   "last_ok": "2026-12-17T20:08:00.634845+00:00"
+   "items": 381,
+   "last_ok": "2026-12-17T20:38:00.630604+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-17T20:08:00.634845+00:00"
+   "items": 77,
+   "last_ok": "2026-12-17T20:38:00.630604+00:00"
   }
  },
  "watchlist": [
@@ -103,7 +103,7 @@
    "discount_pct": 34.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 477 avis)",
+   "merchant": "eBay · sofinformatique (100,0 %, 478 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860239636033?_skw=ddr4&hash=itemc84a472641:g:jW0AAeSwgYprGGU2",
    "posted_at": "2026-12-16T20:43:55+00:00"
@@ -137,7 +137,7 @@
    "discount_pct": 33.7,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 477 avis)",
+   "merchant": "eBay · sofinformatique (100,0 %, 478 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860239644141?_skw=ddr4&hash=itemc84a4745ed:g:WMQAAeSwJF9rIvmi",
    "posted_at": "2026-12-16T20:52:13+00:00"
@@ -245,6 +245,23 @@
    "posted_at": "2026-12-15T10:05:03+00:00"
   },
   {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 69.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 69.99,
+   "median_eur": 95.64,
+   "discount_pct": 26.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
+  },
+  {
    "title": "Ecran PC 24\" Acer EK241YEbi - FHD IPS, 100Hz, 1ms, Comfyview, BlueLightShield, Flicker-Less",
    "model": "MON:24-FHD-100Hz",
    "category": "MON",
@@ -320,11 +337,11 @@
    "price_eur": 59.88,
    "shipping_eur": 0.0,
    "effective_eur": 59.88,
-   "median_eur": 75.76,
-   "discount_pct": 21.0,
+   "median_eur": 76.28,
+   "discount_pct": 21.5,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 477 avis)",
+   "merchant": "eBay · sofinformatique (100,0 %, 478 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860239459668?_skw=ddr4&hash=itemc84a447554:g:ETIAAeSwDJNrDecD",
    "posted_at": "2026-12-16T19:02:12+00:00"
@@ -345,23 +362,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
-  },
-  {
-   "title": "Samsung PM871a SSD interne M.2 SATA III 256 Go MZ-NLN256A MZNLN256HMHQ-000H1",
-   "model": "SSD:SATA-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 19.07,
-   "shipping_eur": 2.78,
-   "effective_eur": 21.85,
-   "median_eur": 27.05,
-   "discount_pct": 19.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · boiteachiner (100,0 %, 243 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327510283328?_skw=ssd&hash=item4c41225440:g:Ew4AAeSwPqFrIcn3",
-   "posted_at": "2026-12-15T23:16:35+00:00"
   },
   {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
@@ -428,7 +428,7 @@
    "suspect": false,
    "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtY90yjqKU5UY62HV8mHUj%2Fwue0pV2cdnWQIJ2z1dDv4OvrH3hL0afry9rFSfdln4bcZLvk3QBaRJ1Qf4IKCzKURgGrXoJG3RMDHHK8zEYHKdSc1zpNWXxN5w8bgG3xuH2PFwNSUSo95VXT0j7Gg3b%2F0",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtYDxZ4bYMpXanqzRUzGEqqJcrCsCLwbxSHIx%2FPyaKN0MwU625UhK8rGSU3srABwA50KH3GWACYgCecV9oUHwFcfSyS4yMB%2FqhjdYoakIv0uzzVOgl%2BVQATJnIYAn9N0Js1nalDONsi%2BPKVN4qBJhL5V",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -485,11 +485,11 @@
  ],
  "unclassified": [
   {
-   "title": "Boîtier PC Cybercom PC MT4 Tour Midi",
-   "price_raw": "67.75 EUR",
+   "title": "Logitech K830 Clavier sans fil HTPC AZERTY avec pavé tactile intégré",
+   "price_raw": "114.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407398352233?_skw=boitier+pc&hash=item5edad58569:g:-L0AAeSwQn9qoUen&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKnXpE6pyIZaibIJnRMUEUcqu1CLmvYYecFI3mcFItEiKKBnSs4rUQEAYO6LYY5NmkDzNqSAvAMJgn6Tk4ya5kZRAyXCYHZDBwmIrAEb4ov3DCUoc1WFWDrhSnYOr3klWJhqW%2B1AaLJ6GXVPupF3uoS5DGD%2Bd4ZrCLl5QWqwLlzL1SMCd1AMLVVTnMKP7l8LDuXAu7ls14VaknGQE99fd4Nctu81TuJPYLCITolyE%2FsvjYP4BwyvTgAtJ7u8jeQ5fITjNroAqKv%2BGi0wCp0uRt%2BDiXGKz%2B4G2r2Mc5hDfHopA%3D%3D",
-   "posted_at": "2026-11-30T01:59:05+00:00"
+   "url": "https://www.ebay.fr/itm/920266517522?_skw=clavier&hash=itemd64428ac12:g:9pAAAeSw9XNrJECH",
+   "posted_at": "2026-12-17T20:07:21+00:00"
   },
   {
    "title": "Souris Razer Viper - filaire, import US",
@@ -516,7 +516,7 @@
    "title": "PNY NVIDIA Quadro P4000 carte graphique VCQP4000 PG410JK032438002FO",
    "price_raw": "156.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198875347158?_skw=carte+graphique&hash=item2e4de4f8d6:g:q6IAAeSw7odq6NlB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK5u9WJM%2FGCgJhA1wANU6K%2FpBda7lfV9Qot%2BxEweFHSeQlIwlGnFsBWoCgJuaI6yHa5ozKxqYocxnv2B4b8wIwH2emd40u7mEVfzwRH91Xzamrih8gKFmnPDoXqusnJF4MbjUpzGq9Pxb1WG6wjM3C0SCD2%2F7rRFJ0a3uSUUHAcoIXmHF%2Bw3lStpBsDnikZCdsCdHTBIoNcs%2BmVBMrFM83vIeLx91vacgbSxQFOsGsk%2F88FckYFd%2Bz8wwCDSoHeJ%2FlI6hHPfHjmGFpJ3FEOhrUeE2rfXC7U1h%2BOryIak9UKig%3D%3D",
+   "url": "https://www.ebay.fr/itm/198875347158?_skw=carte+graphique&hash=item2e4de4f8d6:g:q6IAAeSw7odq6NlB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK5u9WJM%2FGCgJhA1wANU6K%2FpBda7lfV9Qot%2BxEweFHSeQlIwlGnFsBWoCgJuaI6yHa5ozKxqYocxnv2B4b8wIwH2emd40u7mEVfzwRH91Xzamrih8gKFmnPDoXqusnJF4O1EGJm2l0%2BrphVbnizqVau5vUHh6Jl9dpb7empOqmp0IkxaQ5VINe6gd75zekpzKDAmSo%2BbZZ%2FSUWL4lFMsyKgsX7aMxZhALC%2F9AT%2BrSw8WDohZBvq8kBCaEllloCFer8IOtPvmdtI6bvhJJO3eRPZHbXBSZN1wLEJveH5w041oA%3D%3D",
    "posted_at": "2026-12-17T17:55:05+00:00"
   },
   {
@@ -593,7 +593,7 @@
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "172.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287802890691?_skw=ddr4&hash=item43026399c3:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJKvT75Zvx5fX87VFNho8QJECxyBgaEoRnWjT%2B953gjmSSiT1on%2B49Mbx%2BmmXGZvs8IBKGtE4BDeEojP9YsmqmkOxG6%2Bcq9zEMg5uK%2FQ73NLUAmXXQ7aJY9X0Z%2BrXworu%2FGeqIb7Wf3hzU7VtCSt5dPC7l45W9axbnQS0UKQ8M1TjYdk8cGS%2Bfrwf9AA%2Byng6PjTyonOoABKrSurF%2FC9a5LQAtgMT8oXFrIrxcBeXAq6Bxzh7oAPcvDtk96eEgUC4AwGMX0LnqCJgP2AfDJKnJQ",
+   "url": "https://www.ebay.fr/itm/287802890691?_skw=ddr4&hash=item43026399c3:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJKvT75Zvx5fX87VFNho8QJECxyBgaEoRnWjT%2B953gjmSSiT1on%2B49Mbx%2BmmXGZvs8IBKGtE4BDeEojP9YsmqmkOxG6%2Bcq9zEMg5uK%2FQ73NLUAmXXQ7aJY9X0Z%2BrXworu9f%2Fa2vA60A8lkkJhT9Z70nzVA4dntR935XBhoZZr4GA1wSRdFgGHdYysBjpIB6aOBIfRqYq8wYnYT7EWpwBd8gIfPTZ0lKcrwjpUY1Z8SblUbD7LuTEcybaoGt9%2FOe3PmBZey%2BmzX3mP6UKayHQE%2FD",
    "posted_at": "2026-12-17T07:48:32+00:00"
   },
   {
@@ -646,25 +646,11 @@
    "posted_at": "2026-12-16T22:11:35+00:00"
   },
   {
-   "title": "Samsung 32Go DDR5 SDRAM SO-DIMM PC5-4800B 1 module M425R4GA3BB0-CQK0D",
-   "price_raw": "322.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138012699655?_skw=ddr5&hash=item202232ac07:g:5jgAAeSw0MNrIwy0",
-   "posted_at": "2026-12-16T22:13:00+00:00"
-  },
-  {
    "title": "Lexar DDR5 SO-DIMM 48Go (2x24Go) 5600MT/s CL46 262p LD5S24G56C46ST",
    "price_raw": "496.30 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/138012700892?_skw=ddr5&hash=item202232b0dc:g:9D0AAeSwBoRrIw0A",
    "posted_at": "2026-12-16T22:14:14+00:00"
-  },
-  {
-   "title": "carte graphique AMD Radeon HD6670 1Go",
-   "price_raw": "26.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900175542903?_skw=carte+graphique&hash=itemd196a4ba77:g:4~YAAeSwBq9rIwjj",
-   "posted_at": "2026-12-16T22:00:31+00:00"
   },
   {
    "title": "Occasion: PC Portable 14\" Dell Latitude 3420 - Intel Core i3-11e Gen, 16Go RAM DDR4, 256Go SSD, Windows 11 Home (remarkt.fr)",
@@ -698,7 +684,7 @@
    "title": "Water cooling Kraken elite 420 RGB LCD white NZXT",
    "price_raw": "464.76 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/158098126414?_skw=watercooling&hash=item24cf61f64e:g:VXwAAeSwQw5qWepY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLCTaqr9RBvgnz%2BfPQMt9wP7aG%2B%2BgHR1QCKH2brVZrX%2B9PKHOdpOMOpZc20vS2Guz5H7CFGVhNUTsjS9vXbKPhisJos%2B203UbiZ3m%2F4MH5aUUXT7EJKSfMhKWe3QAySi%2FsMBwWSOwUA4RfIbNDzJohVYhg1CiHsPc9k8Tf3AjHcEVxB%2BxacJhs%2BAIHDeeYOd8TpjAm1K2QmL4JntfAJwYgCqqKJlE6chVvZMt7uuCF%2BWy%2BDa7Ub6AUgz3V%2FxU3RYlBVa6EHDXEHpZ2cDNsXs34%2FKqlz6Yp%2Bghj7b3zzMcLC7g%3D%3D",
+   "url": "https://www.ebay.fr/itm/158098126414?_skw=watercooling&hash=item24cf61f64e:g:VXwAAeSwQw5qWepY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLCTaqr9RBvgnz%2BfPQMt9wP7aG%2B%2BgHR1QCKH2brVZrX%2B9PKHOdpOMOpZc20vS2Guz5H7CFGVhNUTsjS9vXbKPhisJos%2B203UbiZ3m%2F4MH5aUUXT7EJKSfMhKWe3QAySi%2Fv%2BW072XvZ3Eo7Rw0nyOnfARKGDFdw3cYDVOsOCrCJM2ZXmb0YaogRSl5axJHq%2ByFSdL88Vgw%2BEFtj7P7puxGnVphqOuuEWPmLe3LU5%2F4E79I2cpa11XUPsUSXEl0MjAhs2gBJ9Hsq%2Fkkanv9PxfEDdOhWj3iEUvr1zdD%2F%2Bf569Ew%3D%3D",
    "posted_at": "2026-07-19T07:41:21+00:00"
   },
   {
@@ -782,7 +768,7 @@
    "title": "ASUS BE279QSK - Ecran PC 27'' FHD Dalle IPS - 16:9-1920x1080",
    "price_raw": "213.35 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860238388326?_skw=%C3%A9cran+pc&hash=itemc84a341c66:g:qGEAAeSwirRrImS-&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJZovluW%2Bpd8bCQteTvzZY9vQJfotX9EB%2BMJ6jG6rNM2DSyBmeJ7uXxE5ONXw6CX%2FiZdDfhjpGnAA1Tq5GV4WMUj8s6xp2fMDy64Y0RTWCRax5%2Fp4zVPoPt0ZTxV%2FwPaOL%2B0EbioSYrByVJci9k6CG3UhwobQQxvBFzh%2FBcACplQV2NYbhSzfrovud6ySkFFFeOg5VyLnN9iWJA0vaY71jeAi0ZH29xZcSluUMr2oOSD4LxwHijzu1%2B5EW0NA4qSgYCO3kc1BlwcBJaRao2tnh3RH9N3sHoYUPZhOWGlh42qA%3D%3D",
+   "url": "https://www.ebay.fr/itm/860238388326?_skw=%C3%A9cran+pc&hash=itemc84a341c66:g:qGEAAeSwirRrImS-&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJZovluW%2Bpd8bCQteTvzZY9vQJfotX9EB%2BMJ6jG6rNM2DSyBmeJ7uXxE5ONXw6CX%2FiZdDfhjpGnAA1Tq5GV4WMUj8s6xp2fMDy64Y0RTWCRax5%2Fp4zVPoPt0ZTxV%2FwPaOLpSGddhczVRPTC%2FTeNkd6cDeIpEkx%2FNb9378WhHFdvxAaEC2F2suAOrgtEzri1szsJWAaDc5j1X1Z0FogVdehcuJta1nJS6ZHxchy06Ed4ndMB9dqw%2BRGW%2FJvX1PSPqhhVkbJl8BOQ6lCaa0%2FJTOjniEpQCSIlDfS3vTrUaAEOmw%3D%3D",
    "posted_at": "2026-12-16T10:17:14+00:00"
   },
   {
@@ -833,10 +819,24 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-gaming-sans-fil-logitech-g502-x-lightspeed-pour-pc-ou-mac-noir-via-15e-dodr-3486930?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-gaming-sans-fil-logitech-g502-x-lightspeed-pour-pc-ou-mac-noir-via-15e-dodr-3486930",
    "posted_at": "2026-12-16T00:45:05+00:00"
+  },
+  {
+   "title": "Carte graphique NVIDIA Quadro M4000 8GB GDDR5",
+   "price_raw": "95.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/137627836359?_skw=carte+graphique&hash=item200b421fc7:g:U8YAAeSw-zVqgaf-",
+   "posted_at": "2026-08-16T12:09:19+00:00"
+  },
+  {
+   "title": "Liseuse 6\" Kobo Clara BW - 16 Go, E Ink Carta 1300, ComfortLight PRO, étanche (Vendeur tiers Darty)",
+   "price_raw": "134,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/liseuse-kobo-clara-bw-ecran-6-e-ink-carta-1300-comfortlight-pro-etanche-3486897?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=liseuse-kobo-clara-bw-ecran-6-e-ink-carta-1300-comfortlight-pro-etanche-3486897",
+   "posted_at": "2026-12-15T22:31:20+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1639,
-  "models_with_reference": 66
+  "listings_seen": 1634,
+  "models_with_reference": 67
  }
 }
