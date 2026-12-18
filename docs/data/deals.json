@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T21:38:00Z",
+ "generated_at": "2026-12-18T22:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 332,
-   "last_ok": "2026-12-18T21:38:00.687211+00:00"
+   "items": 333,
+   "last_ok": "2026-12-18T22:08:00.618780+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 382,
-   "last_ok": "2026-12-18T21:38:00.687211+00:00"
+   "items": 379,
+   "last_ok": "2026-12-18T22:08:00.618780+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 60,
-   "last_ok": "2026-12-18T21:38:00.687211+00:00"
+   "items": 1,
+   "last_ok": "2026-12-18T22:08:00.618780+00:00"
   }
  },
  "watchlist": [
@@ -109,23 +109,6 @@
    "posted_at": "2026-12-14T20:40:06+00:00"
   },
   {
-   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 57.9,
-   "shipping_eur": 4.99,
-   "effective_eur": 62.89,
-   "median_eur": 126.53,
-   "discount_pct": 50.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · kaixo_bakea (100,0 %, 95 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JfZ6i%2BmN8kNAmTR0QPtibeojgO83bOrX0vHyRz2h%2BM5NeUlFhdAqTK30pmoWYEdPJPeaogosxFi7eKiS82y6Ev0wENqS2NLIgvurZJDHikCUiT3UziGCkT5hJRnJQaPgLhWmZLfEDLJhoG0jMeAiFQ8",
-   "posted_at": "2026-11-30T23:02:32+00:00"
-  },
-  {
    "title": "Integral SSD interne M.2 NVMe PCIe 3.0 500 Go INSSD500GM280NM3P",
    "model": "SSD:NVMe-500Go",
    "category": "SSD",
@@ -154,7 +137,7 @@
    "discount_pct": 42.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 003 avis)",
+   "merchant": "eBay · fanfan67370 (100,0 %, 1 004 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
    "posted_at": "2026-09-26T13:49:06+00:00"
@@ -175,6 +158,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
    "posted_at": "2026-09-12T22:24:41+00:00"
+  },
+  {
+   "title": "Alimentation PC Modèle PS-5241-02 2 sata 240w ps 5241",
+   "model": "PSU:240W",
+   "category": "PSU",
+   "condition": "used",
+   "price_eur": 8.12,
+   "shipping_eur": 6.0,
+   "effective_eur": 14.12,
+   "median_eur": 22.0,
+   "discount_pct": 35.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · lima_920 (98,5 %, 1 674 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/167749117927?_skw=alimentation+pc&hash=item270ea067e7:g:JoMAAOSw8YdkTq38",
+   "posted_at": "2025-08-28T07:06:12+00:00"
   },
   {
    "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIF",
@@ -226,23 +226,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860239644141?_skw=ddr4&hash=itemc84a4745ed:g:WMQAAeSwJF9rIvmi",
    "posted_at": "2026-12-16T20:52:13+00:00"
-  },
-  {
-   "title": "RAM SK Hynix 16Go DDR4 3200MHz SO-DIMM 2Rx8 PC4-3200AA HMA82GS6DJR8N-XN",
-   "model": "RAM:DDR4-16Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 63.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 63.0,
-   "median_eur": 95.0,
-   "discount_pct": 33.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 486 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860239633425?_skw=ddr4&hash=itemc84a471c11:g:Vm4AAeSw9WdrIvb~",
-   "posted_at": "2026-12-16T20:41:12+00:00"
   },
   {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
@@ -381,23 +364,6 @@
    "posted_at": "2026-12-18T16:29:38+00:00"
   },
   {
-   "title": "SSD 512gb SK hynix 2.5\" sata 3",
-   "model": "SSD:SATA-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 44.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 44.0,
-   "median_eur": 59.0,
-   "discount_pct": 25.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · go35700 (100,0 %, 90 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
-   "posted_at": "2026-11-26T18:40:22+00:00"
-  },
-  {
    "title": "RAM SK Hynix 16Go DDR4 2666MHz SO-DIMM 2Rx8 PC4-2666V",
    "model": "RAM:DDR4-16Go-2666",
    "category": "RAM",
@@ -494,7 +460,7 @@
    "discount_pct": 15.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · irevanta (100,0 %, 91 avis)",
+   "merchant": "eBay · irevanta (100,0 %, 92 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/227648238312?_skw=ssd&hash=item3500e472e8:g:nqMAAeSwkEhrFC8N",
    "posted_at": "2026-12-05T15:36:45+00:00"
@@ -535,6 +501,20 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Tablette 11\" Apple iPad Pro M5 - Wi-Fi, 2 To, Verre nano-texturé",
+   "price_raw": "1 849€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ipad-pro-m5-11-wi-fi-2-to-verre-nano-texture-3489101?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ipad-pro-m5-11-wi-fi-2-to-verre-nano-texture-3489101",
+   "posted_at": "2026-12-18T21:42:38+00:00"
+  },
+  {
+   "title": "ES106 SSD 250 Disque Dur Interne SSD SATA III 2,5\" 3D Nand",
+   "price_raw": "81.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880218690740?_skw=ssd&hash=itemccf11f54b4:g:hfUAAeSwfvxrJa3a",
+   "posted_at": "2026-12-18T22:04:26+00:00"
+  },
   {
    "title": "[Adhérents] PC Portable 14\" Chromebook Lenovo 14M9610 MediaTek Kompanio Ultra - 12 Go RAM, 128 Go SSD",
    "price_raw": "450,39€",
@@ -742,7 +722,7 @@
    "title": "Processeur Intel Xeon E5450 SLANQ 3 GHz 4 cœurs 12 Mo L2 Socket LGA771",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWWXEEarGGs2KiqsMZsSuPWCXI%2FRdzs%2FtLCe7tM9sdCzNvM9tlaS%2F1BkGY7X7CHQL6X%2FJt4ouJjcre9rO%2BAhyLhEAz%2Ff9ROZSyeN2Q8r4GA64oyDNLGhnF9ORalh0FLAsGkn8WjGzbZWZgmk8L0uCYwV",
+   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWWqHcEnP4qET4fme%2F8FaxPqujOQMUkxLFnX2fkdAan858gwLdFdtflBLI9F346PFi7UStIBc01Ka2jwAsuAG9qcmykaKSL3Jc8B5eURDQlswuQRHyn7tzpOU24g13XrgkZK%2FnCWMekQpS7PUaZ9XmvU",
    "posted_at": "2026-12-17T21:29:05+00:00"
   },
   {
@@ -774,13 +754,6 @@
    "posted_at": "2026-12-17T19:19:51+00:00"
   },
   {
-   "title": "Thermalright AXP90-X47 ventirad CPU profil bas 90 mm 4 caloducs AM4 LGA1700",
-   "price_raw": "40.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860242154308?_skw=ventirad&hash=itemc84a6d9344:g:0eUAAeSwWf9rJCs0",
-   "posted_at": "2026-12-17T18:35:20+00:00"
-  },
-  {
    "title": "Thermalright AXP90-X47 ventirad CPU bas profil 90 mm 4 caloducs PWM",
    "price_raw": "43.99 EUR",
    "source": "ebay",
@@ -791,7 +764,7 @@
    "title": "PNY NVIDIA Quadro P4000 carte graphique VCQP4000 PG410JK032438002FO",
    "price_raw": "156.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198875347158?_skw=carte+graphique&hash=item2e4de4f8d6:g:q6IAAeSw7odq6NlB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK5u9WJM%2FGCgJhA1wANU6K%2FpBda7lfV9Qot%2BxEweFHSeQlIwlGnFsBWoCgJuaI6yHa5ozKxqYocxnv2B4b8wIwH2emd40u7mEVfzwRH91Xzamrih8gKFmnPDoXqusnJF4MRZJMyy6QjRSoRE10We84lONSDvBSB4Ihk2JsuumfbQB%2FjQVcWHIazgtJ0EqDdVEBl44Kns%2F1AEzn6XyLG6PAsg0Pki8x2bS01uOhAVScn8ZfimME0YqtqCnujeVqAdJjc0rOMfb84B9GZNX11Ad3JNvP5zKyvm1o1tDKD4vRS%2BQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/198875347158?_skw=carte+graphique&hash=item2e4de4f8d6:g:q6IAAeSw7odq6NlB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK5u9WJM%2FGCgJhA1wANU6K%2FpBda7lfV9Qot%2BxEweFHSeQlIwlGnFsBWoCgJuaI6yHa5ozKxqYocxnv2B4b8wIwH2emd40u7mEVfzwRH91Xzamrih8gKFmnPDoXqusnJF4NCT%2FZWptorB8z6FAnmIfdLmyjAR30bL1KS7iTcXfbtM17b92DGk77w%2FDBWZhL8W3YfsMDxSD1fpldIB4aki92Dozhdbd%2BPqz6oyLjEjR0naikDc9loe4Jtk4t5kHP8SElW0cqHIdW92qu0fuR8Wzdyx5xCUNOFcO9G0v3XTAQBzg%3D%3D",
    "posted_at": "2026-12-17T17:55:05+00:00"
   },
   {
@@ -851,13 +824,6 @@
    "posted_at": "2026-12-17T08:26:11+00:00"
   },
   {
-   "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
-   "price_raw": "172.30 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287802890691?_skw=ddr4&hash=item43026399c3:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJKvT75Zvx5fX87VFNho8QJECxyBgaEoRnWjT%2B953gjmSSiT1on%2B49Mbx%2BmmXGZvs8IBKGtE4BDeEojP9YsmqmkOxG6%2Bcq9zEMg5uK%2FQ73NLUAmXXQ7aJY9X0Z%2BrXworu%2F8wP0HmP3H%2BkrhqYkHkl3YoZ8BfYBJ%2FPCeX%2Bb2DvOcXPTsONGVzewGkiIAgs%2B%2BNQmADnCWKrK9PeFjQxACfDJkA8NjrX7bCrnOSd0b4UWJTIyu0KnvSqx5k4ChBPA9mg%2Fq3iEMBo%2BSSNni7SZ0tqLy",
-   "posted_at": "2026-12-17T07:48:32+00:00"
-  },
-  {
    "title": "TUF Gaming VG249QM1A - Ecran PC Gamer Esport 23,8 FHD - Dalle IPS - 270Hz - 1ms",
    "price_raw": "150.36 EUR",
    "source": "ebay",
@@ -887,7 +853,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1640,
+  "listings_seen": 1642,
   "models_with_reference": 69
  }
 }
