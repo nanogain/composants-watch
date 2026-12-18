@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T11:38:00Z",
+ "generated_at": "2026-12-18T12:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 336,
-   "last_ok": "2026-12-18T11:38:00.671207+00:00"
+   "items": 337,
+   "last_ok": "2026-12-18T12:08:00.618358+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 390,
-   "last_ok": "2026-12-18T11:38:00.671207+00:00"
+   "items": 384,
+   "last_ok": "2026-12-18T12:08:00.618358+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-18T11:38:00.671207+00:00"
+   "items": 66,
+   "last_ok": "2026-12-18T12:08:00.618358+00:00"
   }
  },
  "watchlist": [
@@ -29,9 +29,9 @@
    "label": "RTX 4070 Super",
    "target_eur": 550.0,
    "best": {
-    "price_eur": 857.9,
-    "url": "https://www.ebay.fr/itm/377712782883?_skw=RTX+4070+Super&hash=item57f16fae23:g:DGMAAeSwJLZrFu0c",
-    "merchant": "eBay · boubiz (100,0 %, 53 avis)",
+    "price_eur": 1230.7,
+    "url": "https://www.ebay.fr/itm/396763035509?_skw=RTX+4070+Super&hash=item5c60eb7775:g:T7sAAOSwMrtoU80j",
+    "merchant": "eBay · ybhappycashsta-0 (100,0 %, 54 avis)",
     "source": "ebay"
    },
    "median_30d": null,
@@ -88,7 +88,7 @@
    "suspect": false,
    "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0Jd2zwI7cozoYwi4egsrlddGKbhuW8EtkjQ8IA76cxthpFZLoDDuQkDgF%2BoSFK0YcWluDrVOxXnFZmO0EgVc0PbI1YZxeC7UiqPugj5rUHHsuZGz1wgdbED0Y6rUf6Vhzlfkjej4WXuS%2BcpI8NLU3MN9",
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JfV8Tv44AkhX1QyYzzk9GJlzxBDHz3jLRZGrIKtXoJcOHN3ZXgvmSpIECyE10fSNbeujfheBQ6Gk4kP0m0wN13lDjwAAocsAo9rAFCUIpnsZiqTcNA4JI1i%2BC0PHLI4zA5055B--fDGckZ6VH9nokkO",
    "posted_at": "2026-11-30T23:02:32+00:00"
   },
   {
@@ -296,6 +296,23 @@
    "posted_at": "2026-12-14T20:40:06+00:00"
   },
   {
+   "title": "Carte mère ASUS PRIME B760M-K Intel LGA 1700 DDR5 Micro-ATX M.2 GARANTIE",
+   "model": "MB:B760",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 74.9,
+   "shipping_eur": 0.0,
+   "effective_eur": 74.9,
+   "median_eur": 99.0,
+   "discount_pct": 24.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · estacomonuevo (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336948032148?_skw=carte+m%C3%A8re&hash=item4e73aaf294:g:MIEAAeSw8NZrJR~7",
+   "posted_at": "2026-12-18T11:58:48+00:00"
+  },
+  {
    "title": "SSD 512gb SK hynix 2.5\" sata 3",
    "model": "SSD:SATA-512Go",
    "category": "SSD",
@@ -311,23 +328,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267855446219?_skw=ssd&hash=item3e5d6dc0cb:g:Ki8AAeSwGQNrCHv-",
    "posted_at": "2026-11-26T18:40:22+00:00"
-  },
-  {
-   "title": "SSD Crucial BX500 1To SATA 2.5",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 79.0,
-   "shipping_eur": 3.47,
-   "effective_eur": 82.47,
-   "median_eur": 104.15,
-   "discount_pct": 20.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · boubiz (100,0 %, 53 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377673173914?_skw=ssd&hash=item57ef134b9a:g:u-UAAeSwRYlrBZ59",
-   "posted_at": "2026-11-24T14:26:49+00:00"
   },
   {
    "title": "RAM SK Hynix 16Go DDR4 2666MHz SO-DIMM 2Rx8 PC4-2666V",
@@ -392,27 +392,10 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 634 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
-  },
-  {
-   "title": "SSD Kingston NV2 1 To NVMe M.2 PCIe 4.0 - SNV2S/1000G",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 99.5,
-   "shipping_eur": 3.47,
-   "effective_eur": 102.97,
-   "median_eur": 125.49,
-   "discount_pct": 17.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · boubiz (100,0 %, 53 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377723898034?_skw=ssd&hash=item57f21948b2:g:3Z4AAeSwBYNrBW8S",
-   "posted_at": "2026-12-11T13:22:49+00:00"
   },
   {
    "title": "SK hynix PC601 256 Go SSD interne M.2 NVMe PCIe Gen3 x4 HFS256GD9TNG-L2B0B",
@@ -426,7 +409,7 @@
    "discount_pct": 16.5,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · riss-mire (100,0 %, 57 avis)",
+   "merchant": "eBay · riss-mire (100,0 %, 58 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168911816408?_skw=ssd&hash=item2753edc6d8:g:5y8AAeSwzXNrFxH9",
    "posted_at": "2026-12-07T20:08:30+00:00"
@@ -449,23 +432,6 @@
    "posted_at": "2026-12-14T17:42:25+00:00"
   },
   {
-   "title": "Micron 32 Go (2x16 Go) ECC SODIMM MTA18ASF2G72HZ DDR4 2400 MHz NAS Synology",
-   "model": "RAM:DDR4-32Go-2400",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 156.7,
-   "shipping_eur": 2.9,
-   "effective_eur": 159.6,
-   "median_eur": 188.71,
-   "discount_pct": 15.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 361 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtaly0qU6OiICoIfFk3HZAoqFstY34yylBDd4iyR3j2XOaxYDSIqBv6%2FV%2FTeIV1MKM9WaGC3lMYyQl%2BFPuI4%2F%2BO4Jv%2FgMazmSmPGx%2FNA9Jp2TXQ9L2bc3zr2C6SW1%2F94MpH%2B7MFst0rpw7V1C3ae9ikZ",
-   "posted_at": "2026-12-15T09:56:12+00:00"
-  },
-  {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
    "model": "GPU:RTX 4070 Super",
    "category": "GPU",
@@ -484,6 +450,20 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Souris sans fil Logitech MX Master 4 - Ergonomique, Graphite",
+   "price_raw": "75,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-logitech-mx-master-4-ergonomique-graphite-3488744?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-logitech-mx-master-4-ergonomique-graphite-3488744",
+   "posted_at": "2026-12-18T11:58:29+00:00"
+  },
+  {
+   "title": "CARTE GRAPHIQUE - Nvidia QUADRO P600 - 2Go - GDDR5 #",
+   "price_raw": "52.60 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/940177970029?_skw=carte+graphique&hash=itemdae6f9536d:g:4NsAAeSwtXFrJRya",
+   "posted_at": "2026-12-18T11:45:39+00:00"
+  },
   {
    "title": "10 % dès 600 € d'achat en Informatique chez Darty",
    "price_raw": "",
@@ -572,14 +552,14 @@
    "title": " Cable alimentation carte graphique Mac Pro Mini 6 pin/6Pin connecteur",
    "price_raw": "6.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLGT2CbqSztWNkrtcyKaj7ePp309Mu%2FRw4k80TUeATwQnM9hNJgZgtUiS6gkw7Z5EfrQHX3rUEe78WGB9Hl9WZZJeXgbg0VqQgR4oSkx8vyea%2BRz6chMlE%2BArv8ykiIXiyANaI%2Fz2iHPQFJAeM7DFdS39hWVm7WRr6ZRIdVAUL8Ysw%3D%3D",
+   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLF0JZAcOPoLDRUtIDhDlZ7hJj6b6nF7R4INbu4XfRjJ85TQz3M48y9gUQMQWisdKqAd5c8gjfH6yuRf%2Bl0VDNpk%2BhaXP4Wg1DpnVdVAE1BLtH4wPH8J1SpkKl0wev3pipiS6Tn1iKbU%2FruWuTELVNW6R--zu55hIe7Z5Rx%2FiGLTSw%3D%3D",
    "posted_at": "2014-04-29T17:00:58+00:00"
   },
   {
    "title": "Carte mère pour HP ELITEBOOK 840 G3 / INTEL CORE i7-6600U DDR4",
    "price_raw": "100.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/376177103136?_skw=carte+m%C3%A8re&hash=item5795e71120:g:2IgAAOSwsj5jff44&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK2YqiKkoD4MyD0Rd2peTmoWu3ZY4NesTXt6Z5dseXF%2F7a%2Fn0tS4AXO27iCMuWazyJ5gv0C0qFQ8YTHYwKM8ucQgArzcpxxzJzqTdBQad3rxblP61M9p7owlFEYeTFbAUC3kz9cTaCXmC3KJCbO6OnmWylgIxG5GRt7JmpEJMa4trlMws5QH9A%2BpEIzPqdgNQFKRSgz9Ts83bevFmSZumEXW5LgIzOP%2FTo215kL%2BCEL5m3wtXhupZlQ87Oh3q3d5ah7EFzgHx0DGZfgZOWaVVyir8pjQW2vA2GTbBmJ29QmuA%3D%3D",
+   "url": "https://www.ebay.fr/itm/376177103136?_skw=carte+m%C3%A8re&hash=item5795e71120:g:2IgAAOSwsj5jff44&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK2YqiKkoD4MyD0Rd2peTmoWu3ZY4NesTXt6Z5dseXF%2F7a%2Fn0tS4AXO27iCMuWazyJ5gv0C0qFQ8YTHYwKM8ucQgArzcpxxzJzqTdBQad3rxblP61M9p7owlFEYeTFbAUBYIFqMRuwvbaqC0yHitvh%2F2%2BUfXzmFC3T%2FrX6%2FXhIEem6yYFIG%2BstuB7D1rPeT1Lh2dphAS5kiH8st%2BtRKnwajrdKajgFxNdBzWUXG6WyTAmPvJ5PLP%2Fh5zZN78H8Ss3LdZX24rMisQKG5ljK6yGeqyW6hOjCXB4cBu5iuhlys6A%3D%3D",
    "posted_at": "2025-04-17T14:36:20+00:00"
   },
   {
@@ -593,7 +573,7 @@
    "title": "Processeur CPU Intel Xeon E3-1230 v2 4x 3.30Ghz SR0P4 LGA1155 Quad Core Ivy H2",
    "price_raw": "9.95 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307329307839?_skw=processeur&hash=item478e4114bf:g:pT8AAeSwIPJrJMVf",
+   "url": "https://www.ebay.fr/itm/307329307839?_skw=processeur&hash=item478e4114bf:g:E4sAAeSw8NZrJRsk",
    "posted_at": "2026-12-11T05:21:53+00:00"
   },
   {
@@ -628,14 +608,14 @@
    "title": "Processeur Intel Xeon E5450 SLANQ 3 GHz 4 cœurs 12 Mo L2 Socket LGA771",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWXBXXlHD%2BJynM59VlPW%2Byylny7dZnuPijVy1%2BALttXWoM9xa7J2mB0ogib%2BLbZE4ORMk%2F6duEv%2F55c961R3W%2F3JX5rlQgkPElpjHYojJg%2FbuSQh37SBUZFrpZCzNujaOFXUXVEMBRyehWLvxsW0%2FsvH",
+   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWVV0pgjhijCjwm3kapAvlTRnYI%2BuT8HOtxUgmyl7Y45o91OFZiGlXwKm9LzYFcaJynCEotGtWAc768D7TE6AiOMI7fdQbM%2BtcOFXBgjAi%2B8m5pjA%2B3WMp2BDR9gCsCrze3iD2Hv9BG7GC8MiN%2FYZehy",
    "posted_at": "2026-12-17T21:29:05+00:00"
   },
   {
    "title": "Intel Core i5-650 3.20GHz Socket LGA1156 CPU Processeur 1ère Génération",
    "price_raw": "23.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274870?_skw=processeur&hash=item43023bafb6:g:vIkAAeSw8oNqCCdJ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIUkWSKibvNhSE4ybxw2Pcz2hDr17evjsytAACVT%2BV7Q35n7BrixkPbMFEvpFoOt6E8NjvKSQ1li%2BzHBPKJbGMiuzc61WTWLic2dPAmM80PInWAiev2XEdy1AUluo14jEa4y6obdehVq6PBgt%2BAjE5%2FpWniaLUagsJKOU1qzJRfUY1z3Z5kxH9uqvZ6lpF9YxNLqMbBt8fv0tNk04fjxSOeFKZG1C%2BrqIK7l53PYuWgnSV5Esi%2BM%2BtG4DNJRDuthuxVAhK7PjoEJ2L7zZQiSxcuZ1LBar%2Fz%2FuI2AERyAF1L2w%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274870?_skw=processeur&hash=item43023bafb6:g:vIkAAeSw8oNqCCdJ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIUkWSKibvNhSE4ybxw2Pcz2hDr17evjsytAACVT%2BV7Q35n7BrixkPbMFEvpFoOt6E8NjvKSQ1li%2BzHBPKJbGMiuzc61WTWLic2dPAmM80PInWAiev2XEdy1AUluo14jEZ8GA8lmX10zxmZbI7aFkAtQayc1g0GVksvXAZU%2FUkAvtKKA3Y8KIPGfShnYpakJcDmNj2cuLiKDJghKCTSAYetHso%2F2K8W%2F8n9vc1la6T4pCQYoK8nNFGhUIFzWU6GGFKt3lVWD0kzDf7c7%2BnJOEUojKYUcnkKGSMCJk2NLqpSCA%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -667,17 +647,17 @@
    "posted_at": "2026-12-17T19:19:51+00:00"
   },
   {
-   "title": "Thermalright AXP90-X47 ventirad CPU bas profil 90 mm 4 caloducs PWM",
-   "price_raw": "43.99 EUR",
+   "title": "Thermalright AXP90-X47 ventirad CPU profil bas 90 mm 4 caloducs AM4 LGA1700",
+   "price_raw": "40.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860242154295?_skw=ventirad&hash=itemc84a6d9337:g:4jgAAeSwzfhrJCsz",
-   "posted_at": "2026-12-17T18:35:19+00:00"
+   "url": "https://www.ebay.fr/itm/860242154308?_skw=ventirad&hash=itemc84a6d9344:g:0eUAAeSwWf9rJCs0",
+   "posted_at": "2026-12-17T18:35:20+00:00"
   },
   {
    "title": "PNY NVIDIA Quadro P4000 carte graphique VCQP4000 PG410JK032438002FO",
    "price_raw": "156.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198875347158?_skw=carte+graphique&hash=item2e4de4f8d6:g:q6IAAeSw7odq6NlB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK5u9WJM%2FGCgJhA1wANU6K%2FpBda7lfV9Qot%2BxEweFHSeQlIwlGnFsBWoCgJuaI6yHa5ozKxqYocxnv2B4b8wIwH2emd40u7mEVfzwRH91Xzamrih8gKFmnPDoXqusnJF4NUsV510gWi%2FJXGzk%2FX3vZ1fWUtgPl0vK%2F3AWAsd9Jh15eLUCQQbCYz6MLnP9KL0uwpM0diKdkHufNQyraCet9AgR8B2mLbWAIQEa78wfEetGNUizJZMGou0gRCG0nV%2BPiprlou4Ea%2B1N2mlmS4iHwhpHlMz4OlxQeo6OU8bjzEOQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/198875347158?_skw=carte+graphique&hash=item2e4de4f8d6:g:q6IAAeSw7odq6NlB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK5u9WJM%2FGCgJhA1wANU6K%2FpBda7lfV9Qot%2BxEweFHSeQlIwlGnFsBWoCgJuaI6yHa5ozKxqYocxnv2B4b8wIwH2emd40u7mEVfzwRH91Xzamrih8gKFmnPDoXqusnJF4MsbRz0dv%2BpnVoeQIUy%2BHM6uwNSqhbP9n9WSqCEqzG0oQwYVTc2BaAC%2FJk1V7M3kGLLrLHxuwcE9mHMRr%2FdzcsiseBkGNz5%2BOK1QG%2FZwOMK1FkMOs4m0rdLdJBkfSHs7bIxPuhy28y%2F9NBPbOnZ4oswnCtBArnw2Wu7l%2BapwcuzxQ%3D%3D",
    "posted_at": "2026-12-17T17:55:05+00:00"
   },
   {
@@ -691,7 +671,7 @@
    "title": "Boitier PC Lian Li O11 Dynamic Mini V2",
    "price_raw": "71,10€",
    "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/boitier-pc-lian-li-o11-dynamic-mini-v2-3488169?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=boitier-pc-lian-li-o11-dynamic-mini-v2-3488169",
+   "url": "https://www.dealabs.com/bons-plans/boitier-pc-lian-li-o11-dynamic-mini-v2-3488169?utm_source=rss&utm_medium=rss&utm_campaign=group-boitiers-pc&utm_content=boitier-pc-lian-li-o11-dynamic-mini-v2-3488169",
    "posted_at": "2026-12-17T16:31:19+00:00"
   },
   {
@@ -735,6 +715,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/routeur-wi-fi-7-asus-rt-be55-4k-qam-mlo-port-wan-25g-quatre-ports-1g-3487837?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=routeur-wi-fi-7-asus-rt-be55-4k-qam-mlo-port-wan-25g-quatre-ports-1g-3487837",
    "posted_at": "2026-12-17T08:26:11+00:00"
+  },
+  {
+   "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
+   "price_raw": "172.30 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287802890691?_skw=ddr4&hash=item43026399c3:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJKvT75Zvx5fX87VFNho8QJECxyBgaEoRnWjT%2B953gjmSSiT1on%2B49Mbx%2BmmXGZvs8IBKGtE4BDeEojP9YsmqmkOxG6%2Bcq9zEMg5uK%2FQ73NLUAmXXQ7aJY9X0Z%2BrXworu%2BQclQo%2Fd8OChHnwhG6JE1b%2F9RP86QyzeX95bCJF0iTahxfcdNvRkEl2lTNc4iM%2BH5iitfYLfdJrnTbbx8gdDbsZmvuTSowVbo272sGUgZ70aaPakIzNpLt3DWYLS2fKfkFcf0jCwPWS7VAXrt7ofMt",
+   "posted_at": "2026-12-17T07:48:32+00:00"
   },
   {
    "title": "TUF Gaming VG249QM1A - Ecran PC Gamer Esport 23,8 FHD - Dalle IPS - 270Hz - 1ms",
@@ -812,31 +799,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/177761377957?_skw=processeur&hash=item2963675ea5:g:GnAAAeSwPlxnpo0M",
    "posted_at": "2026-01-10T00:38:53+00:00"
-  },
-  {
-   "title": "Water cooling Kraken elite 420 RGB LCD white NZXT",
-   "price_raw": "464.76 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/158098126414?_skw=watercooling&hash=item24cf61f64e:g:VXwAAeSwQw5qWepY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLCTaqr9RBvgnz%2BfPQMt9wP7aG%2B%2BgHR1QCKH2brVZrX%2B9PKHOdpOMOpZc20vS2Guz5H7CFGVhNUTsjS9vXbKPhisJos%2B203UbiZ3m%2F4MH5aUUXT7EJKSfMhKWe3QAySi%2FstnM8mYkmpMmMVEw9dbUMN3xaK4aRKR3gOV0Fc0NO4%2FupwJb2JWHO7%2FkJPABKPJzGH%2BBAlEtCGt7W9Al5kOISXjod5egUD5mHlrlcj3LxLrJDtWgKmu43OH3ZD6z4oz%2B%2B4qP7z1udyP%2BxvrVNLSgy2IaB8QEAAIInMs7qy7H%2F9%2FQ%3D%3D",
-   "posted_at": "2026-07-19T07:41:21+00:00"
-  },
-  {
-   "title": "Pack de 5 Ventilateurs Arctic P12 Pro PST LN - 120 mm, PWM, silencieux (Vendeur Tiers)",
-   "price_raw": "26,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pack-de-5-ventilateurs-arctic-p12-pro-pst-ln-120-mm-pwm-silencieux-vendeur-tiers-3487514?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pack-de-5-ventilateurs-arctic-p12-pro-pst-ln-120-mm-pwm-silencieux-vendeur-tiers-3487514",
-   "posted_at": "2026-12-16T18:46:57+00:00"
-  },
-  {
-   "title": "Écran PC 27\" TCL 27P1AD - Full HD Fast IPS, AMD FreeSync Premium",
-   "price_raw": "148,75€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-pc-27-tcl-27p1ad-full-hd-fast-ips-amd-freesync-premium-3487508?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-pc-27-tcl-27p1ad-full-hd-fast-ips-amd-freesync-premium-3487508",
-   "posted_at": "2026-12-16T18:40:47+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1627,
-  "models_with_reference": 71
+  "listings_seen": 1631,
+  "models_with_reference": 67
  }
 }
