@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T23:08:00Z",
+ "generated_at": "2026-12-18T23:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 333,
-   "last_ok": "2026-12-18T23:08:00.660752+00:00"
+   "last_ok": "2026-12-18T23:38:00.620393+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 374,
-   "last_ok": "2026-12-18T23:08:00.660752+00:00"
+   "items": 367,
+   "last_ok": "2026-12-18T23:38:00.620393+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-18T23:08:00.660752+00:00"
+   "items": 73,
+   "last_ok": "2026-12-18T23:38:00.620393+00:00"
   }
  },
  "watchlist": [
@@ -211,23 +211,6 @@
    "posted_at": "2026-12-16T20:52:13+00:00"
   },
   {
-   "title": "RAM SK Hynix 16Go DDR4 3200MHz SO-DIMM 2Rx8 PC4-3200AA HMA82GS6DJR8N-XN",
-   "model": "RAM:DDR4-16Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 63.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 63.0,
-   "median_eur": 95.0,
-   "discount_pct": 33.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 486 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860239633425?_skw=ddr4&hash=itemc84a471c11:g:Vm4AAeSw9WdrIvb~",
-   "posted_at": "2026-12-16T20:41:12+00:00"
-  },
-  {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
    "model": "PSU:550W",
    "category": "PSU",
@@ -381,21 +364,21 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
-   "title": "Samsung PM871a SSD interne M.2 SATA III 256 Go MZ-NLN256A MZNLN256HMHQ-000H1",
-   "model": "SSD:SATA-256Go",
+   "title": "SSD UNION MEMORY 256GO M.2 2242 PCIe AM610 SSS0R27339 Utilisé",
+   "model": "SSD:NVMe-256Go",
    "category": "SSD",
    "condition": "used",
-   "price_eur": 19.07,
-   "shipping_eur": 2.78,
-   "effective_eur": 21.85,
-   "median_eur": 27.1,
-   "discount_pct": 19.4,
+   "price_eur": 23.57,
+   "shipping_eur": 0.0,
+   "effective_eur": 23.57,
+   "median_eur": 29.48,
+   "discount_pct": 20.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · boiteachiner (100,0 %, 245 avis)",
+   "merchant": "eBay · cabledvi (100,0 %, 616 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327510283328?_skw=ssd&hash=item4c41225440:g:Ew4AAeSwPqFrIcn3",
-   "posted_at": "2026-12-15T23:16:35+00:00"
+   "url": "https://www.ebay.fr/itm/287522738452?_skw=ssd&hash=item42f1b0d114:g:OhQAAeSwUcpqfdRf",
+   "posted_at": "2026-08-13T14:28:29+00:00"
   },
   {
    "title": "Crucial MX500 SATA SSD 2TB 2000GB 2.5 inches CT2000MX500SSD1",
@@ -496,7 +479,7 @@
    "suspect": false,
    "merchant": "eBay · garnner (100,0 %, 1 223 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307334853428?_skw=ssd&hash=item478e95b334:g:GeoAAeSwlgprH~vb&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIxeg0HQm0bZ0XF7R7ZwRWzD83uLKzqsKssyfS4x52l9Ci8vWOmQHBLxOAnWzFh%2BPlPLT%2FSP9ymcAVv2IR1FesB3e8mp%2Bp%2F94LmEMG0URIvuCSonro5eOA4c3a5sQzoK%2B0ew7EvWmgKcs0E4arXwT0OhxIQaBeieG88c%2FT0YLvycippMGx0DeSQ9w53wbKTaRRwMGbfWjKjtGE%2FEvHbKeTTbJF2NiVHQuXZED6JW5PLhuuEDjpaCjJoydWnm1ArTuU%2FAq3EaZF4BoyK4rPXb%2Bmd",
+   "url": "https://www.ebay.fr/itm/307334853428?_skw=ssd&hash=item478e95b334:g:GeoAAeSwlgprH~vb&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIxeg0HQm0bZ0XF7R7ZwRWzD83uLKzqsKssyfS4x52l9Ci8vWOmQHBLxOAnWzFh%2BPlPLT%2FSP9ymcAVv2IR1FesB3e8mp%2Bp%2F94LmEMG0URIvuCSonro5eOA4c3a5sQzoK%2B3VR8ry8BuEhQEFeweFCoh8Cq5TzhJ0pAQLTFbdcGQ1eJAWCQmV89Rd0MGRNNuOnyyK%2Bfrdh1p6uYrDtVLylIb4MDWAVhCERWHKTZIkvfX0dZhh4hoeKcr4H2ZwXiaKvBB9jQTKieHeFSobG2d9%2B2fA",
    "posted_at": "2026-12-14T14:32:21+00:00"
   },
   {
@@ -541,20 +524,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ipad-pro-m5-11-wi-fi-2-to-verre-nano-texture-3489101?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ipad-pro-m5-11-wi-fi-2-to-verre-nano-texture-3489101",
    "posted_at": "2026-12-18T21:42:38+00:00"
-  },
-  {
-   "title": "ES106 SSD 250 Disque Dur Interne SSD SATA III 2,5\" 3D Nand",
-   "price_raw": "81.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880218690740?_skw=ssd&hash=itemccf11f54b4:g:hfUAAeSwfvxrJa3a",
-   "posted_at": "2026-12-18T22:04:26+00:00"
-  },
-  {
-   "title": "[Adhérents] PC Portable 14\" Chromebook Lenovo 14M9610 MediaTek Kompanio Ultra - 12 Go RAM, 128 Go SSD",
-   "price_raw": "450,39€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/chromebook-lenovo-14m9610-14-mediatek-kompanio-ultra-12-go-ram-128-go-ssd-beige-3489052?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=chromebook-lenovo-14m9610-14-mediatek-kompanio-ultra-12-go-ram-128-go-ssd-beige-3489052",
-   "posted_at": "2026-12-18T19:41:42+00:00"
   },
   {
    "title": "Carte Mère PC GIGABYTE GA-H81M-D2W REV:1.0",
@@ -611,13 +580,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/repeteur-fibre-fttr-huawei-optixstar-k156a-21-ifttr-f50-wi-fi-6-2000-mbits-scapc-3488893?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=repeteur-fibre-fttr-huawei-optixstar-k156a-21-ifttr-f50-wi-fi-6-2000-mbits-scapc-3488893",
    "posted_at": "2026-12-18T15:53:35+00:00"
-  },
-  {
-   "title": "Apple Magic Keyboard Touch ID QWERTY international - clavier Mac Apple Silicon",
-   "price_raw": "73.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206777492836?_skw=clavier&hash=item3024e62564:g:KGMAAeSwgyNrJVlq",
-   "posted_at": "2026-12-18T16:03:54+00:00"
   },
   {
    "title": "SK hynix 16 Go DDR5 SDRAM SO-DIMM PC5-4800B HMCG78MEBS A095N BA",
@@ -704,13 +666,6 @@
    "posted_at": "2026-12-18T07:14:01+00:00"
   },
   {
-   "title": "Imprimante Photo portable Canon Selphy CP1500 - WiFi, avec 54 Feuilles 10x15, Encre Incluse",
-   "price_raw": "119€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-photo-portable-canon-selphy-cp1500-wifi-54-feuilles-10x15-encre-incluse-3488502?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-photo-portable-canon-selphy-cp1500-wifi-54-feuilles-10x15-encre-incluse-3488502",
-   "posted_at": "2026-12-18T06:26:51+00:00"
-  },
-  {
    "title": "Imprimante Thermique portable A4 D80 - sans Encre, Gris, Compatible Formats A4 A5 B5 & Letter (Via Remise au Panier - Vendeur Tiers)",
    "price_raw": "37,78€",
    "source": "dealabs",
@@ -725,10 +680,17 @@
    "posted_at": "2026-12-18T02:30:33+00:00"
   },
   {
+   "title": " Cable alimentation carte graphique Mac Pro Mini 6 pin/6Pin connecteur",
+   "price_raw": "6.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLFIXGwf9s2Dsvf8uVLJy1TfdnTGXzo6O0bp2JZmqLXhmss9QzpHSfrguYEnl8uZzGDWt35uPl8in4XImHbDlXo8kEgRKpEF0bDTu%2BDRsvQYBCt5R8DZTMWSoQf2tJa7wkWCppExPVR9Dmr74JyxXnq53TVBNLU0J9kB07aU27gbxw%3D%3D",
+   "posted_at": "2014-04-29T17:00:58+00:00"
+  },
+  {
    "title": "Carte mère pour HP ELITEBOOK 840 G3 / INTEL CORE i7-6600U DDR4",
    "price_raw": "100.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/376177103136?_skw=carte+m%C3%A8re&hash=item5795e71120:g:2IgAAOSwsj5jff44&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK2YqiKkoD4MyD0Rd2peTmoWu3ZY4NesTXt6Z5dseXF%2F7a%2Fn0tS4AXO27iCMuWazyJ5gv0C0qFQ8YTHYwKM8ucQgArzcpxxzJzqTdBQad3rxblP61M9p7owlFEYeTFbAUCRpmO9TTQinQXOCw0lbaywYsXzC5AakeEkU1luTOaBut3Vo%2Biz4NrOlLxrr3dvYjw1o1rtPDM2JSZbQXuhDT0mbHwg0QWScNysUbp%2BIOrM5NpMI4Qfri%2BDJh2K4Qm2zn91VucUpD3RID3ZJiWVA2uJJ7H3Hr21y3%2FJky%2FvIijXVg%3D%3D",
+   "url": "https://www.ebay.fr/itm/376177103136?_skw=carte+m%C3%A8re&hash=item5795e71120:g:2IgAAOSwsj5jff44&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK2YqiKkoD4MyD0Rd2peTmoWu3ZY4NesTXt6Z5dseXF%2F7a%2Fn0tS4AXO27iCMuWazyJ5gv0C0qFQ8YTHYwKM8ucQgArzcpxxzJzqTdBQad3rxblP61M9p7owlFEYeTFbAUBcgp%2BFoqn3wjMhif6VTmeOV3HAAgSIFI6oD%2Fpn1euN8YX0EiXPXvYq1sw1SuW4v%2BG5AT7i6Mpm88IdiliFHK5A56Th17po1cSzboRjtxRgyRhEN8A2giz%2BlqYKpAfVmr3GniZgEw4STITVOmUBjelS5FEN29P85ZdT3hMKz134sg%3D%3D",
    "posted_at": "2025-04-17T14:36:20+00:00"
   },
   {
@@ -756,7 +718,7 @@
    "title": "Processeur Intel Xeon E5450 SLANQ 3 GHz 4 cœurs 12 Mo L2 Socket LGA771",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWUjHSFxt2xnncl0brtrYx7RUBzqHdjVpOflE0GlYNfZlUK%2BHX832MBdz2G%2BFBVrzgZ4XAyzXqyXb%2B%2BdyQY3wLBXssBd8a%2FarHV1y0QCxEcwhCmvC4SLQi4ZY9fgriG3tuJg%2Bq2sOV0P2Fi8aU70w5rS",
+   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWVuPAeEOb6m3%2F4M4dYsbAqYhYzLdH1NwLqDSmpZVTfQPY%2BN2aESue0o4yUV1YpMVH54YAS8Nv0teH3FRWiQHpQknMReNwGYzeVqnctiebVcC2TS9nMy45CbU8zqmbOQ3Y%2FhcKrz0l0l0FoFrEj5BaKV",
    "posted_at": "2026-12-17T21:29:05+00:00"
   },
   {
@@ -805,7 +767,7 @@
    "title": "PNY NVIDIA Quadro P4000 carte graphique VCQP4000 PG410JK032438002FO",
    "price_raw": "156.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198875347158?_skw=carte+graphique&hash=item2e4de4f8d6:g:q6IAAeSw7odq6NlB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK5u9WJM%2FGCgJhA1wANU6K%2FpBda7lfV9Qot%2BxEweFHSeQlIwlGnFsBWoCgJuaI6yHa5ozKxqYocxnv2B4b8wIwH2emd40u7mEVfzwRH91Xzamrih8gKFmnPDoXqusnJF4MRwxA0QQ8HV0uo7aS8PB2y7ozEhSCK1wm%2FeDUQBBDr2EuUWwpVEk9Ir2T349p2WssStSQB1v2c473VLI1iHAChzejrPI8R7LSsaGKuZZpJoJKRV2cKHXnUzYOPyT%2By9NIgi7Sd2jf0jlkFvPriZ8lIvz%2BmDqDG0ZnbDqyh74qb4A%3D%3D",
+   "url": "https://www.ebay.fr/itm/198875347158?_skw=carte+graphique&hash=item2e4de4f8d6:g:q6IAAeSw7odq6NlB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK5u9WJM%2FGCgJhA1wANU6K%2FpBda7lfV9Qot%2BxEweFHSeQlIwlGnFsBWoCgJuaI6yHa5ozKxqYocxnv2B4b8wIwH2emd40u7mEVfzwRH91Xzamrih8gKFmnPDoXqusnJF4OEOAqYcveJAdwzwfS6uG%2BzacoB7%2BZpRe9YY5Ctf5IizzYyaQN9ZZuPb4S6V4XDNNdZAfo9OtubBS3zLshSVfVVvO49OzjRa4H3GXn3yjMNb67S9pzpcerMWKMcGfmALF9lXYUmrQDKRxbz2vNSmSV9fOVwYvbu2GG%2Brmvf17Bbpg%3D%3D",
    "posted_at": "2026-12-17T17:55:05+00:00"
   },
   {
@@ -868,7 +830,7 @@
    "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
    "price_raw": "172.30 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287802890691?_skw=ddr4&hash=item43026399c3:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJKvT75Zvx5fX87VFNho8QJECxyBgaEoRnWjT%2B953gjmSSiT1on%2B49Mbx%2BmmXGZvs8IBKGtE4BDeEojP9YsmqmkOxG6%2Bcq9zEMg5uK%2FQ73NLUAmXXQ7aJY9X0Z%2BrXworu%2F%2BZQYSfuRa0sXUk5FB1A7u2xiGx4t5yMNXxvlwaxZQ%2FoQKeqpvji%2F6L%2Fqlz8iOADEqwFlZNCJxhfeOri1OQNai0shMriSW2ormhzaUgmNdr4Nqyj83HkAdkCQC9WWIc1aZEcBtssYd2M%2BmlKfIKnje",
+   "url": "https://www.ebay.fr/itm/287802890691?_skw=ddr4&hash=item43026399c3:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJKvT75Zvx5fX87VFNho8QJECxyBgaEoRnWjT%2B953gjmSSiT1on%2B49Mbx%2BmmXGZvs8IBKGtE4BDeEojP9YsmqmkOxG6%2Bcq9zEMg5uK%2FQ73NLUAmXXQ7aJY9X0Z%2BrXworu8%2BVfzIV0gIIpsQPx%2FmHZ9lHYpnr%2Fh6aUEjWjtvy6RPPTrVq10IGaPKsyHdDaQSoDkJlPR%2FGuZ74rJju8VevF7nQ9wjvoPAJBpiZEhPZVXYK2Q6%2BNXAlzLw4NBWYrelP2tcNGHAz275qVvywMoS1%2FwA",
    "posted_at": "2026-12-17T07:48:32+00:00"
   },
   {
@@ -884,10 +846,31 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/polaroid-pack-hi-print-3x3-76-cm-x-76-cm-imprimante-photo-bluetooth-de-poche-blanche-60-feuilles-3487728?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=polaroid-pack-hi-print-3x3-76-cm-x-76-cm-imprimante-photo-bluetooth-de-poche-blanche-60-feuilles-3487728",
    "posted_at": "2026-12-17T02:30:09+00:00"
+  },
+  {
+   "title": "ORGSTA T001 Imprimante étiquettes Autocollante Expedition DHL Etiqueteuse + 50 feuilles 10x15 cm Etiquette",
+   "price_raw": "39,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/orgsta-t001-imprimante-etiquettes-autocollante-expedition-dhl-etiqueteuse-50-feuilles-10x15-cm-etiquette-3487720?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=orgsta-t001-imprimante-etiquettes-autocollante-expedition-dhl-etiqueteuse-50-feuilles-10x15-cm-etiquette-3487720",
+   "posted_at": "2026-12-17T02:12:31+00:00"
+  },
+  {
+   "title": "Processeur CPU serveur Intel Xeon Platinum 8260 SRF9H 24-Core 2.4GHz LGA3647",
+   "price_raw": "149.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/177556660616?_skw=processeur&hash=item295733a188:g:40oAAeSwbdBoywdE",
+   "posted_at": "2025-11-07T23:32:27+00:00"
+  },
+  {
+   "title": "PC de Bureau PcCom Lite - AMD Ryzen 5 8400F, 16 Go de RAM, 1 To de SSD, RX 9060 XT, Windows 11 Home",
+   "price_raw": "1 281,87€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-de-bureau-pccom-lite-amd-ryzen-5-8400f-16gb-1tb-ssd-rx-9060-xt-windows-11-home-3487660?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-de-bureau-pccom-lite-amd-ryzen-5-8400f-16gb-1tb-ssd-rx-9060-xt-windows-11-home-3487660",
+   "posted_at": "2026-12-16T23:05:07+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1632,
-  "models_with_reference": 70
+  "listings_seen": 1625,
+  "models_with_reference": 67
  }
 }
