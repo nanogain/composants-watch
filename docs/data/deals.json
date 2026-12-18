@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T08:38:00Z",
+ "generated_at": "2026-12-18T09:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 334,
-   "last_ok": "2026-12-18T08:38:00.684891+00:00"
+   "last_ok": "2026-12-18T09:08:00.619456+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 390,
-   "last_ok": "2026-12-18T08:38:00.684891+00:00"
+   "items": 388,
+   "last_ok": "2026-12-18T09:08:00.619456+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 68,
-   "last_ok": "2026-12-18T08:38:00.684891+00:00"
+   "items": 0,
+   "last_ok": "2026-12-18T09:08:00.619456+00:00"
   }
  },
  "watchlist": [
@@ -88,7 +88,7 @@
    "suspect": false,
    "merchant": "eBay · kaixo_bakea (100,0 %, 93 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JeHb0rSt7f9OlDdGi2HDbnOsOyUvKBFMiSlpAFkOqMgj06E8kmUPBdz%2FkuFMlknXv0KZG253pVLXYlSaI2M8YYWy7vPU4I5Pne1%2B%2BQPA75xEFedTM4pl4NfQJKANsDEH70U5AejlJOFNeXCW0mAX4eo",
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JdpU%2FRHjVsrXy0dRwiDjOYsCdEZrNy21sPMMNgybnirFVjMN7SVsCcu7cZMUXGzXPaZrygyH52%2BRqVRBFIhO8tTEqbb7YrthtukVh78RjzsimQ%2FaEx%2FENa0im87JyJJsmCzu1GxLvHt8tPvyv3m%2FyTN",
    "posted_at": "2026-11-30T23:02:32+00:00"
   },
   {
@@ -120,7 +120,7 @@
    "discount_pct": 42.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 004 avis)",
+   "merchant": "eBay · fanfan67370 (100,0 %, 1 003 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
    "posted_at": "2026-09-26T13:49:06+00:00"
@@ -398,23 +398,6 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
-   "title": "Crucial MX500 SATA SSD 2TB 2000GB 2.5 inches CT2000MX500SSD1",
-   "model": "SSD:SATA-2To",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 177.5,
-   "shipping_eur": 8.0,
-   "effective_eur": 185.5,
-   "median_eur": 227.1,
-   "discount_pct": 18.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · lemonadebee (100,0 %, 711 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147692404152?_skw=ssd&hash=item2263273db8:g:4wEAAeSwMiJrAqqc",
-   "posted_at": "2026-11-22T08:48:29+00:00"
-  },
-  {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
    "model": "MB:B550",
    "category": "MB",
@@ -479,7 +462,7 @@
    "suspect": false,
    "merchant": "eBay · neoretroshop (100,0 %, 361 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtb2Irf6jHi4F1kzNMM1whv2EeaiD553lChfa9DlYdAHauZG09kWvHOk8RrMBrjhr4jmbRFWkZmEIKxONhphD5tWhbiiAwRxgGUcmB1%2F5K1iyEbiNUscfnbPxe3lz3%2B33qc2QPz4y4BQpCwH0%2FDXrv7o",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtYR6Xuv%2BAQKm3XpdE6BccGD6A%2BOZZBrGs7nq0KRl2JQuC00o%2FUu3AOy5wRu0sa5SEdB2Hck6q3n2hsDAJ2A%2Fx67O82byDXfyLvDSyfyGNzSjwRPfaoMylCcejePWa7%2BFuxoXbOhjjhHyD%2FxMi5VcrHZ",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -535,6 +518,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "BenQ Écran PC 24 pouces GW2490P IPS Full HD 120 Hz, 4 ms, HDMI Benq",
+   "price_raw": "133.73 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/920263269607?_skw=%C3%A9cran+pc&hash=itemd643f71ce7:g:a0cAAeSwPWlrIxhk",
+   "posted_at": "2026-12-16T23:02:04+00:00"
+  },
   {
    "title": "Reconditionné : PC portable Hybride 10,5\" Microsoft Surface Go 3 - FHD tactile, i3-10100Y, 8 Go DDR3, 250 Go SSD, Windows 11 Pro (Bon état)",
    "price_raw": "199€",
@@ -609,7 +599,7 @@
    "title": "Carte mère pour HP ELITEBOOK 840 G3 / INTEL CORE i7-6600U DDR4",
    "price_raw": "100.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/376177103136?_skw=carte+m%C3%A8re&hash=item5795e71120:g:2IgAAOSwsj5jff44&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK2YqiKkoD4MyD0Rd2peTmoWu3ZY4NesTXt6Z5dseXF%2F7a%2Fn0tS4AXO27iCMuWazyJ5gv0C0qFQ8YTHYwKM8ucQgArzcpxxzJzqTdBQad3rxblP61M9p7owlFEYeTFbAUAoCZwurStmgih426plAAWFGqFihawduXEAzOv0o2rMvXWeVY0KCHNE82JjAdeZLyLKUErs2spL56QpNMjVO5Z5j%2B3cAFsLCI1kead781IDjVvoD7Z8zS%2BwYJxbTMY4X8hvNMAtCTvQtXWHYTdaMyyQjfp--%2Fk%2BFNOOkSukEEk38w%3D%3D",
+   "url": "https://www.ebay.fr/itm/376177103136?_skw=carte+m%C3%A8re&hash=item5795e71120:g:2IgAAOSwsj5jff44&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK2YqiKkoD4MyD0Rd2peTmoWu3ZY4NesTXt6Z5dseXF%2F7a%2Fn0tS4AXO27iCMuWazyJ5gv0C0qFQ8YTHYwKM8ucQgArzcpxxzJzqTdBQad3rxblP61M9p7owlFEYeTFbAUBQRmPWuANNqTfKf5GqzNlK7%2BGcVR3jWX4jf6hXzAhXZIt22VzY6mRzCRAlTfqSIHpIXP4ozu3ClpfKhVxjVUquxjVYvKOYzl0o9V3vMx161748ZjlCzYWTHe%2FWsUir48aLkwhlLUo6oaZpu8dgv34BQu4lCoeBBe5U2Nb%2Fg03Z9A%3D%3D",
    "posted_at": "2025-04-17T14:36:20+00:00"
   },
   {
@@ -658,14 +648,14 @@
    "title": "Processeur Intel Xeon E5450 SLANQ 3 GHz 4 cœurs 12 Mo L2 Socket LGA771",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWWe4R5E4qVx%2BhziLFExnlR5sV8YBq%2BTrrlWmj7zTC43Hi2RhB6Thp3ByDblZJZrpDPS%2B2UXU1CTBzGpWGoEPLrBE1jnCBkTuEVGrVfJePtc1dMce%2Fb1qlx8sHEWwBtRo6bXllaXzryP4SRwnEJW9Qu4",
+   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWX9vQI3J3k%2F94Dp8PdGo7TtpEF%2F2Ees8axWdzBVS96cHRqHbeafxoIT0olF8iRBGKwplE%2F7oqzC90Q%2Bi23oAbB8gLwIKFAkLirdT2R0WyoNQTETVlRE3SNPZ%2FhB4DwBvku4IgvOjxK35Vv1cDs2xBFr",
    "posted_at": "2026-12-17T21:29:05+00:00"
   },
   {
    "title": "Intel Core i5-650 3.20GHz Socket LGA1156 CPU Processeur 1ère Génération",
    "price_raw": "23.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274870?_skw=processeur&hash=item43023bafb6:g:vIkAAeSw8oNqCCdJ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIUkWSKibvNhSE4ybxw2Pcz2hDr17evjsytAACVT%2BV7Q35n7BrixkPbMFEvpFoOt6E8NjvKSQ1li%2BzHBPKJbGMiuzc61WTWLic2dPAmM80PInWAiev2XEdy1AUluo14jEaGg4XTpISMBULbpJp9vxBbo3OHxHMrAuK2QFfb0Wj5G4VyU4tyoEXbaBCSi9bSzqMHWURuNofI2pBUthEg30GO5fLR6P3J5Yfe12Fcd3xCQ%2FCLAVV%2FvLaRPRH7Lpkiues30xwhHhxfmf%2Fgu7eGSVDGMdyx6ObERhP2iXEaNdAUDw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274870?_skw=processeur&hash=item43023bafb6:g:vIkAAeSw8oNqCCdJ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIUkWSKibvNhSE4ybxw2Pcz2hDr17evjsytAACVT%2BV7Q35n7BrixkPbMFEvpFoOt6E8NjvKSQ1li%2BzHBPKJbGMiuzc61WTWLic2dPAmM80PInWAiev2XEdy1AUluo14jEbKv%2FTL0COQvPHAathmxxOn2%2BDXsiw6xkfRrYNdDdOb2%2Bet%2Fmz3%2FuU2l7%2BKqN5i%2Fa6DLTZzAWBnrMyNz0asb6Bsz%2BLx%2Bs%2B9poNdxKSrOevyaA02gBYfgVS0oG%2Fn8kjYk%2FGr6qb9aPfnj15T%2FVlFMD4BhIJ7ShH%2FFJF%2FrCsCOM6joA%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -704,10 +694,17 @@
    "posted_at": "2026-12-17T18:35:20+00:00"
   },
   {
+   "title": "Thermalright AXP90-X47 ventirad CPU bas profil 90 mm 4 caloducs PWM",
+   "price_raw": "43.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860242154295?_skw=ventirad&hash=itemc84a6d9337:g:4jgAAeSwzfhrJCsz",
+   "posted_at": "2026-12-17T18:35:19+00:00"
+  },
+  {
    "title": "PNY NVIDIA Quadro P4000 carte graphique VCQP4000 PG410JK032438002FO",
    "price_raw": "156.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198875347158?_skw=carte+graphique&hash=item2e4de4f8d6:g:q6IAAeSw7odq6NlB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK5u9WJM%2FGCgJhA1wANU6K%2FpBda7lfV9Qot%2BxEweFHSeQlIwlGnFsBWoCgJuaI6yHa5ozKxqYocxnv2B4b8wIwH2emd40u7mEVfzwRH91Xzamrih8gKFmnPDoXqusnJF4NApup3Kk9vr3c%2FQBVdpMZy%2BDHDmZWnj8tIowxAmk6C4PF6VZ1yUzr%2BIKeHXphfOH3TKuY8CFf3LsyotxUMX4y%2F8gYIYfqS7DCeYjVBEUOkgbCqwiElBKv1c0R2JDojrb4bV3BPfhYqy9YEaf%2BvLmCJ1K6l92gvZY5vQsoOwlCuBQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/198875347158?_skw=carte+graphique&hash=item2e4de4f8d6:g:q6IAAeSw7odq6NlB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK5u9WJM%2FGCgJhA1wANU6K%2FpBda7lfV9Qot%2BxEweFHSeQlIwlGnFsBWoCgJuaI6yHa5ozKxqYocxnv2B4b8wIwH2emd40u7mEVfzwRH91Xzamrih8gKFmnPDoXqusnJF4N8psx627cbKePAMkDrx7V6Ls%2FrPtReZyc51dbsYUp%2FyauWguyWjeG85AiJrWvmUfAbnnMag23n1lkLqGBwJ%2FzVQrN5v5dbDopLatygwCf7keon1PQEZyQfALihmLebPSOntFZXH9S6NRrQYImNrvKhc9UniSAr3OO2TJYfaT%2B8Ag%3D%3D",
    "posted_at": "2026-12-17T17:55:05+00:00"
   },
   {
@@ -847,7 +844,7 @@
    "title": "Water cooling Kraken elite 420 RGB LCD white NZXT",
    "price_raw": "464.76 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/158098126414?_skw=watercooling&hash=item24cf61f64e:g:VXwAAeSwQw5qWepY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLCTaqr9RBvgnz%2BfPQMt9wP7aG%2B%2BgHR1QCKH2brVZrX%2B9PKHOdpOMOpZc20vS2Guz5H7CFGVhNUTsjS9vXbKPhisJos%2B203UbiZ3m%2F4MH5aUUXT7EJKSfMhKWe3QAySi%2Ftqu28l%2B27TRQ6jQAM6DUc5r1Or2B9c4yGf9paEpIwCwi9fKafnicgsxidiCd8CWNDtnME4Gpo0ugXQBZKG%2BMfg5VoVskFXfKzB0r09JMSqP9Q62ZGIxCkC9nEp7YFgw0Lj1PONwPtRikm%2B80JmOwK4BqRxDeiZw6YFEodedaz5sA%3D%3D",
+   "url": "https://www.ebay.fr/itm/158098126414?_skw=watercooling&hash=item24cf61f64e:g:VXwAAeSwQw5qWepY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLCTaqr9RBvgnz%2BfPQMt9wP7aG%2B%2BgHR1QCKH2brVZrX%2B9PKHOdpOMOpZc20vS2Guz5H7CFGVhNUTsjS9vXbKPhisJos%2B203UbiZ3m%2F4MH5aUUXT7EJKSfMhKWe3QAySi%2Ft%2F6Gcx%2FW%2BMeFRZc9Xn%2BaX8OcCKAVzZT6S%2FcFHvmoHT7QC4WV%2F9MtYPmd2UUFvgW9xtzEWfWK1DB1LIv0xPHHjlx5vumtWH5fkTGguuTbVeGpa4aX26M963iaBC4FpbbJv%2FSQFkQbSxPk%2BRqU4Uq6jI3mRiDcjrpIPhikWa2XXGlg%3D%3D",
    "posted_at": "2026-07-19T07:41:21+00:00"
   },
   {
@@ -870,24 +867,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860239444098?_skw=ddr4&hash=itemc84a443882:g:j6UAAeSw9bZrIt5O",
    "posted_at": "2026-12-16T18:55:40+00:00"
-  },
-  {
-   "title": "Liseuse Amazon Kindle 16 Go (nouvelle génération) - écran 6\", avec publicités, Violet ube",
-   "price_raw": "124,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/amazon-kindle-16-go-nouvelle-generation-desormais-plus-fin-plus-leger-et-plus-rapide-avec-ecran-6-avec-publicites-violet-ube-3487478?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=amazon-kindle-16-go-nouvelle-generation-desormais-plus-fin-plus-leger-et-plus-rapide-avec-ecran-6-avec-publicites-violet-ube-3487478",
-   "posted_at": "2026-12-16T17:54:30+00:00"
-  },
-  {
-   "title": "Mini-imprimante thermique Phomemo T02",
-   "price_raw": "14,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/mini-imprimante-thermique-phomemo-t02-a-1499-eur-chez-joybuy-3487460?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=mini-imprimante-thermique-phomemo-t02-a-1499-eur-chez-joybuy-3487460",
-   "posted_at": "2026-12-16T17:09:52+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1634,
-  "models_with_reference": 68
+  "listings_seen": 1637,
+  "models_with_reference": 69
  }
 }
