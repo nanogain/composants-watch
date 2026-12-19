@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T06:38:00Z",
+ "generated_at": "2026-12-19T07:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 337,
-   "last_ok": "2026-12-19T06:38:00.660358+00:00"
+   "items": 333,
+   "last_ok": "2026-12-19T07:08:00.677751+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 369,
-   "last_ok": "2026-12-19T06:38:00.660358+00:00"
+   "items": 371,
+   "last_ok": "2026-12-19T07:08:00.677751+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-19T06:38:00.660358+00:00"
+   "items": 58,
+   "last_ok": "2026-12-19T07:08:00.677751+00:00"
   }
  },
  "watchlist": [
@@ -296,6 +296,23 @@
    "posted_at": "2026-12-15T10:05:03+00:00"
   },
   {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 69.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 69.99,
+   "median_eur": 95.64,
+   "discount_pct": 26.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
+  },
+  {
    "title": "Carte mère Gigabyte B650M D3HP Micro ATX Socket AM5 DDR5 PCIe 4.0 GARANTIE",
    "model": "MB:B650",
    "category": "MB",
@@ -445,7 +462,7 @@
    "suspect": false,
    "merchant": "eBay · garnner (100,0 %, 1 223 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307334853428?_skw=ssd&hash=item478e95b334:g:GeoAAeSwlgprH~vb&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIxeg0HQm0bZ0XF7R7ZwRWzD83uLKzqsKssyfS4x52l9Ci8vWOmQHBLxOAnWzFh%2BPlPLT%2FSP9ymcAVv2IR1FesB3e8mp%2Bp%2F94LmEMG0URIvuCSonro5eOA4c3a5sQzoK%2B1WMFO9jl%2F1qBhy0%2Bd8O1Ko9HOfhWojCPmPZMH3zlP8iQNf86g9nN7KVjhE0aqSaGYjC45U1YCNCTTcjPVcq5llahxv86t%2BFNHChN2nfAUUPKOdFCGKl%2B2zsryns138j6PiRf6m%2Bg8DvWSuG5bRvkLu",
+   "url": "https://www.ebay.fr/itm/307334853428?_skw=ssd&hash=item478e95b334:g:GeoAAeSwlgprH~vb",
    "posted_at": "2026-12-14T14:32:21+00:00"
   },
   {
@@ -484,6 +501,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "G.skill DDR5  Trident Z 5 RGB ,32go 2 X 16go",
+   "price_raw": "435.10 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801059800128?_skw=ddr5&hash=itemba82e28440:g:cXwAAeSwkQ1rIoCd",
+   "posted_at": "2026-12-19T07:01:32+00:00"
+  },
   {
    "title": "🟢Mémoire SO-DIMM DDR4 8 Go PC4 3200AA Samsung 1Rx8 Occasion 1 pièce",
    "price_raw": "30.00 EUR",
@@ -604,13 +628,6 @@
    "posted_at": "2026-12-18T14:58:53+00:00"
   },
   {
-   "title": "G.skill DDR5  Trident Z 5 RGB ,32go 2 X 16go",
-   "price_raw": "414.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801057346136?_skw=ddr5&hash=itemba82bd1258:g:cXwAAeSwkQ1rIoCd",
-   "posted_at": "2026-12-18T14:36:58+00:00"
-  },
-  {
    "title": "NAS Ugreen NASync DH4300 Plus - 4 baies, 8 Go RAM, 2.5 GbE, HDMI 4K, 128 To max (vendeur tiers)",
    "price_raw": "309,99€",
    "source": "dealabs",
@@ -684,7 +701,7 @@
    "title": " Cable alimentation carte graphique Mac Pro Mini 6 pin/6Pin connecteur",
    "price_raw": "6.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLGwtwQlF%2BT9kzRLfl4FeAhom9Kssf6G9KHy%2FcAf7Ybl%2FWlJPRQ6xdjpLNKfeRjTicZqUsUwS1iURChgx%2BAN7Wok9c56I9somIg9qYpRNeqSTHYMtBcxvaeMHh%2FUoEm0hXBTwob%2Fsq0nao278QtSLziuSzI%2BiwJh8Zu0rLsJzSSAUA%3D%3D",
+   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLH1M0YbAeeUOb4yDeS0OBoIRnEryue5sHmuVqDnlzuK2q7Lnqfuq6W13TLUkDNOscOwLhsuWnW%2FJdTf4CARtrQibIC1QCFHOTJks7M%2FbOXoeSkCSWcHThtDsLB7yPnAysgXVU5TKpq9ztSUKesh0b0jqPvQkeTx%2FOBiXP4OriXLmw%3D%3D",
    "posted_at": "2014-04-29T17:00:58+00:00"
   },
   {
@@ -712,14 +729,14 @@
    "title": "Processeur Intel Xeon E5450 SLANQ 3 GHz 4 cœurs 12 Mo L2 Socket LGA771",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWVsnHXBx%2FJvsa%2FPFAuQyig0hvDbqAN9sJHDWBoAwDDel5WFTHWs7tkGi%2B4KUaXkAn8GeG%2B3X74IFoJjcJIH0glHGLCqiWkxYvpIX5nmJztqpvdThufZxtm4HCTxP0eCeTEEWKX5qbUpcmw8goOgzoAE",
+   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWWCtFR4XiiZ4OZVFpfKo9ngNQtpRVkQZyWAkLopzYouXFjJIdK04pDo0Z%2Bwk7cfnXOob0kZepTJKbq1gFu9wUMU7P1bgAElfU57S8j0NwI1sc%2FY94T9kge%2B1khbqMx2cMfVU5fLaUPdkto9j6hsmB2S",
    "posted_at": "2026-12-17T21:29:05+00:00"
   },
   {
    "title": "Intel Core i5-650 3.20GHz Socket LGA1156 CPU Processeur 1ère Génération",
    "price_raw": "23.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274870?_skw=processeur&hash=item43023bafb6:g:vIkAAeSw8oNqCCdJ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIUkWSKibvNhSE4ybxw2Pcz2hDr17evjsytAACVT%2BV7Q35n7BrixkPbMFEvpFoOt6E8NjvKSQ1li%2BzHBPKJbGMiuzc61WTWLic2dPAmM80PInWAiev2XEdy1AUluo14jEZFH6MlbktMF2W8JgcMVgHfIQKK6GsYkCINaoPUycJes6ghTXIa7J4cTOr9jxWaM7ZR11llBNww8hKwxEbiaUvXZgHaNfJ5Id1zUQKNsgerqczzOMI7YxTYr8k3i7DtIfFZLIlQk3MtUvatvTnnU5cNjTTsi3%2Bh%2FBQCsh%2F04h7lLQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274870?_skw=processeur&hash=item43023bafb6:g:vIkAAeSw8oNqCCdJ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIUkWSKibvNhSE4ybxw2Pcz2hDr17evjsytAACVT%2BV7Q35n7BrixkPbMFEvpFoOt6E8NjvKSQ1li%2BzHBPKJbGMiuzc61WTWLic2dPAmM80PInWAiev2XEdy1AUluo14jEaoKh8nos%2FXyWq6iLtBHjwbGRyaNAE3eJbRn99k%2FWLxQ3VLfL%2BT5laHLk2qstQktLwrYRrou3TOeXvgzH6qDuviPBc%2BWvx4epmEn3jzPo4ku6tYhMmKJyCp2CCbqNZLSR9b4RNkwR0lRcT93jvFIkWXbiFSKVuBB6vu%2Fj0dn9r19w%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -754,7 +771,7 @@
    "title": "PNY NVIDIA Quadro P4000 carte graphique VCQP4000 PG410JK032438002FO",
    "price_raw": "156.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198875347158?_skw=carte+graphique&hash=item2e4de4f8d6:g:q6IAAeSw7odq6NlB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK5u9WJM%2FGCgJhA1wANU6K%2FpBda7lfV9Qot%2BxEweFHSeQlIwlGnFsBWoCgJuaI6yHa5ozKxqYocxnv2B4b8wIwH2emd40u7mEVfzwRH91Xzamrih8gKFmnPDoXqusnJF4MHOBDc6wKu0QHb8%2FBv%2BtITvWCCNjYa3OC1Tzqjmd4eAcTwEv5887MDJkRJBE%2B9EcJ3aUGrMI73X4sDPGf6Um0Sh5PWUrX%2BvENENQjE%2FYy0Myun0s2s0NjEd2kqscCCTC%2FAwiqTdLXC6YuzYths2zlSGEjfn9XaowyizGEBh60jlw%3D%3D",
+   "url": "https://www.ebay.fr/itm/198875347158?_skw=carte+graphique&hash=item2e4de4f8d6:g:q6IAAeSw7odq6NlB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK5u9WJM%2FGCgJhA1wANU6K%2FpBda7lfV9Qot%2BxEweFHSeQlIwlGnFsBWoCgJuaI6yHa5ozKxqYocxnv2B4b8wIwH2emd40u7mEVfzwRH91Xzamrih8gKFmnPDoXqusnJF4NxuxS80LKAu4utTVVpYKJSNKZC68EdxPdXe%2Bot0DAyM7dbqaxbSGQNDLDV1T5xAlBpvCC0L%2BMV8dB13gUwqxJ2yykrXn3jfA2EsH0F3SP0%2BJFcgNpoefKBAtyYEQCXPFagD4x81%2Bm1gBDntWoC7sWBZeqUhgTZ1roQfNtXkI82mQ%3D%3D",
    "posted_at": "2026-12-17T17:55:05+00:00"
   },
   {
@@ -836,7 +853,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1619,
+  "listings_seen": 1622,
   "models_with_reference": 67
  }
 }
