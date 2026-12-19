@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T12:08:00Z",
+ "generated_at": "2026-12-19T12:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 331,
-   "last_ok": "2026-12-19T12:08:00.628281+00:00"
+   "last_ok": "2026-12-19T12:38:00.621575+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 366,
-   "last_ok": "2026-12-19T12:08:00.628281+00:00"
+   "items": 369,
+   "last_ok": "2026-12-19T12:38:00.621575+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 58,
-   "last_ok": "2026-12-19T12:08:00.628281+00:00"
+   "items": 80,
+   "last_ok": "2026-12-19T12:38:00.621575+00:00"
   }
  },
  "watchlist": [
@@ -48,7 +48,7 @@
    "price_eur": 129.95,
    "shipping_eur": null,
    "effective_eur": 129.95,
-   "median_eur": 299.94,
+   "median_eur": 299.98,
    "discount_pct": 56.7,
    "target_hit": false,
    "suspect": false,
@@ -73,6 +73,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117",
    "posted_at": "2026-12-13T15:34:18+00:00"
+  },
+  {
+   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
+   "model": "RAM:DDR4-8Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 57.9,
+   "shipping_eur": 4.99,
+   "effective_eur": 62.89,
+   "median_eur": 126.53,
+   "discount_pct": 50.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · kaixo_bakea (100,0 %, 95 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JeEbXBIKZkDE%2FV8cscOrUbDRu5%2BPZLjjQVaFTkFzDOeGmkW4u84kqMS8Kz1kluXrkgftDbrshcX7icnjdFXVZu6hbx%2Bkz4suQeO89pKqgf0KnxdTqslV4XXHHYrvbZLUtgYtowOeAi7ec8PRKa3vS1j",
+   "posted_at": "2026-11-30T23:02:32+00:00"
   },
   {
    "title": "boitier alimentation PC  EDEN 500W",
@@ -222,7 +239,7 @@
    "discount_pct": 31.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 222 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 166 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -277,6 +294,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-samsung-s33gf-24-i-full-hd-i-v-i-100-hz-i-5-ms-i-plat-i-noir-3486385?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-samsung-s33gf-24-i-full-hd-i-v-i-100-hz-i-5-ms-i-plat-i-noir-3486385",
    "posted_at": "2026-12-15T10:05:03+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 69.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 69.99,
+   "median_eur": 95.64,
+   "discount_pct": 26.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "Carte mère Gigabyte B650M D3HP Micro ATX Socket AM5 DDR5 PCIe 4.0 GARANTIE",
@@ -358,7 +392,7 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 635 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -405,14 +439,48 @@
    "price_eur": 149.99,
    "shipping_eur": null,
    "effective_eur": 149.99,
-   "median_eur": 179.49,
-   "discount_pct": 16.4,
+   "median_eur": 180.75,
+   "discount_pct": 17.0,
    "target_hit": false,
    "suspect": false,
    "merchant": "Amazon",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/asus-tuf-gaming-b850-e-wifi-3485925?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=asus-tuf-gaming-b850-e-wifi-3485925",
    "posted_at": "2026-12-14T17:42:25+00:00"
+  },
+  {
+   "title": "Carte Graphique ASUS Radeon RX 9060 XT DUAL 8GB GDDR6 FSR 4",
+   "model": "GPU:RX 9060 XT",
+   "category": "GPU",
+   "condition": "new",
+   "price_eur": 525.61,
+   "shipping_eur": null,
+   "effective_eur": 525.61,
+   "median_eur": 629.99,
+   "discount_pct": 16.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "PcComponentes",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/carte-graphique-asus-radeon-rx-9060-xt-dual-8gb-gddr6-fsr-4-3489425?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-graphiques&utm_content=carte-graphique-asus-radeon-rx-9060-xt-dual-8gb-gddr6-fsr-4-3489425",
+   "posted_at": "2026-12-19T12:30:23+00:00"
+  },
+  {
+   "title": "Gigabyte B360M AORUS PRO",
+   "model": "MB:B360",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 99.0,
+   "shipping_eur": 8.99,
+   "effective_eur": 107.99,
+   "median_eur": 127.99,
+   "discount_pct": 15.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · celercards (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960236047485?_skw=carte+m%C3%A8re&hash=itemdf92874c7d:g:e~sAAeSwKMZrBK~6",
+   "posted_at": "2026-11-23T22:10:33+00:00"
   },
   {
    "title": "Intel SSDPEKKF256G8 SSD interne 256GB M.2 NVMe PCIe SSSDPEKKF256G8",
@@ -485,6 +553,27 @@
  ],
  "unclassified": [
   {
+   "title": "Filament Dryer Creality Official Space PI (vendeur tiers)",
+   "price_raw": "43,20€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/creality-official-space-pi-filament-dryer-3489423?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=creality-official-space-pi-filament-dryer-3489423",
+   "posted_at": "2026-12-19T12:25:50+00:00"
+  },
+  {
+   "title": "Samsung 32Go (2x16Go) DDR4 SO-DIMM 260 broches PC4-3200AA M471A2G43BB2",
+   "price_raw": "130.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/117574654905?_skw=ddr4&hash=item1b5ffedbb9:g:ZLQAAeSwiABrJnaT",
+   "posted_at": "2026-12-19T12:22:18+00:00"
+  },
+  {
+   "title": "2x8GB DDR4 DIMM 1Rx8 PC4 - 2400T - UA2 - 11 Samsung",
+   "price_raw": "44.38 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801060489255?_skw=ddr4&hash=itemba82ed0827:g:acgAAeSw2Y5rJnNH",
+   "posted_at": "2026-12-19T12:10:00+00:00"
+  },
+  {
    "title": "Carte graphique AMD Radeon",
    "price_raw": "103.66 EUR",
    "source": "ebay",
@@ -520,13 +609,6 @@
    "posted_at": "2026-12-19T10:04:26+00:00"
   },
   {
-   "title": "Amazon Kindle, Lass mich gehen - Kate Bold, E-Book, plus de 2 200 évaluations, 4,2 étoiles (Prime)",
-   "price_raw": "",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/amazon-kindle-lass-mich-gehen-kate-bold-e-book-plus-de-2-200-evaluations-42-etoiles-prime-3489298?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=amazon-kindle-lass-mich-gehen-kate-bold-e-book-plus-de-2-200-evaluations-42-etoiles-prime-3489298",
-   "posted_at": "2026-12-19T09:05:53+00:00"
-  },
-  {
    "title": "Tapis de Souris Corsair MM PRO Control Medium - 320 x 300mm, Noir , Base Antidérapante 4 mm, Bords Inclinés et Cousus",
    "price_raw": "10,66€",
    "source": "dealabs",
@@ -546,13 +628,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/801059800128?_skw=ddr5&hash=itemba82e28440:g:cXwAAeSwkQ1rIoCd",
    "posted_at": "2026-12-19T07:01:32+00:00"
-  },
-  {
-   "title": "🟢Mémoire SO-DIMM DDR4 8 Go PC4 3200AA Samsung 1Rx8 Occasion 1 pièce",
-   "price_raw": "30.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128252594526?_skw=ddr4&hash=item1ddc73495e:g:Jq8AAeSwfVNqVLLo",
-   "posted_at": "2026-12-15T12:22:03+00:00"
   },
   {
    "title": "Imprimante thermique fichero",
@@ -616,13 +691,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-acer-aspire-go-14-wuxga-core-5-120u-16-go-ram-512-go-ssd-3489014?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-acer-aspire-go-14-wuxga-core-5-120u-16-go-ram-512-go-ssd-3489014",
    "posted_at": "2026-12-18T18:42:19+00:00"
-  },
-  {
-   "title": "Souris Logitech G G203 Lightsync - avec Éclairage RVB Personnalisable",
-   "price_raw": "10,44€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/logitech-g-g203-lightsync-souris-gaming-avec-eclairage-rvb-personnalisable-3488985?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=logitech-g-g203-lightsync-souris-gaming-avec-eclairage-rvb-personnalisable-3488985",
-   "posted_at": "2026-12-18T17:42:43+00:00"
   },
   {
    "title": "Lot de 2 Camera TP-LINK Tapo TC92 - motorisées, wifi et solaires",
@@ -730,13 +798,6 @@
    "posted_at": "2026-12-18T02:30:33+00:00"
   },
   {
-   "title": " Cable alimentation carte graphique Mac Pro Mini 6 pin/6Pin connecteur",
-   "price_raw": "6.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLFlbtjzqKke2NZ%2BkKRiOJ5ZDBenOoykJA84TV9d7B8lFIPnxTv548emuJfv%2Fu6L68rxXEMv6WfaxSD2EYtwbvqPliwIi2XXMY2YBIhKzEbijtUdWlh8wU%2BwcikABlZEqUE9Vbn9BM5A3tPiouYNdPWS9BUujG025nZTGM%2BoA0QCyA%3D%3D",
-   "posted_at": "2014-04-29T17:00:58+00:00"
-  },
-  {
    "title": "PC Portable 16\" Gigabyte Gaming A16 - Intel Ultra 9 185H, RTX 5070, RAM 16 Go DDR5, SSD 1 To, 165Hz QHD, Windows 11",
    "price_raw": "1 487,95€",
    "source": "dealabs",
@@ -761,14 +822,14 @@
    "title": "Processeur Intel Xeon E5450 SLANQ 3 GHz 4 cœurs 12 Mo L2 Socket LGA771",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWXp7N2QDaw3Vi61xESFC%2B3QKCOam261UmPumXlwAxNCpAruX34A2cpCwNBNmUK%2BYoB0zGctN1Yd5CcLnjA05AiDnsUpb8PCyXigoPM4K1LdtPbarY59Byz0kNFuu%2BoKFY3AYArr7SOezj8lhMd66Ob2",
+   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWUn387kjIn52AOoz6xpIybu%2Blp8oVFXbgxq08eEO%2FoBa27LR6F2dFAF%2B5ARdyFoHmYO2LTAXRDSAXV2LUnFHdfbQ3AfZ9jgj%2BMpNuepZY95S319BmizmRVCEGRQCK%2BBB9d5pH1fUh2fHCQrbQ9xT7pD",
    "posted_at": "2026-12-17T21:29:05+00:00"
   },
   {
    "title": "Intel Core i5-650 3.20GHz Socket LGA1156 CPU Processeur 1ère Génération",
    "price_raw": "23.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274870?_skw=processeur&hash=item43023bafb6:g:vIkAAeSw8oNqCCdJ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIUkWSKibvNhSE4ybxw2Pcz2hDr17evjsytAACVT%2BV7Q35n7BrixkPbMFEvpFoOt6E8NjvKSQ1li%2BzHBPKJbGMiuzc61WTWLic2dPAmM80PInWAiev2XEdy1AUluo14jEYROxkh3LIxZA6AMWBGan1%2FAnRUPtA%2FCc0kiRk1t867A%2F5HJyC0pBjwXYfMFYSxTHE%2FDZ4fpYkqCfNVuX3GE87CRI3O8PLQsCVEwJ3LuDajT1Ik8LjgQbtHhYxCG2smUrpj3%2FeKedDCooswzGHTNig9WknvxQEnMR%2FrlQiacuFRNA%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274870?_skw=processeur&hash=item43023bafb6:g:vIkAAeSw8oNqCCdJ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIUkWSKibvNhSE4ybxw2Pcz2hDr17evjsytAACVT%2BV7Q35n7BrixkPbMFEvpFoOt6E8NjvKSQ1li%2BzHBPKJbGMiuzc61WTWLic2dPAmM80PInWAiev2XEdy1AUluo14jEZgKDmbIZuaOIAA%2B25dblpmPHaTN%2FJYFnyhCTSt0HWDR5s8t0KfNp1j9390fAWbAOjYzQTNXsdrkegz5IQFLaJa0FHNS34UVIxwmWIoUToLLAi7M5q7a1m210oiAl0RX1%2FDcH0dcT4VjT1eks69wBxkhLN2iRCCtJeRkFm%2Fq0h0Sw%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -803,7 +864,7 @@
    "title": "PNY NVIDIA Quadro P4000 carte graphique VCQP4000 PG410JK032438002FO",
    "price_raw": "156.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198875347158?_skw=carte+graphique&hash=item2e4de4f8d6:g:q6IAAeSw7odq6NlB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK5u9WJM%2FGCgJhA1wANU6K%2FpBda7lfV9Qot%2BxEweFHSeQlIwlGnFsBWoCgJuaI6yHa5ozKxqYocxnv2B4b8wIwH2emd40u7mEVfzwRH91Xzamrih8gKFmnPDoXqusnJF4NUAipElUDMEQbBkbgTFhuKFhUe25CjUWZUTDEvEiTV76LFLzbovMw750rzrCnB0MFThnqdUA8e%2BvzNN2k87AAOJEAG%2FY7e41JHW31YQEX1RqDn9Xy9V9pczdHJ8wXEbsUwxS7%2FNGothf6npOES4M%2BiXuN2eub0cGaZ2RnJaF0dzw%3D%3D",
+   "url": "https://www.ebay.fr/itm/198875347158?_skw=carte+graphique&hash=item2e4de4f8d6:g:q6IAAeSw7odq6NlB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK5u9WJM%2FGCgJhA1wANU6K%2FpBda7lfV9Qot%2BxEweFHSeQlIwlGnFsBWoCgJuaI6yHa5ozKxqYocxnv2B4b8wIwH2emd40u7mEVfzwRH91Xzamrih8gKFmnPDoXqusnJF4PvHi6RCIToXQINLGZy4XkeY08rtQudWR35EJHv7YJyWihIc1AbYr1UZnNQuWIGBP%2BlYwsycLuP7opuP4Y92TQQhcJYn04pQCzk7%2Fc2NGayN2%2FxnCO24A9uCF7CGnqFuOiChNZG3cDSTTnsQPvrTAtrFwOOu6Rya9VxSMozdx%2BSCw%3D%3D",
    "posted_at": "2026-12-17T17:55:05+00:00"
   },
   {
@@ -833,10 +894,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tp-link-kasa-thermometre-interieur-connecte-wifi-ecran-e-ink-24-ke110-3488094?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tp-link-kasa-thermometre-interieur-connecte-wifi-ecran-e-ink-24-ke110-3488094",
    "posted_at": "2026-12-17T14:35:58+00:00"
+  },
+  {
+   "title": "PC Portable 13″ Apple MacBook Neo 512go 2026 - Portable avec Puce A18 Pro : Conçu pour l’IA et Apple Intelligence (Via Coupon)",
+   "price_raw": "849€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/apple-macbook-neo-13-512go-2026-portable-avec-puce-a18-pro-concu-pour-lia-et-apple-intelligence-ecran-liquid-retina-3487865?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=apple-macbook-neo-13-512go-2026-portable-avec-puce-a18-pro-concu-pour-lia-et-apple-intelligence-ecran-liquid-retina-3487865",
+   "posted_at": "2026-12-17T08:53:56+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1624,
-  "models_with_reference": 68
+  "listings_seen": 1619,
+  "models_with_reference": 69
  }
 }
