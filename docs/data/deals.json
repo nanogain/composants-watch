@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T15:38:00Z",
+ "generated_at": "2026-12-19T16:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 329,
-   "last_ok": "2026-12-19T15:38:00.684457+00:00"
+   "last_ok": "2026-12-19T16:08:00.672461+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 376,
-   "last_ok": "2026-12-19T15:38:00.684457+00:00"
+   "items": 374,
+   "last_ok": "2026-12-19T16:08:00.672461+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 79,
-   "last_ok": "2026-12-19T15:38:00.684457+00:00"
+   "items": 0,
+   "last_ok": "2026-12-19T16:08:00.672461+00:00"
   }
  },
  "watchlist": [
@@ -40,23 +40,6 @@
   }
  ],
  "opportunities": [
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 29.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 29.99,
-   "median_eur": 95.64,
-   "discount_pct": 68.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
-  },
   {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
    "model": "MON:27-QHD-240Hz",
@@ -105,7 +88,7 @@
    "suspect": false,
    "merchant": "eBay · kaixo_bakea (100,0 %, 95 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0Jf%2F09PlB%2FyP4iiJHUx31aclLpkyX%2Fqz7HCiZAmUbLJb9zKMklobMhKuKpHLRu9tj2jWQUKpOb4N12bFfWiSWMsSbMZYAQo%2FkCuoAjTwh4%2FAxgl6lzKIeOR1LEHANl99oZXk7GEZSPxdzSj%2F0WPxWSmF",
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JdYFWpZ3Vt3pCKQxREKUOwC6mZai7CalLTSj3Frc8K5tQOiOYw4HkzI7sME3lVtknUdv7yXcmJ9hGS6GK7xWC%2FDdSbtd7KVs45s4FngQ3mmdAy6I4CLjk1Q3swSE5sycJIK7vgVoeQgddrFOFWDgjIV",
    "posted_at": "2026-11-30T23:02:32+00:00"
   },
   {
@@ -330,6 +313,23 @@
    "posted_at": "2026-12-15T10:05:03+00:00"
   },
   {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 69.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 69.99,
+   "median_eur": 95.64,
+   "discount_pct": 26.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
+  },
+  {
    "title": "Carte mère Gigabyte B650M D3HP Micro ATX Socket AM5 DDR5 PCIe 4.0 GARANTIE",
    "model": "MB:B650",
    "category": "MB",
@@ -498,26 +498,16 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168932524513?_skw=RTX+4070+Super&hash=item275529c1e1:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-17T05:38:47+00:00"
-  },
-  {
-   "title": "Barrette mémoire PNY 8Go Performance DDR4-3200 CL22 (MN8GSD43200-TB)",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 34.9,
-   "shipping_eur": 0.0,
-   "effective_eur": 34.9,
-   "median_eur": 126.53,
-   "discount_pct": 72.4,
-   "target_hit": false,
-   "suspect": true,
-   "merchant": "eBay · kokakujin (100,0 %, 264 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/188462326595?_skw=ddr4&hash=item2be13ae343:g:jjwAAeSwknNqI8v9",
-   "posted_at": "2026-06-03T17:31:59+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "Water cooling KRAKEN PLUS 360 LCD black NZXT",
+   "price_raw": "238.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/178324288202?_skw=watercooling&hash=item2984f4b2ca:g:RvwAAeSw17BqWybI&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLO1B1P7xuGHDzXADLHdTDGayQd77lDmu70sPXGHNp7DO%2Bpr55eJslIxC%2B%2BNVd3yS7OJpdblq59MnSUKgbN5XNBgu4ZADA5jNjAknivOMtP%2FRWFrmB8oK%2B0O29rAyNRG6QhiC3kxI9HmmVpwdxMT9pzv7HLbhuu2FPPsX72XKTpRfE%2BKH4M4c5vcVV4V78bTM6QDhrd9oOpFSdXBfSPjxcZsdl2jvTNlgem0iaZ2eQYFkkd4wCPycTD82lFVX6Ci5zF%2BKEU%2FUi4ynCKRiwwXRpWFdmU%2FAfU9ae9PcliBieQMA%3D%3D",
+   "posted_at": "2026-07-19T07:44:46+00:00"
+  },
   {
    "title": "PC Portable Acemagic ‎RX16 - Intel Core Ultra X7 358H, 24Go RAM, 1To SSD",
    "price_raw": "999€",
@@ -550,7 +540,7 @@
    "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
    "price_raw": "26.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokeibLoyrJ1ZQlObvSJ7yITGE2soaeW%2BoBVebE0LrhQXBR16xA0EnlB966MZ1Fth4DOHLTtrObe5opXTe0EcRuNX5D4kF0gFEx9FQiClNAdXldcdOKhKMwe47N4HiMQbMykNrQ1lQDeRrdTq6vgA6%2BqA",
+   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokfEPtH3sTnaj7wE9FadiWyFJJfbkGdQWAnsbyJPcSuE292WG5JDyHLnUz6YmTzcG9iyj5a88vYjFoTBL6me0sLGeI77ZLYAFDPF1cQGG9NFlsUcRJ2rX2p1HNCAGOzEtHqzFABQAlcIVxOOBRHRcWkQ",
    "posted_at": "2026-12-19T13:24:16+00:00"
   },
   {
@@ -816,14 +806,14 @@
    "title": "Processeur Intel Xeon E5450 SLANQ 3 GHz 4 cœurs 12 Mo L2 Socket LGA771",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWXnr3HtHin8w2m06DERu0fpY6Hot1J%2BrXywYOpUcGtHauJgGs4ZXUJKr7u5qRW9%2Fj4gd4xpUh59rwmfVp3dGZuIWh1FnF0YxgCzZZp98t34VnzXwLBw6WwSLg9%2FaG34ee%2FHdQSkxpbP%2FP6Noko0I6Pv",
+   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWXIGA%2BWH%2B%2FCbO5ithTvnYcNO3ejvw8Wi1A46QdSToPkhxZvfbidbaM41sOiD3m2kRuKhBdd4i%2FEEIPIRjKHnKlQnnN0ZsiGeyXm8RTmq38kdZHPJvoyWIA4pDeLuqEypJhK3ZwKY2%2BhJZF4udAGycrE",
    "posted_at": "2026-12-17T21:29:05+00:00"
   },
   {
    "title": "Intel Core i5-650 3.20GHz Socket LGA1156 CPU Processeur 1ère Génération",
    "price_raw": "23.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274870?_skw=processeur&hash=item43023bafb6:g:vIkAAeSw8oNqCCdJ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIUkWSKibvNhSE4ybxw2Pcz2hDr17evjsytAACVT%2BV7Q35n7BrixkPbMFEvpFoOt6E8NjvKSQ1li%2BzHBPKJbGMiuzc61WTWLic2dPAmM80PInWAiev2XEdy1AUluo14jEYZPoV9vjFQ%2BPYe0KcExf7Jla9pLDA%2BOqmxN2WdIUoXQIjsLgkCC7isVKI3V6ceaTYiwf2Ka6uvqiUheI7J8%2FTJfD4bijtEVxRZrCo%2BqG7M3vukjh8KNHyD0uC9qpz8xGZx%2B%2FruHYdH5OwvW4wlMgWHz1pqRDzfXltl%2Bjc01Cah1w%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274870?_skw=processeur&hash=item43023bafb6:g:vIkAAeSw8oNqCCdJ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIUkWSKibvNhSE4ybxw2Pcz2hDr17evjsytAACVT%2BV7Q35n7BrixkPbMFEvpFoOt6E8NjvKSQ1li%2BzHBPKJbGMiuzc61WTWLic2dPAmM80PInWAiev2XEdy1AUluo14jEbFk12rRFRph3YSo1OEqHmjV55VndCCkiIkpf30G5oYdEPwziQ9LGRHnNa18K%2BYugPKMOn%2Fl%2BMuhiAYPXBTjEOecycGpS7cAW6RmJMDPbbw9sHbhTyWk7UUKAzsRwQGiZ2Jtxb0miAWQUhoG9fYFlgiKh079sECZqQJSvqXGhUSzA%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -848,17 +838,10 @@
    "posted_at": "2026-12-17T19:19:51+00:00"
   },
   {
-   "title": "Thermalright AXP90-X47 ventirad CPU profil bas 90 mm 4 caloducs AM4 LGA1700",
-   "price_raw": "40.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860242154308?_skw=ventirad&hash=itemc84a6d9344:g:0eUAAeSwWf9rJCs0&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLlU9hoJI4JqDjn7L441nJl3UNbUhh%2BmpuDnwKbM6E7J0GJR5gNTdk543niBpN8RHxKIOl%2F3cvx%2BQz5qBh9FGrCcbfxoOMy9rPR1%2BcyA9nuAGz5imppXzX%2FUUwzldatcMIStnC%2B0b3%2FkxMeomycNwHbuPh0aBMXFeznyZ4xrr1krJKy35ctAvJwMKvHivMjvjqJ4SU2MiG9vTkVWPguzcFNw4aPlofEDdOPILsG0SFGs%2B5B%2F1oKy3fnb7Z%2BKI1KaxAiso4mf5QJBkZS%2BlOuDGSae%2Bfdd5%2F%2BbgdUvbNoI%2BS49w%3D%3D",
-   "posted_at": "2026-12-17T18:35:20+00:00"
-  },
-  {
    "title": "PNY NVIDIA Quadro P4000 carte graphique VCQP4000 PG410JK032438002FO",
    "price_raw": "156.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198875347158?_skw=carte+graphique&hash=item2e4de4f8d6:g:q6IAAeSw7odq6NlB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK5u9WJM%2FGCgJhA1wANU6K%2FpBda7lfV9Qot%2BxEweFHSeQlIwlGnFsBWoCgJuaI6yHa5ozKxqYocxnv2B4b8wIwH2emd40u7mEVfzwRH91Xzamrih8gKFmnPDoXqusnJF4PBWllfWt7GMBw7A5uBN4Pn%2F8eAS5PpKPhsktN53g8I%2BCcOd5%2BASvi%2F5fv7%2FF4jf59bXYeKprFjPPF50eYvWoBKZ7Y6AeyBFymuh6W2S2oBPcZAeCm75H7%2FLck1DsmTTeUOFfKXUjteKVSwfDFf1tjSpqWzBnPNOoRGPzd%2BkUxoww%3D%3D",
+   "url": "https://www.ebay.fr/itm/198875347158?_skw=carte+graphique&hash=item2e4de4f8d6:g:q6IAAeSw7odq6NlB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK5u9WJM%2FGCgJhA1wANU6K%2FpBda7lfV9Qot%2BxEweFHSeQlIwlGnFsBWoCgJuaI6yHa5ozKxqYocxnv2B4b8wIwH2emd40u7mEVfzwRH91Xzamrih8gKFmnPDoXqusnJF4P4Y0hedf9i0TXj1pcFHbKpiIdE3z9lU0j%2BlV1JZrLNYs0J6NIZUkYeaD9f3ZCfc9P706HuXuPClAFSyHvRKrWYeB5YoBglR3Hi73yRW8SICOmv5rV8AeCdUPlIlfQDTTUeTF%2BMQ43FbALdTzBDrR8V7SwFKwS7HHrlYzsthB0PXw%3D%3D",
    "posted_at": "2026-12-17T17:55:05+00:00"
   },
   {
@@ -870,7 +853,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1615,
-  "models_with_reference": 70
+  "listings_seen": 1617,
+  "models_with_reference": 69
  }
 }
