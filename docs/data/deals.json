@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T20:38:00Z",
+ "generated_at": "2026-12-19T21:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 327,
-   "last_ok": "2026-12-19T20:38:00.685103+00:00"
+   "last_ok": "2026-12-19T21:08:00.688785+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 366,
-   "last_ok": "2026-12-19T20:38:00.685103+00:00"
+   "items": 365,
+   "last_ok": "2026-12-19T21:08:00.688785+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 61,
-   "last_ok": "2026-12-19T20:38:00.685103+00:00"
+   "items": 56,
+   "last_ok": "2026-12-19T21:08:00.688785+00:00"
   }
  },
  "watchlist": [
@@ -90,23 +90,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117",
    "posted_at": "2026-12-13T15:34:18+00:00"
-  },
-  {
-   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 57.9,
-   "shipping_eur": 4.99,
-   "effective_eur": 62.89,
-   "median_eur": 126.53,
-   "discount_pct": 50.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · kaixo_bakea (100,0 %, 96 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JfI4QwO1IRGgIiOR54AWqqzNkMindwTmcaFvOjJ2P%2FM1dLZFvUI4XDf8XJT3cI2wCug9aRJSqTj%2FyU6Vf1tWKnJbMlROBQOG%2FMSc8ygkQ9vmhTZadM%2FJDYu8XAEJb92rbNHLf1oO9qzeuA7wPROrweN",
-   "posted_at": "2026-11-30T23:02:32+00:00"
   },
   {
    "title": "boitier alimentation PC  EDEN 500W",
@@ -194,23 +177,6 @@
    "posted_at": "2026-12-16T09:30:18+00:00"
   },
   {
-   "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIE",
-   "model": "RAM:DDR4-16Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 63.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 63.0,
-   "median_eur": 95.0,
-   "discount_pct": 33.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 488 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860239644141?_skw=ddr4&hash=itemc84a4745ed:g:WMQAAeSwJF9rIvmi",
-   "posted_at": "2026-12-16T20:52:13+00:00"
-  },
-  {
    "title": "Alimentation PC ATX 550W LC-Power LC6550 — molex SATA DIY",
    "model": "PSU:550W",
    "category": "PSU",
@@ -256,10 +222,27 @@
    "discount_pct": 31.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 166 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 224 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
+  },
+  {
+   "title": "Carte mère Gigabyte B760M H DDR4 LGA1700 mATX PCIe 4.0 2xM.2 12/13/14 GARANTIE",
+   "model": "MB:B760",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 63.9,
+   "shipping_eur": 0.0,
+   "effective_eur": 63.9,
+   "median_eur": 93.45,
+   "discount_pct": 31.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · estacomonuevo (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/237259329299?_skw=carte+m%C3%A8re&hash=item373dc20f13:g:91EAAeSwWm1rJln3",
+   "posted_at": "2026-12-19T10:18:29+00:00"
   },
   {
    "title": "Alimentation PC Tacens Anima APB750 - 750W, ATX 3.1, 80 PLUS Bronze, non modulaire",
@@ -309,7 +292,7 @@
    "suspect": false,
    "merchant": "eBay · kinsweetcorps (100,0 %, 233 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880220350049?_skw=ddr4&hash=itemccf138a661:g:arIAAeSwcJRrJqB9&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJP%2BYefLuC81Y66hmgYwG1hK27hc4AexKWuTWuPRe4li3D%2FJort01XzYHRHGO4LEp18EygAoD1Nwzj3kb%2BOZCrZHeFi9Jort9OkhpDZIYiLc%2Bh1Zc0%2B%2Bev4XZMdmrc5iUnWbkX2oTiQ9YdLCPdEmiKrnyWZDcSj4Dk2ybhyy%2FMMYqPV1zmOABtxTvP6g9YmHpLe7C12q51fqb3vIQ7q%2BVyb7xk9HbLFWtfuISmGAfHozX4HXGq2wL2SORSlj2r5D%2B4k3mC7z1Y3EzefNu9%2Fwt3G",
+   "url": "https://www.ebay.fr/itm/880220350049?_skw=ddr4&hash=itemccf138a661:g:arIAAeSwcJRrJqB9&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJP%2BYefLuC81Y66hmgYwG1hK27hc4AexKWuTWuPRe4li3D%2FJort01XzYHRHGO4LEp18EygAoD1Nwzj3kb%2BOZCrZHeFi9Jort9OkhpDZIYiLc%2Bh1Zc0%2B%2Bev4XZMdmrc5iUlAcMXDdjO%2FmrI76Cs4JVMEGVI%2F4DbjcDxHfEAvmvdVtMQTN22%2BJk%2BEzyAuhFZVpG6Sm%2FB0scJKBxyG5ZjI2sMAG0Q3oQgDEgZFQJRljFokCEkZTu%2F3%2FK6i0ZXy5dlvPrL0jwe6tSnjRhlbWwtZuQb5",
    "posted_at": "2026-12-19T15:21:54+00:00"
   },
   {
@@ -392,7 +375,7 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 635 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -449,21 +432,21 @@
    "posted_at": "2026-12-19T12:30:23+00:00"
   },
   {
-   "title": "SK hynix PC601 256 Go SSD interne M.2 NVMe PCIe Gen3 x4 HFS256GD9TNG-L2B0B",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
+   "title": "RAM SK Hynix 16Go DDR5 4800MHz SO-DIMM PC5-38400 HMCG78MEBSA092N 1Rx8",
+   "model": "RAM:DDR5-16Go-4800",
+   "category": "RAM",
    "condition": "used",
-   "price_eur": 21.5,
-   "shipping_eur": 2.78,
-   "effective_eur": 24.28,
-   "median_eur": 29.08,
+   "price_eur": 167.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 167.0,
+   "median_eur": 200.0,
    "discount_pct": 16.5,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · riss-mire (100,0 %, 59 avis)",
+   "merchant": "eBay · sofinformatique (100,0 %, 488 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168911816408?_skw=ssd&hash=item2753edc6d8:g:5y8AAeSwzXNrFxH9",
-   "posted_at": "2026-12-07T20:08:30+00:00"
+   "url": "https://www.ebay.fr/itm/860239657161?_skw=ddr5&hash=itemc84a4778c9:g:pjgAAeSwQlhrIvsj",
+   "posted_at": "2026-12-16T20:58:38+00:00"
   },
   {
    "title": "Gigabyte B360M AORUS PRO",
@@ -498,26 +481,16 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168932524513?_skw=RTX+4070+Super&hash=item275529c1e1:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-17T05:38:47+00:00"
-  },
-  {
-   "title": "Barrette mémoire PNY 8Go Performance DDR4-3200 CL22 (MN8GSD43200-TB)",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 34.9,
-   "shipping_eur": 0.0,
-   "effective_eur": 34.9,
-   "median_eur": 126.53,
-   "discount_pct": 72.4,
-   "target_hit": false,
-   "suspect": true,
-   "merchant": "eBay · kokakujin (100,0 %, 264 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/188462326595?_skw=ddr4&hash=item2be13ae343:g:jjwAAeSwknNqI8v9",
-   "posted_at": "2026-06-03T17:31:59+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "Samsung 16 Go DDR4 UDIMM PC4-25600 288 broches RAM M378A2G43AB3-CWE",
+   "price_raw": "135.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267877042311?_skw=ddr4&hash=item3e5eb74887:g:hgEAAeSwBoRrJudq",
+   "posted_at": "2026-12-19T20:34:33+00:00"
+  },
   {
    "title": "Micron 8 Go DDR4 SDRAM SO-DIMM PC4-2666V RAM MTA8ATF1G64HZ-2G6E3",
    "price_raw": "52.70 EUR",
@@ -533,25 +506,11 @@
    "posted_at": "2026-12-19T20:21:21+00:00"
   },
   {
-   "title": "KOORUI Écran PC Gaming Incurvé 27\" QHD 180Hz 1ms HDR HDMI/DP",
-   "price_raw": "263.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336823531624?_skw=%C3%A9cran+pc&hash=item4e6c3f3868:g:d6gAAeSw8~lqv3kO&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK%2FbI9XdK5HoWGIFvQShjVMfnmyw6buh3%2BFnlSqW5cQVP%2BQFZmGXPvNvikFxtmqiRQt0FUXjPcZc3vnEHB6i%2FPgjQWOboAZfEpdhMAsRNcKOZg4vxNjUB2DgYWj47Koj%2BFS0%2BsJDbWek8CxWSlvwGzkJn0HhhYKdpNd6WZ26O8AkSFacXmOotXxM%2FO58p89pYUdgyH4AOvr%2BNFeWC0bBchWZidBHn4St5r0ZVOiemc95oVrWEKCRhDmjc4iZrAam3MfZkX%2BJjQbvSA5XmD4lUNnqkRSH7%2FJjav82E76W4tIZA%3D%3D",
-   "posted_at": "2026-10-02T09:28:29+00:00"
-  },
-  {
    "title": "Disque SSD mSATA 32Go Samsung MZMPC032HBCD-000H1 HP 680404-001 SATA 6Gbps PC",
    "price_raw": "12.83 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840234954075?_skw=ssd&hash=itemc3a1e7ed5b:g:XeAAAeSwmyZrJt0U",
    "posted_at": "2026-12-19T19:45:05+00:00"
-  },
-  {
-   "title": "GeeekPi Boîtier Raspberry Pi 4 avec Ventilateur PWM 40mm et Alimentation USB C",
-   "price_raw": "31.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198879715862?_skw=boitier+pc&hash=item2e4e27a216:g:mr0AAeSw63drJtgY",
-   "posted_at": "2026-12-19T19:16:54+00:00"
   },
   {
    "title": "Tablette Pack Android Redmi Pad 2 4 Go 256 Go Wi-Fi Gris + Etui",
@@ -578,7 +537,7 @@
    "title": "Water cooling KRAKEN PLUS 360 LCD black NZXT",
    "price_raw": "238.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/178324288202?_skw=watercooling&hash=item2984f4b2ca:g:RvwAAeSw17BqWybI&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLO1B1P7xuGHDzXADLHdTDGayQd77lDmu70sPXGHNp7DO%2Bpr55eJslIxC%2B%2BNVd3yS7OJpdblq59MnSUKgbN5XNBgu4ZADA5jNjAknivOMtP%2FRWFrmB8oK%2B0O29rAyNRG6SWEgw%2FvXvv53gJ82llJ27AcUUkigpRkv69P1sYt3S6IzUkoXoOEoD6hF9956ylvEQay0fZgrQ4fkm%2BhfKgcxDVIDDbDcC9stRravTN0mAxha%2FYhWwaJiHojnXpvrFPyU32R%2FoZczmbj1hdZsZpX2dM2HtPHoKvCCDd3YYCRx8dwA%3D%3D",
+   "url": "https://www.ebay.fr/itm/178324288202?_skw=watercooling&hash=item2984f4b2ca:g:RvwAAeSw17BqWybI&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLO1B1P7xuGHDzXADLHdTDGayQd77lDmu70sPXGHNp7DO%2Bpr55eJslIxC%2B%2BNVd3yS7OJpdblq59MnSUKgbN5XNBgu4ZADA5jNjAknivOMtP%2FRWFrmB8oK%2B0O29rAyNRG6TRxTCRSadvNdnnXEVVGYT23G8wJJ6xSndZaX5lYUoaiZGoEsJJEMLYcxs2dQvY7xqB%2B0rLfpRAGdU8sfb8MS53nGi9y5klbJiZVMxvJ%2ByfUc1BVaQHAYnqbGMhem72tR9aewUX6rsZY3OlXeckE%2F5NgoDJMzRf%2FMvJ0jbB42jT8g%3D%3D",
    "posted_at": "2026-07-19T07:44:46+00:00"
   },
   {
@@ -613,7 +572,7 @@
    "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
    "price_raw": "26.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokc6JvjvpQgyZ%2FRPW6tECftXfjInipSHyFNJRpojZMOy6zWdoMMgJERYinppjHkbEszQ0VR9ZIB3yNcSbUVMD7q%2BH9tGqW%2FcifYU0xeRziXGfoH%2FgBvfUPJN5dhWXdYkRAyXTXvKSfLLkvBBT2g6vrc4",
+   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokcBFNNRlDFkAQNScZ3rkXGhz7YBhYkzJEE%2BImZeN5JFrVl4J875v8JWxaxTmkhRt%2FhHsmkiN0QSD%2FUUpEVM%2FkPG4LjJFxgu3Q%2BdxI65hqhcdwfwSMo5SUfpHcU8rf%2FMat0UF%2FPZdGCRJftMtNVsqksf",
    "posted_at": "2026-12-19T13:24:16+00:00"
   },
   {
@@ -664,6 +623,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/refroidissement-liquide-mars-gaming-mllcd360-3489215?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=refroidissement-liquide-mars-gaming-mllcd360-3489215",
    "posted_at": "2026-12-19T06:55:55+00:00"
+  },
+  {
+   "title": "🟢Mémoire SO-DIMM DDR4 8 Go PC4 3200AA Samsung 1Rx8 Occasion 1 pièce",
+   "price_raw": "30.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/128252594526?_skw=ddr4&hash=item1ddc73495e:g:Jq8AAeSwfVNqVLLo",
+   "posted_at": "2026-12-15T12:22:03+00:00"
   },
   {
    "title": "Imprimante thermique fichero",
@@ -813,6 +779,13 @@
    "posted_at": "2026-12-18T02:30:33+00:00"
   },
   {
+   "title": " Cable alimentation carte graphique Mac Pro Mini 6 pin/6Pin connecteur",
+   "price_raw": "6.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLGxeHPnT8Thcq%2BnwFYpNNVxGwrxJht6OKC5ZtH8s72n%2F3kJQg2YlRad0ayWVwH%2FcVW%2F4VA5ilGllSw9ABF29HKKJIODVcEzdMddTBjlJuOeTe1dPsKasQgqkRQLvRVIc5VZmKaqtg6NL4kqVR6kKrkLc%2B4VuI8B684%2FW%2BxDQujpLw%3D%3D",
+   "posted_at": "2014-04-29T17:00:58+00:00"
+  },
+  {
    "title": "PC Portable 16\" Gigabyte Gaming A16 - Intel Ultra 9 185H, RTX 5070, RAM 16 Go DDR5, SSD 1 To, 165Hz QHD, Windows 11",
    "price_raw": "1 487,95€",
    "source": "dealabs",
@@ -844,14 +817,14 @@
    "title": "Processeur Intel Xeon E5450 SLANQ 3 GHz 4 cœurs 12 Mo L2 Socket LGA771",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWXqaUfzkuPPEb2oWWQdGgkbIWKD2v9puudzE2zlFYGcEQ3Bu1v%2BbAQ0RHCOjg0Nug3sJ%2FzEnHqC6CG6Tvjp8veVw9TZ2UmrxKV9w54dh2hqOE7wC4D6cKGgcVTYsZ5sDQdEcMbKhDANPZhEXyZC99o2",
+   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWVPGuUdNxHv0fCaF3yt7ig0BxStvYsjGfeP%2Fj8xdFUipeYEO%2FElhIF32mXquUxUwdkxKMKn1nl3LqqfX%2BVrzH1RGrOKtXfyU2%2FRBj3sjwHdnjwJIAGN7cCwzgPyypcg30hZKczmS31sm12woq6KulSe",
    "posted_at": "2026-12-17T21:29:05+00:00"
   },
   {
    "title": "Intel Core i5-650 3.20GHz Socket LGA1156 CPU Processeur 1ère Génération",
    "price_raw": "23.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287800274870?_skw=processeur&hash=item43023bafb6:g:vIkAAeSw8oNqCCdJ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIUkWSKibvNhSE4ybxw2Pcz2hDr17evjsytAACVT%2BV7Q35n7BrixkPbMFEvpFoOt6E8NjvKSQ1li%2BzHBPKJbGMiuzc61WTWLic2dPAmM80PInWAiev2XEdy1AUluo14jEaQaU9NWsQIJWgsNCszk4OUMxs3hoTMGSJk%2B3Ow2Mw%2FCQ%2FOHjQhLIJ%2BSHdvxtAI0pi43EH%2BCgeZsgIMThEZSxi1RVtg1wiKsWMlBExVou9JCy3qMRWYmuHecT8BaT1PZQDhniNjXGM3vZxfsIFH3ufYYiHBAdexERO8UlUcWXD25A%3D%3D",
+   "url": "https://www.ebay.fr/itm/287800274870?_skw=processeur&hash=item43023bafb6:g:vIkAAeSw8oNqCCdJ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIUkWSKibvNhSE4ybxw2Pcz2hDr17evjsytAACVT%2BV7Q35n7BrixkPbMFEvpFoOt6E8NjvKSQ1li%2BzHBPKJbGMiuzc61WTWLic2dPAmM80PInWAiev2XEdy1AUluo14jEa7rM93TID2a6MhqjrhXwNGDIz0xL3NEtRtwGnm1zYMPRpA6nZFtsuxnknMIaDmhHkkgWLWQf6CEZBVURvYwcpiIWO0BHmryTW45w%2B5QbIzCbItrQgaYKlKQMelZbf8x8yBSg4pmUIjAA4jhYwcKsLvnmDzwJN7jnCw75wQDJvRcw%3D%3D",
    "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
@@ -860,17 +833,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tablette-tactile-97-xiaomi-redmi-pad-2-wi-fi-4-go-ram-64-go-wqhd-batterie-7600-mah-via-40eur-cagnottes-sur-la-carte-carrefour-3488329?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-tactile-97-xiaomi-redmi-pad-2-wi-fi-4-go-ram-64-go-wqhd-batterie-7600-mah-via-40eur-cagnottes-sur-la-carte-carrefour-3488329",
    "posted_at": "2026-12-17T20:41:58+00:00"
-  },
-  {
-   "title": "Alimentation PC HuntKey HK340-71FP240W",
-   "price_raw": "12.83 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168052212136?_skw=alimentation+pc&hash=item2720b141a8:g:tkcAAeSwq2xpWBsP",
-   "posted_at": "2026-01-02T19:24:40+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1602,
-  "models_with_reference": 69
+  "listings_seen": 1605,
+  "models_with_reference": 70
  }
 }
