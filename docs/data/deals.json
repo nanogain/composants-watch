@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T04:38:00Z",
+ "generated_at": "2026-12-19T05:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 337,
-   "last_ok": "2026-12-19T04:38:00.631695+00:00"
+   "last_ok": "2026-12-19T05:08:00.680728+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 375,
-   "last_ok": "2026-12-19T04:38:00.631695+00:00"
+   "items": 371,
+   "last_ok": "2026-12-19T05:08:00.680728+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-19T04:38:00.631695+00:00"
+   "items": 59,
+   "last_ok": "2026-12-19T05:08:00.680728+00:00"
   }
  },
  "watchlist": [
@@ -103,7 +103,7 @@
    "discount_pct": 42.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 003 avis)",
+   "merchant": "eBay · fanfan67370 (100,0 %, 1 004 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
    "posted_at": "2026-09-26T13:49:06+00:00"
@@ -137,7 +137,7 @@
    "discount_pct": 35.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · lima_920 (98,4 %, 1 660 avis)",
+   "merchant": "eBay · lima_920 (98,5 %, 1 674 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/167749117927?_skw=alimentation+pc&hash=item270ea067e7:g:JoMAAOSw8YdkTq38",
    "posted_at": "2025-08-28T07:06:12+00:00"
@@ -256,7 +256,7 @@
    "discount_pct": 31.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 166 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 222 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -313,6 +313,23 @@
    "posted_at": "2026-12-15T10:05:03+00:00"
   },
   {
+   "title": "Carte mère Gigabyte B650M D3HP Micro ATX Socket AM5 DDR5 PCIe 4.0 GARANTIE",
+   "model": "MB:B650",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 74.9,
+   "shipping_eur": 0.0,
+   "effective_eur": 74.9,
+   "median_eur": 100.54,
+   "discount_pct": 25.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · estacomonuevo (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/336948032112?_skw=carte+m%C3%A8re&hash=item4e73aaf270:g:Dm8AAeSw3zxrJR~7",
+   "posted_at": "2026-12-18T11:58:47+00:00"
+  },
+  {
    "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
    "model": "MB:B450",
    "category": "MB",
@@ -354,8 +371,8 @@
    "price_eur": 26.7,
    "shipping_eur": 2.78,
    "effective_eur": 29.48,
-   "median_eur": 36.94,
-   "discount_pct": 20.2,
+   "median_eur": 36.91,
+   "discount_pct": 20.1,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 138 avis)",
@@ -392,7 +409,7 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 634 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -502,6 +519,13 @@
  ],
  "unclassified": [
   {
+   "title": "🟢Mémoire SO-DIMM DDR4 8 Go PC4 3200AA Samsung 1Rx8 Occasion 1 pièce",
+   "price_raw": "30.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/128252594526?_skw=ddr4&hash=item1ddc73495e:g:Jq8AAeSwfVNqVLLo",
+   "posted_at": "2026-12-15T12:22:03+00:00"
+  },
+  {
    "title": "(Amazon Kindle, Thalia, Apple) Eisiger Tod (Wegners erste Fälle) Hamburg Krimi | abgeschlossener Fall | eBook | 4,0*>14400 Bew.",
    "price_raw": "",
    "source": "dealabs",
@@ -584,13 +608,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-acer-aspire-go-14-wuxga-core-5-120u-16-go-ram-512-go-ssd-3489014?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-acer-aspire-go-14-wuxga-core-5-120u-16-go-ram-512-go-ssd-3489014",
    "posted_at": "2026-12-18T18:42:19+00:00"
-  },
-  {
-   "title": "Micron 8 Go DDR4 SO-DIMM 260 broches PC4-2400T MTA8ATF1G64HZ-2G3E1",
-   "price_raw": "30.86 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206777681978?_skw=ddr4&hash=item3024e9083a:g:MNAAAeSwAt5rJXcc",
-   "posted_at": "2026-12-18T18:13:11+00:00"
   },
   {
    "title": "Souris Logitech G G203 Lightsync - avec Éclairage RVB Personnalisable",
@@ -708,7 +725,7 @@
    "title": " Cable alimentation carte graphique Mac Pro Mini 6 pin/6Pin connecteur",
    "price_raw": "6.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLGu4Vjifk7IcabwogCEVqlcRIMadBvChr9b6DTPfDQyhV2r%2BAj3Xnp%2FWfk5u4jrcLMst5ehwGDy5vscF0dxw0ZJVP%2BnOUMjZRifoOiH8pYYp5XY4hZMItxtam5llJ6Gb5ds9NSEqERl%2BBfz6dHMfy%2BazZVIECvUE0UUBlagc5kuTQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLF76wKPnM44oX26OLdZfjQLxPQG54xj8Y%2Behu56vSlAT60Y%2FKW%2BSX3yJmFvyRw7CPwjPdQTIEg2p7Hdnbvgf%2BkzzxdE7nSlsz7lPVywOW9nMF3NlL%2FJrJjGxhoVFjjc10P8AyJgnO08e%2FhcM5TJPPsshCbglFKJRDYBTgpm0CGaZA%3D%3D",
    "posted_at": "2014-04-29T17:00:58+00:00"
   },
   {
@@ -736,8 +753,15 @@
    "title": "Processeur Intel Xeon E5450 SLANQ 3 GHz 4 cœurs 12 Mo L2 Socket LGA771",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWWBXXRI8n23e8xUISS5IlFr%2FhwTZu9YTCOOygEKTqPXlIrWTESwpJad6FuuUdQ9QyyfJbvBKTFAJ0ZHz6bHOJRAupcvm--XBuMF1UFS5ZKBaEDmJ2kMECARWBtNHzehakqJsW%2BXwVTKXy1uCYprcCEW",
+   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWXYFfo5ew3eKLz%2Fyg6xxq2y9%2F8wPXvyz2rNb%2BhAQpFOzbgbwxfM%2ByCJCFOrr4UYhRGcSVs%2BPI9AFj5JlBI1dSrj03SkznyM001y1R%2B1oiT8TT81k7IIQmlBbJPSxcLQsMA17xjKGvDbAR1KQdMbMPxd",
    "posted_at": "2026-12-17T21:29:05+00:00"
+  },
+  {
+   "title": "Intel Core i5-650 3.20GHz Socket LGA1156 CPU Processeur 1ère Génération",
+   "price_raw": "23.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287800274870?_skw=processeur&hash=item43023bafb6:g:vIkAAeSw8oNqCCdJ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIUkWSKibvNhSE4ybxw2Pcz2hDr17evjsytAACVT%2BV7Q35n7BrixkPbMFEvpFoOt6E8NjvKSQ1li%2BzHBPKJbGMiuzc61WTWLic2dPAmM80PInWAiev2XEdy1AUluo14jEZoY%2FSj12k2vA0FShc9yUCp0V235w8775mXGTaEeRRWr3JOv9k2NOUxx1BZ%2FGI641q%2BMnpmH4SNAbz9dbKu4EYq%2FYJNgEIDrr2efBNSn%2FRsD39nyyz%2BFKaJTofSmbgl9iuzn3%2BJcCNXpBMV9M9%2FiC3sLeEOWFv7Zd90LekdZsB42A%3D%3D",
+   "posted_at": "2026-12-15T17:58:21+00:00"
   },
   {
    "title": "Tablette Tactile 9,7\" Xiaomi Redmi Pad 2 Wi-Fi - 4 Go / 64 Go, WQHD+, Batterie 7600 mAh (Via 40€ sur la carte Carrefour)",
@@ -771,7 +795,7 @@
    "title": "PNY NVIDIA Quadro P4000 carte graphique VCQP4000 PG410JK032438002FO",
    "price_raw": "156.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198875347158?_skw=carte+graphique&hash=item2e4de4f8d6:g:q6IAAeSw7odq6NlB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK5u9WJM%2FGCgJhA1wANU6K%2FpBda7lfV9Qot%2BxEweFHSeQlIwlGnFsBWoCgJuaI6yHa5ozKxqYocxnv2B4b8wIwH2emd40u7mEVfzwRH91Xzamrih8gKFmnPDoXqusnJF4Pr78uIGMf%2FJ1XB6pjPY9Z6g3w6zmP8u%2B4V6TV0A3fNjp4x9HVJn%2B0JA3LBYAeOHKNVBfTo3HnbTyWgZdcxCJTJ1C94YogTDTSdgGb%2Bw62S3sljvVOd6P6sFaPYl1EmhJSUFk9mYjgMGljf9pSJ79308VggZR%2Bd%2BF7GoAAnh%2BoF2A%3D%3D",
+   "url": "https://www.ebay.fr/itm/198875347158?_skw=carte+graphique&hash=item2e4de4f8d6:g:q6IAAeSw7odq6NlB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK5u9WJM%2FGCgJhA1wANU6K%2FpBda7lfV9Qot%2BxEweFHSeQlIwlGnFsBWoCgJuaI6yHa5ozKxqYocxnv2B4b8wIwH2emd40u7mEVfzwRH91Xzamrih8gKFmnPDoXqusnJF4P7JUwX5PC11XhGVBlBpC4GmSHZ%2Fp%2B3%2FS7Ba78%2Ff4e54MHX36eEVNNtsQ%2FAJvWUotPPpsSz2jN0Gsk%2B6cTF1Hr2ZjW9Xvr%2BC2dG1r0lGjb%2BQNQ8l3OUCsK2AbioaRrQIzO8CqqbcYtXCE50KQRM7NJbxIaNXcWZxBgBZLY7Pg8mRA%3D%3D",
    "posted_at": "2026-12-17T17:55:05+00:00"
   },
   {
@@ -824,11 +848,11 @@
    "posted_at": "2026-12-17T08:26:11+00:00"
   },
   {
-   "title": "Lot  2x16 Go Ram DDR4 pour Synology DS220+ / DS420+ / DS720+ / DS920+ / DS1520+",
-   "price_raw": "172.30 EUR",
+   "title": "TUF Gaming VG249QM1A - Ecran PC Gamer Esport 23,8 FHD - Dalle IPS - 270Hz - 1ms",
+   "price_raw": "150.36 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287802890691?_skw=ddr4&hash=item43026399c3:g:cjsAAeSwXRRq4ofw&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJKvT75Zvx5fX87VFNho8QJECxyBgaEoRnWjT%2B953gjmSSiT1on%2B49Mbx%2BmmXGZvs8IBKGtE4BDeEojP9YsmqmkOxG6%2Bcq9zEMg5uK%2FQ73NLUAmXXQ7aJY9X0Z%2BrXworu9zO9aeEkv%2BdRu7YAVLlBJiEOelxCFiTYTTEl0MA8WaDik2siUkOZXh8XcWc%2FD6rR7AKeV6%2FqHH6wivzkZzYNTlz%2Bc6Oo13d1nAGbx9zeF6H9KGvJk5xeFSqXqET%2BdavAwVzPePDvcxISmhRtQqmWFn",
-   "posted_at": "2026-12-17T07:48:32+00:00"
+   "url": "https://www.ebay.fr/itm/820491798366?_skw=%C3%A9cran+pc&hash=itembf091f475e:g:sOUAAeSwCyxrI4T~",
+   "posted_at": "2026-12-17T06:45:16+00:00"
   },
   {
    "title": "Imprimante à Étiquettes et Rubans Phomemo P15 (Via Remise Panier)",
@@ -843,17 +867,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/polaroid-pack-hi-print-3x3-76-cm-x-76-cm-imprimante-photo-bluetooth-de-poche-blanche-60-feuilles-3487728?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=polaroid-pack-hi-print-3x3-76-cm-x-76-cm-imprimante-photo-bluetooth-de-poche-blanche-60-feuilles-3487728",
    "posted_at": "2026-12-17T02:30:09+00:00"
-  },
-  {
-   "title": "ORGSTA T001 Imprimante étiquettes Autocollante Expedition DHL Etiqueteuse + 50 feuilles 10x15 cm Etiquette",
-   "price_raw": "39,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/orgsta-t001-imprimante-etiquettes-autocollante-expedition-dhl-etiqueteuse-50-feuilles-10x15-cm-etiquette-3487720?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=orgsta-t001-imprimante-etiquettes-autocollante-expedition-dhl-etiqueteuse-50-feuilles-10x15-cm-etiquette-3487720",
-   "posted_at": "2026-12-17T02:12:31+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1625,
+  "listings_seen": 1618,
   "models_with_reference": 66
  }
 }
