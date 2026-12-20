@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T07:08:00Z",
+ "generated_at": "2026-12-20T07:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 327,
-   "last_ok": "2026-12-20T07:08:00.629345+00:00"
+   "last_ok": "2026-12-20T07:38:00.676231+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 364,
-   "last_ok": "2026-12-20T07:08:00.629345+00:00"
+   "last_ok": "2026-12-20T07:38:00.676231+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 30,
-   "last_ok": "2026-12-20T07:08:00.629345+00:00"
+   "items": 1,
+   "last_ok": "2026-12-20T07:38:00.676231+00:00"
   }
  },
  "watchlist": [
@@ -86,7 +86,7 @@
    "discount_pct": 42.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 004 avis)",
+   "merchant": "eBay · fanfan67370 (100,0 %, 1 003 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
    "posted_at": "2026-09-26T13:49:06+00:00"
@@ -252,7 +252,7 @@
    "price_eur": 104.59,
    "shipping_eur": null,
    "effective_eur": 104.59,
-   "median_eur": 149.9,
+   "median_eur": 149.94,
    "discount_pct": 30.2,
    "target_hit": false,
    "suspect": false,
@@ -324,10 +324,27 @@
    "discount_pct": 20.1,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 139 avis)",
+   "merchant": "eBay · letresup (100,0 %, 140 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
+  },
+  {
+   "title": "Crucial MX500 SATA SSD 2TB 2000GB 2.5 inches CT2000MX500SSD1",
+   "model": "SSD:SATA-2To",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 177.5,
+   "shipping_eur": 8.0,
+   "effective_eur": 185.5,
+   "median_eur": 227.1,
+   "discount_pct": 18.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · lemonadebee (100,0 %, 711 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/147692404152?_skw=ssd&hash=item2263273db8:g:4wEAAeSwMiJrAqqc",
+   "posted_at": "2026-11-22T08:48:29+00:00"
   },
   {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
@@ -460,9 +477,9 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 365 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZAZanNZH4bficxEgEmIsVsJGvr5dp6jpB%2FYE4lv1dsSpH5qv2T%2F9ru7HuFFBMllO9rOHUpQHNSvqIumL1mt1jLCsq5YhLrNRiiRPIxmsRRX9lr276ZgJlqj1%2BiicNKCcCFMu7guNJJtfl9z%2BhOqlOm",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtYlHkUIDkxxBwy%2FvQx8sZq1n1czXN78VXi0WW5BxRIPdKpTZeHZVxYkd5R1BbHdUhRMiHOtnnA7qm9ce5JYKX%2BRQHNVlIg2M1rDJBk8xGZgVxLh4e2hhDg3IKA9xqfGkxkjZ5NjP2i6j7oKYK74d0zY",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -485,18 +502,11 @@
  ],
  "unclassified": [
   {
-   "title": "TUF Gaming VG249QM1A - Ecran PC Gamer Esport 23,8 FHD - Dalle IPS - 270Hz - 1ms",
-   "price_raw": "139.67 EUR",
+   "title": "KOORUI Écran PC Gaming Incurvé 27\" QHD 180Hz 1ms HDR HDMI/DP",
+   "price_raw": "161.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820504045300?_skw=%C3%A9cran+pc&hash=itembf09da26f4:g:qU0AAeSwoEtrJ3iJ",
-   "posted_at": "2026-12-20T06:41:10+00:00"
-  },
-  {
-   "title": "TUF Gaming VG249QM1A - Ecran PC Gamer Esport 23,8 FHD - Dalle IPS - 270Hz - 1ms",
-   "price_raw": "140.47 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820504045695?_skw=%C3%A9cran+pc&hash=itembf09da287f:g:NWoAAeSwnrhrJ3ig",
-   "posted_at": "2026-12-20T06:41:33+00:00"
+   "url": "https://www.ebay.fr/itm/336823531624?_skw=%C3%A9cran+pc&hash=item4e6c3f3868:g:d6gAAeSw8~lqv3kO&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK%2FbI9XdK5HoWGIFvQShjVMfnmyw6buh3%2BFnlSqW5cQVP%2BQFZmGXPvNvikFxtmqiRQt0FUXjPcZc3vnEHB6i%2FPgjQWOboAZfEpdhMAsRNcKOZg4vxNjUB2DgYWj47Koj%2BFCMRwn56HubIfS2NWTGt%2BO8ZbWfXMtIjti6nt%2Fs1E8QIMMQsBy74QQibaOtn%2F62IIcuD3uf86Yz62B0Xbxe2J8SHxUk5O1JxyWNbaYcH7y6mjaU1Ac%2BX7VsIT3G2zIgI1oHKqxZW00jv0Btlw7mhMcjohvH2ABIUoqjCAxdIFELQ%3D%3D",
+   "posted_at": "2026-10-02T09:28:29+00:00"
   },
   {
    "title": "SPANISH Stickers autocollant QWERTY touche clavier keyboard",
@@ -593,7 +603,7 @@
    "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
    "price_raw": "26.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokfBbtehh3LCmidunULddZ68N%2FaYcieqB4nLTcVG%2F7F4FyCNLT5MChXLypTqUzI7GHWTp8peY6B3lVf%2Fm0xNc2Z%2BlRrL5y%2BLt9egviKmMOFKer9%2BMaMm0a5Nb1Xku6Z4Y6jCHaj5%2BHvFgijN8zCHM1L5",
+   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokdJug7QVkO16qCSsojT4%2BdMDlmh71PAtMuoO1qorNwOMK5d3DMuEvzNqALjm2%2BAbBOQMADyc8ui%2FGi9Xz1DTLEre0nDeh3Y6c0qwkgjAIoKiYQSrVWEp6m6sf6yoQSSwLoII0NpUvkAyGW06B49rJhe",
    "posted_at": "2026-12-19T13:24:16+00:00"
   },
   {
@@ -803,7 +813,7 @@
    "title": " Cable alimentation carte graphique Mac Pro Mini 6 pin/6Pin connecteur",
    "price_raw": "6.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLELxYcUyIuz7AXSSoyXjLhudpZ%2Fj%2Fc%2FrMD1G1M%2Ft1IJdeZBD0Ix02mBfFnBVXBn3qn3R0Z4WgAqOEhzaG52sKfytNQkZtHLRVvloreec15dGksbQqk3kYibYmnUkENA68EDPkLIicNfiKqKahjyZ3rbX5R2uggbwoz6vBSp9A3oNA%3D%3D",
+   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLGmYwBifYpnsvYgtJ5eH%2BgRHEV1b9vAWQJ6Z%2Bc%2BMEdI35c%2B0TzyzQ%2BVQFtbF%2Fm1nPGZ91RWcaPpehZd20TPcrZP8hywlDX0I8py2s3xGQPr194xOavubMh8SUlOHokVAkKN%2ByqQ8KcP4MF6jWLXGvo0yZUY5Sd1yWqJZPcn41ir3g%3D%3D",
    "posted_at": "2014-04-29T17:00:58+00:00"
   },
   {
@@ -831,12 +841,19 @@
    "title": "Processeur Intel Xeon E5450 SLANQ 3 GHz 4 cœurs 12 Mo L2 Socket LGA771",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWVDQqAesy9ggptGQX2rmNSTNUZ1m%2FpzB1B7Xbn7zHnYTgV%2BsRM87g5yNghHNLnF8zE2wb9AnZbdEzelNvUOzNqAsKTlbCqiDjkr7grelXaITGchAZOhhFAZyuIRr6JTFFrhLFsYsU4Aj7Uq%2BRPluB7u",
+   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWX8OjXdZ%2Bz08tLtsm%2FWjjAS7fY3pRE4tlZWry1wjZXQU7EaMMkxapNu%2FeiAxKQLC7Yl6y42Hy8grJYf7mfs1SiwSwT7qzdRdGUyuekxVwOy%2B8aly5qPtW24%2BOqm9lr2mecFOvZKaXavUERmjtNeNXhk",
    "posted_at": "2026-12-17T21:29:05+00:00"
+  },
+  {
+   "title": "Tablette Tactile 9,7\" Xiaomi Redmi Pad 2 Wi-Fi - 4 Go / 64 Go, WQHD+, Batterie 7600 mAh (Via 40€ sur la carte Carrefour)",
+   "price_raw": "159,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-tactile-97-xiaomi-redmi-pad-2-wi-fi-4-go-ram-64-go-wqhd-batterie-7600-mah-via-40eur-cagnottes-sur-la-carte-carrefour-3488329?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-tactile-97-xiaomi-redmi-pad-2-wi-fi-4-go-ram-64-go-wqhd-batterie-7600-mah-via-40eur-cagnottes-sur-la-carte-carrefour-3488329",
+   "posted_at": "2026-12-17T20:41:58+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1596,
+  "listings_seen": 1597,
   "models_with_reference": 69
  }
 }
