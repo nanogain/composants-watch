@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T18:08:00Z",
+ "generated_at": "2026-12-20T18:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 329,
-   "last_ok": "2026-12-20T18:08:00.688617+00:00"
+   "last_ok": "2026-12-20T18:38:00.694865+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 357,
-   "last_ok": "2026-12-20T18:08:00.688617+00:00"
+   "items": 361,
+   "last_ok": "2026-12-20T18:38:00.694865+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-20T18:08:00.688617+00:00"
+   "items": 75,
+   "last_ok": "2026-12-20T18:38:00.694865+00:00"
   }
  },
  "watchlist": [
@@ -71,8 +71,25 @@
    "suspect": false,
    "merchant": "eBay · fik-8981 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIn68ThAybGsJmOWV1s%2FRdZz%2B2kH1wqnulL9EQV1Ha5QelTsNy4wAZrMCOf2fKb4C34%2B6enfwzT9PbzxCzYc3cRmrBpZsqJOAptIbqztLhT88FYXtSCerMWskvzcnYrNjj39A66uNj1yJk2x8CyUz6L69Zxzv0NM6KukjjqpitoZ6DFG1KmuYAygvZVfhGvKeseqJ8KpgFkUIcACiarsbxiy99xRm0Vpt8PNDnn581L%2F8GjnAl3L9%2B00SgM5V9t3eISfS0QnOEvZQzEw5GZ9Kea",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIn68ThAybGsJmOWV1s%2FRdZz%2B2kH1wqnulL9EQV1Ha5QelTsNy4wAZrMCOf2fKb4C34%2B6enfwzT9PbzxCzYc3cRmrBpZsqJOAptIbqztLhT88FYXtSCerMWskvzcnYrNjie58hkmir%2FEGRMX3qpIoCrZttfZGzXvWceYx5uYq6vWhRQJMGg3kYU4tWBbqfjoi4kZ61qYw%2Fkkn1nN1scf2mpWEbADUR2m5IUC%2Fgcdw%2FCy6ia5KRXwh0CYeTWKle8Ti5IhrX72nlkq6dLyXDU699g",
    "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
+   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
+   "model": "RAM:DDR4-8Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 57.9,
+   "shipping_eur": 4.99,
+   "effective_eur": 62.89,
+   "median_eur": 128.24,
+   "discount_pct": 51.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · kaixo_bakea (100,0 %, 97 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JfVQxqk2GTEglJFTBzPnjPp6h7LpnKeQlb4M1qambTJmY%2F%2BFtUGVX1KETJIj88nHLCsOGOsOzk6X%2B0DItmtZCdxd5CmBjRlij66IhJbmhYQk0Ts%2FMwO53aoPmo7aDqSum6fVzxW%2FqZpLGEkvtM2bAn%2F",
+   "posted_at": "2026-11-30T23:02:32+00:00"
   },
   {
    "title": "boitier alimentation PC  EDEN 500W",
@@ -86,7 +103,7 @@
    "discount_pct": 42.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 004 avis)",
+   "merchant": "eBay · fanfan67370 (100,0 %, 1 003 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
    "posted_at": "2026-09-26T13:49:06+00:00"
@@ -252,8 +269,8 @@
    "price_eur": 104.59,
    "shipping_eur": null,
    "effective_eur": 104.59,
-   "median_eur": 149.99,
-   "discount_pct": 30.3,
+   "median_eur": 149.94,
+   "discount_pct": 30.2,
    "target_hit": false,
    "suspect": false,
    "merchant": "Amazon",
@@ -313,23 +330,6 @@
    "posted_at": "2026-12-16T10:11:13+00:00"
   },
   {
-   "title": "Ram 4Gb PC4-3200AA-SCO-11 DDR4 1.2V 3200MHz 1Rx16 Samsung ",
-   "model": "RAM:DDR4-4Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 15.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 15.99,
-   "median_eur": 20.43,
-   "discount_pct": 21.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · ppiteso_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860238358601?_skw=ddr4&hash=itemc84a33a849:g:HbkAAeSwBWJrImK2",
-   "posted_at": "2026-12-16T10:07:34+00:00"
-  },
-  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -343,7 +343,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 140 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJkfUA2Ark1PdTM3fUtu02bSg6JBGjY1zUCHCadtQveADs8st1B5RRvj1HvabZxzz2lOms5Ok4yfCXNV%2Bce9bCDRxjUxjEeEeBRs8h823vTgmgmhFyR1NIUOsOJmmEDp0r7bmOSUCOLF1nik49%2BRSfYFlr7YTs8C%2FX7jfJ2bVhuRoqvp6EgzH5y%2FPZzl1TBhgxjU1%2B7fqECtX2aIStZXqkOSgIqB%2BYhDhzDpblcRTqc9UzGaJXvESa1puRD5xDF7V2vmabkTYGTTlzenmOLCteX",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
@@ -494,9 +494,9 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 365 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtYymLlesNad7erpTVxGgL0MwDJURlbEAiulv7QDW9ADGVvDq9wIFom%2FuxoGvcmozxVR3%2B1P3e9waEKTqv5wADKakPE1wX7HVOAbknoagPLIGTRscZHLdIFMTYIUULc5Gk5aUbAwyZxYBnBogcD2pJ8f",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtbeDXhsJLxOFuDMH5fhYVfsIbTNkv8YIf6Pr22Vizs6bTXsHUxkWC%2BdzPI5ygKbELuxy5MKWk8bK1OBIoaHhc%2BmY%2F%2Bw72jpf5ihmguoz2hL%2F1Jpc9mrp2KCJrj29hDEtwks1CXSz8HFXzr4rv3LyXZT",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -536,6 +536,13 @@
  ],
  "unclassified": [
   {
+   "title": "4260052191156 Water Cooling Light Loop 360mm AIO ARGB White BE QUIET!",
+   "price_raw": "175.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/178134642857?_skw=watercooling&hash=item2979a6f0a9:g:D-0AAeSweINqBhwj",
+   "posted_at": "2026-05-14T19:02:04+00:00"
+  },
+  {
    "title": "Intel Processeur CPU Core i3-530 SLBLR 2,93 GHz 4 Mo L3 Socket LGA 1156",
    "price_raw": "7.96 EUR",
    "source": "ebay",
@@ -555,20 +562,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287808856111?_skw=processeur&hash=item4302bea02f:g:4iwAAeSwg-drKBMR",
    "posted_at": "2026-12-20T17:41:09+00:00"
-  },
-  {
-   "title": "Dell Carte mère  Dell Pro Max 16 MC16255",
-   "price_raw": "618.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198881579186?_skw=carte+m%C3%A8re&hash=item2e4e4410b2:g:mYoAAeSwH8drKBXZ",
-   "posted_at": "2026-12-20T18:03:19+00:00"
-  },
-  {
-   "title": "Carte mère Dell  Pro 16 PC16250",
-   "price_raw": "229.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198881557568?_skw=carte+m%C3%A8re&hash=item2e4e43bc40:g:gBcAAeSwhhJrKBM9",
-   "posted_at": "2026-12-20T17:49:35+00:00"
   },
   {
    "title": "Sèche-serviettes électrique Noirot incurvé blanc",
@@ -704,6 +697,13 @@
    "posted_at": "2026-12-20T04:14:05+00:00"
   },
   {
+   "title": "SuperMicro X9SRI-F Serveur Kit Paquet Carte Mère À 256 GB RAM X79 LGA2011 Ipmi",
+   "price_raw": "55.49 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960239523112?_skw=carte+m%C3%A8re&hash=itemdf92bc5528:g:rBUAAeSwPTdqdmAU",
+   "posted_at": "2026-11-24T22:19:33+00:00"
+  },
+  {
    "title": "Sélection de souris Logitech en promotion -Ex : Logitech Souris M705 Marathon sans fil Anthracite",
    "price_raw": "22,19€",
    "source": "dealabs",
@@ -742,7 +742,7 @@
    "title": "SK hynix Lot 2 RAM DDR5 SO-DIMM 16 Go (2x8 Go) DDR5-5600B SDRAM HMCG66AGBSA092N",
    "price_raw": "182.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJnmhnd%2FT7jKZdH9v1uY9iN5UXBNbsU%2FGbvIg7ZBlZ6Xthza1X4OiKjcgw8KyqjGyaHl0RAsFbtkRV7LLjc7lQLCL2vX9JT9TCoPZ1PsIxW5Jd5UglKQbd%2Fmy731bxO2fDGAmEx7dz9ufIGkmE3dm7dfkTSOk48Mw7OAlugj7s1Eui1zNu2kwqHgN1PGAze1xNhA41XGHjVRjFuPXKgDeNQ0T%2BKhUwUjLwI1olFltc9YvLsG2mBEF9%2FOqjKdeH0Jjpvm8EcDWfExZlVhC4Oek8i",
+   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJnmhnd%2FT7jKZdH9v1uY9iN5UXBNbsU%2FGbvIg7ZBlZ6Xthza1X4OiKjcgw8KyqjGyaHl0RAsFbtkRV7LLjc7lQLCL2vX9JT9TCoPZ1PsIxW5Jd5UglKQbd%2Fmy731bxO2fDQ1JeKF1Z14WjLdcekIManmDBUfDPuxCqKWk%2B17aJj0ISs59qbH6jPNWcSa5oZtwfqUn7AwUirsVKy%2B8Gn4i5cb247utZ12SMIJnV74%2FbgWD%2F178v8R2sluRzBhDIhmsQB769BMjBed6JyE95GETPf",
    "posted_at": "2026-12-19T15:18:42+00:00"
   },
   {
@@ -756,7 +756,7 @@
    "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
    "price_raw": "26.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokcjvpfpWh5b%2FVgQ9Vx1K82Ei7NNKCrWvLCUaotVowoHoeSGk7PI2TuwlyBvWWyGNRgFLZfxQ7rc4%2FHqhGXgKSkqmmzKda%2Bu6w78752Y8I0r%2B0AWBli6t%2FqmsFYA6k%2BdHqfhaHrLEB52xsdSqhzayKVn",
+   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokc18esOU1i3gFp94WEO3cvfW45V0KW3xXz5mp8jj3rDT6ij1Cin333LTlKDcQ62bfdNW%2Fa7c0p3gOXd3tlLUFoOdqjwbBXE2gN3jvS3NABRWR0HaffrdyCBNgfR3tZqJNQ%2BJzPg4LlAiff7i9IpzCux",
    "posted_at": "2026-12-19T13:24:16+00:00"
   },
   {
@@ -765,13 +765,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/801060715798?_skw=processeur&hash=itemba82f07d16:g:lc4AAeSwhl9rJn--",
    "posted_at": "2026-12-19T13:05:44+00:00"
-  },
-  {
-   "title": "Filament Dryer Creality Official Space PI (vendeur tiers)",
-   "price_raw": "43,20€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/creality-official-space-pi-filament-dryer-3489423?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=creality-official-space-pi-filament-dryer-3489423",
-   "posted_at": "2026-12-19T12:25:50+00:00"
   },
   {
    "title": "Tapis de souris Konix Stranger Things - 32 x 27 cm",
@@ -884,10 +877,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/lot-de-2-camera-tp-link-tapo-tc92-motorisees-wifi-et-solaires-3488948?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=lot-de-2-camera-tp-link-tapo-tc92-motorisees-wifi-et-solaires-3488948",
    "posted_at": "2026-12-18T16:56:31+00:00"
+  },
+  {
+   "title": "Écran gamer 27\" HyperX Omen 27q - QD-OLED, 240 Hz, 0,03ms GtG, Rotation/inclinaison/Hauteur/Pivot",
+   "price_raw": "296€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ecran-gamer-27-hyperx-omen-27q-qd-oled-240-hz-003ms-gtg-rotationinclinaisonhauteurpivot-3488860?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-gamer-27-hyperx-omen-27q-qd-oled-240-hz-003ms-gtg-rotationinclinaisonhauteurpivot-3488860",
+   "posted_at": "2026-12-18T14:58:53+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1612,
-  "models_with_reference": 71
+  "listings_seen": 1608,
+  "models_with_reference": 72
  }
 }
