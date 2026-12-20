@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T07:38:00Z",
+ "generated_at": "2026-12-20T08:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 327,
-   "last_ok": "2026-12-20T07:38:00.676231+00:00"
+   "items": 328,
+   "last_ok": "2026-12-20T08:08:00.627142+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 364,
-   "last_ok": "2026-12-20T07:38:00.676231+00:00"
+   "items": 362,
+   "last_ok": "2026-12-20T08:08:00.627142+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
    "items": 1,
-   "last_ok": "2026-12-20T07:38:00.676231+00:00"
+   "last_ok": "2026-12-20T08:08:00.627142+00:00"
   }
  },
  "watchlist": [
@@ -73,6 +73,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117",
    "posted_at": "2026-12-13T15:34:18+00:00"
+  },
+  {
+   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
+   "model": "RAM:DDR4-8Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 57.9,
+   "shipping_eur": 4.99,
+   "effective_eur": 62.89,
+   "median_eur": 126.53,
+   "discount_pct": 50.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · kaixo_bakea (100,0 %, 96 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0Jdcjq3EO2ySreBhgcCMlLWX2mhB%2FxsHqAYop0dXPrNyOpHO3vl143m4iInBDKugBHA7OuhZqw2U--nsbZaHagqaxF7JNHy0ULD%2BGXiqCRiWA30%2B5MHhXUxs%2F05hJ0nhkN%2BLmIyl8MQMXbUhNeD5Unzx",
+   "posted_at": "2026-11-30T23:02:32+00:00"
   },
   {
    "title": "boitier alimentation PC  EDEN 500W",
@@ -222,7 +239,7 @@
    "discount_pct": 31.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 224 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 166 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -330,23 +347,6 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
-   "title": "Crucial MX500 SATA SSD 2TB 2000GB 2.5 inches CT2000MX500SSD1",
-   "model": "SSD:SATA-2To",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 177.5,
-   "shipping_eur": 8.0,
-   "effective_eur": 185.5,
-   "median_eur": 227.1,
-   "discount_pct": 18.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · lemonadebee (100,0 %, 711 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147692404152?_skw=ssd&hash=item2263273db8:g:4wEAAeSwMiJrAqqc",
-   "posted_at": "2026-11-22T08:48:29+00:00"
-  },
-  {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
    "model": "MB:B550",
    "category": "MB",
@@ -358,7 +358,7 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 635 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -477,9 +477,9 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 365 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtYlHkUIDkxxBwy%2FvQx8sZq1n1czXN78VXi0WW5BxRIPdKpTZeHZVxYkd5R1BbHdUhRMiHOtnnA7qm9ce5JYKX%2BRQHNVlIg2M1rDJBk8xGZgVxLh4e2hhDg3IKA9xqfGkxkjZ5NjP2i6j7oKYK74d0zY",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtb01Z8NFTZ6yf%2BGQIPMfonhP81uFfjY73M4SeoPfomu84HgU3QFzJdzrkQnr9HbLvxPS3xx5EBLY5N%2FIOEd%2Fy8S7r0hpE2kwsm14JOmMLakUCDnkIyx%2BlQlMeRBNrVMslzmCUweQAOkfSlaNiVe6wBB",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -502,11 +502,11 @@
  ],
  "unclassified": [
   {
-   "title": "KOORUI Écran PC Gaming Incurvé 27\" QHD 180Hz 1ms HDR HDMI/DP",
-   "price_raw": "161.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/336823531624?_skw=%C3%A9cran+pc&hash=item4e6c3f3868:g:d6gAAeSw8~lqv3kO&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK%2FbI9XdK5HoWGIFvQShjVMfnmyw6buh3%2BFnlSqW5cQVP%2BQFZmGXPvNvikFxtmqiRQt0FUXjPcZc3vnEHB6i%2FPgjQWOboAZfEpdhMAsRNcKOZg4vxNjUB2DgYWj47Koj%2BFCMRwn56HubIfS2NWTGt%2BO8ZbWfXMtIjti6nt%2Fs1E8QIMMQsBy74QQibaOtn%2F62IIcuD3uf86Yz62B0Xbxe2J8SHxUk5O1JxyWNbaYcH7y6mjaU1Ac%2BX7VsIT3G2zIgI1oHKqxZW00jv0Btlw7mhMcjohvH2ABIUoqjCAxdIFELQ%3D%3D",
-   "posted_at": "2026-10-02T09:28:29+00:00"
+   "title": "Bureau Informatique Joyfurnos - 80 × 50 × 75,5 cm, noir (via coupon de 10 €)",
+   "price_raw": "19,98€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/bureau-informatique-joyfurnos-80-50-755-cm-noir-via-coupon-de-10-eur-3489778?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=bureau-informatique-joyfurnos-80-50-755-cm-noir-via-coupon-de-10-eur-3489778",
+   "posted_at": "2026-12-20T07:43:45+00:00"
   },
   {
    "title": "SPANISH Stickers autocollant QWERTY touche clavier keyboard",
@@ -589,7 +589,7 @@
    "title": "SK hynix Lot 2 RAM DDR5 SO-DIMM 16 Go (2x8 Go) DDR5-5600B SDRAM HMCG66AGBSA092N",
    "price_raw": "182.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d",
+   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJnmhnd%2FT7jKZdH9v1uY9iN5UXBNbsU%2FGbvIg7ZBlZ6Xthza1X4OiKjcgw8KyqjGyaHl0RAsFbtkRV7LLjc7lQLCL2vX9JT9TCoPZ1PsIxW5Jd5UglKQbd%2Fmy731bxO2fBto5ILymToec8lNG--SF%2BezPSz3P85br5GS1XlwyLXC8diq2OQdg57Tecth2yFlSFU%2Fc9wA9EPbMdONUl2GdmUvCkN80eYj3Rf6zLtaCRWDIgZF3Nc03NHR2z9DFMm8%2BXRu1GPllSMSwWOXsNktkUs",
    "posted_at": "2026-12-19T15:18:42+00:00"
   },
   {
@@ -603,7 +603,7 @@
    "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
    "price_raw": "26.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokdJug7QVkO16qCSsojT4%2BdMDlmh71PAtMuoO1qorNwOMK5d3DMuEvzNqALjm2%2BAbBOQMADyc8ui%2FGi9Xz1DTLEre0nDeh3Y6c0qwkgjAIoKiYQSrVWEp6m6sf6yoQSSwLoII0NpUvkAyGW06B49rJhe",
+   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokea8QQ5wZCAQULm%2FoW6nq4n4vpz0od9vTAMsoU30DZDd5%2FWZpN0cMjsRLzbeVKj%2FgGkfcVaeJY21LOauOSE3B0MvLD67vlDDTTuTYGlfradNFGMrXZgHDPTylZ29FXhJWHZVXBD5%2FSU0yPFFMr9%2FieJ",
    "posted_at": "2026-12-19T13:24:16+00:00"
   },
   {
@@ -813,7 +813,7 @@
    "title": " Cable alimentation carte graphique Mac Pro Mini 6 pin/6Pin connecteur",
    "price_raw": "6.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLGmYwBifYpnsvYgtJ5eH%2BgRHEV1b9vAWQJ6Z%2Bc%2BMEdI35c%2B0TzyzQ%2BVQFtbF%2Fm1nPGZ91RWcaPpehZd20TPcrZP8hywlDX0I8py2s3xGQPr194xOavubMh8SUlOHokVAkKN%2ByqQ8KcP4MF6jWLXGvo0yZUY5Sd1yWqJZPcn41ir3g%3D%3D",
+   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLHwuLTAQQLrCeig52JgFZ4EvJeRVnBMEBiGGl5754Zipmm6LlT3WN4wUH8Zw4P1qJwwdbou%2FU7zsoIsnXNqHnRLkHUGLfagx4lBH%2FteFRJdWwOGXeu4KPTYzxJCcSp5oxTjYlh%2B%2BhNnfPuYTOpKFlv8bPCqAXwcpoX0FaMVWErjMg%3D%3D",
    "posted_at": "2014-04-29T17:00:58+00:00"
   },
   {
@@ -841,7 +841,7 @@
    "title": "Processeur Intel Xeon E5450 SLANQ 3 GHz 4 cœurs 12 Mo L2 Socket LGA771",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWX8OjXdZ%2Bz08tLtsm%2FWjjAS7fY3pRE4tlZWry1wjZXQU7EaMMkxapNu%2FeiAxKQLC7Yl6y42Hy8grJYf7mfs1SiwSwT7qzdRdGUyuekxVwOy%2B8aly5qPtW24%2BOqm9lr2mecFOvZKaXavUERmjtNeNXhk",
+   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWXyBWs2Bx56EUmNL2PuLtsh5pzXq2Vcqb72EfgJofYjdwysbWs2fKE6zDAvTVSKX5WcH6g97Vl6Mjv96n2QaahO6980Gn1ho9PBuKJsksNSljsKVj0HGdZs1GvqTpx3fJAKalFSYqnmJfzdcRxsCO7L",
    "posted_at": "2026-12-17T21:29:05+00:00"
   },
   {
