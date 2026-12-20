@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T20:08:00Z",
+ "generated_at": "2026-12-20T20:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 330,
-   "last_ok": "2026-12-20T20:08:00.628998+00:00"
+   "last_ok": "2026-12-20T20:38:00.666109+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 357,
-   "last_ok": "2026-12-20T20:08:00.628998+00:00"
+   "items": 356,
+   "last_ok": "2026-12-20T20:38:00.666109+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-20T20:08:00.628998+00:00"
+   "items": 38,
+   "last_ok": "2026-12-20T20:38:00.666109+00:00"
   }
  },
  "watchlist": [
@@ -58,6 +58,23 @@
    "posted_at": "2026-12-15T11:19:58+00:00"
   },
   {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 40.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 40.99,
+   "median_eur": 87.99,
+   "discount_pct": 53.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
    "title": "boitier alimentation PC  EDEN 500W",
    "model": "PSU:500W",
    "category": "PSU",
@@ -90,6 +107,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
    "posted_at": "2026-09-12T22:24:41+00:00"
+  },
+  {
+   "title": "Alimentation PC Modèle PS-5241-02 2 sata 240w ps 5241",
+   "model": "PSU:240W",
+   "category": "PSU",
+   "condition": "used",
+   "price_eur": 8.12,
+   "shipping_eur": 6.0,
+   "effective_eur": 14.12,
+   "median_eur": 22.0,
+   "discount_pct": 35.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · lima_920 (98,5 %, 1 678 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/167749117927?_skw=alimentation+pc&hash=item270ea067e7:g:JoMAAOSw8YdkTq38",
+   "posted_at": "2025-08-28T07:06:12+00:00"
   },
   {
    "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-",
@@ -154,7 +188,7 @@
    "discount_pct": 33.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · tcorporationfr (98,8 %, 1 075 avis)",
+   "merchant": "eBay · tcorporationfr (98,8 %, 1 076 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147707486746?_skw=alimentation+pc&hash=item22640d621a:g:C~cAAeSwOCJrDvpO",
    "posted_at": "2026-12-01T16:50:29+00:00"
@@ -188,7 +222,7 @@
    "discount_pct": 31.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 166 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -296,6 +330,23 @@
    "posted_at": "2026-12-16T10:11:13+00:00"
   },
   {
+   "title": "Ram 4Gb PC4-3200AA-SCO-11 DDR4 1.2V 3200MHz 1Rx16 Samsung ",
+   "model": "RAM:DDR4-4Go-3200",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 15.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 15.99,
+   "median_eur": 20.43,
+   "discount_pct": 21.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · ppiteso_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860238358601?_skw=ddr4&hash=itemc84a33a849:g:HbkAAeSwBWJrImK2",
+   "posted_at": "2026-12-16T10:07:34+00:00"
+  },
+  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -328,6 +379,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/377750279435?_skw=ssd&hash=item57f3abd50b:g:OB0AAeSwZvRrKASP",
    "posted_at": "2026-12-20T16:42:54+00:00"
+  },
+  {
+   "title": "Crucial MX500 SATA SSD 2TB 2000GB 2.5 inches CT2000MX500SSD1",
+   "model": "SSD:SATA-2To",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 177.5,
+   "shipping_eur": 8.0,
+   "effective_eur": 185.5,
+   "median_eur": 227.1,
+   "discount_pct": 18.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · lemonadebee (100,0 %, 711 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/147692404152?_skw=ssd&hash=item2263273db8:g:4wEAAeSwMiJrAqqc",
+   "posted_at": "2026-11-22T08:48:29+00:00"
   },
   {
    "title": "Écran PC gaming 23,8\" Acer Nitro XF240Y S3 - FHD (1920 x 1080), Dalle VA, 180 Hz, 1 ms, AMD FreeSync, HDR10",
@@ -381,23 +449,6 @@
    "posted_at": "2026-12-19T12:30:23+00:00"
   },
   {
-   "title": "RAM SK Hynix 16Go DDR5 4800MHz SO-DIMM PC5-38400 HMCG78MEBSA092N 1Rx8",
-   "model": "RAM:DDR5-16Go-4800",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 167.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 167.0,
-   "median_eur": 200.0,
-   "discount_pct": 16.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 488 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860239657161?_skw=ddr5&hash=itemc84a4778c9:g:pjgAAeSwQlhrIvsj",
-   "posted_at": "2026-12-16T20:58:38+00:00"
-  },
-  {
    "title": "SK hynix PC601 256 Go SSD interne M.2 NVMe PCIe Gen3 x4 HFS256GD9TNG-L2B0B",
    "model": "SSD:NVMe-256Go",
    "category": "SSD",
@@ -413,6 +464,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168911816408?_skw=ssd&hash=item2753edc6d8:g:5y8AAeSwzXNrFxH9",
    "posted_at": "2026-12-07T20:08:30+00:00"
+  },
+  {
+   "title": "Carte mère ASUS ROG Strix Z790-A Gaming WiFi II Intel Z790 LGA1700 DDR5 ATX",
+   "model": "MB:Z790",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 199.95,
+   "shipping_eur": 14.95,
+   "effective_eur": 214.9,
+   "median_eur": 256.78,
+   "discount_pct": 16.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · svee-gmbh (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287798132823?_skw=carte+m%C3%A8re&hash=item43021b0057:g:nCgAAeSwTlNrDBdV&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKg%2BYiW%2B61vAzP5SBIxgQQNU8qBkjl5ETeVcjcBRgxQQIAuiwRAKiZVjZJEMGvA2an2rEgmLQqVD3trFg55sYO89NsHuas5jTRtiXx0kA8c7qMyNJtNhlSCwXMj%2FMxo9%2Br8gUnPJ9Lm8esVuw8EzeYkIPb8duj0VjwlODMPi9oBJ4ClfdcSBA6kqvNBHtTPFWbe77OM6O%2Bmu9MPrd9JPgXmx1Xk%2FXyTAjw%2F8wuWqX6N3eZYs%2BbsXDTS8ZCK1pZGFPFC9QgQ1lwwsGOpd%2FL5JTTEz3QlQn6i8ZVUELCq%2Bv4WBg%3D%3D",
+   "posted_at": "2026-12-14T13:21:36+00:00"
   },
   {
    "title": "Gigabyte B360M AORUS PRO",
@@ -445,7 +513,7 @@
    "suspect": false,
    "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtb1LCvu1imJib6isPNclynbdk8i5xdXFYkzBo588xGPoyvrEtbSx6PEn08xTY%2BFiQgXg8WdO6MUc89nrDY1UUTXwZ3HVYfsc--VxNYTHvaFo2n90Bj4VZagzZnsbOmMwTWy8tftwU6XfpcfJIZiAf2T",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZeehRE%2F1%2B%2BwPjC8Ve35%2F9eC2dOZ%2BxxmxYVmTT6KEa3XR%2FHl%2BKEJAKkSnkExqKXzzX78AqU2zikyx2mFn1%2FBPdiYFjoCuZeEg%2FnWaJTX5Weck2vdY1fzXccv9trwFFgSzhIG1IOtuBCyWz9cA6i79XQ",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -468,18 +536,18 @@
  ],
  "unclassified": [
   {
-   "title": "PC Portable 16\" Asus Rog Strix G16 STRIX-G16-G614PR-RV164W - AMD Ryzen 9 8940HX , RTX 5070 Ti, 16 GoDDR5, 512 Go SSD, Windows 11",
+   "title": "[Reconditionné] PC portable 13,3\" ThinkPad L13 Yoga Gen 4 (AMD)",
+   "price_raw": "949,01€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/reconditionne-thinkpad-l13-yoga-gen-4-amd-3490191?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=reconditionne-thinkpad-l13-yoga-gen-4-amd-3490191",
+   "posted_at": "2026-12-20T20:02:52+00:00"
+  },
+  {
+   "title": "PC Portable Gamer 16\" Asus Rog Strix G16 STRIX-G16-G614PR-RV164W - AMD Ryzen 9 8940HX , RTX 5070 Ti, 16 GoDDR5, 512 Go SSD, Windows 11",
    "price_raw": "1 959,99€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-asus-rog-strix-g16-16-fhd-165hz-pc-gamer-amd-ryzen-9-8940hx-rtx-5070-ti-16-go-ram-ddr5-512-go-ssd-3490185?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-graphiques&utm_content=pc-portable-asus-rog-strix-g16-16-fhd-165hz-pc-gamer-amd-ryzen-9-8940hx-rtx-5070-ti-16-go-ram-ddr5-512-go-ssd-3490185",
    "posted_at": "2026-12-20T19:51:37+00:00"
-  },
-  {
-   "title": "Corsair K65 PLUS WIRELESS 75% Clavier Mécanique de Jeu RGB — Noir/Gris",
-   "price_raw": "163.65 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900184916868?_skw=clavier&hash=itemd19733c384:g:fyAAAeSwtuVrKC~k",
-   "posted_at": "2026-12-20T19:43:28+00:00"
   },
   {
    "title": "PC Gamer - AMD Ryzen 7 7800X3D, RTX 5070 Ti 16 Go, 32 Go DDR5, SSD 1 To",
@@ -580,6 +648,13 @@
    "posted_at": "2026-12-20T14:42:51+00:00"
   },
   {
+   "title": "Processeurs CPU AMD - Socket 939 à AM3+",
+   "price_raw": "21.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLc00nfuiQV%2BMCUiawZ21YB0ekfMo1m%2FByyiMUz4Spda80jDMuINWY6UeCzxgF9Tq1b2TaHG1zwci4%2BuSG0k6V0NLzgmmBn0iVQC%2FDUNtfYmKQ6R0I1z%2BLVEhh33XkmZsU%2BRsvo3HwoNuax5ZPK%2Bj4zoY5%2BRU3FB5D8LrXKtO1BhaDxfy0QDPfukETRJX7fiFc%2FIofr9GBV%2Bf2xqTX6jmi4sSwA9KkN%2F7GMF5S2jOEFcrD1Idk4POfFdAlTMPVaeIhXCYsQgu9ysj%2BjkpWJuisN",
+   "posted_at": "2026-07-12T11:52:14+00:00"
+  },
+  {
    "title": "PC Portable 13\" Apple MacBook Air - Puce M5, RAM 24 Go, SSD 1 To, Noir Minuit",
    "price_raw": "1 673€",
    "source": "dealabs",
@@ -606,13 +681,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/940182427824?_skw=processeur&hash=itemdae73d58b0:g:3tkAAeSwDetrJ87G",
    "posted_at": "2026-12-20T12:50:44+00:00"
-  },
-  {
-   "title": "AMD Athlon II X2 250 3.00GHz Socket AM3 – Processeur CPU / Processor",
-   "price_raw": "16.04 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900184179302?_skw=processeur&hash=itemd197288266:g:vTEAAeSwoAprJ9BO",
-   "posted_at": "2026-12-20T12:57:26+00:00"
   },
   {
    "title": "Alimentation PC Linkworld LPW12-35E 550W ATX Bloc Secteur Ordinateur Desktop PSU",
@@ -709,7 +777,7 @@
    "title": "SK hynix Lot 2 RAM DDR5 SO-DIMM 16 Go (2x8 Go) DDR5-5600B SDRAM HMCG66AGBSA092N",
    "price_raw": "182.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d",
+   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJnmhnd%2FT7jKZdH9v1uY9iN5UXBNbsU%2FGbvIg7ZBlZ6Xthza1X4OiKjcgw8KyqjGyaHl0RAsFbtkRV7LLjc7lQLCL2vX9JT9TCoPZ1PsIxW5Jd5UglKQbd%2Fmy731bxO2fBl6Q7CSBoLLCMFpBUaP2tZOZl36OewHQ5mPYj3u%2FQp%2BPLqTBruPueH7xqbXL0avDtlJI1eKrwvQfRSAJYnThvLxO8%2BwqHpmPtvZi0VZihgw5HVbA0ce8L4ToHfrJ3VboyitQiQzg25rEfFUqi7MrTI",
    "posted_at": "2026-12-19T15:18:42+00:00"
   },
   {
@@ -723,7 +791,7 @@
    "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
    "price_raw": "26.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokeIZxkoj1dTjNatbt1UbsIajPsKvECzZj2uD%2FXyn3BYLfascmfz4hTEoA2RB9KKygtvHiIZwtma8pt9aRBbYzXUIrhAFkPjbrz3E1Z9FHDZUUwphqnvJxkGUPA%2FVShQ4425obfjI0KyQChL9p0qOSMp",
+   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokcRMm4P4QEQ4n%2BYC%2B9MQuKASZoJd7ygr%2F5RHPsjV0r%2Fm%2BvVrBfDEHIM8LNkoUbAfCr82FBNsb0PneaZb5c%2BUIDLfvNxwvrYIMZ0KdWXyv46Ey0oW9%2BVcjD8DNjpVHyibkZmkJEuOmbP8sAUGeKe5OR2",
    "posted_at": "2026-12-19T13:24:16+00:00"
   },
   {
@@ -819,7 +887,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1613,
-  "models_with_reference": 69
+  "listings_seen": 1606,
+  "models_with_reference": 66
  }
 }
