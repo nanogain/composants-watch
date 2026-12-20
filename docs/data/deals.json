@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T12:38:00Z",
+ "generated_at": "2026-12-20T13:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 329,
-   "last_ok": "2026-12-20T12:38:00.618892+00:00"
+   "items": 330,
+   "last_ok": "2026-12-20T13:08:00.672869+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 358,
-   "last_ok": "2026-12-20T12:38:00.618892+00:00"
+   "items": 361,
+   "last_ok": "2026-12-20T13:08:00.672869+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-20T12:38:00.618892+00:00"
+   "items": 80,
+   "last_ok": "2026-12-20T13:08:00.672869+00:00"
   }
  },
  "watchlist": [
@@ -41,23 +41,6 @@
  ],
  "opportunities": [
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 28.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 28.99,
-   "median_eur": 95.64,
-   "discount_pct": 69.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
    "model": "MON:27-QHD-240Hz",
    "category": "MON",
@@ -65,7 +48,7 @@
    "price_eur": 129.95,
    "shipping_eur": null,
    "effective_eur": 129.95,
-   "median_eur": 299.94,
+   "median_eur": 299.98,
    "discount_pct": 56.7,
    "target_hit": false,
    "suspect": false,
@@ -90,6 +73,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117",
    "posted_at": "2026-12-13T15:34:18+00:00"
+  },
+  {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 40.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 40.99,
+   "median_eur": 87.99,
+   "discount_pct": 53.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
    "title": "boitier alimentation PC  EDEN 500W",
@@ -160,23 +160,6 @@
    "posted_at": "2026-12-16T09:30:18+00:00"
   },
   {
-   "title": "Disque SSD Interne Kingston A400 240 Go - 2,5\" SATA III - SA400S37/240G",
-   "model": "SSD:SATA-240Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 15.08,
-   "shipping_eur": 4.0,
-   "effective_eur": 19.08,
-   "median_eur": 28.77,
-   "discount_pct": 33.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · lslou51 (100,0 %, 83 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840235729296?_skw=ssd&hash=itemc3a1f3c190:g:8KkAAeSwH1FrJ1JY",
-   "posted_at": "2026-12-20T04:03:20+00:00"
-  },
-  {
    "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIE",
    "model": "RAM:DDR4-16Go-3200",
    "category": "RAM",
@@ -211,6 +194,23 @@
    "posted_at": "2026-12-01T16:50:29+00:00"
   },
   {
+   "title": "Disque SSD Interne Kingston A400 240 Go - 2,5\" SATA III - SA400S37/240G",
+   "model": "SSD:SATA-240Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 15.08,
+   "shipping_eur": 4.0,
+   "effective_eur": 19.08,
+   "median_eur": 28.53,
+   "discount_pct": 33.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · lslou51 (100,0 %, 83 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840235729296?_skw=ssd&hash=itemc3a1f3c190:g:8KkAAeSwH1FrJ1JY",
+   "posted_at": "2026-12-20T04:03:20+00:00"
+  },
+  {
    "title": "Asus B150M-C Intel B150 Carte Mère LGA Socle 1151 DDR4 Matx Skylake Kaby Lake",
    "model": "MB:B150",
    "category": "MB",
@@ -239,7 +239,7 @@
    "discount_pct": 31.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 166 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 224 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -343,7 +343,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 140 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJkfUA2Ark1PdTM3fUtu02bSg6JBGjY1zUCHCadtQveADs8st1B5RRvj1HvabZxzz2lOms5Ok4yfCXNV%2Bce9bCDRxjUxjEeEeBRs8h823vTgmgmhFyR1NIUOsOJmmEDp0oZLlVSAhYAU%2F6EcFtlmbToIk34ig3uLATV9w5OYmAu3miuUwhQYTy%2FGfIJIn1CFgEMZKKLPRwcHZgMOtPsPCo%2F6ae13tnUEDF6exbXv9x%2B6IjO7sfLJpvZzMww7PB7Dhjy1wvRbK6ij4Ynt8wZCiQV",
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
@@ -362,23 +362,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/147692404152?_skw=ssd&hash=item2263273db8:g:4wEAAeSwMiJrAqqc",
    "posted_at": "2026-11-22T08:48:29+00:00"
-  },
-  {
-   "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
-   "model": "MB:B550",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 65.0,
-   "shipping_eur": 6.5,
-   "effective_eur": 71.5,
-   "median_eur": 87.44,
-   "discount_pct": 18.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
-   "posted_at": "2026-11-20T13:57:09+00:00"
   },
   {
    "title": "Écran PC gaming 23,8\" Acer Nitro XF240Y S3 - FHD (1920 x 1080), Dalle VA, 180 Hz, 1 ms, AMD FreeSync, HDR10",
@@ -496,7 +479,7 @@
    "suspect": false,
    "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZ5W5V7Ibj6rQFEeIjOjUbb%2BJF8%2Bjo35PQN7FK%2Bwrijq%2B8EeGlU%2FReoXIBdxN%2BZaTPlPJVdN0hPXrM2ZWdfW6JZOT0u5HhR9QyHq4kIH%2B%2FErrZI0wqNwXlkHfOJ0qY6H8zgc6mFGD886qjfoC5WGG10",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtanKWUQUkrICMFuq45ndLCPL1Xf3DV%2BBsSVITVHC52ofua8FCahw171GYDEwwse19L8ESZEzNyrqk6mHz1fWK0%2F6kemzwf5349k2tmU%2BH8bKUDdqsQePTxllf%2BNr8OahBdrb5hqvIRdVOiW8gq%2BA4al",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -519,11 +502,46 @@
  ],
  "unclassified": [
   {
+   "title": "EPSON Imprimante jet d'encre multifonctions WorkForce WF-2930DWF",
+   "price_raw": "59,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/epson-imprimante-jet-dencre-multifonctions-workforce-wf-2930dwf-3489963?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=epson-imprimante-jet-dencre-multifonctions-workforce-wf-2930dwf-3489963",
+   "posted_at": "2026-12-20T13:04:19+00:00"
+  },
+  {
+   "title": "Processeur Intel Xeon Silver 4110 SR3GH 2.10GHz 8 Coeurs LGA3647 Serveur CPU",
+   "price_raw": "30.86 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/940182427824?_skw=processeur&hash=itemdae73d58b0:g:3tkAAeSwDetrJ87G",
+   "posted_at": "2026-12-20T12:50:44+00:00"
+  },
+  {
+   "title": "AMD Athlon II X2 250 3.00GHz Socket AM3 – Processeur CPU / Processor",
+   "price_raw": "16.04 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/900184179302?_skw=processeur&hash=itemd197288266:g:vTEAAeSwoAprJ9BO",
+   "posted_at": "2026-12-20T12:57:26+00:00"
+  },
+  {
+   "title": "Processeur Intel Pentium Dual-Core E5500 / Intel Pentium Dual-Core E5500 Process",
+   "price_raw": "4.38 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/900184171438?_skw=processeur&hash=itemd1972863ae:g:JzkAAeSwyoprJ87c",
+   "posted_at": "2026-12-20T12:52:28+00:00"
+  },
+  {
    "title": "Samsung T7 SSD Externe Portable 2 To USB C 3.2 Gen 2 1050 Mo/s Gris Titane PC",
    "price_raw": "403.92 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960333029230?_skw=ssd&hash=itemdf984f1f6e:g:BzUAAeSwyoprJ4yU",
    "posted_at": "2026-12-20T11:56:44+00:00"
+  },
+  {
+   "title": "Alimentation PC Linkworld LPW12-35E 550W ATX Bloc Secteur Ordinateur Desktop PSU",
+   "price_raw": "22.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/128047146514?_skw=alimentation+pc&hash=item1dd0346612:g:LPUAAeSwNuRqjrWz",
+   "posted_at": "2026-08-27T09:37:54+00:00"
   },
   {
    "title": "GIGABYTE GeForce GTX 1060 Windforce 2X OC GV-N1060WF2OC-6GD Carte graphique Noir",
@@ -538,20 +556,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/acemagic-ax18-pro-amd-ryzen-5-7430u-185-laptop-16gb-de-ram-512gb-ssd-3489894?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=acemagic-ax18-pro-amd-ryzen-5-7430u-185-laptop-16gb-de-ram-512gb-ssd-3489894",
    "posted_at": "2026-12-20T10:29:21+00:00"
-  },
-  {
-   "title": "SK hynix 16 Go DDR4 SO-DIMM PC4-3200AA 1Rx8 HMAA2GS6AJR8N-XN Testé Ok",
-   "price_raw": "63.10 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880222356569?_skw=ddr4&hash=itemccf1574459:g:iw4AAeSw3ohrJ6p2",
-   "posted_at": "2026-12-20T10:19:56+00:00"
-  },
-  {
-   "title": "SK hynix 16 Go DDR4 SO-DIMM PC4-3200AA 1Rx8 HMAA2GS6AJR8N-XN Testé Ok",
-   "price_raw": "63.10 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880222358383?_skw=ddr4&hash=itemccf1574b6f:g:oV8AAeSw2QZrJ6wx",
-   "posted_at": "2026-12-20T10:22:06+00:00"
   },
   {
    "title": "PC Portable 13\" Apple MacBook Neo Apple A18 Pro - 8Go Apple GPU SSD 512Go Jaune, Rose (via remise au panier)",
@@ -596,6 +600,13 @@
    "posted_at": "2026-12-20T04:14:05+00:00"
   },
   {
+   "title": "SuperMicro X9SRI-F Serveur Kit Paquet Carte Mère À 256 GB RAM X79 LGA2011 Ipmi",
+   "price_raw": "55.49 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960239523112?_skw=carte+m%C3%A8re&hash=itemdf92bc5528:g:rBUAAeSwPTdqdmAU",
+   "posted_at": "2026-11-24T22:19:33+00:00"
+  },
+  {
    "title": "Sélection de souris Logitech en promotion -Ex : Logitech Souris M705 Marathon sans fil Anthracite",
    "price_raw": "22,19€",
    "source": "dealabs",
@@ -608,13 +619,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/237260616786?_skw=carte+m%C3%A8re&hash=item373dd5b452:g:GcIAAOSwDwZjKf~G",
    "posted_at": "2026-12-19T23:02:14+00:00"
-  },
-  {
-   "title": "Disque SSD mSATA 32Go Samsung MZMPC032HBCD-000H1 HP 680404-001 SATA 6Gbps PC",
-   "price_raw": "12.83 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840234954075?_skw=ssd&hash=itemc3a1e7ed5b:g:XeAAAeSwmyZrJt0U",
-   "posted_at": "2026-12-19T19:45:05+00:00"
   },
   {
    "title": "Tablette Pack Android Redmi Pad 2 4 Go 256 Go Wi-Fi Gris + Etui",
@@ -659,25 +663,11 @@
    "posted_at": "2026-12-19T14:16:11+00:00"
   },
   {
-   "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
-   "price_raw": "26.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokdsd9nLk6traIs2hYpvM7iIpN05f3QMRu%2F%2BCRZ%2Fmtrdy70BCNI%2B%2FlS1FiZIxoPD%2FAhCekrk6FZBdFohvbs1TuSbtaD2HCRImUVs22vsJa1bZBjU%2FW6ZMyZ4VdVyJ97fyXVPhvOP94C54L%2BjsG%2FANce%2B",
-   "posted_at": "2026-12-19T13:24:16+00:00"
-  },
-  {
    "title": "🇫🇷 Processeur Intel Core i7 | i7-6700 | 3,40 GHz | LGA 1151 | Socket H4",
    "price_raw": "35.00 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/801060715798?_skw=processeur&hash=itemba82f07d16:g:lc4AAeSwhl9rJn--",
    "posted_at": "2026-12-19T13:05:44+00:00"
-  },
-  {
-   "title": "🇫🇷 Lot 5 processeurs Intel Core i3 | i3-6100 | 3,70 GHz | LGA 1151 | Socket H4",
-   "price_raw": "35.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060673566?_skw=processeur&hash=itemba82efd81e:g:gdoAAeSwV~1rJnom",
-   "posted_at": "2026-12-19T12:56:56+00:00"
   },
   {
    "title": "Filament Dryer Creality Official Space PI (vendeur tiers)",
@@ -858,19 +848,12 @@
    "title": " Cable alimentation carte graphique Mac Pro Mini 6 pin/6Pin connecteur",
    "price_raw": "6.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLG7wvUP3CHnK7JmKu2E5jfPdzcxLveDIvbvTN6ft%2BWwe98JbgLURJsy8Qh0FHrPLWMvfRlJ0fzgsQ%2F0wsvpboV0EXoR2JhqUWV6u%2Bmw4Jtpr8Ih9LczkDs17Q3ZH5X7DdYibcYPIo5ncAkdGjoHAxWPWp71jtPzAM99xzHboKFOCw%3D%3D",
+   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLEqiRY5%2Bicc6ex5jod7OG9O%2B4ltaH8bimJkjLgOEPjPcxDJkjO3lp9uCLV%2FtHI5SUwMzw7eihK4PnfxmDaXTpu2k6oSQMOvkZhV0Vo%2BqLkQHRIHbevUx%2FJdDkimUu%2FvyTxFLrWlxCdswv2aslTNJWxsH%2BuEm1Trbkto0Z6JsZqwfQ%3D%3D",
    "posted_at": "2014-04-29T17:00:58+00:00"
-  },
-  {
-   "title": "PC Portable 16\" Gigabyte Gaming A16 - Intel Ultra 9 185H, RTX 5070, RAM 16 Go DDR5, SSD 1 To, 165Hz QHD, Windows 11",
-   "price_raw": "1 487,95€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/gigabyte-gaming-a16-16-165hz-qhd-rtx-5070-intel-ultra-9-185h-3488432?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-graphiques&utm_content=gigabyte-gaming-a16-16-165hz-qhd-rtx-5070-intel-ultra-9-185h-3488432",
-   "posted_at": "2026-12-18T00:18:02+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1598,
-  "models_with_reference": 70
+  "listings_seen": 1606,
+  "models_with_reference": 74
  }
 }
