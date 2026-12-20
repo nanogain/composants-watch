@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T15:38:00Z",
+ "generated_at": "2026-12-20T16:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 329,
-   "last_ok": "2026-12-20T15:38:00.687340+00:00"
+   "last_ok": "2026-12-20T16:08:00.687528+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 352,
-   "last_ok": "2026-12-20T15:38:00.687340+00:00"
+   "items": 355,
+   "last_ok": "2026-12-20T16:08:00.687528+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 76,
-   "last_ok": "2026-12-20T15:38:00.687340+00:00"
+   "items": 72,
+   "last_ok": "2026-12-20T16:08:00.687528+00:00"
   }
  },
  "watchlist": [
@@ -41,23 +41,6 @@
  ],
  "opportunities": [
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 28.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 28.99,
-   "median_eur": 87.99,
-   "discount_pct": 67.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
    "model": "MON:27-QHD-240Hz",
    "category": "MON",
@@ -73,6 +56,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-acer-nitro-vg272u-w2-27-qhd-ips-240-hz-05-ms-3486455?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-pc-acer-nitro-vg272u-w2-27-qhd-ips-240-hz-05-ms-3486455",
    "posted_at": "2026-12-15T11:19:58+00:00"
+  },
+  {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 40.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 40.99,
+   "median_eur": 87.99,
+   "discount_pct": 53.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
    "title": "boitier alimentation PC  EDEN 500W",
@@ -192,6 +192,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
+  },
+  {
+   "title": "Carte mère Gigabyte B760M H DDR4 LGA1700 mATX PCIe 4.0 2xM.2 12/13/14 GARANTIE",
+   "model": "MB:B760",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 63.9,
+   "shipping_eur": 0.0,
+   "effective_eur": 63.9,
+   "median_eur": 93.45,
+   "discount_pct": 31.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · estacomonuevo (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/237259329299?_skw=carte+m%C3%A8re&hash=item373dc20f13:g:91EAAeSwWm1rJln3",
+   "posted_at": "2026-12-19T10:18:29+00:00"
   },
   {
    "title": "Alimentation PC Tacens Anima APB750 - 750W, ATX 3.1, 80 PLUS Bronze, non modulaire",
@@ -398,6 +415,23 @@
    "posted_at": "2026-12-07T20:08:30+00:00"
   },
   {
+   "title": "MSI MPG Z390 Gaming Plus",
+   "model": "MB:Z390",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 129.0,
+   "shipping_eur": 5.0,
+   "effective_eur": 134.0,
+   "median_eur": 159.9,
+   "discount_pct": 16.2,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · celercards (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960333637092?_skw=carte+m%C3%A8re&hash=itemdf985865e4:g:eg8AAeSwiCFrJ~j1",
+   "posted_at": "2026-12-20T15:54:30+00:00"
+  },
+  {
    "title": "Gigabyte B360M AORUS PRO",
    "model": "MB:B360",
    "category": "MB",
@@ -428,7 +462,7 @@
    "suspect": false,
    "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtab0G5UmsSbr%2FJuH9p%2FJakY7Vq1YLvj%2BaOIL%2BiiXgBHLQmngNNGHC27ukPYVJOvGY0abonUr4r1cR6ncQDd8IWIeKwa0zpLo6Gu42h1CbnezetMahiCRNpG9OLkiF%2BbxwVNSVOSeKBXdNcsW9a%2BslBd",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZ3AOYVldLm1Er7%2B38%2FvJ0ykXfawlt7seCC6vJOLsMEau6kDrUHH3LnEz%2Bzy%2B7wNPnYje3XqZjOu0gmwi2UYRAbta33D0QJo5KYLp05cT4xL3zo2s8vgUIU0wsaSxiZgH05aiiAWuyjNk3YmwaLpUjz",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -450,6 +484,13 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "MacBook Pro 14\" Apple M6 - RAM 16 Go, SSD 1 To, Noir sidéral (2026)",
+   "price_raw": "2 039€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/apple-macbook-pro-14-puce-m6-ram-16-go-ssd-1to-cpu-12-coeurs-gpu-12-coeurs-noir-sideral-2026-3490058?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=apple-macbook-pro-14-puce-m6-ram-16-go-ssd-1to-cpu-12-coeurs-gpu-12-coeurs-noir-sideral-2026-3490058",
+   "posted_at": "2026-12-20T15:59:10+00:00"
+  },
   {
    "title": "Carte mère Gigabyte TRX50 AERO D (sTR5, E-ATX, DDR5 ECC)",
    "price_raw": "399€",
@@ -486,13 +527,6 @@
    "posted_at": "2026-12-20T13:25:37+00:00"
   },
   {
-   "title": "EPSON Imprimante jet d'encre multifonctions WorkForce WF-2930DWF",
-   "price_raw": "59,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/epson-imprimante-jet-dencre-multifonctions-workforce-wf-2930dwf-3489963?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=epson-imprimante-jet-dencre-multifonctions-workforce-wf-2930dwf-3489963",
-   "posted_at": "2026-12-20T13:04:19+00:00"
-  },
-  {
    "title": "Processeur Intel Xeon Silver 4110 SR3GH 2.10GHz 8 Coeurs LGA3647 Serveur CPU",
    "price_raw": "30.86 EUR",
    "source": "ebay",
@@ -505,6 +539,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/900184179302?_skw=processeur&hash=itemd197288266:g:vTEAAeSwoAprJ9BO",
    "posted_at": "2026-12-20T12:57:26+00:00"
+  },
+  {
+   "title": "Samsung T7 SSD Externe Portable 2 To USB C 3.2 Gen 2 1050 Mo/s Gris Titane PC",
+   "price_raw": "403.92 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960333029230?_skw=ssd&hash=itemdf984f1f6e:g:BzUAAeSwyoprJ4yU",
+   "posted_at": "2026-12-20T11:56:44+00:00"
   },
   {
    "title": "Alimentation PC Linkworld LPW12-35E 550W ATX Bloc Secteur Ordinateur Desktop PSU",
@@ -622,7 +663,7 @@
    "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
    "price_raw": "26.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokdgKakrd4OUqXpQq%2Frr1x3SdCwR4Ik6CqmU7NJZv01mCndua28RKSvbRM15aFc4yWbi6z5hMJqmgE%2BchtO4DNBYkZmiqtokQqNi%2F34Bo%2F%2BPOD9fi5oEdyB4c73k3GzbD08IlIlDleqEbpNEjmRVopPr",
+   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokdTD6fVgUKHFm%2BFLfjxnjl9sI7OsqjnxylpFUMEvXiuluNAgM0P9aF3eARDpyhqkabNLWb35j8IDmCYzeOEgzdOqR0MTCqNmujmmtwi%2FWTWZm03u6gxXJpnZsProujjz3O%2BHyzhp9p0IvPOUwtdTKf1",
    "posted_at": "2026-12-19T13:24:16+00:00"
   },
   {
@@ -792,17 +833,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/csl-sprint-5538-rx9060-3488474?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=csl-sprint-5538-rx9060-3488474",
    "posted_at": "2026-12-18T05:20:34+00:00"
-  },
-  {
-   "title": "Tapis de Souris Logitech G G240 - Noir",
-   "price_raw": "5,70€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tapis-de-souris-logitech-g-g240-3488535?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tapis-de-souris-logitech-g-g240-3488535",
-   "posted_at": "2026-12-18T07:14:01+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1602,
-  "models_with_reference": 70
+  "listings_seen": 1603,
+  "models_with_reference": 71
  }
 }
