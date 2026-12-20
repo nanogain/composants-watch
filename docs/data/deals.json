@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T22:08:00Z",
+ "generated_at": "2026-12-20T22:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 331,
-   "last_ok": "2026-12-20T22:08:00.677829+00:00"
+   "last_ok": "2026-12-20T22:38:00.674528+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 355,
-   "last_ok": "2026-12-20T22:08:00.677829+00:00"
+   "items": 352,
+   "last_ok": "2026-12-20T22:38:00.674528+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 77,
-   "last_ok": "2026-12-20T22:08:00.677829+00:00"
+   "items": 2,
+   "last_ok": "2026-12-20T22:38:00.674528+00:00"
   }
  },
  "watchlist": [
@@ -41,23 +41,6 @@
  ],
  "opportunities": [
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 28.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 28.99,
-   "median_eur": 87.99,
-   "discount_pct": 67.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
    "model": "MON:27-QHD-240Hz",
    "category": "MON",
@@ -73,6 +56,40 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-acer-nitro-vg272u-w2-27-qhd-ips-240-hz-05-ms-3486455?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-pc-acer-nitro-vg272u-w2-27-qhd-ips-240-hz-05-ms-3486455",
    "posted_at": "2026-12-15T11:19:58+00:00"
+  },
+  {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 40.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 40.99,
+   "median_eur": 87.99,
+   "discount_pct": 53.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 43.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 43.99,
+   "median_eur": 87.99,
+   "discount_pct": 50.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "boitier alimentation PC  EDEN 500W",
@@ -205,7 +222,7 @@
    "discount_pct": 31.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 166 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -277,23 +294,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-samsung-s33gf-24-i-full-hd-i-v-i-100-hz-i-5-ms-i-plat-i-noir-3486385?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-samsung-s33gf-24-i-full-hd-i-v-i-100-hz-i-5-ms-i-plat-i-noir-3486385",
    "posted_at": "2026-12-15T10:05:03+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 64.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 64.99,
-   "median_eur": 87.99,
-   "discount_pct": 26.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
   },
   {
    "title": "Carte Graphique PNY GeForce RTX 5060 Ti Dual Fan 8GB GDDR7 Reflex 2 RTX AI DLSS4",
@@ -392,7 +392,7 @@
    "discount_pct": 17.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · riss-mire (100,0 %, 59 avis)",
+   "merchant": "eBay · riss-mire (100,0 %, 60 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168911816408?_skw=ssd&hash=item2753edc6d8:g:5y8AAeSwzXNrFxH9",
    "posted_at": "2026-12-07T20:08:30+00:00"
@@ -445,7 +445,7 @@
    "suspect": false,
    "merchant": "eBay · svee-gmbh (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287798132823?_skw=carte+m%C3%A8re&hash=item43021b0057:g:nCgAAeSwTlNrDBdV&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKg%2BYiW%2B61vAzP5SBIxgQQNU8qBkjl5ETeVcjcBRgxQQIAuiwRAKiZVjZJEMGvA2an2rEgmLQqVD3trFg55sYO89NsHuas5jTRtiXx0kA8c7qMyNJtNhlSCwXMj%2FMxo9%2BrFOkB8nGZn8eFnJ%2BT%2BKTfI6EhUjk6HSG7pq7KTvi4zixo%2BYCZbHODVPCUtlXVvCyNKGR0QZLnUubnbB8vk1HPls%2Ba16Dy01hOPWAOHAp5LQLS0tnNwCxXM4Kc0bDSd10prIPkVr6ytbJxeirzVrLtBx4lwYwZ1kYZXSw0TiOMmnQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287798132823?_skw=carte+m%C3%A8re&hash=item43021b0057:g:nCgAAeSwTlNrDBdV&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKg%2BYiW%2B61vAzP5SBIxgQQNU8qBkjl5ETeVcjcBRgxQQIAuiwRAKiZVjZJEMGvA2an2rEgmLQqVD3trFg55sYO89NsHuas5jTRtiXx0kA8c7qMyNJtNhlSCwXMj%2FMxo9%2BqDbrbEyQRj5L7SarNIVTCVtlCyf%2FVLnBM%2FGaTIvhV1tgf2lZOSVa11I5S9peJzHT3WjnIvy%2FLtsaukNmL2cnwdfo9FEZy%2Bp4A%2F8CCDvWGVowwTJ5EVknjlKkCtZPCEwnbHFhxMsFod%2BoxOJij5chbXfERH0Rh47v0ixvJ3HSvYFw%3D%3D",
    "posted_at": "2026-12-14T13:21:36+00:00"
   },
   {
@@ -477,9 +477,9 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 365 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQta24XDmU0wb%2FQkRxhJiyc4I%2Br3sALINZm07EdM7Ek%2Fy%2BIbVHHoEubkCkOs2dZhhZCuiVXl1UzROfBc2hFNj65hefq4mU9uyXStuqWm0644szEwBVxEBKiyiUJFYMwsCEKNA4Nw%2BuamHENx01HSoa00I",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZFpFynvaRe1k8fIhBz3TO6xe2qe2OQJ8qr9igA%2BOHhOFhYLd1X5L7GeP%2BFkaLgkUAgrLEHISr09t46OI1LqcuLsdIiH2KkwVKKqGjgc4lbRV6dkBB0UsMUsG7pdHcWHRNwCiAaTr7TbiyAO38%2FyNjN",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -502,6 +502,13 @@
  ],
  "unclassified": [
   {
+   "title": "PC portable 16\" Gigabyte A16 3THK3FR893SH - Ryzen 7, NVIDIA GeForce RTX 5050, 16 Go RAM, SSD 512 Go, 165 Hz (vendeur tiers)",
+   "price_raw": "1 099,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-gamer-gigabyte-gaming-a16-3thk3fr893sh-16-3490255?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-gamer-gigabyte-gaming-a16-3thk3fr893sh-16-3490255",
+   "posted_at": "2026-12-20T22:22:36+00:00"
+  },
+  {
    "title": "Mini PC Geekom A5 Pro 2026 Edition - AMD Ryzen 5 7530U, 6 cœurs, 12 threads, 4,5 GHz",
    "price_raw": "489€",
    "source": "dealabs",
@@ -521,13 +528,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/820506309863?_skw=carte+m%C3%A8re&hash=itembf09fcb4e7:g:BJAAAeSwG6VrKEwR",
    "posted_at": "2026-12-20T21:43:42+00:00"
-  },
-  {
-   "title": "Glorious Aura V2 Capuchons Touches Pudding PBT Doubleshot QWERTY US",
-   "price_raw": "66.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860250558337?_skw=clavier&hash=itemc84aedcf81:g:HqUAAeSw8TFrKE-e",
-   "posted_at": "2026-12-20T22:00:27+00:00"
   },
   {
    "title": "Ecran PC 34\" Xiaomi Curved Gaming Monitor G34WQi 2026 (Vendeur tiers)",
@@ -600,11 +600,11 @@
    "posted_at": "2026-12-20T19:00:48+00:00"
   },
   {
-   "title": "SK hynix 8Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx16 RAM PC Portable",
-   "price_raw": "32.84 EUR",
+   "title": "Miuzei Boîtier Raspberry Pi 4B avec Ventilateur, Alimentation et Dissipateurs",
+   "price_raw": "33.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860250246832?_skw=ddr4&hash=itemc84ae90eb0:g:ni0AAeSwkjlrDeWF",
-   "posted_at": "2026-12-20T18:37:36+00:00"
+   "url": "https://www.ebay.fr/itm/820505864795?_skw=boitier+pc&hash=itembf09f5ea5b:g:0nYAAeSwDaBrKCKX",
+   "posted_at": "2026-12-20T18:47:04+00:00"
   },
   {
    "title": "Intel Processeur CPU Core i3-530 SLBLR 2,93 GHz 4 Mo L3 Socket LGA 1156",
@@ -694,7 +694,7 @@
    "title": "Samsung T7 SSD Externe Portable 2 To USB C 3.2 Gen 2 1050 Mo/s Gris Titane PC",
    "price_raw": "403.92 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960333029230?_skw=ssd&hash=itemdf984f1f6e:g:BzUAAeSwyoprJ4yU",
+   "url": "https://www.ebay.fr/itm/960333029230?_skw=ssd&hash=itemdf984f1f6e:g:BzUAAeSwyoprJ4yU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKYgL%2BHVD%2BQeKSmalnPUFi%2BnzT%2FgKvMwv%2FzqziAbOlyDYbduu7sed3R6wKoszyJZHxhfQWKavuJU6SmR%2B1dyfwc%2FqqSWjgNgxdiGYdndcnxR1JXPyxqqr3mBfl7Fec8eAeFu6eRBQ8XCW7d0dK9sNg3XUHrzs8eRPk5VSI0qVdfzIxzaclAG4cfOXAk%2FKQ2%2FfigiXYdw9Uy1pyZV%2BxLvB0g5r%2BN9OY6g11TzoIiLTagaOAHUM2u8FIokdHmFboOrdS8aDQEnzm%2FtW7YVf8mEWb3",
    "posted_at": "2026-12-20T11:56:44+00:00"
   },
   {
@@ -792,7 +792,7 @@
    "title": "SK hynix Lot 2 RAM DDR5 SO-DIMM 16 Go (2x8 Go) DDR5-5600B SDRAM HMCG66AGBSA092N",
    "price_raw": "182.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJnmhnd%2FT7jKZdH9v1uY9iN5UXBNbsU%2FGbvIg7ZBlZ6Xthza1X4OiKjcgw8KyqjGyaHl0RAsFbtkRV7LLjc7lQLCL2vX9JT9TCoPZ1PsIxW5Jd5UglKQbd%2Fmy731bxO2fDwP%2BxLIUVmGZjgRT3e%2BOPBsVHUzOnA2GRewBkO0rJgU17EcJHREFPiPkx1DlNoNkLSbqtMv2t0%2BdsXugio9zqWI%2FCx5fAO8R5CPuWk%2FTqEOCEwa2Z0qdwfTsx527wDGnUaxUCn1pEsVm7Z93fou51i",
+   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJnmhnd%2FT7jKZdH9v1uY9iN5UXBNbsU%2FGbvIg7ZBlZ6Xthza1X4OiKjcgw8KyqjGyaHl0RAsFbtkRV7LLjc7lQLCL2vX9JT9TCoPZ1PsIxW5Jd5UglKQbd%2Fmy731bxO2fAhYWMcD74Tb9soh3JlkKU3euLg%2BCznNY4kZ%2BvxHpM5GqQejNqQUdPY1Ya7%2FxpFe9QjHWf3%2FilkHLczldCsxbm98fKB9veKPN8Q%2BouiUpLqnPyfNA2aH0bvimq8fMnABsxbCGoVG2QJ9RqWEtCvOZ80",
    "posted_at": "2026-12-19T15:18:42+00:00"
   },
   {
@@ -806,7 +806,7 @@
    "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
    "price_raw": "26.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokddqPuZHY3iyFCEKFmTANREiwxSKwOS1aafJcuYTktYe4kBnKe2AnqI4p5kU%2BJFBWcnYHkJAE8C%2BsKK3j26NenkoqgCO1TpwKdtQXcslIDEGEgwgk%2FxV9DC7Bp%2F3JMxpEQ1UHhgeQoZdQpkKfhtublw",
+   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokddPsF9a9b69Jca83jomh%2FBwi1RQMqneRccQmRhDrWRMUug56waFyKVOO5vREBYsgfz399X%2Fec7KidhpRehuLFY%2B09x%2BDXlWFY1%2FBWxBE4tqRWW2b%2BFSfHK7RFouap%2FqNcNN4nriwzgBHWfwwH7ZVPX",
    "posted_at": "2026-12-19T13:24:16+00:00"
   },
   {
@@ -853,7 +853,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1608,
+  "listings_seen": 1609,
   "models_with_reference": 65
  }
 }
