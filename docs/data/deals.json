@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T06:08:00Z",
+ "generated_at": "2026-12-20T06:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 327,
-   "last_ok": "2026-12-20T06:08:00.650835+00:00"
+   "last_ok": "2026-12-20T06:38:00.685607+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 361,
-   "last_ok": "2026-12-20T06:08:00.650835+00:00"
+   "items": 359,
+   "last_ok": "2026-12-20T06:38:00.685607+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-20T06:08:00.650835+00:00"
+   "items": 80,
+   "last_ok": "2026-12-20T06:38:00.685607+00:00"
   }
  },
  "watchlist": [
@@ -86,7 +86,7 @@
    "discount_pct": 42.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 004 avis)",
+   "merchant": "eBay · fanfan67370 (100,0 %, 1 003 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
    "posted_at": "2026-09-26T13:49:06+00:00"
@@ -99,8 +99,8 @@
    "price_eur": 18.68,
    "shipping_eur": 0.0,
    "effective_eur": 18.68,
-   "median_eur": 29.08,
-   "discount_pct": 35.8,
+   "median_eur": 29.48,
+   "discount_pct": 36.6,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · rajasud22 (pro)",
@@ -222,7 +222,7 @@
    "discount_pct": 31.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 224 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 166 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -279,23 +279,6 @@
    "posted_at": "2026-12-15T10:05:03+00:00"
   },
   {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 69.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 69.99,
-   "median_eur": 95.64,
-   "discount_pct": 26.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-03T08:24:17+00:00"
-  },
-  {
    "title": "Ram 4Gb PC4-3200AA-SCO-11 DDR4 1.2V 3200MHz 1Rx16 Micron ",
    "model": "RAM:DDR4-4Go-3200",
    "category": "RAM",
@@ -337,31 +320,14 @@
    "price_eur": 26.7,
    "shipping_eur": 2.78,
    "effective_eur": 29.48,
-   "median_eur": 36.94,
-   "discount_pct": 20.2,
+   "median_eur": 36.91,
+   "discount_pct": 20.1,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 139 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
-  },
-  {
-   "title": "Crucial MX500 SATA SSD 2TB 2000GB 2.5 inches CT2000MX500SSD1",
-   "model": "SSD:SATA-2To",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 177.5,
-   "shipping_eur": 8.0,
-   "effective_eur": 185.5,
-   "median_eur": 227.1,
-   "discount_pct": 18.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · lemonadebee (100,0 %, 711 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147692404152?_skw=ssd&hash=item2263273db8:g:4wEAAeSwMiJrAqqc",
-   "posted_at": "2026-11-22T08:48:29+00:00"
   },
   {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
@@ -375,7 +341,7 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 635 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -396,6 +362,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-238-acer-nitro-xf240y-s3-fhd-1920-x-1080-dalle-va-180-hz-1-ms-amd-freesync-hdr10-3488556?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-pc-gaming-238-acer-nitro-xf240y-s3-fhd-1920-x-1080-dalle-va-180-hz-1-ms-amd-freesync-hdr10-3488556",
    "posted_at": "2026-12-18T07:44:58+00:00"
+  },
+  {
+   "title": "SK hynix PC601 256 Go SSD interne M.2 NVMe PCIe Gen3 x4 HFS256GD9TNG-L2B0B",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 2.78,
+   "effective_eur": 24.28,
+   "median_eur": 29.48,
+   "discount_pct": 17.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · riss-mire (100,0 %, 59 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168911816408?_skw=ssd&hash=item2753edc6d8:g:5y8AAeSwzXNrFxH9",
+   "posted_at": "2026-12-07T20:08:30+00:00"
   },
   {
    "title": "Carte mère Asus Tuf Gaming B850-E WiFi",
@@ -449,23 +432,6 @@
    "posted_at": "2026-12-16T20:58:38+00:00"
   },
   {
-   "title": "SK hynix PC601 256 Go SSD interne M.2 NVMe PCIe Gen3 x4 HFS256GD9TNG-L2B0B",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 21.5,
-   "shipping_eur": 2.78,
-   "effective_eur": 24.28,
-   "median_eur": 29.08,
-   "discount_pct": 16.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · riss-mire (100,0 %, 59 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168911816408?_skw=ssd&hash=item2753edc6d8:g:5y8AAeSwzXNrFxH9",
-   "posted_at": "2026-12-07T20:08:30+00:00"
-  },
-  {
    "title": "Gigabyte B360M AORUS PRO",
    "model": "MB:B360",
    "category": "MB",
@@ -496,7 +462,7 @@
    "suspect": false,
    "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtb4d0vGLa4Zp9FLGrMti03B1VTENi9eDDqJICrh80yG9xPmhigtXJw0JCupCBqFNhCw15VrsVZXcI%2F712mX4rIvGsqG5k442zebTAtj6dkN1FUKo8nKx1tIL5Wkk%2Bh%2FKe9tTKi13j0uEuNo9CrGFdRz",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtYsvyiwAHVOAOFibnWbr7LBs5aVqGHU2tDAznwlPv2oU71pDHeo9bJGXxYwOGQDhIcpD6g%2B6njbzugaMCYG0%2FuV8sEZbkBn0ar%2Bxz42zDY3gwD4HQJdjTMXoc%2FFvsLDnVOFrJw7o29EUbWd4Z689yiD",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -613,7 +579,7 @@
    "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
    "price_raw": "26.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokfaZ56XcFN6ZHPJ0uGBS2b6POVufWyGnnFl1BFlV1DUqmyPoPkPHTHN1cIcc48hUKhQ2LIio0X9hpVskpjCV%2FyvT9yg6%2F6xDHrL7EppGw7eMdv9CNygUJaoAMnrDxu9mTCEFCVMaugvsZgk5vpZoDdq",
+   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokeOOQHzPyOnWy2GtZidQb%2BifycBXbQupV%2F0oPm5cakPnwZRelhR4AG1M8vFndB1Fz0e4soH6GNpuov%2BO8RwJmlCqeBQxaAreFjgRnwBj8HMXkuS2qy0oKE%2BJEafVIZcD2i%2Ff%2Fcpu4LFmE4eXZksXUfB",
    "posted_at": "2026-12-19T13:24:16+00:00"
   },
   {
@@ -823,7 +789,7 @@
    "title": " Cable alimentation carte graphique Mac Pro Mini 6 pin/6Pin connecteur",
    "price_raw": "6.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLGjEpRTmNUCRrA5lRLMkAgGyxMij16ep%2F3rvLwUj7oq%2B2Bz44oE082CjY2wb%2Fxb8kwAVISaytEFc6eVnAhIliIqfG4%2F6S%2FYJ1MW6EJbVUNpHJ1%2FGEPAE4Rra1cmrD0VbptPTxr0i39clrvp2Q34ArEMSL1jO%2B%2F1hnIuBBHooaZMDg%3D%3D",
+   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLE%2FJJYD4YgNgLhPcugfsr%2BiYfNJGdGkuaVq2kRSGU4a%2FJWCuCKIJWc6g07Hb6pH4AQY0fBz1yrKtw86%2FidAOlC7y9pJsszZWLimVJyWw64GHB%2FB0A6VP0M%2FoFdHriK6B8lNk5fE%2FPQb%2FxHwOV%2FqoWGbOtpa5Qc5sn8OqnAIkByutQ%3D%3D",
    "posted_at": "2014-04-29T17:00:58+00:00"
   },
   {
@@ -851,7 +817,7 @@
    "title": "Processeur Intel Xeon E5450 SLANQ 3 GHz 4 cœurs 12 Mo L2 Socket LGA771",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWX3c9XPbFmtVC%2BP4nc3%2FlS2OrzyXKDjFxwdYbvgFmTRNrSltwLONvzD8FC40%2F1wPHV3TsDD9G4SvOZ6XBTvcea9wdOHVOrNmSaUGNGlPvOmvdy5DqIWhLiX6zEYqOzfGHFqHEU3qVNEzixDShulrfs8",
+   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWUZ33k6oF0rgplMjf%2Bd5GgUrveTDCPH2TkmtwyU4JevzKRGbTQfqzTLM%2FR8pnG8BskV0JqEeKodX7HyEelg2A605ng%2BfBWHeHpdUXuG2UboDUj9BSzjB1OI60pDdkhJGWBBYGIgN86pKmBw3l4Nb4GQ",
    "posted_at": "2026-12-17T21:29:05+00:00"
   },
   {
