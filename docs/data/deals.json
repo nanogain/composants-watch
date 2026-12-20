@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T16:08:00Z",
+ "generated_at": "2026-12-20T16:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 329,
-   "last_ok": "2026-12-20T16:08:00.687528+00:00"
+   "last_ok": "2026-12-20T16:38:00.630027+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 355,
-   "last_ok": "2026-12-20T16:08:00.687528+00:00"
+   "items": 353,
+   "last_ok": "2026-12-20T16:38:00.630027+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 72,
-   "last_ok": "2026-12-20T16:08:00.687528+00:00"
+   "items": 0,
+   "last_ok": "2026-12-20T16:38:00.630027+00:00"
   }
  },
  "watchlist": [
@@ -58,21 +58,21 @@
    "posted_at": "2026-12-15T11:19:58+00:00"
   },
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
+   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
+   "model": "RAM:DDR4-8Go-3200",
+   "category": "RAM",
    "condition": "new",
-   "price_eur": 40.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 40.99,
-   "median_eur": 87.99,
-   "discount_pct": 53.4,
+   "price_eur": 57.9,
+   "shipping_eur": 4.99,
+   "effective_eur": 62.89,
+   "median_eur": 128.24,
+   "discount_pct": 51.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
+   "merchant": "eBay · kaixo_bakea (100,0 %, 97 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JdbCg%2B09sT2DtLNpcKDGo9kyZe3J387FtB7ppouc74thdTDb0L7zHk4Qjc7%2BlPIAp%2FGkgDvOQmsUqDCHnkYevJsg6usnVeq9DN4j4hBsYi0LMqk4JM9ki6IzSPgTD7VKQDYQG2GqkdwAIijkPZ5iwLl",
+   "posted_at": "2026-11-30T23:02:32+00:00"
   },
   {
    "title": "boitier alimentation PC  EDEN 500W",
@@ -86,7 +86,7 @@
    "discount_pct": 42.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 003 avis)",
+   "merchant": "eBay · fanfan67370 (100,0 %, 1 004 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
    "posted_at": "2026-09-26T13:49:06+00:00"
@@ -235,7 +235,7 @@
    "price_eur": 104.59,
    "shipping_eur": null,
    "effective_eur": 104.59,
-   "median_eur": 149.9,
+   "median_eur": 149.94,
    "discount_pct": 30.2,
    "target_hit": false,
    "suspect": false,
@@ -296,6 +296,23 @@
    "posted_at": "2026-12-16T10:11:13+00:00"
   },
   {
+   "title": "Ram 4Gb PC4-3200AA-SCO-11 DDR4 1.2V 3200MHz 1Rx16 Samsung ",
+   "model": "RAM:DDR4-4Go-3200",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 15.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 15.99,
+   "median_eur": 20.43,
+   "discount_pct": 21.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · ppiteso_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860238358601?_skw=ddr4&hash=itemc84a33a849:g:HbkAAeSwBWJrImK2",
+   "posted_at": "2026-12-16T10:07:34+00:00"
+  },
+  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -311,23 +328,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
-  },
-  {
-   "title": "Crucial MX500 SATA SSD 2TB 2000GB 2.5 inches CT2000MX500SSD1",
-   "model": "SSD:SATA-2To",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 177.5,
-   "shipping_eur": 8.0,
-   "effective_eur": 185.5,
-   "median_eur": 227.1,
-   "discount_pct": 18.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · lemonadebee (100,0 %, 711 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147692404152?_skw=ssd&hash=item2263273db8:g:4wEAAeSwMiJrAqqc",
-   "posted_at": "2026-11-22T08:48:29+00:00"
   },
   {
    "title": "Écran PC gaming 23,8\" Acer Nitro XF240Y S3 - FHD (1920 x 1080), Dalle VA, 180 Hz, 1 ms, AMD FreeSync, HDR10",
@@ -460,9 +460,9 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 365 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZ3AOYVldLm1Er7%2B38%2FvJ0ykXfawlt7seCC6vJOLsMEau6kDrUHH3LnEz%2Bzy%2B7wNPnYje3XqZjOu0gmwi2UYRAbta33D0QJo5KYLp05cT4xL3zo2s8vgUIU0wsaSxiZgH05aiiAWuyjNk3YmwaLpUjz",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZQBwQBjbdifdlkO5jIfppS4qo6Pln9k5yabr6aIS23R2TaL1n6IRZ95ykpj%2BxET1h2dWBNbvo58e%2FZO5%2FnUnKsT%2BhTSjz%2FgjfOBRHk%2F82nz5uhiKehh85MWhnnQcTS87oI6J81aOADa3FfgzAFWsin",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -497,6 +497,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-trx50-aero-d-str5-e-atx-ddr5-ecc-3490016?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=carte-mere-gigabyte-trx50-aero-d-str5-e-atx-ddr5-ecc-3490016",
    "posted_at": "2026-12-20T14:42:51+00:00"
+  },
+  {
+   "title": "Processeurs CPU AMD - Socket 939 à AM3+",
+   "price_raw": "21.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLc00nfuiQV%2BMCUiawZ21YB0ekfMo1m%2FByyiMUz4Spda80jDMuINWY6UeCzxgF9Tq1b2TaHG1zwci4%2BuSG0k6V0NLzgmmBn0iVQC%2FDUNtfYmKQ6R0I1z%2BLVEhh33XkmZsX4wFIoPHk%2FGsRTdWTykB%2F%2Bcxi2KwCtebtACWRk2HgaHfd9a3jDac90yV9pOsHe4YG09oy2kVJKH859%2FcEmiUfUY0mxUNTbCzK7XHT2J%2FTFEmiLdtHpnf1q26pLNR1ZmRKzzR67KuZG2NBoATM%2BrxTh",
+   "posted_at": "2026-07-12T11:52:14+00:00"
   },
   {
    "title": "PC Portable 13\" Apple MacBook Air - Puce M5, RAM 24 Go, SSD 1 To, Noir Minuit",
@@ -539,13 +546,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/900184179302?_skw=processeur&hash=itemd197288266:g:vTEAAeSwoAprJ9BO",
    "posted_at": "2026-12-20T12:57:26+00:00"
-  },
-  {
-   "title": "Samsung T7 SSD Externe Portable 2 To USB C 3.2 Gen 2 1050 Mo/s Gris Titane PC",
-   "price_raw": "403.92 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960333029230?_skw=ssd&hash=itemdf984f1f6e:g:BzUAAeSwyoprJ4yU",
-   "posted_at": "2026-12-20T11:56:44+00:00"
   },
   {
    "title": "Alimentation PC Linkworld LPW12-35E 550W ATX Bloc Secteur Ordinateur Desktop PSU",
@@ -663,7 +663,7 @@
    "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
    "price_raw": "26.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokdTD6fVgUKHFm%2BFLfjxnjl9sI7OsqjnxylpFUMEvXiuluNAgM0P9aF3eARDpyhqkabNLWb35j8IDmCYzeOEgzdOqR0MTCqNmujmmtwi%2FWTWZm03u6gxXJpnZsProujjz3O%2BHyzhp9p0IvPOUwtdTKf1",
+   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokdH2mZBA74rX%2Fx4VRqrUmr%2BfnnAlyIFmbSnGHryxHI5HJrO9ingnkyEHQ7S8RWnEdvwiXF%2BCiG7rt6S2wZNjmd6r9aM9s57NzQXedG3NSUiz8O2UR1cboqicO0M49WPeDk%2FXOZ2mQP6NkIFjX%2BqcrTH",
    "posted_at": "2026-12-19T13:24:16+00:00"
   },
   {
