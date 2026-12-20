@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T17:38:00Z",
+ "generated_at": "2026-12-20T18:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 329,
-   "last_ok": "2026-12-20T17:38:00.688997+00:00"
+   "last_ok": "2026-12-20T18:08:00.688617+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 357,
-   "last_ok": "2026-12-20T17:38:00.688997+00:00"
+   "last_ok": "2026-12-20T18:08:00.688617+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 4,
-   "last_ok": "2026-12-20T17:38:00.688997+00:00"
+   "items": 0,
+   "last_ok": "2026-12-20T18:08:00.688617+00:00"
   }
  },
  "watchlist": [
@@ -41,23 +41,6 @@
  ],
  "opportunities": [
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 28.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 28.99,
-   "median_eur": 87.99,
-   "discount_pct": 67.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
    "model": "MON:27-QHD-240Hz",
    "category": "MON",
@@ -73,6 +56,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-acer-nitro-vg272u-w2-27-qhd-ips-240-hz-05-ms-3486455?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-pc-acer-nitro-vg272u-w2-27-qhd-ips-240-hz-05-ms-3486455",
    "posted_at": "2026-12-15T11:19:58+00:00"
+  },
+  {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 40.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 40.99,
+   "median_eur": 87.99,
+   "discount_pct": 53.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIn68ThAybGsJmOWV1s%2FRdZz%2B2kH1wqnulL9EQV1Ha5QelTsNy4wAZrMCOf2fKb4C34%2B6enfwzT9PbzxCzYc3cRmrBpZsqJOAptIbqztLhT88FYXtSCerMWskvzcnYrNjj39A66uNj1yJk2x8CyUz6L69Zxzv0NM6KukjjqpitoZ6DFG1KmuYAygvZVfhGvKeseqJ8KpgFkUIcACiarsbxiy99xRm0Vpt8PNDnn581L%2F8GjnAl3L9%2B00SgM5V9t3eISfS0QnOEvZQzEw5GZ9Kea",
+   "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
    "title": "boitier alimentation PC  EDEN 500W",
@@ -109,7 +109,7 @@
    "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
-   "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-MIF",
+   "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-",
    "model": "RAM:DDR4-16Go-3200",
    "category": "RAM",
    "condition": "used",
@@ -205,7 +205,7 @@
    "discount_pct": 31.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 166 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 224 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -343,7 +343,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 140 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJkfUA2Ark1PdTM3fUtu02bSg6JBGjY1zUCHCadtQveADs8st1B5RRvj1HvabZxzz2lOms5Ok4yfCXNV%2Bce9bCDRxjUxjEeEeBRs8h823vTgmgmhFyR1NIUOsOJmmEDp0r7bmOSUCOLF1nik49%2BRSfYFlr7YTs8C%2FX7jfJ2bVhuRoqvp6EgzH5y%2FPZzl1TBhgxjU1%2B7fqECtX2aIStZXqkOSgIqB%2BYhDhzDpblcRTqc9UzGaJXvESa1puRD5xDF7V2vmabkTYGTTlzenmOLCteX",
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
@@ -496,7 +496,7 @@
    "suspect": false,
    "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtY4u%2Bs2KDr2kUf%2FJjpNPBdURvLIgYu%2FeRXeIecIQb0oznRJ3tLaLMVHlsGGMQNYmSitmGUObRMd50uv0%2BysnPaFbkUaAUeKppZSrRVd%2BNGIzwa5jWmholfLrBZHl6z29R8K0DIb8HJxu4QFV%2FXpxcns",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtYymLlesNad7erpTVxGgL0MwDJURlbEAiulv7QDW9ADGVvDq9wIFom%2FuxoGvcmozxVR3%2B1P3e9waEKTqv5wADKakPE1wX7HVOAbknoagPLIGTRscZHLdIFMTYIUULc5Gk5aUbAwyZxYBnBogcD2pJ8f",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -536,6 +536,41 @@
  ],
  "unclassified": [
   {
+   "title": "Intel Processeur CPU Core i3-530 SLBLR 2,93 GHz 4 Mo L3 Socket LGA 1156",
+   "price_raw": "7.96 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287808851552?_skw=processeur&hash=item4302be8e60:g:59oAAeSwUQ5rKBIP",
+   "posted_at": "2026-12-20T17:36:37+00:00"
+  },
+  {
+   "title": "Intel Processeur CPU Intel Celeron G540T Celeron SR05L 2,10 GHz",
+   "price_raw": "7.42 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287808855223?_skw=processeur&hash=item4302be9cb7:g:69IAAeSwUQ5rKBLO",
+   "posted_at": "2026-12-20T17:40:10+00:00"
+  },
+  {
+   "title": "Intel Processeur CPU Pentium G860 SR058 3,00 GHz Intel Pentium G860",
+   "price_raw": "6.76 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287808856111?_skw=processeur&hash=item4302bea02f:g:4iwAAeSwg-drKBMR",
+   "posted_at": "2026-12-20T17:41:09+00:00"
+  },
+  {
+   "title": "Dell Carte mère  Dell Pro Max 16 MC16255",
+   "price_raw": "618.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198881579186?_skw=carte+m%C3%A8re&hash=item2e4e4410b2:g:mYoAAeSwH8drKBXZ",
+   "posted_at": "2026-12-20T18:03:19+00:00"
+  },
+  {
+   "title": "Carte mère Dell  Pro 16 PC16250",
+   "price_raw": "229.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198881557568?_skw=carte+m%C3%A8re&hash=item2e4e43bc40:g:gBcAAeSwhhJrKBM9",
+   "posted_at": "2026-12-20T17:49:35+00:00"
+  },
+  {
    "title": "Sèche-serviettes électrique Noirot incurvé blanc",
    "price_raw": "249,99€",
    "source": "dealabs",
@@ -551,7 +586,7 @@
   },
   {
    "title": "Caméscope AgfaPhoto Realimove CC2700 - Ultra HD Noir, Ecran Tactile IPS 3 Pouces, Zoom Numérique 18X,Télécommande, Stabilisation DIS",
-   "price_raw": "46,54€",
+   "price_raw": "40,27€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/agfaphoto-realimove-cc2700-camescope-ultra-hd-noir-ecran-tactile-ips-3-pouces-zoom-numerique-18xtelecommande-stabilisation-dis-3490094?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=agfaphoto-realimove-cc2700-camescope-ultra-hd-noir-ecran-tactile-ips-3-pouces-zoom-numerique-18xtelecommande-stabilisation-dis-3490094",
    "posted_at": "2026-12-20T17:03:16+00:00"
@@ -576,13 +611,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-trx50-aero-d-str5-e-atx-ddr5-ecc-3490016?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=carte-mere-gigabyte-trx50-aero-d-str5-e-atx-ddr5-ecc-3490016",
    "posted_at": "2026-12-20T14:42:51+00:00"
-  },
-  {
-   "title": "Processeurs CPU AMD - Socket 939 à AM3+",
-   "price_raw": "21.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/800328533300?_skw=processeur&hash=itemba574c4534:g:M8sAAeSwaStqU32l&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLc00nfuiQV%2BMCUiawZ21YB0ekfMo1m%2FByyiMUz4Spda80jDMuINWY6UeCzxgF9Tq1b2TaHG1zwci4%2BuSG0k6V0NLzgmmBn0iVQC%2FDUNtfYmKQ6R0I1z%2BLVEhh33XkmZsUmq6qEwYMT9%2B2OJoyMm19bcx8HT1PKTwfJzBaGSEMc9sBx5y2gPYG0yCG7x7EuLLgHSsxCtIuGDWIJ%2FPzTPTpiJnoWuNY%2Fc9aP0K4wV4K24vJhFDKd3Y25fm2StUwWA0tSoH094GwmQJCF4BK2zHJ1",
-   "posted_at": "2026-07-12T11:52:14+00:00"
   },
   {
    "title": "PC Portable 13\" Apple MacBook Air - Puce M5, RAM 24 Go, SSD 1 To, Noir Minuit",
@@ -683,13 +711,6 @@
    "posted_at": "2026-12-19T23:19:38+00:00"
   },
   {
-   "title": "Carte Mère Gigabyte GA-Q270M-D3H MicroATX LGA1151 DDR4 Incl. Plaque Arrière",
-   "price_raw": "65.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237260616786?_skw=carte+m%C3%A8re&hash=item373dd5b452:g:GcIAAOSwDwZjKf~G",
-   "posted_at": "2026-12-19T23:02:14+00:00"
-  },
-  {
    "title": "Tablette Pack Android Redmi Pad 2 4 Go 256 Go Wi-Fi Gris + Etui",
    "price_raw": "299€",
    "source": "dealabs",
@@ -721,7 +742,7 @@
    "title": "SK hynix Lot 2 RAM DDR5 SO-DIMM 16 Go (2x8 Go) DDR5-5600B SDRAM HMCG66AGBSA092N",
    "price_raw": "182.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d",
+   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJnmhnd%2FT7jKZdH9v1uY9iN5UXBNbsU%2FGbvIg7ZBlZ6Xthza1X4OiKjcgw8KyqjGyaHl0RAsFbtkRV7LLjc7lQLCL2vX9JT9TCoPZ1PsIxW5Jd5UglKQbd%2Fmy731bxO2fDGAmEx7dz9ufIGkmE3dm7dfkTSOk48Mw7OAlugj7s1Eui1zNu2kwqHgN1PGAze1xNhA41XGHjVRjFuPXKgDeNQ0T%2BKhUwUjLwI1olFltc9YvLsG2mBEF9%2FOqjKdeH0Jjpvm8EcDWfExZlVhC4Oek8i",
    "posted_at": "2026-12-19T15:18:42+00:00"
   },
   {
@@ -735,7 +756,7 @@
    "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
    "price_raw": "26.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokdnF1kTqqSjxPKve%2FVDoMxdmhu8gyyPKnFpTeFs5bZcI%2BoebUe2HmNoyCHc9baS1uESFq9hlFBojC%2FOPAlHLHPAs%2FPN7bGA%2FwPhPgSx3Jh2KtfpGM%2BZzDcq%2FFfviIMvrsQ%2Fh9%2FD7TiDkVA8pJ1%2F6Nl1",
+   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokcjvpfpWh5b%2FVgQ9Vx1K82Ei7NNKCrWvLCUaotVowoHoeSGk7PI2TuwlyBvWWyGNRgFLZfxQ7rc4%2FHqhGXgKSkqmmzKda%2Bu6w78752Y8I0r%2B0AWBli6t%2FqmsFYA6k%2BdHqfhaHrLEB52xsdSqhzayKVn",
    "posted_at": "2026-12-19T13:24:16+00:00"
   },
   {
@@ -863,31 +884,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/lot-de-2-camera-tp-link-tapo-tc92-motorisees-wifi-et-solaires-3488948?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=lot-de-2-camera-tp-link-tapo-tc92-motorisees-wifi-et-solaires-3488948",
    "posted_at": "2026-12-18T16:56:31+00:00"
-  },
-  {
-   "title": "Écran gamer 27\" HyperX Omen 27q - QD-OLED, 240 Hz, 0,03ms GtG, Rotation/inclinaison/Hauteur/Pivot",
-   "price_raw": "296€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-gamer-27-hyperx-omen-27q-qd-oled-240-hz-003ms-gtg-rotationinclinaisonhauteurpivot-3488860?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-gamer-27-hyperx-omen-27q-qd-oled-240-hz-003ms-gtg-rotationinclinaisonhauteurpivot-3488860",
-   "posted_at": "2026-12-18T14:58:53+00:00"
-  },
-  {
-   "title": "NAS Ugreen NASync DH4300 Plus - 4 baies, 8 Go RAM, 2.5 GbE, HDMI 4K, 128 To max (vendeur tiers)",
-   "price_raw": "309,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/nas-ugreen-nasync-dh4300-plus-4-baies-8-go-ram-25-gbe-hdmi-4k-128-to-max-vendeur-tiers-3488812?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=nas-ugreen-nasync-dh4300-plus-4-baies-8-go-ram-25-gbe-hdmi-4k-128-to-max-vendeur-tiers-3488812",
-   "posted_at": "2026-12-18T13:33:18+00:00"
-  },
-  {
-   "title": "Écran PC 23,8\" AOC B3 24B35HM2 - Full HD VA, LED, HDR10, HDMI, 60,5cm, 1920x1080, Noir",
-   "price_raw": "55,38€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-pc-238-aoc-b3-24b35hm2-full-hd-va-led-hdr10-hdmi-605cm-1920x1080-noir-3488776?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-pc-238-aoc-b3-24b35hm2-full-hd-va-led-hdr10-hdmi-605cm-1920x1080-noir-3488776",
-   "posted_at": "2026-12-18T12:52:44+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1607,
+  "listings_seen": 1612,
   "models_with_reference": 71
  }
 }
