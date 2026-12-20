@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T12:08:00Z",
+ "generated_at": "2026-12-20T12:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 329,
-   "last_ok": "2026-12-20T12:08:00.845739+00:00"
+   "last_ok": "2026-12-20T12:38:00.618892+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 361,
-   "last_ok": "2026-12-20T12:08:00.845739+00:00"
+   "items": 358,
+   "last_ok": "2026-12-20T12:38:00.618892+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 78,
-   "last_ok": "2026-12-20T12:08:00.845739+00:00"
+   "items": 0,
+   "last_ok": "2026-12-20T12:38:00.618892+00:00"
   }
  },
  "watchlist": [
@@ -40,6 +40,23 @@
   }
  ],
  "opportunities": [
+  {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 28.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 28.99,
+   "median_eur": 95.64,
+   "discount_pct": 69.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
   {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
    "model": "MON:27-QHD-240Hz",
@@ -75,23 +92,6 @@
    "posted_at": "2026-12-13T15:34:18+00:00"
   },
   {
-   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 57.9,
-   "shipping_eur": 4.99,
-   "effective_eur": 62.89,
-   "median_eur": 128.24,
-   "discount_pct": 51.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · kaixo_bakea (100,0 %, 96 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JeNwxTUJZ%2BN1OJ78OEK3w2VbcWX8cUhtYqOkzg5S1zW%2FN19Zmt4RB%2FOxbFc9kjHhnbOomvb4MRQrIkAz4J8N6O4oLVHlPlh4LuVxldQi1JIPT5aV1gU9dFpqiS4n4Q4c0%2BpWQ51Lvgt9sj6ujcu9EN5",
-   "posted_at": "2026-11-30T23:02:32+00:00"
-  },
-  {
    "title": "boitier alimentation PC  EDEN 500W",
    "model": "PSU:500W",
    "category": "PSU",
@@ -103,7 +103,7 @@
    "discount_pct": 42.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 003 avis)",
+   "merchant": "eBay · fanfan67370 (100,0 %, 1 004 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
    "posted_at": "2026-09-26T13:49:06+00:00"
@@ -239,7 +239,7 @@
    "discount_pct": 31.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 224 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 166 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -375,7 +375,7 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 635 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -494,9 +494,9 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 365 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtaaA6yR30DhoGqhJuf1EAMlI%2B5m%2Bo1sJCPLY4q%2F3eMyLvPEzjevDjBIePQ0ZzblZfs0eT7fZp1v1%2FXlwNfgBDdx5LNnzvW4QxgmtZezdz4sptX8dr1v0HbUOwSHDdjIJI0fd2fV5n4qWVJqVd%2FwVZsC",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZ5W5V7Ibj6rQFEeIjOjUbb%2BJF8%2Bjo35PQN7FK%2Bwrijq%2B8EeGlU%2FReoXIBdxN%2BZaTPlPJVdN0hPXrM2ZWdfW6JZOT0u5HhR9QyHq4kIH%2B%2FErrZI0wqNwXlkHfOJ0qY6H8zgc6mFGD886qjfoC5WGG10",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -524,20 +524,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960333029230?_skw=ssd&hash=itemdf984f1f6e:g:BzUAAeSwyoprJ4yU",
    "posted_at": "2026-12-20T11:56:44+00:00"
-  },
-  {
-   "title": "Alimentation PC Linkworld LPW12-35E 550W ATX Bloc Secteur Ordinateur Desktop PSU",
-   "price_raw": "22.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128047146514?_skw=alimentation+pc&hash=item1dd0346612:g:LPUAAeSwNuRqjrWz",
-   "posted_at": "2026-08-27T09:37:54+00:00"
-  },
-  {
-   "title": "Genius Clavier Noir",
-   "price_raw": "20.74 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801063927387?_skw=clavier&hash=itemba83217e5b:g:eScAAeSwNsdrJ73w",
-   "posted_at": "2026-12-20T11:37:17+00:00"
   },
   {
    "title": "GIGABYTE GeForce GTX 1060 Windforce 2X OC GV-N1060WF2OC-6GD Carte graphique Noir",
@@ -568,7 +554,7 @@
    "posted_at": "2026-12-20T10:22:06+00:00"
   },
   {
-   "title": "PC Portable 13\" Apple MacBook Neo Apple A18 Pro - 8Go Apple GPU SSD 256Go Jaune, Rose (via remise au panier)",
+   "title": "PC Portable 13\" Apple MacBook Neo Apple A18 Pro - 8Go Apple GPU SSD 512Go Jaune, Rose (via remise au panier)",
    "price_raw": "784,72€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-13-apple-macbook-neo-apple-a18-pro-8go-apple-gpu-ssd-256go-jaune-rose-3489875?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-13-apple-macbook-neo-apple-a18-pro-8go-apple-gpu-ssd-256go-jaune-rose-3489875",
@@ -603,25 +589,11 @@
    "posted_at": "2026-12-20T07:43:45+00:00"
   },
   {
-   "title": "SPANISH Stickers autocollant QWERTY touche clavier keyboard",
-   "price_raw": "2.56 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257790743624?_skw=clavier&hash=item3c05869448:g:fmIAAeSwTPNqySXF",
-   "posted_at": "2026-10-09T17:36:56+00:00"
-  },
-  {
    "title": "Switch Ethernet géré Zyxel GS2220-10 - 10 ports Gigabit, Noir",
    "price_raw": "91,54€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/switch-ethernet-gere-zyxel-gs2220-10-10-ports-gigabit-noir-3489746?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=switch-ethernet-gere-zyxel-gs2220-10-10-ports-gigabit-noir-3489746",
    "posted_at": "2026-12-20T04:14:05+00:00"
-  },
-  {
-   "title": "SuperMicro X9SRI-F Serveur Kit Paquet Carte Mère À 256 GB RAM X79 LGA2011 Ipmi",
-   "price_raw": "55.49 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960239523112?_skw=carte+m%C3%A8re&hash=itemdf92bc5528:g:rBUAAeSwPTdqdmAU",
-   "posted_at": "2026-11-24T22:19:33+00:00"
   },
   {
    "title": "Sélection de souris Logitech en promotion -Ex : Logitech Souris M705 Marathon sans fil Anthracite",
@@ -636,13 +608,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/237260616786?_skw=carte+m%C3%A8re&hash=item373dd5b452:g:GcIAAOSwDwZjKf~G",
    "posted_at": "2026-12-19T23:02:14+00:00"
-  },
-  {
-   "title": "Samsung 8 Go DDR5 SO-DIMM PC5-5600B 1Rx16 RAM M425R1GB4PB0-CWMOD",
-   "price_raw": "125.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267877035429?_skw=ddr5&hash=item3e5eb72da5:g:fZ4AAeSwjuxrJuat",
-   "posted_at": "2026-12-19T20:21:21+00:00"
   },
   {
    "title": "Disque SSD mSATA 32Go Samsung MZMPC032HBCD-000H1 HP 680404-001 SATA 6Gbps PC",
@@ -697,7 +662,7 @@
    "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
    "price_raw": "26.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokdAOrxmmc8b3wgLQrMupG9tQEbvaFGedlzfWlsiGVg6Js2W1dGa6Qr7U%2BFnXiJIKfVZ4Vpf6gOJBhQQHKvKDzwFu9U5oo0GnBkifVKCkOxyrSAz3VdIZfON7qh9RUerVBb8zkcf4a9lyTFzp2p1mqhO",
+   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokdsd9nLk6traIs2hYpvM7iIpN05f3QMRu%2F%2BCRZ%2Fmtrdy70BCNI%2B%2FlS1FiZIxoPD%2FAhCekrk6FZBdFohvbs1TuSbtaD2HCRImUVs22vsJa1bZBjU%2FW6ZMyZ4VdVyJ97fyXVPhvOP94C54L%2BjsG%2FANce%2B",
    "posted_at": "2026-12-19T13:24:16+00:00"
   },
   {
@@ -867,10 +832,45 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/csl-sprint-5538-rx9060-3488474?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=csl-sprint-5538-rx9060-3488474",
    "posted_at": "2026-12-18T05:20:34+00:00"
+  },
+  {
+   "title": "Tapis de Souris Logitech G G240 - Noir",
+   "price_raw": "5,70€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tapis-de-souris-logitech-g-g240-3488535?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tapis-de-souris-logitech-g-g240-3488535",
+   "posted_at": "2026-12-18T07:14:01+00:00"
+  },
+  {
+   "title": "Imprimante Thermique portable A4 D80 - sans Encre, Gris, Compatible Formats A4 A5 B5 & Letter (Via Remise au Panier - Vendeur Tiers)",
+   "price_raw": "37,78€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/imprimante-thermique-a4-d80-portable-sans-encre-gris-compatible-formats-a4-a5-b5-letter-3488458?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-thermique-a4-d80-portable-sans-encre-gris-compatible-formats-a4-a5-b5-letter-3488458",
+   "posted_at": "2026-12-18T03:43:42+00:00"
+  },
+  {
+   "title": "Tacens Novax Boîtier PC Mini Tour Micro ATX Mini ITX USB 3.0 Noir 80mm Neuf",
+   "price_raw": "21.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227666964330?_skw=boitier+pc&hash=item3502022f6a:g:vAQAAeSwTkVrJJqL",
+   "posted_at": "2026-12-18T02:30:33+00:00"
+  },
+  {
+   "title": " Cable alimentation carte graphique Mac Pro Mini 6 pin/6Pin connecteur",
+   "price_raw": "6.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLG7wvUP3CHnK7JmKu2E5jfPdzcxLveDIvbvTN6ft%2BWwe98JbgLURJsy8Qh0FHrPLWMvfRlJ0fzgsQ%2F0wsvpboV0EXoR2JhqUWV6u%2Bmw4Jtpr8Ih9LczkDs17Q3ZH5X7DdYibcYPIo5ncAkdGjoHAxWPWp71jtPzAM99xzHboKFOCw%3D%3D",
+   "posted_at": "2014-04-29T17:00:58+00:00"
+  },
+  {
+   "title": "PC Portable 16\" Gigabyte Gaming A16 - Intel Ultra 9 185H, RTX 5070, RAM 16 Go DDR5, SSD 1 To, 165Hz QHD, Windows 11",
+   "price_raw": "1 487,95€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/gigabyte-gaming-a16-16-165hz-qhd-rtx-5070-intel-ultra-9-185h-3488432?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-graphiques&utm_content=gigabyte-gaming-a16-16-165hz-qhd-rtx-5070-intel-ultra-9-185h-3488432",
+   "posted_at": "2026-12-18T00:18:02+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1594,
-  "models_with_reference": 72
+  "listings_seen": 1598,
+  "models_with_reference": 70
  }
 }
