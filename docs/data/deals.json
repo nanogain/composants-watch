@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T18:38:00Z",
+ "generated_at": "2026-12-20T19:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 329,
-   "last_ok": "2026-12-20T18:38:00.694865+00:00"
+   "last_ok": "2026-12-20T19:08:00.672012+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 361,
-   "last_ok": "2026-12-20T18:38:00.694865+00:00"
+   "items": 359,
+   "last_ok": "2026-12-20T19:08:00.672012+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 75,
-   "last_ok": "2026-12-20T18:38:00.694865+00:00"
+   "items": 1,
+   "last_ok": "2026-12-20T19:08:00.672012+00:00"
   }
  },
  "watchlist": [
@@ -41,6 +41,23 @@
  ],
  "opportunities": [
   {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 28.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 28.99,
+   "median_eur": 87.99,
+   "discount_pct": 67.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
    "model": "MON:27-QHD-240Hz",
    "category": "MON",
@@ -58,23 +75,6 @@
    "posted_at": "2026-12-15T11:19:58+00:00"
   },
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 40.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 40.99,
-   "median_eur": 87.99,
-   "discount_pct": 53.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIn68ThAybGsJmOWV1s%2FRdZz%2B2kH1wqnulL9EQV1Ha5QelTsNy4wAZrMCOf2fKb4C34%2B6enfwzT9PbzxCzYc3cRmrBpZsqJOAptIbqztLhT88FYXtSCerMWskvzcnYrNjie58hkmir%2FEGRMX3qpIoCrZttfZGzXvWceYx5uYq6vWhRQJMGg3kYU4tWBbqfjoi4kZ61qYw%2Fkkn1nN1scf2mpWEbADUR2m5IUC%2Fgcdw%2FCy6ia5KRXwh0CYeTWKle8Ti5IhrX72nlkq6dLyXDU699g",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
    "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -88,7 +88,7 @@
    "suspect": false,
    "merchant": "eBay · kaixo_bakea (100,0 %, 97 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JfVQxqk2GTEglJFTBzPnjPp6h7LpnKeQlb4M1qambTJmY%2F%2BFtUGVX1KETJIj88nHLCsOGOsOzk6X%2B0DItmtZCdxd5CmBjRlij66IhJbmhYQk0Ts%2FMwO53aoPmo7aDqSum6fVzxW%2FqZpLGEkvtM2bAn%2F",
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JfBg4PhvHG3%2F11VNhmztqDtuUfPeGio4o9yVC3QqbjlW2U8KA870gv5R8M0L9on5LU6%2BPtLrKKDbUeLOWZJshIAYKYtCrVPAo7O5ltOXb5WLc6ph%2FS1J96E7WkQ%2BivCFfT3UuGCAJt0V3sQRDQKh9gE",
    "posted_at": "2026-11-30T23:02:32+00:00"
   },
   {
@@ -222,7 +222,7 @@
    "discount_pct": 31.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 224 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -449,23 +449,6 @@
    "posted_at": "2026-12-16T20:58:38+00:00"
   },
   {
-   "title": "MSI MPG Z390 Gaming Plus",
-   "model": "MB:Z390",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 129.0,
-   "shipping_eur": 5.0,
-   "effective_eur": 134.0,
-   "median_eur": 159.9,
-   "discount_pct": 16.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · celercards (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960333637092?_skw=carte+m%C3%A8re&hash=itemdf985865e4:g:eg8AAeSwiCFrJ~j1",
-   "posted_at": "2026-12-20T15:54:30+00:00"
-  },
-  {
    "title": "Gigabyte B360M AORUS PRO",
    "model": "MB:B360",
    "category": "MB",
@@ -496,7 +479,7 @@
    "suspect": false,
    "merchant": "eBay · neoretroshop (100,0 %, 365 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtbeDXhsJLxOFuDMH5fhYVfsIbTNkv8YIf6Pr22Vizs6bTXsHUxkWC%2BdzPI5ygKbELuxy5MKWk8bK1OBIoaHhc%2BmY%2F%2Bw72jpf5ihmguoz2hL%2F1Jpc9mrp2KCJrj29hDEtwks1CXSz8HFXzr4rv3LyXZT",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZF5kIaJO0RlTE5getKNLB%2FGKwdzlWtrCwjPBWnABmFqz58E3QRODzMDqnc8y1IyGGVBaBAKsbJyVAtmKsRdxC0jnGbLrXmTwigHMG%2FjMpMDbCX%2BOf1Pn%2F4sMxNK%2FhFi%2Fg%2BoXBTIieSh%2Bnr9d0x0OFr",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -536,11 +519,25 @@
  ],
  "unclassified": [
   {
-   "title": "4260052191156 Water Cooling Light Loop 360mm AIO ARGB White BE QUIET!",
-   "price_raw": "175.00 EUR",
+   "title": "Sélection de 10 formations gratuites avec certificat en IA et informatique en anglais (Dématérialisé) (santanderopenacademy.com)",
+   "price_raw": "",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/selection-de-10-formations-gratuites-avec-certificat-en-ia-et-informatique-en-anglais-gemini-chatgpt-excel-python-power-bi-3490164?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=selection-de-10-formations-gratuites-avec-certificat-en-ia-et-informatique-en-anglais-gemini-chatgpt-excel-python-power-bi-3490164",
+   "posted_at": "2026-12-20T19:00:48+00:00"
+  },
+  {
+   "title": "SK hynix 8Go DDR4 3200MHz SO-DIMM PC4-3200AA 1Rx16 RAM PC Portable",
+   "price_raw": "32.84 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/178134642857?_skw=watercooling&hash=item2979a6f0a9:g:D-0AAeSweINqBhwj",
-   "posted_at": "2026-05-14T19:02:04+00:00"
+   "url": "https://www.ebay.fr/itm/860250246832?_skw=ddr4&hash=itemc84ae90eb0:g:ni0AAeSwkjlrDeWF",
+   "posted_at": "2026-12-20T18:37:36+00:00"
+  },
+  {
+   "title": "Miuzei Boîtier Raspberry Pi 4B avec Ventilateur, Alimentation et Dissipateurs",
+   "price_raw": "33.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820505864795?_skw=boitier+pc&hash=itembf09f5ea5b:g:0nYAAeSwDaBrKCKX",
+   "posted_at": "2026-12-20T18:47:04+00:00"
   },
   {
    "title": "Intel Processeur CPU Core i3-530 SLBLR 2,93 GHz 4 Mo L3 Socket LGA 1156",
@@ -697,18 +694,18 @@
    "posted_at": "2026-12-20T04:14:05+00:00"
   },
   {
-   "title": "SuperMicro X9SRI-F Serveur Kit Paquet Carte Mère À 256 GB RAM X79 LGA2011 Ipmi",
-   "price_raw": "55.49 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960239523112?_skw=carte+m%C3%A8re&hash=itemdf92bc5528:g:rBUAAeSwPTdqdmAU",
-   "posted_at": "2026-11-24T22:19:33+00:00"
-  },
-  {
    "title": "Sélection de souris Logitech en promotion -Ex : Logitech Souris M705 Marathon sans fil Anthracite",
    "price_raw": "22,19€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/selection-de-souris-logitech-en-promotion-ex-logitech-souris-m705-marathon-sans-fil-anthracite-3489721?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=selection-de-souris-logitech-en-promotion-ex-logitech-souris-m705-marathon-sans-fil-anthracite-3489721",
    "posted_at": "2026-12-19T23:19:38+00:00"
+  },
+  {
+   "title": "Carte Mère Gigabyte GA-Q270M-D3H MicroATX LGA1151 DDR4 Incl. Plaque Arrière",
+   "price_raw": "65.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/237260616786?_skw=carte+m%C3%A8re&hash=item373dd5b452:g:GcIAAOSwDwZjKf~G",
+   "posted_at": "2026-12-19T23:02:14+00:00"
   },
   {
    "title": "Tablette Pack Android Redmi Pad 2 4 Go 256 Go Wi-Fi Gris + Etui",
@@ -742,7 +739,7 @@
    "title": "SK hynix Lot 2 RAM DDR5 SO-DIMM 16 Go (2x8 Go) DDR5-5600B SDRAM HMCG66AGBSA092N",
    "price_raw": "182.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJnmhnd%2FT7jKZdH9v1uY9iN5UXBNbsU%2FGbvIg7ZBlZ6Xthza1X4OiKjcgw8KyqjGyaHl0RAsFbtkRV7LLjc7lQLCL2vX9JT9TCoPZ1PsIxW5Jd5UglKQbd%2Fmy731bxO2fDQ1JeKF1Z14WjLdcekIManmDBUfDPuxCqKWk%2B17aJj0ISs59qbH6jPNWcSa5oZtwfqUn7AwUirsVKy%2B8Gn4i5cb247utZ12SMIJnV74%2FbgWD%2F178v8R2sluRzBhDIhmsQB769BMjBed6JyE95GETPf",
+   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJnmhnd%2FT7jKZdH9v1uY9iN5UXBNbsU%2FGbvIg7ZBlZ6Xthza1X4OiKjcgw8KyqjGyaHl0RAsFbtkRV7LLjc7lQLCL2vX9JT9TCoPZ1PsIxW5Jd5UglKQbd%2Fmy731bxO2fBFkYNtIAoaXd87zUdnBP8i%2BD%2FrymPkfOYE%2BJqoWzsYs%2FjQDm%2FGPFD3ZG7d6NMOrnBYb31FWukRP22dGVxIyRTjdYZv1XLExNzqAAXKYULesj0PFLrlC7wlgtWrqOVMAE5VOjbI2Ftw6h64Pqidj6aC",
    "posted_at": "2026-12-19T15:18:42+00:00"
   },
   {
@@ -756,7 +753,7 @@
    "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
    "price_raw": "26.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokc18esOU1i3gFp94WEO3cvfW45V0KW3xXz5mp8jj3rDT6ij1Cin333LTlKDcQ62bfdNW%2Fa7c0p3gOXd3tlLUFoOdqjwbBXE2gN3jvS3NABRWR0HaffrdyCBNgfR3tZqJNQ%2BJzPg4LlAiff7i9IpzCux",
+   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokeZJ2Kc%2Bw23k0Qs9txtabd1aAPKl0He%2FMotV3jHHqtom0DpiSpI93j5eqJcdbFyuyrVUbpq%2FIsPgTD66uWNIID3bFFtujnHBmWL7%2BPiIswTR2NVYAEm%2BI1VUywccnTm27z%2FNueQdtGRVKTBk7TQlQD5",
    "posted_at": "2026-12-19T13:24:16+00:00"
   },
   {
@@ -870,24 +867,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-acer-aspire-go-14-wuxga-core-5-120u-16-go-ram-512-go-ssd-3489014?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-acer-aspire-go-14-wuxga-core-5-120u-16-go-ram-512-go-ssd-3489014",
    "posted_at": "2026-12-18T18:42:19+00:00"
-  },
-  {
-   "title": "Lot de 2 Camera TP-LINK Tapo TC92 - motorisées, wifi et solaires",
-   "price_raw": "219€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/lot-de-2-camera-tp-link-tapo-tc92-motorisees-wifi-et-solaires-3488948?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=lot-de-2-camera-tp-link-tapo-tc92-motorisees-wifi-et-solaires-3488948",
-   "posted_at": "2026-12-18T16:56:31+00:00"
-  },
-  {
-   "title": "Écran gamer 27\" HyperX Omen 27q - QD-OLED, 240 Hz, 0,03ms GtG, Rotation/inclinaison/Hauteur/Pivot",
-   "price_raw": "296€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-gamer-27-hyperx-omen-27q-qd-oled-240-hz-003ms-gtg-rotationinclinaisonhauteurpivot-3488860?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-gamer-27-hyperx-omen-27q-qd-oled-240-hz-003ms-gtg-rotationinclinaisonhauteurpivot-3488860",
-   "posted_at": "2026-12-18T14:58:53+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1608,
-  "models_with_reference": 72
+  "listings_seen": 1612,
+  "models_with_reference": 71
  }
 }
