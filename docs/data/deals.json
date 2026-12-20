@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T08:08:00Z",
+ "generated_at": "2026-12-20T08:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 328,
-   "last_ok": "2026-12-20T08:08:00.627142+00:00"
+   "last_ok": "2026-12-20T08:38:00.679263+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 362,
-   "last_ok": "2026-12-20T08:08:00.627142+00:00"
+   "last_ok": "2026-12-20T08:38:00.679263+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-20T08:08:00.627142+00:00"
+   "items": 79,
+   "last_ok": "2026-12-20T08:38:00.679263+00:00"
   }
  },
  "watchlist": [
@@ -73,23 +73,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=carte-mere-gigabyte-b840m-ds3h-processeurs-amd-ryzen-9000-vrm-822-phases-jusqua-8200-mhz-ddr5-2xpcie-40-m2-lan-25gbe-usb-32-3485117",
    "posted_at": "2026-12-13T15:34:18+00:00"
-  },
-  {
-   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 57.9,
-   "shipping_eur": 4.99,
-   "effective_eur": 62.89,
-   "median_eur": 126.53,
-   "discount_pct": 50.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · kaixo_bakea (100,0 %, 96 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0Jdcjq3EO2ySreBhgcCMlLWX2mhB%2FxsHqAYop0dXPrNyOpHO3vl143m4iInBDKugBHA7OuhZqw2U--nsbZaHagqaxF7JNHy0ULD%2BGXiqCRiWA30%2B5MHhXUxs%2F05hJ0nhkN%2BLmIyl8MQMXbUhNeD5Unzx",
-   "posted_at": "2026-11-30T23:02:32+00:00"
   },
   {
    "title": "boitier alimentation PC  EDEN 500W",
@@ -239,7 +222,7 @@
    "discount_pct": 31.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 166 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 224 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -269,7 +252,7 @@
    "price_eur": 104.59,
    "shipping_eur": null,
    "effective_eur": 104.59,
-   "median_eur": 149.94,
+   "median_eur": 149.9,
    "discount_pct": 30.2,
    "target_hit": false,
    "suspect": false,
@@ -347,6 +330,23 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
+   "title": "Crucial MX500 SATA SSD 2TB 2000GB 2.5 inches CT2000MX500SSD1",
+   "model": "SSD:SATA-2To",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 177.5,
+   "shipping_eur": 8.0,
+   "effective_eur": 185.5,
+   "median_eur": 227.1,
+   "discount_pct": 18.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · lemonadebee (100,0 %, 711 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/147692404152?_skw=ssd&hash=item2263273db8:g:4wEAAeSwMiJrAqqc",
+   "posted_at": "2026-11-22T08:48:29+00:00"
+  },
+  {
    "title": "Carte Mère MSI B550-A Pro  Socket AM4 - Lire la description",
    "model": "MB:B550",
    "category": "MB",
@@ -358,7 +358,7 @@
    "discount_pct": 18.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · m.a.r.z (100,0 %, 1 633 avis)",
+   "merchant": "eBay · m.a.r.z (100,0 %, 1 635 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840148577305?_skw=carte+m%C3%A8re&hash=itemc39cc1ec19:g:ojgAAeSwjIBrAE-3",
    "posted_at": "2026-11-20T13:57:09+00:00"
@@ -477,9 +477,9 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 365 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtb01Z8NFTZ6yf%2BGQIPMfonhP81uFfjY73M4SeoPfomu84HgU3QFzJdzrkQnr9HbLvxPS3xx5EBLY5N%2FIOEd%2Fy8S7r0hpE2kwsm14JOmMLakUCDnkIyx%2BlQlMeRBNrVMslzmCUweQAOkfSlaNiVe6wBB",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtbukRCI9Cx7T8%2BAGxy8RD6eROKe5xLOb9rEtSEHevwCWLyPtKvU6Cfij6lm7C7Q%2F13sl4AI%2Bp%2Fudta2i5r15mLHl3aEDyqyuA0pXB%2B6ncGpHb6YcoIdfQmvgUX8VB8eeIk7hFfTkLClxLrI8PLaojEv",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -589,7 +589,7 @@
    "title": "SK hynix Lot 2 RAM DDR5 SO-DIMM 16 Go (2x8 Go) DDR5-5600B SDRAM HMCG66AGBSA092N",
    "price_raw": "182.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJnmhnd%2FT7jKZdH9v1uY9iN5UXBNbsU%2FGbvIg7ZBlZ6Xthza1X4OiKjcgw8KyqjGyaHl0RAsFbtkRV7LLjc7lQLCL2vX9JT9TCoPZ1PsIxW5Jd5UglKQbd%2Fmy731bxO2fBto5ILymToec8lNG--SF%2BezPSz3P85br5GS1XlwyLXC8diq2OQdg57Tecth2yFlSFU%2Fc9wA9EPbMdONUl2GdmUvCkN80eYj3Rf6zLtaCRWDIgZF3Nc03NHR2z9DFMm8%2BXRu1GPllSMSwWOXsNktkUs",
+   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d",
    "posted_at": "2026-12-19T15:18:42+00:00"
   },
   {
@@ -603,7 +603,7 @@
    "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
    "price_raw": "26.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokea8QQ5wZCAQULm%2FoW6nq4n4vpz0od9vTAMsoU30DZDd5%2FWZpN0cMjsRLzbeVKj%2FgGkfcVaeJY21LOauOSE3B0MvLD67vlDDTTuTYGlfradNFGMrXZgHDPTylZ29FXhJWHZVXBD5%2FSU0yPFFMr9%2FieJ",
+   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokcPKjITobhmjaJ92voK1DKeVI%2Fg0fncVwusSFeUoWRR0rzor0T7760l267LsC1p%2F7P6eObaTxkCzodQQ5WhGfPpoWLno3U0nDJa7b2SEkXNQuGtBxDkrhlOFZRxSdaOr4kD86L7bhDVmWk0ET7UO89I",
    "posted_at": "2026-12-19T13:24:16+00:00"
   },
   {
@@ -813,7 +813,7 @@
    "title": " Cable alimentation carte graphique Mac Pro Mini 6 pin/6Pin connecteur",
    "price_raw": "6.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLHwuLTAQQLrCeig52JgFZ4EvJeRVnBMEBiGGl5754Zipmm6LlT3WN4wUH8Zw4P1qJwwdbou%2FU7zsoIsnXNqHnRLkHUGLfagx4lBH%2FteFRJdWwOGXeu4KPTYzxJCcSp5oxTjYlh%2B%2BhNnfPuYTOpKFlv8bPCqAXwcpoX0FaMVWErjMg%3D%3D",
+   "url": "https://www.ebay.fr/itm/261466780937?_skw=carte+graphique&hash=item3ce0a27509:g:uOUAAOxyCTtTcWbs&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK97%2BA7loa%2FU4O5s2qFv3rZdPDbPjdz91uTz%2BTXs4vc4kKJ%2BCXJNS%2BInGCJIN%2BhOGII1apALCjhiR5GaRllRfbM9ra%2Fl59fpHp28mzWMleweSqSdpvk7FQ%2BjFiTeUk9cLHACW0fsd28vU6K5dmtyzvhzqXoFQapET9jxeM9gzIDtuLyPubejrgd0XZzyEvV7d1iW1N28FhFdoO9zhZNJquuOSl%2Bs8SrsS1aHIw9lTEldKgUMNlooMOehpNp3GSTD22v%2B8bDqTkOF8jfRznkDOpXNNhNhjvXVk3vSNfDq6Ji8g%3D%3D",
    "posted_at": "2014-04-29T17:00:58+00:00"
   },
   {
@@ -841,7 +841,7 @@
    "title": "Processeur Intel Xeon E5450 SLANQ 3 GHz 4 cœurs 12 Mo L2 Socket LGA771",
    "price_raw": "12.94 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWXyBWs2Bx56EUmNL2PuLtsh5pzXq2Vcqb72EfgJofYjdwysbWs2fKE6zDAvTVSKX5WcH6g97Vl6Mjv96n2QaahO6980Gn1ho9PBuKJsksNSljsKVj0HGdZs1GvqTpx3fJAKalFSYqnmJfzdcRxsCO7L",
+   "url": "https://www.ebay.fr/itm/801054577085?_skw=processeur&hash=itemba8292d1bd:g:wpgAAeSwQO5rJFOE&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLLg%2B%2FuMFacYiffXV5q3Cank%2B6orgSQ3AOQjZQbgEN0nUG5n3hgyp1nV2ktI4%2Bx8fe0VZSNSnFqawhPGOvPYGHSQ%2FrxZHVBVH2WImQ7w3foVY7pCWEjj8VCUZ1tIvwaeWV%2BlDsn4Ep%2BFP6XTmfFwAzzRjtqOQDWzQc8YKLuaEFwMbcPTh%2BMLi%2FfVc5Z8qnkThPyvkFR%2FpNjqAyqqHZdZMWHTP2FjsrigqC7eGpCP3KEDBZYZefoeAQqITkNPk1Zqe2zRWG%2FcQe2iQwGWPr72Cr3",
    "posted_at": "2026-12-17T21:29:05+00:00"
   },
   {
@@ -853,7 +853,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1597,
+  "listings_seen": 1596,
   "models_with_reference": 69
  }
 }
