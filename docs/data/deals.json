@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T19:38:00Z",
+ "generated_at": "2026-12-20T20:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 330,
-   "last_ok": "2026-12-20T19:38:00.682742+00:00"
+   "last_ok": "2026-12-20T20:08:00.628998+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 355,
-   "last_ok": "2026-12-20T19:38:00.682742+00:00"
+   "items": 357,
+   "last_ok": "2026-12-20T20:08:00.628998+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 71,
-   "last_ok": "2026-12-20T19:38:00.682742+00:00"
+   "items": 1,
+   "last_ok": "2026-12-20T20:08:00.628998+00:00"
   }
  },
  "watchlist": [
@@ -82,8 +82,8 @@
    "price_eur": 18.68,
    "shipping_eur": 0.0,
    "effective_eur": 18.68,
-   "median_eur": 28.68,
-   "discount_pct": 34.9,
+   "median_eur": 29.08,
+   "discount_pct": 35.8,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · rajasud22 (pro)",
@@ -381,6 +381,40 @@
    "posted_at": "2026-12-19T12:30:23+00:00"
   },
   {
+   "title": "RAM SK Hynix 16Go DDR5 4800MHz SO-DIMM PC5-38400 HMCG78MEBSA092N 1Rx8",
+   "model": "RAM:DDR5-16Go-4800",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 167.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 167.0,
+   "median_eur": 200.0,
+   "discount_pct": 16.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · sofinformatique (100,0 %, 488 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860239657161?_skw=ddr5&hash=itemc84a4778c9:g:pjgAAeSwQlhrIvsj",
+   "posted_at": "2026-12-16T20:58:38+00:00"
+  },
+  {
+   "title": "SK hynix PC601 256 Go SSD interne M.2 NVMe PCIe Gen3 x4 HFS256GD9TNG-L2B0B",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 21.5,
+   "shipping_eur": 2.78,
+   "effective_eur": 24.28,
+   "median_eur": 29.08,
+   "discount_pct": 16.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · riss-mire (100,0 %, 59 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168911816408?_skw=ssd&hash=item2753edc6d8:g:5y8AAeSwzXNrFxH9",
+   "posted_at": "2026-12-07T20:08:30+00:00"
+  },
+  {
    "title": "Gigabyte B360M AORUS PRO",
    "model": "MB:B360",
    "category": "MB",
@@ -411,25 +445,8 @@
    "suspect": false,
    "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQta8JRbiQ6IHs8Qh7EXxWrg0afjKq9im%2BtMPFfVFxZcGBbt0hlh8VYsm5e5s29jng5NYy0PKszt1c%2FWy5Mws5bP8YGS%2F37qqyIEp84IeRjUsCawoqMIYYUZ8ouX4jswIytURAnedsEYU4ZYSU64EjWYT",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtb1LCvu1imJib6isPNclynbdk8i5xdXFYkzBo588xGPoyvrEtbSx6PEn08xTY%2BFiQgXg8WdO6MUc89nrDY1UUTXwZ3HVYfsc--VxNYTHvaFo2n90Bj4VZagzZnsbOmMwTWy8tftwU6XfpcfJIZiAf2T",
    "posted_at": "2026-12-15T09:56:12+00:00"
-  },
-  {
-   "title": "SK hynix PC601 256 Go SSD interne M.2 NVMe PCIe Gen3 x4 HFS256GD9TNG-L2B0B",
-   "model": "SSD:NVMe-256Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 21.5,
-   "shipping_eur": 2.78,
-   "effective_eur": 24.28,
-   "median_eur": 28.68,
-   "discount_pct": 15.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · riss-mire (100,0 %, 59 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168911816408?_skw=ssd&hash=item2753edc6d8:g:5y8AAeSwzXNrFxH9",
-   "posted_at": "2026-12-07T20:08:30+00:00"
   },
   {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
@@ -450,6 +467,20 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "PC Portable 16\" Asus Rog Strix G16 STRIX-G16-G614PR-RV164W - AMD Ryzen 9 8940HX , RTX 5070 Ti, 16 GoDDR5, 512 Go SSD, Windows 11",
+   "price_raw": "1 959,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-asus-rog-strix-g16-16-fhd-165hz-pc-gamer-amd-ryzen-9-8940hx-rtx-5070-ti-16-go-ram-ddr5-512-go-ssd-3490185?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-graphiques&utm_content=pc-portable-asus-rog-strix-g16-16-fhd-165hz-pc-gamer-amd-ryzen-9-8940hx-rtx-5070-ti-16-go-ram-ddr5-512-go-ssd-3490185",
+   "posted_at": "2026-12-20T19:51:37+00:00"
+  },
+  {
+   "title": "Corsair K65 PLUS WIRELESS 75% Clavier Mécanique de Jeu RGB — Noir/Gris",
+   "price_raw": "163.65 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/900184916868?_skw=clavier&hash=itemd19733c384:g:fyAAAeSwtuVrKC~k",
+   "posted_at": "2026-12-20T19:43:28+00:00"
+  },
   {
    "title": "PC Gamer - AMD Ryzen 7 7800X3D, RTX 5070 Ti 16 Go, 32 Go DDR5, SSD 1 To",
    "price_raw": "2 659,13€",
@@ -647,13 +678,6 @@
    "posted_at": "2026-12-19T23:19:38+00:00"
   },
   {
-   "title": "Carte Mère Gigabyte GA-Q270M-D3H MicroATX LGA1151 DDR4 Incl. Plaque Arrière",
-   "price_raw": "65.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237260616786?_skw=carte+m%C3%A8re&hash=item373dd5b452:g:GcIAAOSwDwZjKf~G",
-   "posted_at": "2026-12-19T23:02:14+00:00"
-  },
-  {
    "title": "Tablette Pack Android Redmi Pad 2 4 Go 256 Go Wi-Fi Gris + Etui",
    "price_raw": "299€",
    "source": "dealabs",
@@ -699,7 +723,7 @@
    "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
    "price_raw": "26.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokc30nn2zLDP%2Fr30n7OrKgYVCX%2BEaJBxtjTEvjzOuZ4bgOk7Tu4I9bhs27V6CgyTdaNez6karytUMICMO8WLd7StDDdWt8X4gzgwRs1lnJhTjjnS2aDHc%2BahOq7MLkg2ZF97Dp2q9cwmQYev2sn5GRfy",
+   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokeIZxkoj1dTjNatbt1UbsIajPsKvECzZj2uD%2FXyn3BYLfascmfz4hTEoA2RB9KKygtvHiIZwtma8pt9aRBbYzXUIrhAFkPjbrz3E1Z9FHDZUUwphqnvJxkGUPA%2FVShQ4425obfjI0KyQChL9p0qOSMp",
    "posted_at": "2026-12-19T13:24:16+00:00"
   },
   {
@@ -792,17 +816,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ipad-pro-m5-11-wi-fi-2-to-verre-nano-texture-3489101?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ipad-pro-m5-11-wi-fi-2-to-verre-nano-texture-3489101",
    "posted_at": "2026-12-18T21:42:38+00:00"
-  },
-  {
-   "title": "PC Portable 13\" Apple Macbook Neo - 512 Go SSD, 8 Go RAM",
-   "price_raw": "799€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/macbook-neo-512go-ssd-3489029?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=macbook-neo-512go-ssd-3489029",
-   "posted_at": "2026-12-18T19:11:36+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1610,
-  "models_with_reference": 68
+  "listings_seen": 1613,
+  "models_with_reference": 69
  }
 }
