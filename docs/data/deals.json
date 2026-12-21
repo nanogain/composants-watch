@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T01:08:00Z",
+ "generated_at": "2026-12-21T01:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 331,
-   "last_ok": "2026-12-21T01:08:00.674574+00:00"
+   "last_ok": "2026-12-21T01:38:00.620516+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 356,
-   "last_ok": "2026-12-21T01:08:00.674574+00:00"
+   "items": 351,
+   "last_ok": "2026-12-21T01:38:00.620516+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-21T01:08:00.674574+00:00"
+   "items": 75,
+   "last_ok": "2026-12-21T01:38:00.620516+00:00"
   }
  },
  "watchlist": [
@@ -41,6 +41,23 @@
  ],
  "opportunities": [
   {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 28.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 28.99,
+   "median_eur": 87.99,
+   "discount_pct": 67.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
    "model": "MON:27-QHD-240Hz",
    "category": "MON",
@@ -58,57 +75,6 @@
    "posted_at": "2026-12-15T11:19:58+00:00"
   },
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 40.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 40.99,
-   "median_eur": 87.99,
-   "discount_pct": 53.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
-   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 57.9,
-   "shipping_eur": 4.99,
-   "effective_eur": 62.89,
-   "median_eur": 128.24,
-   "discount_pct": 51.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · kaixo_bakea (100,0 %, 97 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JcCv5yFhy83TtTUbS3pEH7%2FaZO%2BbHi9FCxIueFopoiQ31eNIMdiJqQKNgCQVau0TNNKnnUTr%2Fqb0f4xpDyeGQJgb0B30KrQOFgu8HcyD6zUFkqbYdqvfAP1jjKWtpeONCkZmLCfI6rz0K0yWBna80r0",
-   "posted_at": "2026-11-30T23:02:32+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 43.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 43.99,
-   "median_eur": 87.99,
-   "discount_pct": 50.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-03T08:24:17+00:00"
-  },
-  {
    "title": "boitier alimentation PC  EDEN 500W",
    "model": "PSU:500W",
    "category": "PSU",
@@ -120,7 +86,7 @@
    "discount_pct": 42.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 003 avis)",
+   "merchant": "eBay · fanfan67370 (100,0 %, 1 004 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
    "posted_at": "2026-09-26T13:49:06+00:00"
@@ -239,7 +205,7 @@
    "discount_pct": 31.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 166 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -313,6 +279,23 @@
    "posted_at": "2026-12-15T10:05:03+00:00"
   },
   {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 64.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 64.99,
+   "median_eur": 87.99,
+   "discount_pct": 26.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
+  },
+  {
    "title": "Carte Graphique PNY GeForce RTX 5060 Ti Dual Fan 8GB GDDR7 Reflex 2 RTX AI DLSS4",
    "model": "GPU:RTX 5060 Ti",
    "category": "GPU",
@@ -328,23 +311,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-graphique-pny-geforce-rtx-5060-ti-dual-fan-8gb-gddr7-reflex-2-rtx-ai-dlss4-3488704?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-graphiques&utm_content=carte-graphique-pny-geforce-rtx-5060-ti-dual-fan-8gb-gddr7-reflex-2-rtx-ai-dlss4-3488704",
    "posted_at": "2026-12-18T11:06:29+00:00"
-  },
-  {
-   "title": "Ram 4Gb PC4-3200AA-SCO-11 DDR4 1.2V 3200MHz 1Rx16 Micron ",
-   "model": "RAM:DDR4-4Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 15.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 15.99,
-   "median_eur": 20.43,
-   "discount_pct": 21.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · ppiteso_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860238372068?_skw=ddr4&hash=itemc84a33dce4:g:sjwAAeSwmaVrImOg",
-   "posted_at": "2026-12-16T10:11:13+00:00"
   },
   {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
@@ -462,7 +428,7 @@
    "suspect": false,
    "merchant": "eBay · svee-gmbh (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287798132823?_skw=carte+m%C3%A8re&hash=item43021b0057:g:nCgAAeSwTlNrDBdV&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKg%2BYiW%2B61vAzP5SBIxgQQNU8qBkjl5ETeVcjcBRgxQQIAuiwRAKiZVjZJEMGvA2an2rEgmLQqVD3trFg55sYO89NsHuas5jTRtiXx0kA8c7qMyNJtNhlSCwXMj%2FMxo9%2Bon7u8vjiRT%2FMnMhe3mKyV28xKqq%2B2jnnEL8yW8xE%2BhlPc%2BmagLUvj6O6YyG0iq%2Bp%2Fq%2B%2FSBkEKbEPFcfPcnQ1Kzr1NhpSumQLG8VPO5mfcyDj7b1b6t%2FBmt7Z9bLjZLAkrMdwC5LIvpYwxGXwyyE6MVFTKZpE69q5jK4noVJn%2F6lw%3D%3D",
+   "url": "https://www.ebay.fr/itm/287798132823?_skw=carte+m%C3%A8re&hash=item43021b0057:g:nCgAAeSwTlNrDBdV&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKg%2BYiW%2B61vAzP5SBIxgQQNU8qBkjl5ETeVcjcBRgxQQIAuiwRAKiZVjZJEMGvA2an2rEgmLQqVD3trFg55sYO89NsHuas5jTRtiXx0kA8c7qMyNJtNhlSCwXMj%2FMxo9%2BpmB%2Bx5AV1myyvaE7crvPzNLHsswljh6gW8kM3%2BRyk5opiXCsoDF%2B6jwG1oBqKesaeUQ4Jy28HgPvB56J7SZ8lS6irDumllUO0cP7CvkwfRRDsyn8VEhi5WAantmxS7Us6Fj%2BlobguxeYdgUm6Ge0K5bXtVQTE38b2PLc69Ux40tQ%3D%3D",
    "posted_at": "2026-12-14T13:21:36+00:00"
   },
   {
@@ -494,9 +460,9 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 366 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtY17Jpgq8HKlQLmB7NetQ3bJj4qrFUUkcKV5cE1P1OK2Xdl5WyD%2FuuM6sI7Sz3vK9ouHjd42rEn1d%2F50c1gdOAvKZ1b2rW6jBY8Z%2BrQR4rFKm9CAe6EQmw824YAae8FkQ4Jk%2FnyF71lW7%2Bs%2BDZX90Xw",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQta7UTx1skf6e15u%2BP5jTyq95Ax%2F5kBsqCaxmLsYBlvLRvXsUS2d80EQTawXIarRHAWGy%2FS91Ay2sa%2FaQq8CIxazXI6ACtj5eugVDXpN474bvYS6Rv6XHDyGjjbtC4q3lqpFZXuJAay6MrKOzqv%2Fd%2B9%2B",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -704,7 +670,7 @@
    "title": "Samsung T7 SSD Externe Portable 2 To USB C 3.2 Gen 2 1050 Mo/s Gris Titane PC",
    "price_raw": "403.92 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960333029230?_skw=ssd&hash=itemdf984f1f6e:g:BzUAAeSwyoprJ4yU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKYgL%2BHVD%2BQeKSmalnPUFi%2BnzT%2FgKvMwv%2FzqziAbOlyDYbduu7sed3R6wKoszyJZHxhfQWKavuJU6SmR%2B1dyfwc%2FqqSWjgNgxdiGYdndcnxR1JXPyxqqr3mBfl7Fec8eAfhoVi8Ja7%2FGSSS7RA7D9S382GlLxPHsv3Pm1aRK%2Fou8KMoD2Qowdqp%2FDbgGfM3HJyh3bIQkasM6foElHsIJesHpY6Jw1XtTJpIfjq8FzXayRSVEksbJCqj8BK0vaQVwIDSUaGape1ttGSxT1qPSQ0O",
+   "url": "https://www.ebay.fr/itm/960333029230?_skw=ssd&hash=itemdf984f1f6e:g:BzUAAeSwyoprJ4yU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKYgL%2BHVD%2BQeKSmalnPUFi%2BnzT%2FgKvMwv%2FzqziAbOlyDYbduu7sed3R6wKoszyJZHxhfQWKavuJU6SmR%2B1dyfwc%2FqqSWjgNgxdiGYdndcnxR1JXPyxqqr3mBfl7Fec8eAc81RQsFiNWxqcFVV1tq%2FpwRMJUwDsiOldrNhJ1w5jsiFH4D2gwWchboLLNCj3nq12BwJLNfxth5BFNLcN4gSS%2FvNOzZOMvJ6Ae8WGICCCcY2lSExuPzzudBvq5Pp%2B9s5yVFYdCPsKn%2B1TfupUxHyJo",
    "posted_at": "2026-12-20T11:56:44+00:00"
   },
   {
@@ -736,20 +702,6 @@
    "posted_at": "2026-12-20T09:19:28+00:00"
   },
   {
-   "title": "[Fnac+] Tablette 10,9\" Tactile Samsung Galaxy Tab S10 Lite Wi-Fi 128 Go",
-   "price_raw": "342,09€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tablette-tactile-samsung-galaxy-tab-s10-lite-109-wi-fi-128-go-3489824?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-tactile-samsung-galaxy-tab-s10-lite-109-wi-fi-128-go-3489824",
-   "posted_at": "2026-12-20T08:54:36+00:00"
-  },
-  {
-   "title": "[Adhérents Fnac+] Pack tablette Samsung Galaxy Tab S10 FE 10,9\" Wi-Fi, 8/128 Go, Anthracite + Book Cover Keyboard + chargeur",
-   "price_raw": "450,09€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pack-tablette-tactile-samsung-galaxy-tab-s10-fe-109-128-go-anthracite-book-cover-keyboard-chargeur-3489817?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pack-tablette-tactile-samsung-galaxy-tab-s10-fe-109-128-go-anthracite-book-cover-keyboard-chargeur-3489817",
-   "posted_at": "2026-12-20T08:45:21+00:00"
-  },
-  {
    "title": "Bureau Informatique Joyfurnos - 80 × 50 × 75,5 cm, noir (via coupon de 10 €)",
    "price_raw": "19,98€",
    "source": "dealabs",
@@ -762,6 +714,13 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/switch-ethernet-gere-zyxel-gs2220-10-10-ports-gigabit-noir-3489746?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=switch-ethernet-gere-zyxel-gs2220-10-10-ports-gigabit-noir-3489746",
    "posted_at": "2026-12-20T04:14:05+00:00"
+  },
+  {
+   "title": "SuperMicro X9SRI-F Serveur Kit Paquet Carte Mère À 256 GB RAM X79 LGA2011 Ipmi",
+   "price_raw": "55.49 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960239523112?_skw=carte+m%C3%A8re&hash=itemdf92bc5528:g:rBUAAeSwPTdqdmAU",
+   "posted_at": "2026-11-24T22:19:33+00:00"
   },
   {
    "title": "Sélection de souris Logitech en promotion -Ex : Logitech Souris M705 Marathon sans fil Anthracite",
@@ -802,7 +761,7 @@
    "title": "SK hynix Lot 2 RAM DDR5 SO-DIMM 16 Go (2x8 Go) DDR5-5600B SDRAM HMCG66AGBSA092N",
    "price_raw": "182.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJnmhnd%2FT7jKZdH9v1uY9iN5UXBNbsU%2FGbvIg7ZBlZ6Xthza1X4OiKjcgw8KyqjGyaHl0RAsFbtkRV7LLjc7lQLCL2vX9JT9TCoPZ1PsIxW5Jd5UglKQbd%2Fmy731bxO2fDbvYcSzbMBLXy1bBaG7gmybj8p%2BuQLVVFtj5%2BIhZNHOXZ8%2F3joAnk3WyY0X8ScJQoQqL985fEUeeCc84mhG7OoK2esV9rlKMS2QnOY4pHx2VmNHpWmVboz8eJVVHRjGbI8juo6yJ91lTYUWocg1p6q",
+   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJnmhnd%2FT7jKZdH9v1uY9iN5UXBNbsU%2FGbvIg7ZBlZ6Xthza1X4OiKjcgw8KyqjGyaHl0RAsFbtkRV7LLjc7lQLCL2vX9JT9TCoPZ1PsIxW5Jd5UglKQbd%2Fmy731bxO2fD0B%2Bt4eJv%2Fbu5pjLijD384uoX6rq6sh%2BO6q67ICEd47gCq7XzuYrmM3G4oneqENp5j6WO%2F7DKYINOZ7umje6227It5VQIpmyGpm1C4cWcdQdeCQNTgqpTE9a53BYEg7YrwUYhWJDlR%2BPEWiy7wQe75",
    "posted_at": "2026-12-19T15:18:42+00:00"
   },
   {
@@ -816,7 +775,7 @@
    "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
    "price_raw": "26.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokdmykgGrRZKd9CM2LZPlSJJeFen8m8rdMbLtD6kT7AIJfLsFSlzOPY9NwsB%2Bj%2BzizmoWbmDa6OMaKip5VnKqQ9Y1gZBgdVEoSkbVmFbdL9pGn7xfyIFz6yEX3WTOZJkm%2BKHJCvZ5NBc%2BmB16mnzhCIo",
+   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokchd8n%2B3whbRnTo%2FQmoeFKB%2FJ0EeacnE%2FxvPG7523P9XuBFWTTc4qmK1ftDuB3XCYSbMApIVdCIoMJXfOfb50MchONVKere9ribP0j1sSjTSIhBBbEdxNuDHuo%2FzbHET3csl9GXEUyKQEXlfeZilA8C",
    "posted_at": "2026-12-19T13:24:16+00:00"
   },
   {
@@ -867,10 +826,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/gigabyte-go27q32-qd-oled-qhd-penta-tandem-3489144?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=gigabyte-go27q32-qd-oled-qhd-penta-tandem-3489144",
    "posted_at": "2026-12-18T23:53:02+00:00"
+  },
+  {
+   "title": "PC Portable 14\" Samsung Galaxy Book 6 - Intel Core 5 315, RAM 8 Go, SSD 256 Go, WUXGA, Windows 11 (Via ODR de 100€)",
+   "price_raw": "379€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-samsung-galaxy-book6-windows-11-14-wuxga-intel-core-5-8-go-ram-256-ssd-avec-odr-100eur-3489142?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-samsung-galaxy-book6-windows-11-14-wuxga-intel-core-5-8-go-ram-256-ssd-avec-odr-100eur-3489142",
+   "posted_at": "2026-12-18T23:49:23+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1596,
-  "models_with_reference": 67
+  "listings_seen": 1584,
+  "models_with_reference": 66
  }
 }
