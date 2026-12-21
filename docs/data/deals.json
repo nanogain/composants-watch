@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T15:38:00Z",
+ "generated_at": "2026-12-21T16:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 330,
-   "last_ok": "2026-12-21T15:38:00.661123+00:00"
+   "items": 331,
+   "last_ok": "2026-12-21T16:08:00.622975+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 361,
-   "last_ok": "2026-12-21T15:38:00.661123+00:00"
+   "last_ok": "2026-12-21T16:08:00.622975+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-21T15:38:00.661123+00:00"
+   "items": 3,
+   "last_ok": "2026-12-21T16:08:00.622975+00:00"
   }
  },
  "watchlist": [
@@ -41,21 +41,21 @@
  ],
  "opportunities": [
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
+   "title": "Mémoire RAM Lenovo 8 Go DDR4 3200 MHz SO-DIMM – Neuve",
+   "model": "RAM:DDR4-8Go-3200",
+   "category": "RAM",
    "condition": "new",
-   "price_eur": 28.99,
+   "price_eur": 45.0,
    "shipping_eur": 0.0,
-   "effective_eur": 28.99,
-   "median_eur": 87.34,
-   "discount_pct": 66.8,
+   "effective_eur": 45.0,
+   "median_eur": 128.24,
+   "discount_pct": 64.9,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
+   "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlepc1BMlu2AaF4Ab1Da8a1CyV%2B%2BQAYoPl%2BPeF9PMdkbFJqjX%2BmRA860kRKZMmXzCFOqxvMpX0UJCVbA43IPMQPLmxqh2rivENpKmAhy0TA5liXBuhTW8ypHoapHFCdRk1oF4VDvRnk7v%2F4gUbbgh0lJ",
+   "posted_at": "2026-11-24T14:51:28+00:00"
   },
   {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
@@ -73,6 +73,40 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-acer-nitro-vg272u-w2-27-qhd-ips-240-hz-05-ms-3486455?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-pc-acer-nitro-vg272u-w2-27-qhd-ips-240-hz-05-ms-3486455",
    "posted_at": "2026-12-15T11:19:58+00:00"
+  },
+  {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 40.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 40.99,
+   "median_eur": 87.34,
+   "discount_pct": 53.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
+   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 83.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 83.99,
+   "median_eur": 149.99,
+   "discount_pct": 44.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
+   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "boitier alimentation PC  EDEN 500W",
@@ -171,7 +205,7 @@
    "discount_pct": 31.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 166 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -347,23 +381,6 @@
    "posted_at": "2026-12-20T16:42:54+00:00"
   },
   {
-   "title": "Carte mère Asus Tuf Gaming B850-E WiFi",
-   "model": "MB:B850",
-   "category": "MB",
-   "condition": "new",
-   "price_eur": 149.99,
-   "shipping_eur": null,
-   "effective_eur": 149.99,
-   "median_eur": 180.75,
-   "discount_pct": 17.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "Amazon",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/asus-tuf-gaming-b850-e-wifi-3485925?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=asus-tuf-gaming-b850-e-wifi-3485925",
-   "posted_at": "2026-12-14T17:42:25+00:00"
-  },
-  {
    "title": "Carte Graphique Asus Radeon RX 9060 XT DUAL 8GB GDDR6 FSR 4",
    "model": "GPU:RX 9060 XT",
    "category": "GPU",
@@ -379,6 +396,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-graphique-asus-radeon-rx-9060-xt-dual-8gb-gddr6-fsr-4-3489425?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-graphiques&utm_content=carte-graphique-asus-radeon-rx-9060-xt-dual-8gb-gddr6-fsr-4-3489425",
    "posted_at": "2026-12-19T12:30:23+00:00"
+  },
+  {
+   "title": "Carte mère Asus Tuf Gaming B850-E WiFi",
+   "model": "MB:B850",
+   "category": "MB",
+   "condition": "new",
+   "price_eur": 149.99,
+   "shipping_eur": null,
+   "effective_eur": 149.99,
+   "median_eur": 179.49,
+   "discount_pct": 16.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "Amazon",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/asus-tuf-gaming-b850-e-wifi-3485925?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=asus-tuf-gaming-b850-e-wifi-3485925",
+   "posted_at": "2026-12-14T17:42:25+00:00"
   },
   {
    "title": "Gigabyte B360M AORUS PRO",
@@ -409,9 +443,9 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 367 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtb8%2FJtujuExNPQd9HqMFbPbY2Y38LExHS2VlVdpq0GF%2BsE2%2BxJzGP%2F1KflHhYInaz4wjNbvIAQB%2BiVEVfHJWbJ9MB8xXJ71%2B9sFSVwpFht90D3Ya9JA6Xzh3G9D6pwGEtjw5PQP7%2BlWxnR%2BZqga%2BI9k",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZx%2B32%2BrwGfFHmTg9IMNM4Z5j9qdAj5SlTr7UFk9EC8wAC59CmuLlmYM668yXCJN%2Fv33Xm8gh6wKKPr8yncpvKoX8KdbXvsITl%2FbTHPQuo4uTZAGz%2FM4jCDBQ9TRlNGzHymcOoEmb327UVT6g8wbx7a",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -434,11 +468,25 @@
  ],
  "unclassified": [
   {
+   "title": "Imprimante multifonctions Canon Pixma TR4755i Black",
+   "price_raw": "54,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/imprimante-multifonctions-canon-pixma-tr4755i-black-3490721?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-multifonctions-canon-pixma-tr4755i-black-3490721",
+   "posted_at": "2026-12-21T15:38:34+00:00"
+  },
+  {
    "title": "ASUS Dual GeForce GTX 1060 3 Go GDDR5 Carte Graphique",
    "price_raw": "49.06 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/267878550824?_skw=carte+graphique&hash=item3e5ece4d28:g:wj0AAeSwr8BrKUNh",
    "posted_at": "2026-12-21T15:21:18+00:00"
+  },
+  {
+   "title": "Kit de mémoire vive Kingston FURY Impact DDR4 2 x 16 Go",
+   "price_raw": "312.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840239320311?_skw=ddr4&hash=itemc3a22a8cf7:g:zd4AAeSwZclrKTo-",
+   "posted_at": "2026-12-21T14:40:19+00:00"
   },
   {
    "title": "20% de réduction dès 500€ ou 30% dès 2000€ sur les PC et accessoires - Ex: PC Portable HP OmniBook X Flip OLED + chargeur à 696€",
@@ -609,13 +657,6 @@
    "posted_at": "2026-12-21T07:15:07+00:00"
   },
   {
-   "title": "Thermalright AXP90-X53 ventirad CPU bas profil 53 mm PWM 92 mm AM4 AM5 1700",
-   "price_raw": "42.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860249789580?_skw=ventirad&hash=itemc84ae2148c:g:6fYAAeSwkZxrJ9x-",
-   "posted_at": "2026-12-20T13:48:32+00:00"
-  },
-  {
    "title": "Mini Clavier sans Fil Bluetooth Rétro 4.2  2.4G USB, Français AZERTY Box, TV PC",
    "price_raw": "11.99 EUR",
    "source": "ebay",
@@ -633,21 +674,21 @@
    "title": "Carte mère MacBook Pro retina 15'' A1398 2013 2014 2.5, 16Go 820-3787-A Emc 2881",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236624521768?_skw=carte+m%C3%A8re&hash=item3717ebaa28:g:0MgAAOSwo7hnDACL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLIqpgoLQyMXqj25CfBva7HJ6D2CvUBVdV4RuN1ITnhj%2FRTCWutm71LqJe253GnQuWYCkFMSj2i5%2BUWQdzP5YnIdedF89SAc8MhnCFe5baOHKXZ9JJyleJjcOmpC%2Be93FSSwC%2FJ%2F6oSDv0wK%2F6qFmLiyPaVBzUbzwFeTC1IWfrlo0yqeIuBDLB8lz4PJXcsqCXO%2Fn4vp4NyvhBDlhgDqlLVo6wIEhus%2BL59Y1bVRRjI6PWaYnAx3RKPggxdylWH5LBPlXBFYX0yMfwEkV%2Bn4Sf2E8AzXah--lDzP8F%2FpaUMeg%3D%3D",
+   "url": "https://www.ebay.fr/itm/236624521768?_skw=carte+m%C3%A8re&hash=item3717ebaa28:g:0MgAAOSwo7hnDACL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLIqpgoLQyMXqj25CfBva7HJ6D2CvUBVdV4RuN1ITnhj%2FRTCWutm71LqJe253GnQuWYCkFMSj2i5%2BUWQdzP5YnIdedF89SAc8MhnCFe5baOHKXZ9JJyleJjcOmpC%2Be93FTJAxKGLILjAXVsB9qDWbSuTzdelw8OCfinOA0B2PeDYfoBsUvO14IkEcmLaHEEV5tqmVVC3Znyso%2BWKiYm%2FOxpGUpvHEYXlhAcBY4dx3YbvC5yy5TDHd4t4joOXOSbbbl5Q%2Balwfl8d2%2FNsZzkxiP5ucCNpuqtAp%2B9dc9TrjVicA%3D%3D",
    "posted_at": "2026-02-08T12:30:45+00:00"
   },
   {
    "title": "Carte mère 2Ghz 8Go MacBook Pro 13'' A1708 2016 Original Testé",
    "price_raw": "55.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236142003501?_skw=carte+m%C3%A8re&hash=item36fb29052d:g:DfIAAOSwCyZoRXS1&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIuKfZjByzC3iNRIeF0qdFlj6iTFF7hpAbZOXlqQbnVdCgNpgEDadgvZLN9oBJikQr96WWUkMWEUkJzzz4kf7W%2FHmiUSOEv7EnZcINoHkB0CjxVii1yS2EeiTtrt%2B5JSo14EZ7Szk8jpSk5ZccDCXiEACKwZFQ6nlO2F9Lk2p1n6UP%2BGwrvZH0Qy3NfAZfegn%2FpTLCtleUQY4A%2BT0v7rn7KDGVY73s7LOU7V8GC7y2G3x26gS1NZC%2F5QHIChyc9ac3Dmf9M9EHzNGlybWCWm9hbFuS%2B2UUi749995XkQl%2Bc4w%3D%3D",
+   "url": "https://www.ebay.fr/itm/236142003501?_skw=carte+m%C3%A8re&hash=item36fb29052d:g:DfIAAOSwCyZoRXS1&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIuKfZjByzC3iNRIeF0qdFlj6iTFF7hpAbZOXlqQbnVdCgNpgEDadgvZLN9oBJikQr96WWUkMWEUkJzzz4kf7W%2FHmiUSOEv7EnZcINoHkB0CjxVii1yS2EeiTtrt%2B5JSo2qqYdkKYHVK1k30aO0ey518BcF1TLuT80azLMfxF8JrGdfMYifEFi3KDT0XciDb7r%2B1JRAAy5mFZMKAG75WyRXZxn3v4WC6NI06wkJ2Vwhxqom01oXH3L1aALn0qRsPwCSvOAC74ZKtwrFzvuRBhDwThzQUlbj9rmmkWquNDNMaw%3D%3D",
    "posted_at": "2025-06-08T11:33:09+00:00"
   },
   {
    "title": "CARTE MÈRE POUR MACBOOK PRO 13\" A1502 (2015) I5-8GB /2.7 Fonctionnelle 100%",
    "price_raw": "49.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236880597978?_skw=carte+m%C3%A8re&hash=item37272f13da:g:nOgAAOSwYRJoRd5z&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL84FPbnPMLVoSJWgHbO7UOBuJCMeqNdAoCndpSwSK5BaKkF1EHbAGA7hy1fxLSZnAkx0B2TfwG98hvzcKF1M0ik%2BEelvbkdqUKNGhNkAeNK3uCzvG3U0Lgx0pFvaLiCVA9Gya5R4Kl10SW0ihB80CJrld10gmCglo%2B3I2YO%2BQs0qRCo7PYPPMWQf9NcEGIsxrpR5XnH%2FiCdkQoxEhQx9RJe2WI4WMv6jkYrSv54vU5veAc3w6RREgvBU7sqg9pcr8c2ZIzLNgAsbBUX%2BzFLBXwa%2B0GGc8OiV7oQBzDqwjP%2Bw%3D%3D",
+   "url": "https://www.ebay.fr/itm/236880597978?_skw=carte+m%C3%A8re&hash=item37272f13da:g:nOgAAOSwYRJoRd5z&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL84FPbnPMLVoSJWgHbO7UOBuJCMeqNdAoCndpSwSK5BaKkF1EHbAGA7hy1fxLSZnAkx0B2TfwG98hvzcKF1M0ik%2BEelvbkdqUKNGhNkAeNK3uCzvG3U0Lgx0pFvaLiCVByUSvJXHMXwHVDugOsrNHGAhpwv1%2FFRYBGB%2FI9BxfNm%2FkgDuQfPc%2FFvpdnC4p4RlLQUPGUii3NZeonrSzqvZGsZ21pjn4Fc9WxIA7UJsBD%2BYTjpS239Gv1nWo6HCcfczBFAaLDznL6lZUzdKd%2FLKqyMuq4ehZY9iPpjxLeVFqldQ%3D%3D",
    "posted_at": "2026-06-16T14:42:05+00:00"
   },
   {
@@ -775,17 +816,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960333029230?_skw=ssd&hash=itemdf984f1f6e:g:BzUAAeSwyoprJ4yU",
    "posted_at": "2026-12-20T11:56:44+00:00"
-  },
-  {
-   "title": "Alimentation PC Linkworld LPW12-35E 550W ATX Bloc Secteur Ordinateur Desktop PSU",
-   "price_raw": "22.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128047146514?_skw=alimentation+pc&hash=item1dd0346612:g:LPUAAeSwNuRqjrWz",
-   "posted_at": "2026-08-27T09:37:54+00:00"
   }
  ],
  "stats": {
   "listings_seen": 1591,
-  "models_with_reference": 67
+  "models_with_reference": 66
  }
 }
