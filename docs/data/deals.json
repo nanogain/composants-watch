@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T13:08:00Z",
+ "generated_at": "2026-12-21T13:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 329,
-   "last_ok": "2026-12-21T13:08:00.662073+00:00"
+   "last_ok": "2026-12-21T13:38:00.671461+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 359,
-   "last_ok": "2026-12-21T13:08:00.662073+00:00"
+   "items": 358,
+   "last_ok": "2026-12-21T13:38:00.671461+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 37,
-   "last_ok": "2026-12-21T13:08:00.662073+00:00"
+   "items": 12,
+   "last_ok": "2026-12-21T13:38:00.671461+00:00"
   }
  },
  "watchlist": [
@@ -103,7 +103,7 @@
    "discount_pct": 42.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 004 avis)",
+   "merchant": "eBay · fanfan67370 (100,0 %, 1 003 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
    "posted_at": "2026-09-26T13:49:06+00:00"
@@ -124,23 +124,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
    "posted_at": "2026-09-12T22:24:41+00:00"
-  },
-  {
-   "title": "Kingston 16Go DDR4 3200MHz SO-DIMM 1Rx8 PC4-3200AA K1CXP8-",
-   "model": "RAM:DDR4-16Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 61.96,
-   "shipping_eur": 0.0,
-   "effective_eur": 61.96,
-   "median_eur": 95.0,
-   "discount_pct": 34.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · sofinformatique (100,0 %, 491 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860239636033?_skw=ddr4&hash=itemc84a472641:g:jW0AAeSwgYprGGU2",
-   "posted_at": "2026-12-16T20:43:55+00:00"
   },
   {
    "title": "SK Hynix RAM 16Go DDR4 3200MHz PC4 /  SO-DIMM 1Rx8 HMAA2GS6CJR8N-XN",
@@ -296,23 +279,6 @@
    "posted_at": "2026-12-18T11:06:29+00:00"
   },
   {
-   "title": "Ram 4Gb PC4-3200AA-SCO-11 DDR4 1.2V 3200MHz 1Rx16 Micron ",
-   "model": "RAM:DDR4-4Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 15.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 15.99,
-   "median_eur": 20.43,
-   "discount_pct": 21.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · ppiteso_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860238372068?_skw=ddr4&hash=itemc84a33dce4:g:sjwAAeSwmaVrImOg",
-   "posted_at": "2026-12-16T10:11:13+00:00"
-  },
-  {
    "title": "Ram 4Gb PC4-3200AA-SCO-11 DDR4 1.2V 3200MHz 1Rx16 Samsung ",
    "model": "RAM:DDR4-4Go-3200",
    "category": "RAM",
@@ -381,23 +347,6 @@
    "posted_at": "2026-12-20T16:42:54+00:00"
   },
   {
-   "title": "Crucial MX500 SATA SSD 2TB 2000GB 2.5 inches CT2000MX500SSD1",
-   "model": "SSD:SATA-2To",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 177.5,
-   "shipping_eur": 8.0,
-   "effective_eur": 185.5,
-   "median_eur": 227.1,
-   "discount_pct": 18.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · lemonadebee (100,0 %, 712 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147692404152?_skw=ssd&hash=item2263273db8:g:4wEAAeSwMiJrAqqc",
-   "posted_at": "2026-11-22T08:48:29+00:00"
-  },
-  {
    "title": "Carte mère Asus Tuf Gaming B850-E WiFi",
    "model": "MB:B850",
    "category": "MB",
@@ -460,9 +409,9 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 367 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtbmCnfOjlky%2FwfIITuBxa8QrFSXm7WPz9dJznV7zToHBEJxfsXgGWecjhBxnQrzRh95pkkKhRNQh7DM8yOore2MxRxze1gprocd1q3DlWvGMeWOGFdUu58dVlyhS35G5aXLFRO19Fik8cvdX3cO3k5o",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZ2fdOlgkZMnh0Qqa%2BTkXJCEqfF%2FH1RCF7aC3cq9uesmEN60H6zAyGEu4tID5ufoHCvUmiSVq1dK6JMdbdS4Y8q8YQEuIZqnAV8xFqmluYnMwk%2BSx52rTgpPJzC3aiuAX75%2FS9Tolp9j9Iz3qP%2BMt%2Ff",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -484,6 +433,27 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "GIGABYTE GeForce GTX 980 Ti GAMING 6G - Carte graphique Gamer en état neuf.",
+   "price_raw": "79.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/920279143209?_skw=carte+graphique&hash=itemd644e95329:g:dl4AAeSwVSZrKSno",
+   "posted_at": "2026-12-21T13:31:55+00:00"
+  },
+  {
+   "title": "Processeur CPU AMD A6-9500 AD9500AGM23AB en très bon état !",
+   "price_raw": "15.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/920279157366?_skw=processeur&hash=itemd644e98a76:g:c0QAAeSw3oprKSsE",
+   "posted_at": "2026-12-21T13:35:47+00:00"
+  },
+  {
+   "title": "G.skill DDR5  Trident Z 5 RGB ,32go 2 X 16go",
+   "price_raw": "435.10 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801068148945?_skw=ddr5&hash=itemba8361e8d1:g:cXwAAeSwkQ1rIoCd",
+   "posted_at": "2026-12-21T13:24:59+00:00"
+  },
   {
    "title": "Carte Mère Soyo AMD B850ITX - DDR5",
    "price_raw": "90,37€",
@@ -511,6 +481,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287810079276?_skw=clavier&hash=item4302d14a2c:g:ZOsAAOSwWyFl3wcC",
    "posted_at": "2026-12-21T12:58:47+00:00"
+  },
+  {
+   "title": "🇫🇷 Barrette RAM Samsung 4 Go DDR4 2400T UDIMM (non-ECC) - M378A5244CB0-CRC",
+   "price_raw": "19.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/389703380992?_skw=ddr4&hash=item5abc21b000:g:k~MAAeSwb-JqBZ~A",
+   "posted_at": "2026-03-05T16:29:51+00:00"
   },
   {
    "title": "Carte mère 2,3Ghz 8Go MacBook Pro 13'' A1708 2016 2017  Original Testé",
@@ -656,21 +633,21 @@
    "title": "Carte mère MacBook Pro retina 15'' A1398 2013 2014 2.5, 16Go 820-3787-A Emc 2881",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236624521768?_skw=carte+m%C3%A8re&hash=item3717ebaa28:g:0MgAAOSwo7hnDACL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLIqpgoLQyMXqj25CfBva7HJ6D2CvUBVdV4RuN1ITnhj%2FRTCWutm71LqJe253GnQuWYCkFMSj2i5%2BUWQdzP5YnIdedF89SAc8MhnCFe5baOHKXZ9JJyleJjcOmpC%2Be93FRHY%2BXfcn0Cz6ym%2BgXzCIrFMn6g9bA18ApnLc4nMB%2FeE4kegbam2wP3MFiYX6bZHXfvR5ux7HV5CrqQ7G6XgI2Nut%2BALcPJcSvq0PMM79z1TjxipG1z0jf3%2Br%2FNbqKpnXlinwEUgdE9BLg9eJNHI7mFhgeKiqrm8aGSObY9yAE31Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/236624521768?_skw=carte+m%C3%A8re&hash=item3717ebaa28:g:0MgAAOSwo7hnDACL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLIqpgoLQyMXqj25CfBva7HJ6D2CvUBVdV4RuN1ITnhj%2FRTCWutm71LqJe253GnQuWYCkFMSj2i5%2BUWQdzP5YnIdedF89SAc8MhnCFe5baOHKXZ9JJyleJjcOmpC%2Be93FQi2ChM8NsbvA6lc%2FePX%2BDKuz81OV3gma6amqOenY1l%2F2goLuR88T7y69KAeKPHlWWC9EMC9LJj24iWAY7%2BolLhhgTqQZF3%2B0ynnYMwe6yKCghfuruxDpmf%2FX67%2Bfop4L76CDcQfNs58o74O98x8WLmkdoTiSyvFfV3NBSz3xAzGw%3D%3D",
    "posted_at": "2026-02-08T12:30:45+00:00"
   },
   {
    "title": "Carte mère 2Ghz 8Go MacBook Pro 13'' A1708 2016 Original Testé",
    "price_raw": "55.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236142003501?_skw=carte+m%C3%A8re&hash=item36fb29052d:g:DfIAAOSwCyZoRXS1&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIuKfZjByzC3iNRIeF0qdFlj6iTFF7hpAbZOXlqQbnVdCgNpgEDadgvZLN9oBJikQr96WWUkMWEUkJzzz4kf7W%2FHmiUSOEv7EnZcINoHkB0CjxVii1yS2EeiTtrt%2B5JSo0Q%2FXy90SLctncldF68f%2BODzB6%2Fd7w92oIaFjRpNP6oxJ2KN0YXS9bSgoE8i9g1P3tzAoPu3PoVzVTiLQJo2BoRw9AucKKFHfRa0qmWYknSi4Cxxngm4PPaU8aQkd%2Buw2%2B5vkNPb7ixIS%2FZWjgkTjEMzT%2FhmtH1s6ck%2Bz6TsaDEhA%3D%3D",
+   "url": "https://www.ebay.fr/itm/236142003501?_skw=carte+m%C3%A8re&hash=item36fb29052d:g:DfIAAOSwCyZoRXS1&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIuKfZjByzC3iNRIeF0qdFlj6iTFF7hpAbZOXlqQbnVdCgNpgEDadgvZLN9oBJikQr96WWUkMWEUkJzzz4kf7W%2FHmiUSOEv7EnZcINoHkB0CjxVii1yS2EeiTtrt%2B5JSo1jtLcZounl7Sqr3KXBq4BCJ96Uoc%2F7jKi6S3iH4DlC%2BsIqCwbFyVn9Lp%2F18w3Hk77L2f37g5t7SJOqE6Lh4V%2B7blMo%2BG4qgVrqWu3Q4E0e%2BfzSO3G6i4UuBbp3RbxaMQf6Z8jucEbO1DkY2ldGiLD3QEwYkxIMhVXUTGbOo9F5og%3D%3D",
    "posted_at": "2025-06-08T11:33:09+00:00"
   },
   {
    "title": "CARTE MÈRE POUR MACBOOK PRO 13\" A1502 (2015) I5-8GB /2.7 Fonctionnelle 100%",
    "price_raw": "49.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236880597978?_skw=carte+m%C3%A8re&hash=item37272f13da:g:nOgAAOSwYRJoRd5z&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL84FPbnPMLVoSJWgHbO7UOBuJCMeqNdAoCndpSwSK5BaKkF1EHbAGA7hy1fxLSZnAkx0B2TfwG98hvzcKF1M0ik%2BEelvbkdqUKNGhNkAeNK3uCzvG3U0Lgx0pFvaLiCVBpDbbQig1UHDVdPgEU0ITwBt1OZ7KAwENoTCA4aljMwjNmfTMz33uzojNoBrbjWWU%2FdW4uvupE%2FSjo7nYhPVzOSzBPv8KlNxuCv8POXffLYPTOwlNSWrVEji9GNN0RPDkowMNZL8pR%2Fp90DMmvOyhG6vy4MKaam2W2ifZDq%2FhasA%3D%3D",
+   "url": "https://www.ebay.fr/itm/236880597978?_skw=carte+m%C3%A8re&hash=item37272f13da:g:nOgAAOSwYRJoRd5z&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL84FPbnPMLVoSJWgHbO7UOBuJCMeqNdAoCndpSwSK5BaKkF1EHbAGA7hy1fxLSZnAkx0B2TfwG98hvzcKF1M0ik%2BEelvbkdqUKNGhNkAeNK3uCzvG3U0Lgx0pFvaLiCVCbNNWyDftFG1Cuyi8k%2BZrFPodKuNpkX1dAohd5NDyE71Heua%2Byw9dQtcme5eDudBA3Ca%2FKzkmjbu32nGz4QyN9zM0mgoeHvIj5H7ab7BcBNs7hJ1V2CiBBP%2FJ95BFGymtCF%2FyB2gHJORNj8sFOHBnW3RHVRWya305GE9NrBSHm6w%3D%3D",
    "posted_at": "2026-06-16T14:42:05+00:00"
   },
   {
@@ -805,38 +782,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-gamer-hp-hyperx-omen-15-153-165hz-amd-ryzen-7-16-go-ram-512-go-ssd-nvidia-geforce-rtx-5060-noir-celeste-3489975?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-graphiques&utm_content=pc-portable-gamer-hp-hyperx-omen-15-153-165hz-amd-ryzen-7-16-go-ram-512-go-ssd-nvidia-geforce-rtx-5060-noir-celeste-3489975",
    "posted_at": "2026-12-20T13:25:37+00:00"
-  },
-  {
-   "title": "Samsung T7 SSD Externe Portable 2 To USB C 3.2 Gen 2 1050 Mo/s Gris Titane PC",
-   "price_raw": "403.92 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960333029230?_skw=ssd&hash=itemdf984f1f6e:g:BzUAAeSwyoprJ4yU",
-   "posted_at": "2026-12-20T11:56:44+00:00"
-  },
-  {
-   "title": "Alimentation PC Linkworld LPW12-35E 550W ATX Bloc Secteur Ordinateur Desktop PSU",
-   "price_raw": "22.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128047146514?_skw=alimentation+pc&hash=item1dd0346612:g:LPUAAeSwNuRqjrWz",
-   "posted_at": "2026-08-27T09:37:54+00:00"
-  },
-  {
-   "title": "PC portable 18,5\" Full HD 60 Hz ACEMAGIC AX18 Pro - Ryzen 5 7430U, RAM 16 Go, Windows 11 Pro, clavier QWERTY",
-   "price_raw": "499€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/acemagic-ax18-pro-amd-ryzen-5-7430u-185-laptop-16gb-de-ram-512gb-ssd-3489894?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=acemagic-ax18-pro-amd-ryzen-5-7430u-185-laptop-16gb-de-ram-512gb-ssd-3489894",
-   "posted_at": "2026-12-20T10:29:21+00:00"
-  },
-  {
-   "title": "PC Portable 13\" Apple MacBook Neo Apple A18 Pro - 8Go Apple GPU SSD 512Go Jaune, Rose (via remise au panier)",
-   "price_raw": "784,72€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-13-apple-macbook-neo-apple-a18-pro-8go-apple-gpu-ssd-256go-jaune-rose-3489875?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-13-apple-macbook-neo-apple-a18-pro-8go-apple-gpu-ssd-256go-jaune-rose-3489875",
-   "posted_at": "2026-12-20T09:57:58+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1591,
+  "listings_seen": 1593,
   "models_with_reference": 65
  }
 }
