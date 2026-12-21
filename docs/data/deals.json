@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T16:08:00Z",
+ "generated_at": "2026-12-21T16:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 331,
-   "last_ok": "2026-12-21T16:08:00.622975+00:00"
+   "last_ok": "2026-12-21T16:38:00.630455+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 361,
-   "last_ok": "2026-12-21T16:08:00.622975+00:00"
+   "last_ok": "2026-12-21T16:38:00.630455+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 3,
-   "last_ok": "2026-12-21T16:08:00.622975+00:00"
+   "items": 36,
+   "last_ok": "2026-12-21T16:38:00.630455+00:00"
   }
  },
  "watchlist": [
@@ -54,7 +54,7 @@
    "suspect": false,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlepc1BMlu2AaF4Ab1Da8a1CyV%2B%2BQAYoPl%2BPeF9PMdkbFJqjX%2BmRA860kRKZMmXzCFOqxvMpX0UJCVbA43IPMQPLmxqh2rivENpKmAhy0TA5liXBuhTW8ypHoapHFCdRk1oF4VDvRnk7v%2F4gUbbgh0lJ",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlc4GjyUcBN8xwFxzpvzh97uhDh4UwchKVFA%2BRxiAz1a52WWLpbsugUWImccKk%2F9Klcv3uE6YsdYlYxZs61KS8s0egz1hXnoPxqCOwG4G4%2FMOponpW6o3tgN3qF095phVRCPyialjZLtzNu35vd8qCuh",
    "posted_at": "2026-11-24T14:51:28+00:00"
   },
   {
@@ -120,10 +120,27 @@
    "discount_pct": 42.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 004 avis)",
+   "merchant": "eBay · fanfan67370 (100,0 %, 1 003 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
    "posted_at": "2026-09-26T13:49:06+00:00"
+  },
+  {
+   "title": "Barrette DDR5 Sodimm Patriot Signature 32Go (Gb) 5600Mhz CL46 Neuve",
+   "model": "RAM:DDR5-32Go-5600",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 379.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 379.0,
+   "median_eur": 598.13,
+   "discount_pct": 36.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · apoas79 (100,0 %, 101 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168941125129?_skw=ddr5&hash=item2755acfe09:g:GkEAAeSwSFNrKVNh",
+   "posted_at": "2026-12-21T16:30:58+00:00"
   },
   {
    "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
@@ -205,7 +222,7 @@
    "discount_pct": 31.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 226 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -364,6 +381,23 @@
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
+   "title": "SSD UNION MEMORY 256GO M.2 2242 PCIe AM610 SSS0R27339 Utilisé",
+   "model": "SSD:NVMe-256Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 23.57,
+   "shipping_eur": 0.0,
+   "effective_eur": 23.57,
+   "median_eur": 29.48,
+   "discount_pct": 20.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · cabledvi (100,0 %, 617 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287522738452?_skw=ssd&hash=item42f1b0d114:g:OhQAAeSwUcpqfdRf",
+   "posted_at": "2026-08-13T14:28:29+00:00"
+  },
+  {
    "title": "SSD Crucial BX100 120 Go (CT120BX100SSD1) – 2,5\" SATA –Mémoire MLC – comme neuf",
    "model": "SSD:SATA-120Go",
    "category": "SSD",
@@ -445,7 +479,7 @@
    "suspect": false,
    "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZx%2B32%2BrwGfFHmTg9IMNM4Z5j9qdAj5SlTr7UFk9EC8wAC59CmuLlmYM668yXCJN%2Fv33Xm8gh6wKKPr8yncpvKoX8KdbXvsITl%2FbTHPQuo4uTZAGz%2FM4jCDBQ9TRlNGzHymcOoEmb327UVT6g8wbx7a",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtYjnMh%2B%2FMXb36krXwQcSGyzuzu3W--E9eef6e2TeR%2FhbgrtwS6TddvHgl1yojiKKYOYP%2FzQ7ZoFZBFXjj60hIkEEdsuXVyO%2BOaR2vz0xo2Tr7hMI3aKcZYVxrjvGzOS8mdKAxkHML7%2B1LjsXnwyqyep",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -467,6 +501,20 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "Pack Tablette 11\" Android Lenovo Pack Idea Tab + Stylet + écouteurs sans fil Buds E310",
+   "price_raw": "219,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-android-lenovo-pack-idea-tab-stylet-buds-e310-3490735?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-android-lenovo-pack-idea-tab-stylet-buds-e310-3490735",
+   "posted_at": "2026-12-21T16:12:24+00:00"
+  },
+  {
+   "title": "Carte Graphique XFX GeForce 7600 GT 256MB DDR3 PCIe Dual DVI TV-Out",
+   "price_raw": "35.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840239501381?_skw=carte+graphique&hash=itemc3a22d5045:g:G5oAAeSwXkprKVEj",
+   "posted_at": "2026-12-21T16:19:17+00:00"
+  },
   {
    "title": "Imprimante multifonctions Canon Pixma TR4755i Black",
    "price_raw": "54,99€",
@@ -674,21 +722,21 @@
    "title": "Carte mère MacBook Pro retina 15'' A1398 2013 2014 2.5, 16Go 820-3787-A Emc 2881",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236624521768?_skw=carte+m%C3%A8re&hash=item3717ebaa28:g:0MgAAOSwo7hnDACL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLIqpgoLQyMXqj25CfBva7HJ6D2CvUBVdV4RuN1ITnhj%2FRTCWutm71LqJe253GnQuWYCkFMSj2i5%2BUWQdzP5YnIdedF89SAc8MhnCFe5baOHKXZ9JJyleJjcOmpC%2Be93FTJAxKGLILjAXVsB9qDWbSuTzdelw8OCfinOA0B2PeDYfoBsUvO14IkEcmLaHEEV5tqmVVC3Znyso%2BWKiYm%2FOxpGUpvHEYXlhAcBY4dx3YbvC5yy5TDHd4t4joOXOSbbbl5Q%2Balwfl8d2%2FNsZzkxiP5ucCNpuqtAp%2B9dc9TrjVicA%3D%3D",
+   "url": "https://www.ebay.fr/itm/236624521768?_skw=carte+m%C3%A8re&hash=item3717ebaa28:g:0MgAAOSwo7hnDACL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLIqpgoLQyMXqj25CfBva7HJ6D2CvUBVdV4RuN1ITnhj%2FRTCWutm71LqJe253GnQuWYCkFMSj2i5%2BUWQdzP5YnIdedF89SAc8MhnCFe5baOHKXZ9JJyleJjcOmpC%2Be93FTen6c%2FBO6uSjaSJINGx1JFcdpiv3fmkVByC%2BRhpvHr5TWCKO2WlHu04vkXiQ%2BUprtY--EspXGsIJ2noPQSZo1TGRAmBEZLq%2FSDAwTH7hW8upnmuKHbHCK8ycRJcmPRMo5za8iiapEnWu0gTzb7YhCIFPkkNEbaju5odFN4bTnpoA%3D%3D",
    "posted_at": "2026-02-08T12:30:45+00:00"
   },
   {
    "title": "Carte mère 2Ghz 8Go MacBook Pro 13'' A1708 2016 Original Testé",
    "price_raw": "55.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236142003501?_skw=carte+m%C3%A8re&hash=item36fb29052d:g:DfIAAOSwCyZoRXS1&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIuKfZjByzC3iNRIeF0qdFlj6iTFF7hpAbZOXlqQbnVdCgNpgEDadgvZLN9oBJikQr96WWUkMWEUkJzzz4kf7W%2FHmiUSOEv7EnZcINoHkB0CjxVii1yS2EeiTtrt%2B5JSo2qqYdkKYHVK1k30aO0ey518BcF1TLuT80azLMfxF8JrGdfMYifEFi3KDT0XciDb7r%2B1JRAAy5mFZMKAG75WyRXZxn3v4WC6NI06wkJ2Vwhxqom01oXH3L1aALn0qRsPwCSvOAC74ZKtwrFzvuRBhDwThzQUlbj9rmmkWquNDNMaw%3D%3D",
+   "url": "https://www.ebay.fr/itm/236142003501?_skw=carte+m%C3%A8re&hash=item36fb29052d:g:DfIAAOSwCyZoRXS1&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIuKfZjByzC3iNRIeF0qdFlj6iTFF7hpAbZOXlqQbnVdCgNpgEDadgvZLN9oBJikQr96WWUkMWEUkJzzz4kf7W%2FHmiUSOEv7EnZcINoHkB0CjxVii1yS2EeiTtrt%2B5JSo2MruO7z%2Fqo5bCM%2BAuhbALQJZ5RORO4%2BtjKgIHmw01JzoeHXGoFPX%2By1iHMiiuMWEoUlK%2F6NxreDBV60%2BN5O0M%2BCvTqNzDD%2FHJ1EPkDBhM1v6cnQx9U4AAiPiZKHBSkn56Yon1Nxjl6YqozgJeR5R2%2BOOhNBxvPyZK9gTp8tb29fQ%3D%3D",
    "posted_at": "2025-06-08T11:33:09+00:00"
   },
   {
    "title": "CARTE MÈRE POUR MACBOOK PRO 13\" A1502 (2015) I5-8GB /2.7 Fonctionnelle 100%",
    "price_raw": "49.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236880597978?_skw=carte+m%C3%A8re&hash=item37272f13da:g:nOgAAOSwYRJoRd5z&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL84FPbnPMLVoSJWgHbO7UOBuJCMeqNdAoCndpSwSK5BaKkF1EHbAGA7hy1fxLSZnAkx0B2TfwG98hvzcKF1M0ik%2BEelvbkdqUKNGhNkAeNK3uCzvG3U0Lgx0pFvaLiCVByUSvJXHMXwHVDugOsrNHGAhpwv1%2FFRYBGB%2FI9BxfNm%2FkgDuQfPc%2FFvpdnC4p4RlLQUPGUii3NZeonrSzqvZGsZ21pjn4Fc9WxIA7UJsBD%2BYTjpS239Gv1nWo6HCcfczBFAaLDznL6lZUzdKd%2FLKqyMuq4ehZY9iPpjxLeVFqldQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/236880597978?_skw=carte+m%C3%A8re&hash=item37272f13da:g:nOgAAOSwYRJoRd5z&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL84FPbnPMLVoSJWgHbO7UOBuJCMeqNdAoCndpSwSK5BaKkF1EHbAGA7hy1fxLSZnAkx0B2TfwG98hvzcKF1M0ik%2BEelvbkdqUKNGhNkAeNK3uCzvG3U0Lgx0pFvaLiCVCAS8AnAhLSYhIBQPFLy4quL1wgcM65taFPf17sxumeLOIa0KlBblF%2BJiE74Sf7PHOPNsFOQ6JF8bCx1hPqcnmNo4kuv4ZCRnwzhkYFZ7X6RhStqlqdib4wgvhseCWFlm5Wat3ZaZ9s1Ali0I9fwNzsmA9v693GIst%2BDO1huzbx3g%3D%3D",
    "posted_at": "2026-06-16T14:42:05+00:00"
   },
   {
@@ -802,24 +850,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/macbook-air-minuit-m5-1-to-24-go-3489984?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=macbook-air-minuit-m5-1-to-24-go-3489984",
    "posted_at": "2026-12-20T13:46:51+00:00"
-  },
-  {
-   "title": "PC portable 15,3\" Hp HyperX Omen 15 - 165Hz, AMD Ryzen 7, 16 Go RAM, 512 Go SSD, Nvidia GeForce RTX 5060, Noir céleste",
-   "price_raw": "1 299,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-gamer-hp-hyperx-omen-15-153-165hz-amd-ryzen-7-16-go-ram-512-go-ssd-nvidia-geforce-rtx-5060-noir-celeste-3489975?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-graphiques&utm_content=pc-portable-gamer-hp-hyperx-omen-15-153-165hz-amd-ryzen-7-16-go-ram-512-go-ssd-nvidia-geforce-rtx-5060-noir-celeste-3489975",
-   "posted_at": "2026-12-20T13:25:37+00:00"
-  },
-  {
-   "title": "Samsung T7 SSD Externe Portable 2 To USB C 3.2 Gen 2 1050 Mo/s Gris Titane PC",
-   "price_raw": "403.92 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960333029230?_skw=ssd&hash=itemdf984f1f6e:g:BzUAAeSwyoprJ4yU",
-   "posted_at": "2026-12-20T11:56:44+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1591,
-  "models_with_reference": 66
+  "listings_seen": 1590,
+  "models_with_reference": 67
  }
 }
