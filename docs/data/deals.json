@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T00:08:00Z",
+ "generated_at": "2026-12-21T00:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 332,
-   "last_ok": "2026-12-21T00:08:00.677947+00:00"
+   "items": 331,
+   "last_ok": "2026-12-21T00:38:00.618398+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 354,
-   "last_ok": "2026-12-21T00:08:00.677947+00:00"
+   "items": 352,
+   "last_ok": "2026-12-21T00:38:00.618398+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 8,
-   "last_ok": "2026-12-21T00:08:00.677947+00:00"
+   "items": 1,
+   "last_ok": "2026-12-21T00:38:00.618398+00:00"
   }
  },
  "watchlist": [
@@ -41,23 +41,6 @@
  ],
  "opportunities": [
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 28.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 28.99,
-   "median_eur": 87.99,
-   "discount_pct": 67.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
    "model": "MON:27-QHD-240Hz",
    "category": "MON",
@@ -75,21 +58,38 @@
    "posted_at": "2026-12-15T11:19:58+00:00"
   },
   {
-   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
    "condition": "new",
-   "price_eur": 57.9,
-   "shipping_eur": 4.99,
-   "effective_eur": 62.89,
-   "median_eur": 128.24,
-   "discount_pct": 51.0,
+   "price_eur": 40.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 40.99,
+   "median_eur": 87.99,
+   "discount_pct": 53.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · kaixo_bakea (100,0 %, 97 avis)",
+   "merchant": "eBay · fik-8981 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JfgxnDTSBsRBSaUY8qLRDpHJvVKtAlsrEsTcVbW%2B8G35p8E7P5rWQliIMtxLYopgrz0rDbcPXxTxkYIhNb3DSX07LXuHmCYa28qP2G12zvy4WoWNIZ8622L16HXRng11l4KZQLCPrcIwjhSySu5O%2Fbo",
-   "posted_at": "2026-11-30T23:02:32+00:00"
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 43.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 43.99,
+   "median_eur": 87.99,
+   "discount_pct": 50.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "boitier alimentation PC  EDEN 500W",
@@ -103,7 +103,7 @@
    "discount_pct": 42.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 003 avis)",
+   "merchant": "eBay · fanfan67370 (100,0 %, 1 004 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
    "posted_at": "2026-09-26T13:49:06+00:00"
@@ -296,23 +296,6 @@
    "posted_at": "2026-12-15T10:05:03+00:00"
   },
   {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 64.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 64.99,
-   "median_eur": 87.99,
-   "discount_pct": 26.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
-  },
-  {
    "title": "Carte Graphique PNY GeForce RTX 5060 Ti Dual Fan 8GB GDDR7 Reflex 2 RTX AI DLSS4",
    "model": "GPU:RTX 5060 Ti",
    "category": "GPU",
@@ -462,7 +445,7 @@
    "suspect": false,
    "merchant": "eBay · svee-gmbh (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287798132823?_skw=carte+m%C3%A8re&hash=item43021b0057:g:nCgAAeSwTlNrDBdV&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKg%2BYiW%2B61vAzP5SBIxgQQNU8qBkjl5ETeVcjcBRgxQQIAuiwRAKiZVjZJEMGvA2an2rEgmLQqVD3trFg55sYO89NsHuas5jTRtiXx0kA8c7qMyNJtNhlSCwXMj%2FMxo9%2Bq7X1coy%2FCa3sHr8bRK70MPG20GKg4XMTUPyONwnmC9jPwac6Rwsnc5pfowwFf8zivP8OFV9nCzSRav7ZFPIzn4GahWaE60fe6wNVvgRy4VqYzPqbIi3F0kdsmeny4oqPaou3i%2FMIS4U%2BCuQ6WY8Sy8nluUmnpKXFnceZ%2FUXg85bg%3D%3D",
+   "url": "https://www.ebay.fr/itm/287798132823?_skw=carte+m%C3%A8re&hash=item43021b0057:g:nCgAAeSwTlNrDBdV&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKg%2BYiW%2B61vAzP5SBIxgQQNU8qBkjl5ETeVcjcBRgxQQIAuiwRAKiZVjZJEMGvA2an2rEgmLQqVD3trFg55sYO89NsHuas5jTRtiXx0kA8c7qMyNJtNhlSCwXMj%2FMxo9%2BoATfRWPII7WBUU5mApcQr9pELdzu83eajdNxJ2RJ0ezJgLm9me%2FPfi247dQWpk7wXKzT%2FB6pPht2glbyhMk%2Ba6rnawrC4WBDIJLBSf0Qn6%2F7qHNH%2BrLxlK4gfENya%2FsdNVTd5mBBPXyEyqwT2pRJGY1Bxca1qNBVK60eQP%2BsJaBw%3D%3D",
    "posted_at": "2026-12-14T13:21:36+00:00"
   },
   {
@@ -494,9 +477,9 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 365 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZ6SwPw93nwOPixL1bdm25%2BF8ffMn256SGwNwqU8bIK7Z%2F5Jtbp7oI6W01857Fx1op%2BxLN%2BozW59Esqpk8SCiFMufMkflqL4y%2BPy8dlmISvv1remgx9eCoOXzQweW2bFbW7mwH%2FW8fvxHuvX%2BUTMyyG",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZ%2FWdS%2FIZLR7dzXXCCSrx%2F4bdPI5FvnHFgdg6LJaF1m8L5HlmChSJXoBKjQAa3KySDpbJIRSPH2pOMRba0cWNDW8g4bFq%2FoFr%2B%2F0IgCQlTIEudEptpLTewb74PQyzGX3ms6uh335rGWbcoUhPujX9US",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -515,23 +498,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168932524513?_skw=RTX+4070+Super&hash=item275529c1e1:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-17T05:38:47+00:00"
-  },
-  {
-   "title": "Barrette mémoire PNY 8Go Performance DDR4-3200 CL22 (MN8GSD43200-TB)",
-   "model": "RAM:DDR4-8Go-3200",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 34.9,
-   "shipping_eur": 0.0,
-   "effective_eur": 34.9,
-   "median_eur": 128.24,
-   "discount_pct": 72.8,
-   "target_hit": false,
-   "suspect": true,
-   "merchant": "eBay · kokakujin (100,0 %, 264 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/188462326595?_skw=ddr4&hash=item2be13ae343:g:jjwAAeSwknNqI8v9",
-   "posted_at": "2026-06-03T17:31:59+00:00"
   }
  ],
  "unclassified": [
@@ -721,7 +687,7 @@
    "title": "Samsung T7 SSD Externe Portable 2 To USB C 3.2 Gen 2 1050 Mo/s Gris Titane PC",
    "price_raw": "403.92 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960333029230?_skw=ssd&hash=itemdf984f1f6e:g:BzUAAeSwyoprJ4yU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKYgL%2BHVD%2BQeKSmalnPUFi%2BnzT%2FgKvMwv%2FzqziAbOlyDYbduu7sed3R6wKoszyJZHxhfQWKavuJU6SmR%2B1dyfwc%2FqqSWjgNgxdiGYdndcnxR1JXPyxqqr3mBfl7Fec8eAc%2Bil3D9xF25NwAeDmnqYnuwA8LsFG8Dc6F4zwdZYxPZrRBqOGi9iJKiGb4DFzkaBcbC8%2BE1RXNiq4pLv3lNzEDf2OEpB%2Ffa%2BYDoUlZl5kEexjT%2Bus5ch%2BCeeu%2BcTb3%2FF4VzTZ6shHkCwXKoVxUbl7Y",
+   "url": "https://www.ebay.fr/itm/960333029230?_skw=ssd&hash=itemdf984f1f6e:g:BzUAAeSwyoprJ4yU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKYgL%2BHVD%2BQeKSmalnPUFi%2BnzT%2FgKvMwv%2FzqziAbOlyDYbduu7sed3R6wKoszyJZHxhfQWKavuJU6SmR%2B1dyfwc%2FqqSWjgNgxdiGYdndcnxR1JXPyxqqr3mBfl7Fec8eAeGJyXaL2FMQjaKxi6AFyGRdBbqleXTPk%2FrhAoFZiuTMz7gVi0o394dZ0rtqQ7elxWf7h0HyKJ22k37itrkpP3SSO5umfKopoV8J2mn5cEbje3H6OVUy7pe56k7TQ0Qt6zP%2BGoDIarQf4UciqY%2BdZo2",
    "posted_at": "2026-12-20T11:56:44+00:00"
   },
   {
@@ -781,13 +747,6 @@
    "posted_at": "2026-12-20T04:14:05+00:00"
   },
   {
-   "title": "SuperMicro X9SRI-F Serveur Kit Paquet Carte Mère À 256 GB RAM X79 LGA2011 Ipmi",
-   "price_raw": "55.49 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960239523112?_skw=carte+m%C3%A8re&hash=itemdf92bc5528:g:rBUAAeSwPTdqdmAU",
-   "posted_at": "2026-11-24T22:19:33+00:00"
-  },
-  {
    "title": "Sélection de souris Logitech en promotion -Ex : Logitech Souris M705 Marathon sans fil Anthracite",
    "price_raw": "22,19€",
    "source": "dealabs",
@@ -826,7 +785,7 @@
    "title": "SK hynix Lot 2 RAM DDR5 SO-DIMM 16 Go (2x8 Go) DDR5-5600B SDRAM HMCG66AGBSA092N",
    "price_raw": "182.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJnmhnd%2FT7jKZdH9v1uY9iN5UXBNbsU%2FGbvIg7ZBlZ6Xthza1X4OiKjcgw8KyqjGyaHl0RAsFbtkRV7LLjc7lQLCL2vX9JT9TCoPZ1PsIxW5Jd5UglKQbd%2Fmy731bxO2fDfG4v1UIl0pn0fr29z28eQKs5XXyb5%2B%2F9QK96qHIbQDyVPViuyNni0S4%2BEytQk6pC32ly608%2BaJ%2FDr%2BPru9neNBGZ9%2BdjnDcqRtSO%2Fcomdafjs1pl1jM7uBPKWbPjYq%2BewujXt2JHZPFSor9qcK2K6",
+   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJnmhnd%2FT7jKZdH9v1uY9iN5UXBNbsU%2FGbvIg7ZBlZ6Xthza1X4OiKjcgw8KyqjGyaHl0RAsFbtkRV7LLjc7lQLCL2vX9JT9TCoPZ1PsIxW5Jd5UglKQbd%2Fmy731bxO2fBYjZshY3N%2FGbYHbFAxvm3T0H8ueVdFlwxI2imY%2FvJUmF4TJ%2FPvCajjHfdwVxOeu4QTc5qs0WqJhcx9dbm9iqld80T6jNhEQqntkyLT%2BjdBjl4n1U%2BCLH7XUwrUnvym%2FpNgWz9cB5V2toURWYIF0jlO",
    "posted_at": "2026-12-19T15:18:42+00:00"
   },
   {
@@ -840,7 +799,7 @@
    "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
    "price_raw": "26.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokdfZaSMLxPSDX0Fws%2B7JMgxmsSlNvH%2BFgPGc5cwzj8fzFS4yDXc0WVFgpWx3J5bGMWloEmxxuAZEG%2B%2FnA4efDFUoXo4DM3MglTPijJodGn2BXiyyTUYlo%2FyCQ61nlHwwpkvH0SI%2B0G%2BVfWdxZWEO77n",
+   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokfdwKVJK4JpUN6WhvLoGwVRdADWbY5GrFbriXzVkKJ11LhdlXxGOgJ4MYByhkG1qYJJ01%2FSBFxZf4StzWAQyzKJXLFcrQZaB2mbhRizT%2FkyAZG4A7fmqw1kSy%2F3dpCj7WUVKLQWkJeP%2BO1UETCpXUtc",
    "posted_at": "2026-12-19T13:24:16+00:00"
   },
   {
@@ -884,10 +843,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/precommande-centauri-carbon-2-combo-3489151?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=precommande-centauri-carbon-2-combo-3489151",
    "posted_at": "2026-12-19T00:38:01+00:00"
+  },
+  {
+   "title": "Ecran PC 27\" Gigabyte GO27Q32 - QD-OLED QHD Penta Tandem",
+   "price_raw": "479,90€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/gigabyte-go27q32-qd-oled-qhd-penta-tandem-3489144?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=gigabyte-go27q32-qd-oled-qhd-penta-tandem-3489144",
+   "posted_at": "2026-12-18T23:53:02+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1594,
+  "listings_seen": 1596,
   "models_with_reference": 66
  }
 }
