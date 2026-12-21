@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T10:38:00Z",
+ "generated_at": "2026-12-21T11:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 330,
-   "last_ok": "2026-12-21T10:38:00.629004+00:00"
+   "last_ok": "2026-12-21T11:08:00.665587+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 357,
-   "last_ok": "2026-12-21T10:38:00.629004+00:00"
+   "items": 358,
+   "last_ok": "2026-12-21T11:08:00.665587+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 11,
-   "last_ok": "2026-12-21T10:38:00.629004+00:00"
+   "items": 66,
+   "last_ok": "2026-12-21T11:08:00.665587+00:00"
   }
  },
  "watchlist": [
@@ -103,7 +103,7 @@
    "discount_pct": 42.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 003 avis)",
+   "merchant": "eBay · fanfan67370 (100,0 %, 1 004 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
    "posted_at": "2026-09-26T13:49:06+00:00"
@@ -222,7 +222,7 @@
    "discount_pct": 31.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 166 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -364,23 +364,6 @@
    "posted_at": "2026-12-20T16:42:54+00:00"
   },
   {
-   "title": "Écran PC gaming 23,8\" Acer Nitro XF240Y S3 - FHD (1920 x 1080), Dalle VA, 180 Hz, 1 ms, AMD FreeSync, HDR10",
-   "model": "MON:24-FHD-180Hz",
-   "category": "MON",
-   "condition": "new",
-   "price_eur": 69.99,
-   "shipping_eur": null,
-   "effective_eur": 69.99,
-   "median_eur": 85.49,
-   "discount_pct": 18.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "JoyBuy",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-238-acer-nitro-xf240y-s3-fhd-1920-x-1080-dalle-va-180-hz-1-ms-amd-freesync-hdr10-3488556?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-pc-gaming-238-acer-nitro-xf240y-s3-fhd-1920-x-1080-dalle-va-180-hz-1-ms-amd-freesync-hdr10-3488556",
-   "posted_at": "2026-12-18T07:44:58+00:00"
-  },
-  {
    "title": "Carte mère Asus Tuf Gaming B850-E WiFi",
    "model": "MB:B850",
    "category": "MB",
@@ -477,9 +460,9 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 367 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZYtrWLNXQ0UabLw3TarTA%2BPzRwAb3FZz66t0BxGbdVUyEz%2Fl74SUj5VaXA66VF12%2FqhxEZVYdAh4ARxyqPUAw7Mp9rK0ZO3JbVrSBUy3FX73hjuViLzf5ZKsyVOHv0bujhmb1pXZ9xtt%2FDu8F9kgJQ",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtYKvgLbgXhYYwA3vgjI9wB3gH6nbOluV64yh4PTtf035MZn6c%2BuGH7TSKw%2B9O447zo2mlzplCNRRFMNsKH7XEKaKDjPDpcHkmQnGZAcBldzu56Z6V4%2Fc9ubmvIBynVy3UhkSLMNrfJAf%2FydKbTk6gJV",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -502,6 +485,20 @@
  ],
  "unclassified": [
   {
+   "title": "EVGA 1000 GQ 80+ GOLD 1000W comme neuf alimentation PC ordinateur gamer / minage",
+   "price_raw": "78.60 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307346029764?_skw=alimentation+pc&hash=item478f403cc4:g:4L0AAeSwycNp1Rgf",
+   "posted_at": "2026-12-21T10:46:47+00:00"
+  },
+  {
+   "title": "Écran PC Samsung SyncMaster S24A350H – 24 pouces – Full HD – HDMI – LED",
+   "price_raw": "52.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960336195982?_skw=%C3%A9cran+pc&hash=itemdf987f718e:g:dtMAAeSw-nFrKQTJ",
+   "posted_at": "2026-12-21T10:58:39+00:00"
+  },
+  {
    "title": "NAS UGREEN DH2300 + batterie US2000 - 2 baies, 4Go RAM, HDMI 4K, NFC, 1GbE, UPS 6000mAh (Vendeurs Tiers)",
    "price_raw": "232,48€",
    "source": "dealabs",
@@ -516,8 +513,8 @@
    "posted_at": "2026-12-21T10:20:14+00:00"
   },
   {
-   "title": "Souris sans fil Logitech G Pro X Superlight 2 Lightspeed - Noir",
-   "price_raw": "87,99€",
+   "title": "Souris sans fil Logitech G Pro X Superlight 2 Lightspeed - Blanche",
+   "price_raw": "79,99€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-gamer-sans-fil-logitech-g-pro-x-superlight-2-lightspeed-noir-3490491?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-gamer-sans-fil-logitech-g-pro-x-superlight-2-lightspeed-noir-3490491",
    "posted_at": "2026-12-21T09:23:38+00:00"
@@ -617,21 +614,21 @@
    "title": "Carte mère MacBook Pro retina 15'' A1398 2013 2014 2.5, 16Go 820-3787-A Emc 2881",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236624521768?_skw=carte+m%C3%A8re&hash=item3717ebaa28:g:0MgAAOSwo7hnDACL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLIqpgoLQyMXqj25CfBva7HJ6D2CvUBVdV4RuN1ITnhj%2FRTCWutm71LqJe253GnQuWYCkFMSj2i5%2BUWQdzP5YnIdedF89SAc8MhnCFe5baOHKXZ9JJyleJjcOmpC%2Be93FQrhaa0rHdLh58IvM2KbSqBcj%2BryuGPsl7RKv9GJxoO2eRaWJgQ5pBxCm4Mq6ffd%2FSdjauW9eNX2FeVibAFnvUSp6LInZuCORfIfcnBIxU6aClwM%2FErfRMmWRrz14ijzOb2E9JOLrzQfnGY0uMKMzuHc8GnLqRpapn6FLzB%2B3rG6g%3D%3D",
+   "url": "https://www.ebay.fr/itm/236624521768?_skw=carte+m%C3%A8re&hash=item3717ebaa28:g:0MgAAOSwo7hnDACL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLIqpgoLQyMXqj25CfBva7HJ6D2CvUBVdV4RuN1ITnhj%2FRTCWutm71LqJe253GnQuWYCkFMSj2i5%2BUWQdzP5YnIdedF89SAc8MhnCFe5baOHKXZ9JJyleJjcOmpC%2Be93FREAxlQa3G4cDV0TTSWHqiv3EeYFd%2BiIAGRbwbL8TCuh89Gj0VrNru2eCRC2zL9paeHW6HHzWkAZg4mgXcXQSkJEylKozmtEiGLupGNEhgG8V4q11WWMTe2V72dTlxCAZxJDarW9S%2BTfdAv5SZPGHidVLWijudzhMJYroekZnzLWA%3D%3D",
    "posted_at": "2026-02-08T12:30:45+00:00"
   },
   {
    "title": "Carte mère 2Ghz 8Go MacBook Pro 13'' A1708 2016 Original Testé",
    "price_raw": "55.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236142003501?_skw=carte+m%C3%A8re&hash=item36fb29052d:g:DfIAAOSwCyZoRXS1&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIuKfZjByzC3iNRIeF0qdFlj6iTFF7hpAbZOXlqQbnVdCgNpgEDadgvZLN9oBJikQr96WWUkMWEUkJzzz4kf7W%2FHmiUSOEv7EnZcINoHkB0CjxVii1yS2EeiTtrt%2B5JSo1VrjhH7bgvzOvsYIdVH6wBZVvjSJkk8L0j6GAH8AokxIzv05iKbkXuS8MAZSeThmDr%2FjK3LoYNwYDOinwFkkidsH7bCa%2BSy1CGYJj8qfaKPbMu01EFYfs4INW80nnmhwOy2Hz356D2qQb5U8I39yEoUzLDrcXP5ZdGJ9t3N90wUQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/236142003501?_skw=carte+m%C3%A8re&hash=item36fb29052d:g:DfIAAOSwCyZoRXS1&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIuKfZjByzC3iNRIeF0qdFlj6iTFF7hpAbZOXlqQbnVdCgNpgEDadgvZLN9oBJikQr96WWUkMWEUkJzzz4kf7W%2FHmiUSOEv7EnZcINoHkB0CjxVii1yS2EeiTtrt%2B5JSo0rejbQ3%2BS4qXrq9wLqKdca8acqXMCLcg2XJiA%2BxXNtQ4w%2F6NBaKiMh3CoENWHQ6exRqOTavtp69G3I1Io24yqWKd0NNerDKNewXld62yCqTJY%2Fr5EXmzJI%2FdZKG2p%2F%2B0iVInIEQkgj3TXWIb2hAcfBp8AuryeNXHGmY7U5jgEgFg%3D%3D",
    "posted_at": "2025-06-08T11:33:09+00:00"
   },
   {
    "title": "CARTE MÈRE POUR MACBOOK PRO 13\" A1502 (2015) I5-8GB /2.7 Fonctionnelle 100%",
    "price_raw": "49.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236880597978?_skw=carte+m%C3%A8re&hash=item37272f13da:g:nOgAAOSwYRJoRd5z&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL84FPbnPMLVoSJWgHbO7UOBuJCMeqNdAoCndpSwSK5BaKkF1EHbAGA7hy1fxLSZnAkx0B2TfwG98hvzcKF1M0ik%2BEelvbkdqUKNGhNkAeNK3uCzvG3U0Lgx0pFvaLiCVCk7hPg1280lNvyqT%2FcuRsiQ0tvflWIqiTogwKGsTkYyeI%2FP2%2By1Ip%2Bh1LVM5hHfODCrrjH93v2VDB0pIK4WtSBLYpVzl0scG3znKryIyJEnBlCdoNAYCd8frUFEqJRnyCOFTzH7g86VAU0cIQszjJ7KkHk%2BXDeUR5KCzeexiGmDg%3D%3D",
+   "url": "https://www.ebay.fr/itm/236880597978?_skw=carte+m%C3%A8re&hash=item37272f13da:g:nOgAAOSwYRJoRd5z&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL84FPbnPMLVoSJWgHbO7UOBuJCMeqNdAoCndpSwSK5BaKkF1EHbAGA7hy1fxLSZnAkx0B2TfwG98hvzcKF1M0ik%2BEelvbkdqUKNGhNkAeNK3uCzvG3U0Lgx0pFvaLiCVAJlce9HtdkOJRtTXHeXw%2BCVvdjRL%2BbbM1khEfAe8YSEypbfk63OltFtw2AX1qQeLUTAKGSO8JK3SY8N%2FWkhsivReujSIWkKkzGQMa3bPze793NKdlJ6SUxti5iKpXZO7y2pSMGIPoiTqamTT%2BGl4F89ix5xlrPvjRh8O75tG%2F%2Bcg%3D%3D",
    "posted_at": "2026-06-16T14:42:05+00:00"
   },
   {
@@ -754,13 +751,6 @@
    "posted_at": "2026-12-20T13:46:51+00:00"
   },
   {
-   "title": "Thermalright AXP90-X53 ventirad CPU bas profil 53 mm PWM 92 mm AM4 AM5 1700",
-   "price_raw": "42.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860249789580?_skw=ventirad&hash=itemc84ae2148c:g:6fYAAeSwkZxrJ9x-",
-   "posted_at": "2026-12-20T13:48:32+00:00"
-  },
-  {
    "title": "PC portable 15,3\" Hp HyperX Omen 15 - 165Hz, AMD Ryzen 7, 16 Go RAM, 512 Go SSD, Nvidia GeForce RTX 5060, Noir céleste",
    "price_raw": "1 299,99€",
    "source": "dealabs",
@@ -817,13 +807,6 @@
    "posted_at": "2026-12-20T04:14:05+00:00"
   },
   {
-   "title": "SuperMicro X9SRI-F Serveur Kit Paquet Carte Mère À 256 GB RAM X79 LGA2011 Ipmi",
-   "price_raw": "55.49 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960239523112?_skw=carte+m%C3%A8re&hash=itemdf92bc5528:g:rBUAAeSwPTdqdmAU",
-   "posted_at": "2026-11-24T22:19:33+00:00"
-  },
-  {
    "title": "Sélection de souris Logitech en promotion -Ex : Logitech Souris M705 Marathon sans fil Anthracite",
    "price_raw": "22,19€",
    "source": "dealabs",
@@ -853,7 +836,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1595,
-  "models_with_reference": 67
+  "listings_seen": 1591,
+  "models_with_reference": 66
  }
 }
