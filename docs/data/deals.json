@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T14:08:00Z",
+ "generated_at": "2026-12-21T14:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 330,
-   "last_ok": "2026-12-21T14:08:00.678247+00:00"
+   "last_ok": "2026-12-21T14:38:00.682721+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 358,
-   "last_ok": "2026-12-21T14:08:00.678247+00:00"
+   "items": 357,
+   "last_ok": "2026-12-21T14:38:00.682721+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 65,
-   "last_ok": "2026-12-21T14:08:00.678247+00:00"
+   "items": 2,
+   "last_ok": "2026-12-21T14:38:00.682721+00:00"
   }
  },
  "watchlist": [
@@ -41,6 +41,23 @@
  ],
  "opportunities": [
   {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 28.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 28.99,
+   "median_eur": 87.34,
+   "discount_pct": 66.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
    "model": "MON:27-QHD-240Hz",
    "category": "MON",
@@ -56,40 +73,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-acer-nitro-vg272u-w2-27-qhd-ips-240-hz-05-ms-3486455?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-pc-acer-nitro-vg272u-w2-27-qhd-ips-240-hz-05-ms-3486455",
    "posted_at": "2026-12-15T11:19:58+00:00"
-  },
-  {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 40.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 40.99,
-   "median_eur": 87.34,
-   "discount_pct": 53.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
-   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 83.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 83.99,
-   "median_eur": 149.99,
-   "discount_pct": 44.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
-   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "boitier alimentation PC  EDEN 500W",
@@ -279,6 +262,23 @@
    "posted_at": "2026-12-18T11:06:29+00:00"
   },
   {
+   "title": "Ram 4Gb PC4-3200AA-SCO-11 DDR4 1.2V 3200MHz 1Rx16 Micron ",
+   "model": "RAM:DDR4-4Go-3200",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 15.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 15.99,
+   "median_eur": 20.43,
+   "discount_pct": 21.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · ppiteso_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860238372068?_skw=ddr4&hash=itemc84a33dce4:g:sjwAAeSwmaVrImOg",
+   "posted_at": "2026-12-16T10:11:13+00:00"
+  },
+  {
    "title": "Ram 4Gb PC4-3200AA-SCO-11 DDR4 1.2V 3200MHz 1Rx16 Samsung ",
    "model": "RAM:DDR4-4Go-3200",
    "category": "RAM",
@@ -409,9 +409,9 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 367 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZGlTe9NhMZtu5uX5OhYVKgQBrWAHXh1%2FZ5cORI22BEkkjiPjOwgZTYPwhtYv9vumQ%2BZNdliwzpG1Ve1vNiyooDSe4HK57%2BFOlVdKk1Wyb5rdDpaMaB%2FSLUViamTh16xjc0A%2FanhpUPwGHUUL%2FQqXET",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZRf0u0XdaSiDqXjZ6YKMc7wnwnWOHEbNRscPNTGJ5ifIQoxQbSYx81CMiPTIzzswf10FbPKJzwGNdTRcAF42Fg9Lg0TgM1Rzd1iEKfR%2FzSsYwhn1wZhA0OWsEJSnMjpDxuEpd1YaWYsxCRyTgFE0HR",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -433,6 +433,27 @@
   }
  ],
  "unclassified": [
+  {
+   "title": "20% de réduction dès 500€ ou 30% dès 2000€ sur les PC et accessoires - Ex: PC Portable HP OmniBook X Flip OLED + chargeur à 696€",
+   "price_raw": "",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/codes-promo/offres-de-noel-hp-20-des-500eur-xmass20-ou-30-des-2000eur-xmass30-sur-pc-accessoire-ex-omnibook-x-flip-oled-chargeur-a-696eur-3490679?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=offres-de-noel-hp-20-des-500eur-xmass20-ou-30-des-2000eur-xmass30-sur-pc-accessoire-ex-omnibook-x-flip-oled-chargeur-a-696eur-3490679",
+   "posted_at": "2026-12-21T14:31:10+00:00"
+  },
+  {
+   "title": "carte graphique MSI GTX 960 Gaming  4GB GDDR5 NVIDIA GeForce",
+   "price_raw": "73.40 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307346355861?_skw=carte+graphique&hash=item478f453695:g:dYAAAeSwg-drKTIb",
+   "posted_at": "2026-12-21T14:08:40+00:00"
+  },
+  {
+   "title": "Mémoire DDR5 SK hynix 8 Go SO-DIMM PC5-5600B 262 broches HMCG66AGBSA095N",
+   "price_raw": "99.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/960336806606?_skw=ddr5&hash=itemdf9888c2ce:g:kbQAAeSwq2prKTjq",
+   "posted_at": "2026-12-21T14:34:39+00:00"
+  },
   {
    "title": "Smartphone Xiaomi 18 Pro 5G - 12/256 Go + Tablette Xiaomi Pads 8 - 128 Go",
    "price_raw": "1 399,90€",
@@ -633,21 +654,21 @@
    "title": "Carte mère MacBook Pro retina 15'' A1398 2013 2014 2.5, 16Go 820-3787-A Emc 2881",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236624521768?_skw=carte+m%C3%A8re&hash=item3717ebaa28:g:0MgAAOSwo7hnDACL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLIqpgoLQyMXqj25CfBva7HJ6D2CvUBVdV4RuN1ITnhj%2FRTCWutm71LqJe253GnQuWYCkFMSj2i5%2BUWQdzP5YnIdedF89SAc8MhnCFe5baOHKXZ9JJyleJjcOmpC%2Be93FStXblZZofw0wqsblzCfwQDYBs0wmi5SzI6sDVABNIYdrAUC2RJcFfa0l9aE7QrA2zn6MmrWBPmA1qNh3OPaTPaImGAGUgcAsOH3Qf5NGZ%2BJxFt1388BQGEks%2FEVt1vS%2FBMpTkaj7u7jMrabF%2Fy1dTs10%2BcTK2arlalA0BB1JdqCg%3D%3D",
+   "url": "https://www.ebay.fr/itm/236624521768?_skw=carte+m%C3%A8re&hash=item3717ebaa28:g:0MgAAOSwo7hnDACL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLIqpgoLQyMXqj25CfBva7HJ6D2CvUBVdV4RuN1ITnhj%2FRTCWutm71LqJe253GnQuWYCkFMSj2i5%2BUWQdzP5YnIdedF89SAc8MhnCFe5baOHKXZ9JJyleJjcOmpC%2Be93FRAVBswNzq%2BXqDwvKTCwXgWDwaQ6E5bZ7LIJVGM2r19oGletBLNHGrPiWtBqo%2FNKnoVp4EvFqhxugdyFIsAOOLS383DKVnQB8LD8%2BvLHRmoB2KyS9KH7js%2Bk9tYhzaIFGx3yOefh09nMeKNbF9RtMCz16NF%2FE06zjRWZA7gxf5fXg%3D%3D",
    "posted_at": "2026-02-08T12:30:45+00:00"
   },
   {
    "title": "Carte mère 2Ghz 8Go MacBook Pro 13'' A1708 2016 Original Testé",
    "price_raw": "55.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236142003501?_skw=carte+m%C3%A8re&hash=item36fb29052d:g:DfIAAOSwCyZoRXS1&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIuKfZjByzC3iNRIeF0qdFlj6iTFF7hpAbZOXlqQbnVdCgNpgEDadgvZLN9oBJikQr96WWUkMWEUkJzzz4kf7W%2FHmiUSOEv7EnZcINoHkB0CjxVii1yS2EeiTtrt%2B5JSo2lYwJocm4WQwHLgHdrSQepyEXHQ8QBCG9TniNNnJ92%2BiQ6u3XSyYqWw9cW%2FGHrmkS0I3rkvwO54l2uUqSk3rDwWRaxcoU7rtD62LuKGZfHp%2Fm%2BGpVtbsx7UeD0ysG%2FC3BzVKRg5KnxBQmgFqV5JRSM4bb8LEPVgrX9VVjNSC0ODQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/236142003501?_skw=carte+m%C3%A8re&hash=item36fb29052d:g:DfIAAOSwCyZoRXS1&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIuKfZjByzC3iNRIeF0qdFlj6iTFF7hpAbZOXlqQbnVdCgNpgEDadgvZLN9oBJikQr96WWUkMWEUkJzzz4kf7W%2FHmiUSOEv7EnZcINoHkB0CjxVii1yS2EeiTtrt%2B5JSo3PGnAXXTk1xqjv1LA6Wvpn8wNVy3FWrIiBh4OicZrTOPDa33O63e0roekl%2F40gF2iDWn8PXE5dNXZEiIP5XhwoUAxyKRfh2s63Z3zTLZ9VlZRIh3J9uYffbaVcX%2BO41vjFP3xb6Mmp493veKxjJzPpocsfhPSoOYmsjKEgd9u09w%3D%3D",
    "posted_at": "2025-06-08T11:33:09+00:00"
   },
   {
    "title": "CARTE MÈRE POUR MACBOOK PRO 13\" A1502 (2015) I5-8GB /2.7 Fonctionnelle 100%",
    "price_raw": "49.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236880597978?_skw=carte+m%C3%A8re&hash=item37272f13da:g:nOgAAOSwYRJoRd5z&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL84FPbnPMLVoSJWgHbO7UOBuJCMeqNdAoCndpSwSK5BaKkF1EHbAGA7hy1fxLSZnAkx0B2TfwG98hvzcKF1M0ik%2BEelvbkdqUKNGhNkAeNK3uCzvG3U0Lgx0pFvaLiCVCsWmVDepu0oJyXHu7eQ279TFbEFBWnTUszTRhsljC2vpzt6DFistuz9dRl3j22zXKhja9tksHS7ACoVy4IkjuzTcFj9z7Kr4mff4m8kpq%2F3Ac7REtTWqgANi4qgd%2Fq70ZbtKnldJq1MYruvkqkxSwo2xreHiWWMcEJY8czi6udRw%3D%3D",
+   "url": "https://www.ebay.fr/itm/236880597978?_skw=carte+m%C3%A8re&hash=item37272f13da:g:nOgAAOSwYRJoRd5z&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL84FPbnPMLVoSJWgHbO7UOBuJCMeqNdAoCndpSwSK5BaKkF1EHbAGA7hy1fxLSZnAkx0B2TfwG98hvzcKF1M0ik%2BEelvbkdqUKNGhNkAeNK3uCzvG3U0Lgx0pFvaLiCVCGbMsKc67u4mQX7gWlEJ0dKpf6cxbAcZ69uomm1rG%2BWVgBocUT%2FZqUv%2B2k7rkqG6noe5O532qQUMDFa%2Bh4p2ndG08bESQZf6XwoDPw3QjR8R0r0BOM7Y7%2FFe7ByjUnaxdABlLuCNjFA9oTJXCidQJWZfAAIirN%2Ftcv2stk3tk1OQ%3D%3D",
    "posted_at": "2026-06-16T14:42:05+00:00"
   },
   {
@@ -761,31 +782,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-trx50-aero-d-str5-e-atx-ddr5-ecc-3490016?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=carte-mere-gigabyte-trx50-aero-d-str5-e-atx-ddr5-ecc-3490016",
    "posted_at": "2026-12-20T14:42:51+00:00"
-  },
-  {
-   "title": "PC Portable 13\" Apple MacBook Air - Puce M5, RAM 24 Go, SSD 1 To, Noir Minuit",
-   "price_raw": "1 673€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/macbook-air-minuit-m5-1-to-24-go-3489984?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=macbook-air-minuit-m5-1-to-24-go-3489984",
-   "posted_at": "2026-12-20T13:46:51+00:00"
-  },
-  {
-   "title": "Thermalright AXP90-X53 ventirad CPU bas profil 53 mm PWM 92 mm AM4 AM5 1700",
-   "price_raw": "42.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860249789580?_skw=ventirad&hash=itemc84ae2148c:g:6fYAAeSwkZxrJ9x-",
-   "posted_at": "2026-12-20T13:48:32+00:00"
-  },
-  {
-   "title": "PC portable 15,3\" Hp HyperX Omen 15 - 165Hz, AMD Ryzen 7, 16 Go RAM, 512 Go SSD, Nvidia GeForce RTX 5060, Noir céleste",
-   "price_raw": "1 299,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-gamer-hp-hyperx-omen-15-153-165hz-amd-ryzen-7-16-go-ram-512-go-ssd-nvidia-geforce-rtx-5060-noir-celeste-3489975?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-graphiques&utm_content=pc-portable-gamer-hp-hyperx-omen-15-153-165hz-amd-ryzen-7-16-go-ram-512-go-ssd-nvidia-geforce-rtx-5060-noir-celeste-3489975",
-   "posted_at": "2026-12-20T13:25:37+00:00"
   }
  ],
  "stats": {
   "listings_seen": 1586,
-  "models_with_reference": 64
+  "models_with_reference": 65
  }
 }
