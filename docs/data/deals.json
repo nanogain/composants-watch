@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T01:38:00Z",
+ "generated_at": "2026-12-21T02:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 331,
-   "last_ok": "2026-12-21T01:38:00.620516+00:00"
+   "last_ok": "2026-12-21T02:08:00.663878+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 351,
-   "last_ok": "2026-12-21T01:38:00.620516+00:00"
+   "last_ok": "2026-12-21T02:08:00.663878+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 75,
-   "last_ok": "2026-12-21T01:38:00.620516+00:00"
+   "items": 63,
+   "last_ok": "2026-12-21T02:08:00.663878+00:00"
   }
  },
  "watchlist": [
@@ -75,6 +75,23 @@
    "posted_at": "2026-12-15T11:19:58+00:00"
   },
   {
+   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
+   "model": "RAM:DDR4-8Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 57.9,
+   "shipping_eur": 4.99,
+   "effective_eur": 62.89,
+   "median_eur": 128.24,
+   "discount_pct": 51.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · kaixo_bakea (100,0 %, 97 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0JeBUPSDupT%2Fq6P%2BECxP5vMQJkaKffQ28%2FtZa4sJqp8shgdHO9lS3gWT2LqX5oH1e3UceXRokSkQqufwRaEgmpqa4J8fEBlKnTrzRyJ2xZabV%2FBIr%2FlvnRTFsR6IkWz8Mk3EXKg00rGd66EzSYEz%2FRg1",
+   "posted_at": "2026-11-30T23:02:32+00:00"
+  },
+  {
    "title": "boitier alimentation PC  EDEN 500W",
    "model": "PSU:500W",
    "category": "PSU",
@@ -86,7 +103,7 @@
    "discount_pct": 42.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 004 avis)",
+   "merchant": "eBay · fanfan67370 (100,0 %, 1 003 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
    "posted_at": "2026-09-26T13:49:06+00:00"
@@ -428,7 +445,7 @@
    "suspect": false,
    "merchant": "eBay · svee-gmbh (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287798132823?_skw=carte+m%C3%A8re&hash=item43021b0057:g:nCgAAeSwTlNrDBdV&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKg%2BYiW%2B61vAzP5SBIxgQQNU8qBkjl5ETeVcjcBRgxQQIAuiwRAKiZVjZJEMGvA2an2rEgmLQqVD3trFg55sYO89NsHuas5jTRtiXx0kA8c7qMyNJtNhlSCwXMj%2FMxo9%2BpmB%2Bx5AV1myyvaE7crvPzNLHsswljh6gW8kM3%2BRyk5opiXCsoDF%2B6jwG1oBqKesaeUQ4Jy28HgPvB56J7SZ8lS6irDumllUO0cP7CvkwfRRDsyn8VEhi5WAantmxS7Us6Fj%2BlobguxeYdgUm6Ge0K5bXtVQTE38b2PLc69Ux40tQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/287798132823?_skw=carte+m%C3%A8re&hash=item43021b0057:g:nCgAAeSwTlNrDBdV&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKg%2BYiW%2B61vAzP5SBIxgQQNU8qBkjl5ETeVcjcBRgxQQIAuiwRAKiZVjZJEMGvA2an2rEgmLQqVD3trFg55sYO89NsHuas5jTRtiXx0kA8c7qMyNJtNhlSCwXMj%2FMxo9%2Bq3C9qxCkm%2FHeI4V30u9S8Z%2BASUa3Ss9RbVKpMJBWgRlJsuOetdqRXbqnltlF6w%2FQsDYsag0ni30p0%2BkqlGaAl6BfVl9uCVU9uR7ORt%2Bw0MehNsfrFUSF4MJhlklleqJySBj5XnPZnyDPuXXmX6BJhG3MonFj2uRewtDMInS7wpNQ%3D%3D",
    "posted_at": "2026-12-14T13:21:36+00:00"
   },
   {
@@ -460,9 +477,9 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 366 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQta7UTx1skf6e15u%2BP5jTyq95Ax%2F5kBsqCaxmLsYBlvLRvXsUS2d80EQTawXIarRHAWGy%2FS91Ay2sa%2FaQq8CIxazXI6ACtj5eugVDXpN474bvYS6Rv6XHDyGjjbtC4q3lqpFZXuJAay6MrKOzqv%2Fd%2B9%2B",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtas3PxSFWWEnkmNfupyw2XKHXR%2FJ4EJnJJIKl7FFiTMxhV2pkOkdX0xbABokYf2jharpT6pdr%2BQMfzo5V7ht0YgjAUCzjna8KqexmNoJG6ZKgLHptmFnKcYy9Lbu3p0K4GoG9wPEI3uac3kObJYjJVO",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -670,7 +687,7 @@
    "title": "Samsung T7 SSD Externe Portable 2 To USB C 3.2 Gen 2 1050 Mo/s Gris Titane PC",
    "price_raw": "403.92 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960333029230?_skw=ssd&hash=itemdf984f1f6e:g:BzUAAeSwyoprJ4yU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKYgL%2BHVD%2BQeKSmalnPUFi%2BnzT%2FgKvMwv%2FzqziAbOlyDYbduu7sed3R6wKoszyJZHxhfQWKavuJU6SmR%2B1dyfwc%2FqqSWjgNgxdiGYdndcnxR1JXPyxqqr3mBfl7Fec8eAc81RQsFiNWxqcFVV1tq%2FpwRMJUwDsiOldrNhJ1w5jsiFH4D2gwWchboLLNCj3nq12BwJLNfxth5BFNLcN4gSS%2FvNOzZOMvJ6Ae8WGICCCcY2lSExuPzzudBvq5Pp%2B9s5yVFYdCPsKn%2B1TfupUxHyJo",
+   "url": "https://www.ebay.fr/itm/960333029230?_skw=ssd&hash=itemdf984f1f6e:g:BzUAAeSwyoprJ4yU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKYgL%2BHVD%2BQeKSmalnPUFi%2BnzT%2FgKvMwv%2FzqziAbOlyDYbduu7sed3R6wKoszyJZHxhfQWKavuJU6SmR%2B1dyfwc%2FqqSWjgNgxdiGYdndcnxR1JXPyxqqr3mBfl7Fec8eAfbouGkIvWSm0O%2FPpiJ4aiL63fTP%2BsrkANm%2BrqYtdFqVfSkyl3GLk5%2BjWrYzjJMak8JgYHKDRlpPzrQCt5dq1dN0HJCSk5F2x%2FJ%2BIp4LyNr0%2BlcpFe7Yi4JRkDf%2F8E8Y6sYeUZnj8qCLi%2FMnFyO%2B4k%2F",
    "posted_at": "2026-12-20T11:56:44+00:00"
   },
   {
@@ -761,7 +778,7 @@
    "title": "SK hynix Lot 2 RAM DDR5 SO-DIMM 16 Go (2x8 Go) DDR5-5600B SDRAM HMCG66AGBSA092N",
    "price_raw": "182.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJnmhnd%2FT7jKZdH9v1uY9iN5UXBNbsU%2FGbvIg7ZBlZ6Xthza1X4OiKjcgw8KyqjGyaHl0RAsFbtkRV7LLjc7lQLCL2vX9JT9TCoPZ1PsIxW5Jd5UglKQbd%2Fmy731bxO2fD0B%2Bt4eJv%2Fbu5pjLijD384uoX6rq6sh%2BO6q67ICEd47gCq7XzuYrmM3G4oneqENp5j6WO%2F7DKYINOZ7umje6227It5VQIpmyGpm1C4cWcdQdeCQNTgqpTE9a53BYEg7YrwUYhWJDlR%2BPEWiy7wQe75",
+   "url": "https://www.ebay.fr/itm/880220345833?_skw=ddr5&hash=itemccf13895e9:g:ZDMAAeSwyoprJp-d&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJnmhnd%2FT7jKZdH9v1uY9iN5UXBNbsU%2FGbvIg7ZBlZ6Xthza1X4OiKjcgw8KyqjGyaHl0RAsFbtkRV7LLjc7lQLCL2vX9JT9TCoPZ1PsIxW5Jd5UglKQbd%2Fmy731bxO2fAvgsKERDVfy%2FrHDyIydYPV5K9NFGlHw9AF7ffrf1mPoQvY9TE%2B3Xzi%2F91AO9Vq8CHeqOX2u158S1LlijrwgHd1XhQtfSa0Ha6tpnlpa36O8aA8Xd%2Bn07q0I2Annx0An8dQygj9cLbMyn3JoBMhDBHc",
    "posted_at": "2026-12-19T15:18:42+00:00"
   },
   {
@@ -775,7 +792,7 @@
    "title": "Logitech Keys-To-Go Clavier Bluetooth AZERTY FR Bleu iPad iPhone Apple TV",
    "price_raw": "26.70 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokchd8n%2B3whbRnTo%2FQmoeFKB%2FJ0EeacnE%2FxvPG7523P9XuBFWTTc4qmK1ftDuB3XCYSbMApIVdCIoMJXfOfb50MchONVKere9ribP0j1sSjTSIhBBbEdxNuDHuo%2FzbHET3csl9GXEUyKQEXlfeZilA8C",
+   "url": "https://www.ebay.fr/itm/801060768824?_skw=clavier&hash=itemba82f14c38:g:5RgAAeSw~LFrJoQc&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIi7YtV54X7j9%2BoyAIGvnY%2F%2BqRLkgi5%2FwE0kMIO03BkFSbcO0cKMlsrIILDW2%2Bqwsm5QEiO6aFsfyr1d46J7WqDgiCjs8SJqkE2%2FZa3PRiUjqlHLgMCXepDg52Qv6ILokfipRtNFTe7NpxgMhWcuaf9qV3bL9%2FBcuuCuApmPEHHMF5tz84ZdkPkIwQCI4y9ZTfdGq%2FzeJgxidCDGBT9kHyUOObshGIJDeyIaeKz9TqTSqEvygtGWURopgpQyFrQ%2Fr9HnKWeaYeyNgRB6cEIrrci",
    "posted_at": "2026-12-19T13:24:16+00:00"
   },
   {
@@ -836,7 +853,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1584,
-  "models_with_reference": 66
+  "listings_seen": 1580,
+  "models_with_reference": 65
  }
 }
