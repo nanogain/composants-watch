@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T07:38:00Z",
+ "generated_at": "2026-12-21T08:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 329,
-   "last_ok": "2026-12-21T07:38:00.681808+00:00"
+   "last_ok": "2026-12-21T08:08:00.626865+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 358,
-   "last_ok": "2026-12-21T07:38:00.681808+00:00"
+   "items": 360,
+   "last_ok": "2026-12-21T08:08:00.626865+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-21T07:38:00.681808+00:00"
+   "items": 67,
+   "last_ok": "2026-12-21T08:08:00.626865+00:00"
   }
  },
  "watchlist": [
@@ -40,6 +40,23 @@
   }
  ],
  "opportunities": [
+  {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 28.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 28.99,
+   "median_eur": 87.99,
+   "discount_pct": 67.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIn68ThAybGsJmOWV1s%2FRdZz%2B2kH1wqnulL9EQV1Ha5QelTsNy4wAZrMCOf2fKb4C34%2B6enfwzT9PbzxCzYc3cRmrBpZsqJOAptIbqztLhT88FYXtSCerMWskvzcnYrNjgymbO9PYleuUgMOOXZd1yU1D%2BCCqzuoJN9raD23yjM4gXqJMD13i0DH09nwmG2cwvAiDAHPX%2Bg1lAi5WmP9nX8bSQon1zRQqBIsAYcRXp0h%2FSkIlrZlZrFwrcWchzxhBI%2FWTtpmLaao0IU2a6VS2Nw",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
   {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
    "model": "MON:27-QHD-240Hz",
@@ -69,7 +86,7 @@
    "discount_pct": 42.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 004 avis)",
+   "merchant": "eBay · fanfan67370 (100,0 %, 1 003 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
    "posted_at": "2026-09-26T13:49:06+00:00"
@@ -443,9 +460,9 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 366 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZjw7QLVQMV4XGuQNnUFg7NGGSSi0nf7QgiaIxptwML7%2FgKlKNRkkAwlMtbXam58YqZnK2s4%2BvIePN31LKhNBroK0uRwvrW7NYn3M2SEA8kEX7rkm1rO%2FJUxQUA%2FW2PCnZA5HrrOwkdEw1OlHD2k8lK",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtbNYvf7l%2Fy2NED1OOdyXsMTc72PrdsDceri5U4hCKQLo3PGzN023LWVhHF1p5AjKtaDW0C%2Fa6K3DjFFNNgUR4jsWvLUreuicI3lvtIbsuQTUSkHq2TAb9zXQHtlYXgBIMPB8FbIyLSxKXPVodD2FTgF",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -503,48 +520,6 @@
    "posted_at": "2026-12-21T07:15:07+00:00"
   },
   {
-   "title": "Disque Dur Externe TOSHIBA - 1 TB",
-   "price_raw": "57.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267878275644?_skw=ssd&hash=item3e5eca1a3c:g:m-AAAeSwR5VrKM1P",
-   "posted_at": "2026-12-21T06:55:22+00:00"
-  },
-  {
-   "title": "Disque Dur Externe TOSHIBA - 1 TB",
-   "price_raw": "57.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267878276364?_skw=ssd&hash=item3e5eca1d0c:g:a2wAAeSwc1BrKM2O",
-   "posted_at": "2026-12-21T06:56:21+00:00"
-  },
-  {
-   "title": "Disque Dur Externe TOSHIBA - 1 TB",
-   "price_raw": "57.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267878277029?_skw=ssd&hash=item3e5eca1fa5:g:p2oAAeSwUBRrKM2q",
-   "posted_at": "2026-12-21T06:57:06+00:00"
-  },
-  {
-   "title": "Disque Dur Externe TOSHIBA - 1 TB",
-   "price_raw": "57.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267878275151?_skw=ssd&hash=item3e5eca184f:g:ppMAAeSwhp9rKM0U",
-   "posted_at": "2026-12-21T06:54:47+00:00"
-  },
-  {
-   "title": "Disque Dur Externe TOSHIBA - 1 TB",
-   "price_raw": "57.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267878276034?_skw=ssd&hash=item3e5eca1bc2:g:pLYAAeSwzsBrKM1v",
-   "posted_at": "2026-12-21T06:55:52+00:00"
-  },
-  {
-   "title": "Disque Dur Externe TOSHIBA - 1 TB",
-   "price_raw": "57.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267878277465?_skw=ssd&hash=item3e5eca2159:g:Z7sAAeSwYkdrKM3X",
-   "posted_at": "2026-12-21T06:57:35+00:00"
-  },
-  {
    "title": "Disque Dur Externe Seagate - 1 TB",
    "price_raw": "55.00 EUR",
    "source": "ebay",
@@ -580,13 +555,6 @@
    "posted_at": "2026-12-21T05:53:40+00:00"
   },
   {
-   "title": "Thermalright AXP90-X53 ventirad CPU bas profil 53 mm PWM 92 mm AM4 AM5 1700",
-   "price_raw": "42.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/860249789580?_skw=ventirad&hash=itemc84ae2148c:g:6fYAAeSwkZxrJ9x-",
-   "posted_at": "2026-12-20T13:48:32+00:00"
-  },
-  {
    "title": "AMD Carte Graphique Radeon XA93KC Rouge",
    "price_raw": "20.35 EUR",
    "source": "ebay",
@@ -604,7 +572,7 @@
    "title": "Mini clavier AZERTY sans fil pour Android TV Box PC télécommande Pavé tactile",
    "price_raw": "11.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/226789821221?_skw=clavier&hash=item34cdba0b25:g:DDwAAOSw5NhoPGbp&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJ%2FBB81heZ4MsJ79a8Z42AvS30hmsf56jCV%2BX4SxUfV%2F%2BTkao8okchIFlmifFdg5njwYXnSBsQjtH5kXolfxV0OK8oz2u48mPmVRkBbuJusZnHcSvj62qGmsv6dfmGtk23It8oM5977k51debWtoVGcXjoUp9hkfVPD0qYcHuarJkPHm%2F9lXr%2BFgjXdsaFaepRqO11ySONRBYgMxHqpPCWPUTsfj8Out1ywBYrTePhiMh3eDbigfIsyDAYOHZ8AZwc2zBVHnlWzA1582S7p%2BqC2",
+   "url": "https://www.ebay.fr/itm/226789821221?_skw=clavier&hash=item34cdba0b25:g:DDwAAOSw5NhoPGbp&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJ%2FBB81heZ4MsJ79a8Z42AvS30hmsf56jCV%2BX4SxUfV%2F%2BTkao8okchIFlmifFdg5njwYXnSBsQjtH5kXolfxV0OK8oz2u48mPmVRkBbuJusZnHcSvj62qGmsv6dfmGtk22EtidLaV6xjdXuqwlfirbuUufU%2BC91ewesNbdWfElZf9HySDujpbh%2F%2B%2FVQax07mzlm3trcsCDmBj64UQwOQlLI1Vk1t7D4t6hDB2cJxB06Havk3eXuepdd%2Fcg9G%2FCSD5iGL8ViVCZFZa8tQI1wCr3d",
    "posted_at": "2025-06-01T14:46:03+00:00"
   },
   {
@@ -618,21 +586,21 @@
    "title": "Carte mère MacBook Pro retina 15'' A1398 2013 2014 2.5, 16Go 820-3787-A Emc 2881",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236624521768?_skw=carte+m%C3%A8re&hash=item3717ebaa28:g:0MgAAOSwo7hnDACL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLIqpgoLQyMXqj25CfBva7HJ6D2CvUBVdV4RuN1ITnhj%2FRTCWutm71LqJe253GnQuWYCkFMSj2i5%2BUWQdzP5YnIdedF89SAc8MhnCFe5baOHKXZ9JJyleJjcOmpC%2Be93FRFErosXDdZ4wdoC96heqSahFVzP4pjtWIcp%2BjBCAVSK30%2F5yo1O6CdVacX8vEEjoPO8o6E0FUiuPwXda%2BbVqEFDIOaHEw%2FQIsWIVjruYdJH3sI%2FpLwGMmS1K5bPzgzuYUhwRBA22IVE5RbMyVf7qS5ZimZjCe6BVO5OXhsuVfH6g%3D%3D",
+   "url": "https://www.ebay.fr/itm/236624521768?_skw=carte+m%C3%A8re&hash=item3717ebaa28:g:0MgAAOSwo7hnDACL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLIqpgoLQyMXqj25CfBva7HJ6D2CvUBVdV4RuN1ITnhj%2FRTCWutm71LqJe253GnQuWYCkFMSj2i5%2BUWQdzP5YnIdedF89SAc8MhnCFe5baOHKXZ9JJyleJjcOmpC%2Be93FSq89zkyocuxzrRJprXVjYDPQdbUjwzjVq4Pk3vrXWYyRj%2B%2B4KGrgGCuO6no1Ckom0Z%2F0Q5k8M43yHshhMvnaAsVxzvIwhYFwMnzu10k0XnkQ3Ds2oLrxS2wcredN9GCvox8zLy4Q1IDqVvkJm4hv1H8qaMSxETi87J0W3MVqUmpQ%3D%3D",
    "posted_at": "2026-02-08T12:30:45+00:00"
   },
   {
    "title": "Carte mère 2Ghz 8Go MacBook Pro 13'' A1708 2016 Original Testé",
    "price_raw": "55.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236142003501?_skw=carte+m%C3%A8re&hash=item36fb29052d:g:DfIAAOSwCyZoRXS1&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIuKfZjByzC3iNRIeF0qdFlj6iTFF7hpAbZOXlqQbnVdCgNpgEDadgvZLN9oBJikQr96WWUkMWEUkJzzz4kf7W%2FHmiUSOEv7EnZcINoHkB0CjxVii1yS2EeiTtrt%2B5JSo3%2FQpDkpgJ8FP2%2BRK06v7ALnEaAMbkPtx3UWkvlXJZ6HhyLkj7RtqEn%2BBz6Q0QFupRj7SoKIzwkjeHWeSt5GZBIKqmxTXLiZMo3otWF6g8BfIYh39gJK78HTbrhCeG7H0K4m9gEyDgJ1JqvxlMX34rMNo3jp%2BLhzZ%2FsXbpSx3j6Ow%3D%3D",
+   "url": "https://www.ebay.fr/itm/236142003501?_skw=carte+m%C3%A8re&hash=item36fb29052d:g:DfIAAOSwCyZoRXS1&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIuKfZjByzC3iNRIeF0qdFlj6iTFF7hpAbZOXlqQbnVdCgNpgEDadgvZLN9oBJikQr96WWUkMWEUkJzzz4kf7W%2FHmiUSOEv7EnZcINoHkB0CjxVii1yS2EeiTtrt%2B5JSo3YJboVKUF4PlX28W8bqAOoMFymAOH5S1WLgOiKrqCrO6X4hM6sQdghDOIPuswjg%2F3qwti52h7q5VjPJjR%2BshkzI4hwGO2YqRHE2vmFXjw78RGdbugU%2FqmeAMZmJCq7H%2FIsAUEofkOh0hgb6fh31Jfk3i9rjR51Ndv0HmL8HIp6Rg%3D%3D",
    "posted_at": "2025-06-08T11:33:09+00:00"
   },
   {
    "title": "CARTE MÈRE POUR MACBOOK PRO 13\" A1502 (2015) I5-8GB /2.7 Fonctionnelle 100%",
    "price_raw": "49.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236880597978?_skw=carte+m%C3%A8re&hash=item37272f13da:g:nOgAAOSwYRJoRd5z&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL84FPbnPMLVoSJWgHbO7UOBuJCMeqNdAoCndpSwSK5BaKkF1EHbAGA7hy1fxLSZnAkx0B2TfwG98hvzcKF1M0ik%2BEelvbkdqUKNGhNkAeNK3uCzvG3U0Lgx0pFvaLiCVDCFSy7o96mX1hFM8YgyJ0iY%2BI3jAJUx62915q2Yf0QKI%2Fi8bkYNUp3thTYaxbsNbn2Sr0%2FrymMkAnc6yo3b1mFbbQWl2yb%2B0crndx6xHjz3pWi9wN9NcZe8WQFpCJiubA%2BvpADl7jUZE2cxy%2F7MpJRjPun4O5qeKtUyUyPxLBJAg%3D%3D",
+   "url": "https://www.ebay.fr/itm/236880597978?_skw=carte+m%C3%A8re&hash=item37272f13da:g:nOgAAOSwYRJoRd5z&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL84FPbnPMLVoSJWgHbO7UOBuJCMeqNdAoCndpSwSK5BaKkF1EHbAGA7hy1fxLSZnAkx0B2TfwG98hvzcKF1M0ik%2BEelvbkdqUKNGhNkAeNK3uCzvG3U0Lgx0pFvaLiCVCw2qKJeUk1t%2FLIvGIgiEnuLY28xcOchxKzvvA0R0fvQvEiiydy7pZ44mytf1UK3WzdsMkljBpiz8nzWBBgT%2Fv4n2ow5H%2F2T%2FrZ3YCkgnfa72mKrRahTPMYLdEcNNC5RZNEgMBsQuj5KySEQmvI09WYRH27hibIlMPKBQLrnT2hKw%3D%3D",
    "posted_at": "2026-06-16T14:42:05+00:00"
   },
   {
@@ -776,6 +744,13 @@
    "posted_at": "2026-12-20T13:46:51+00:00"
   },
   {
+   "title": "Thermalright AXP90-X53 ventirad CPU bas profil 53 mm PWM 92 mm AM4 AM5 1700",
+   "price_raw": "42.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860249789580?_skw=ventirad&hash=itemc84ae2148c:g:6fYAAeSwkZxrJ9x-",
+   "posted_at": "2026-12-20T13:48:32+00:00"
+  },
+  {
    "title": "PC portable 15,3\" Hp HyperX Omen 15 - 165Hz, AMD Ryzen 7, 16 Go RAM, 512 Go SSD, Nvidia GeForce RTX 5060, Noir céleste",
    "price_raw": "1 299,99€",
    "source": "dealabs",
@@ -786,7 +761,7 @@
    "title": "Samsung T7 SSD Externe Portable 2 To USB C 3.2 Gen 2 1050 Mo/s Gris Titane PC",
    "price_raw": "403.92 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960333029230?_skw=ssd&hash=itemdf984f1f6e:g:BzUAAeSwyoprJ4yU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKYgL%2BHVD%2BQeKSmalnPUFi%2BnzT%2FgKvMwv%2FzqziAbOlyDYbduu7sed3R6wKoszyJZHxhfQWKavuJU6SmR%2B1dyfwc%2FqqSWjgNgxdiGYdndcnxR1JXPyxqqr3mBfl7Fec8eAcSYih0bit2TYcVMpixC7S7KrRz5GFvEXGPowlHEbtutUIZAz%2FwyCsa8y045UlhulMwFIAPlHFBkiMnqBfsbxhthfw3Svc2eSlv7%2FeVEzdVPVR%2Bzspy6CX2sAUc65G5PPbTNJnVHOmoQcrkTsz816Oa",
+   "url": "https://www.ebay.fr/itm/960333029230?_skw=ssd&hash=itemdf984f1f6e:g:BzUAAeSwyoprJ4yU",
    "posted_at": "2026-12-20T11:56:44+00:00"
   },
   {
@@ -816,10 +791,52 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-lenovo-legion-m600s-qi-3489846?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-lenovo-legion-m600s-qi-3489846",
    "posted_at": "2026-12-20T09:19:28+00:00"
+  },
+  {
+   "title": "Bureau Informatique Joyfurnos - 80 × 50 × 75,5 cm, noir (via coupon de 10 €)",
+   "price_raw": "19,98€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/bureau-informatique-joyfurnos-80-50-755-cm-noir-via-coupon-de-10-eur-3489778?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=bureau-informatique-joyfurnos-80-50-755-cm-noir-via-coupon-de-10-eur-3489778",
+   "posted_at": "2026-12-20T07:43:45+00:00"
+  },
+  {
+   "title": "Switch Ethernet géré Zyxel GS2220-10 - 10 ports Gigabit, Noir",
+   "price_raw": "91,54€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/switch-ethernet-gere-zyxel-gs2220-10-10-ports-gigabit-noir-3489746?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=switch-ethernet-gere-zyxel-gs2220-10-10-ports-gigabit-noir-3489746",
+   "posted_at": "2026-12-20T04:14:05+00:00"
+  },
+  {
+   "title": "Sélection de souris Logitech en promotion -Ex : Logitech Souris M705 Marathon sans fil Anthracite",
+   "price_raw": "22,19€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/selection-de-souris-logitech-en-promotion-ex-logitech-souris-m705-marathon-sans-fil-anthracite-3489721?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=selection-de-souris-logitech-en-promotion-ex-logitech-souris-m705-marathon-sans-fil-anthracite-3489721",
+   "posted_at": "2026-12-19T23:19:38+00:00"
+  },
+  {
+   "title": "Tablette Pack Android Redmi Pad 2 4 Go 256 Go Wi-Fi Gris + Etui",
+   "price_raw": "299€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tablette-pack-android-redmi-pad-2-4-go-256-go-wi-fi-gris-etui-3489611?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-pack-android-redmi-pad-2-4-go-256-go-wi-fi-gris-etui-3489611",
+   "posted_at": "2026-12-19T18:10:44+00:00"
+  },
+  {
+   "title": "Alimentation PC Corsair RM850e + Cable ThermalProtect 12V-2x6",
+   "price_raw": "99,90€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/alimentation-corsair-rm850e-cable-thermalprotect-12v-2x6-3489602?utm_source=rss&utm_medium=rss&utm_campaign=group-alimentation-pc&utm_content=alimentation-corsair-rm850e-cable-thermalprotect-12v-2x6-3489602",
+   "posted_at": "2026-12-19T17:45:44+00:00"
+  },
+  {
+   "title": "G.skill DDR5  Trident Z 5 RGB ,32go 2 X 16go",
+   "price_raw": "435.10 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801061271897?_skw=ddr5&hash=itemba82f8f959:g:cXwAAeSwkQ1rIoCd",
+   "posted_at": "2026-12-19T16:45:21+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1605,
-  "models_with_reference": 68
+  "listings_seen": 1606,
+  "models_with_reference": 69
  }
 }
