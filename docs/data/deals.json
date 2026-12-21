@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T19:38:00Z",
+ "generated_at": "2026-12-21T20:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 328,
-   "last_ok": "2026-12-21T19:38:00.669303+00:00"
+   "last_ok": "2026-12-21T20:08:00.654320+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 356,
-   "last_ok": "2026-12-21T19:38:00.669303+00:00"
+   "items": 359,
+   "last_ok": "2026-12-21T20:08:00.654320+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 36,
-   "last_ok": "2026-12-21T19:38:00.669303+00:00"
+   "items": 0,
+   "last_ok": "2026-12-21T20:08:00.654320+00:00"
   }
  },
  "watchlist": [
@@ -54,7 +54,7 @@
    "suspect": false,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnldo0pAfJVw%2Fzv471DPRtcVRan7WWoLbEyLMFdEfFtbODWdQVZtZoTjTFMUtNmagiCsJh6caKzaXDANIm3bnNTtvdn5mps%2F8bTCQKQJno1%2B7ouBgcEEb%2FTsua%2BamiuPMJrsB7Ovbg7RhyGOCB0nG9plv",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlfDdII0TAgUmQXIrkHN7vu7F%2FMg0n83opkpyBANYHPi5KSkQRwo6YvLwQkNsVpcZU9YYwzBQGpsm%2BwtKrJRyR0%2BPHb90A8r4RvoOeLBWUCT8vhBLgat2vaMjdx9mARr2IoGj2ObXKOMvwfdL2HIdTXn",
    "posted_at": "2026-11-24T14:51:28+00:00"
   },
   {
@@ -92,23 +92,6 @@
    "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
-   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 83.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 83.99,
-   "median_eur": 149.99,
-   "discount_pct": 44.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
-   "posted_at": "2024-01-03T08:31:08+00:00"
-  },
-  {
    "title": "boitier alimentation PC  EDEN 500W",
    "model": "PSU:500W",
    "category": "PSU",
@@ -120,10 +103,27 @@
    "discount_pct": 42.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 003 avis)",
+   "merchant": "eBay · fanfan67370 (100,0 %, 1 004 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
    "posted_at": "2026-09-26T13:49:06+00:00"
+  },
+  {
+   "title": "Barrette DDR5 Sodimm Patriot Signature 32Go (Gb) 5600Mhz CL46 Neuve",
+   "model": "RAM:DDR5-32Go-5600",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 379.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 379.0,
+   "median_eur": 598.13,
+   "discount_pct": 36.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · apoas79 (100,0 %, 101 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168941125129?_skw=ddr5&hash=item2755acfe09:g:GkEAAeSwSFNrKVNh",
+   "posted_at": "2026-12-21T16:30:58+00:00"
   },
   {
    "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
@@ -296,6 +296,23 @@
    "posted_at": "2026-12-18T11:06:29+00:00"
   },
   {
+   "title": "Ram 4Gb PC4-3200AA-SCO-11 DDR4 1.2V 3200MHz 1Rx16 Micron ",
+   "model": "RAM:DDR4-4Go-3200",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 15.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 15.99,
+   "median_eur": 20.43,
+   "discount_pct": 21.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · ppiteso_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860238372068?_skw=ddr4&hash=itemc84a33dce4:g:sjwAAeSwmaVrImOg",
+   "posted_at": "2026-12-16T10:11:13+00:00"
+  },
+  {
    "title": "Ram 4Gb PC4-3200AA-SCO-11 DDR4 1.2V 3200MHz 1Rx16 Samsung ",
    "model": "RAM:DDR4-4Go-3200",
    "category": "RAM",
@@ -381,6 +398,23 @@
    "posted_at": "2026-12-20T16:42:54+00:00"
   },
   {
+   "title": "Crucial MX500 SATA SSD 2TB 2000GB 2.5 inches CT2000MX500SSD1",
+   "model": "SSD:SATA-2To",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 177.5,
+   "shipping_eur": 8.0,
+   "effective_eur": 185.5,
+   "median_eur": 227.1,
+   "discount_pct": 18.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · lemonadebee (100,0 %, 712 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/147692404152?_skw=ssd&hash=item2263273db8:g:4wEAAeSwMiJrAqqc",
+   "posted_at": "2026-11-22T08:48:29+00:00"
+  },
+  {
    "title": "SSD UNION MEMORY 256GO M.2 2242 PCIe AM610 SSS0R27339 Utilisé",
    "model": "SSD:NVMe-256Go",
    "category": "SSD",
@@ -443,9 +477,9 @@
    "discount_pct": 15.4,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · neoretroshop (100,0 %, 367 avis)",
+   "merchant": "eBay · neoretroshop (100,0 %, 350 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtaVYLRTf%2FTTP912w3y3tJyQOaok4LkXM7K5KRKoD49tq%2FDoDrzdEYkziX372jRIVD28Jrdx6yxDIw%2F7ZrRSRztWDJmPS2jlhR9rozOnCMkPQtvZSYYXR7Tj0VoqEhaDRkFww%2F9yLNqfnbrzauie621h",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtaPSyr8w8ouH0tJIcrCDGuy0%2FuKhigDiIrSs3YRvnKQ6D1vIXT%2Bqjz5uGaAH8vS62ueeoJtTf3m5vdJoerZDkBx55jpC246gxeHTRvXK8wHZLcEMqAziwP4qop9EKfaJ0NRpC9EHaJ2GGUK3%2FjoHW9A",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -566,6 +600,13 @@
    "posted_at": "2026-12-21T12:59:24+00:00"
   },
   {
+   "title": "Fanxiang 550MB/s SSD Interne 4To SATA III 2.5” Disque Dur PC Portable Bureau",
+   "price_raw": "379.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/298357844612?_skw=ssd&hash=item4577836a84:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2026-05-27T06:55:51+00:00"
+  },
+  {
    "title": "🇫🇷 Barrette RAM Samsung 4 Go DDR4 2400T UDIMM (non-ECC) - M378A5244CB0-CRC",
    "price_raw": "19.00 EUR",
    "source": "ebay",
@@ -585,13 +626,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/940184577080?_skw=carte+graphique&hash=itemdae75e2438:g:7xQAAeSwIZ9rKRCB",
    "posted_at": "2026-12-21T11:43:02+00:00"
-  },
-  {
-   "title": "Micron 8 Go DDR4-3200 SO-DIMM RAM MTA4ATF1G64HZ-3G2F1 1Rx16 PC portable",
-   "price_raw": "32.95 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287810026792?_skw=ddr4&hash=item4302d07d28:g:BdoAAeSwgvZrKRNI",
-   "posted_at": "2026-12-21T11:55:06+00:00"
   },
   {
    "title": "Écran PC Dell UltraSharp U2212HM – 22 pouces – Full HD – IPS – LED – DisplayPort",
@@ -681,21 +715,21 @@
    "title": "Carte mère MacBook Pro retina 15'' A1398 2013 2014 2.5, 16Go 820-3787-A Emc 2881",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236624521768?_skw=carte+m%C3%A8re&hash=item3717ebaa28:g:0MgAAOSwo7hnDACL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLIqpgoLQyMXqj25CfBva7HJ6D2CvUBVdV4RuN1ITnhj%2FRTCWutm71LqJe253GnQuWYCkFMSj2i5%2BUWQdzP5YnIdedF89SAc8MhnCFe5baOHKXZ9JJyleJjcOmpC%2Be93FQ8AMlCWDSdj5UBQn8SK4w99Jst9NgBanY2kV7fJlKQpdbtCpVfeUiRoZMqaIRiQbIJIk6DCu8skLfZHNZSCQKB%2BdKmVCBjU%2FH7lE%2FGpQpulciazc0Wb7Va4ZsypChtJYVahNg2t91k4HiqNM35%2Bh1zkbdElS7q0X--1uYeLyGo1w%3D%3D",
+   "url": "https://www.ebay.fr/itm/236624521768?_skw=carte+m%C3%A8re&hash=item3717ebaa28:g:0MgAAOSwo7hnDACL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLIqpgoLQyMXqj25CfBva7HJ6D2CvUBVdV4RuN1ITnhj%2FRTCWutm71LqJe253GnQuWYCkFMSj2i5%2BUWQdzP5YnIdedF89SAc8MhnCFe5baOHKXZ9JJyleJjcOmpC%2Be93FSr8I%2F9F7HkTRlZAwYaL5128e2P37OKvuCMOjAsfU7UBUwxeYF4uc%2BpLsGe1e9SuP2tYDzKLtTAl3y5tmoBeQPkSp%2FvgNW%2F0dZ86UJ9FXGdl5m5AvQsrRRKCXEzAIL6cRk8i%2FSGc10b9%2F3T4iUuVflGqv09EY3n7zoSP6Q8OgHYKw%3D%3D",
    "posted_at": "2026-02-08T12:30:45+00:00"
   },
   {
    "title": "Carte mère 2Ghz 8Go MacBook Pro 13'' A1708 2016 Original Testé",
    "price_raw": "55.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236142003501?_skw=carte+m%C3%A8re&hash=item36fb29052d:g:DfIAAOSwCyZoRXS1&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIuKfZjByzC3iNRIeF0qdFlj6iTFF7hpAbZOXlqQbnVdCgNpgEDadgvZLN9oBJikQr96WWUkMWEUkJzzz4kf7W%2FHmiUSOEv7EnZcINoHkB0CjxVii1yS2EeiTtrt%2B5JSo0%2BaqqoMIPIdzOvah221ceKRxqYIsemlI4uffFTK8bJrPO7OwIR%2FLVctKmhuuVIOtUrO94CJIJt%2FEI%2BCl46OAHT1uS0PwtJITjUgcdCweJ1ykgOR%2B%2BYU3CEShV%2Fxvib%2BHuE6S1CzkeBMhyy3yzns8H84nuc67Kjz1kTunnLuSgoiQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/236142003501?_skw=carte+m%C3%A8re&hash=item36fb29052d:g:DfIAAOSwCyZoRXS1&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIuKfZjByzC3iNRIeF0qdFlj6iTFF7hpAbZOXlqQbnVdCgNpgEDadgvZLN9oBJikQr96WWUkMWEUkJzzz4kf7W%2FHmiUSOEv7EnZcINoHkB0CjxVii1yS2EeiTtrt%2B5JSo05kaK723fC4JAg%2BG%2BjgWrlg2TZhmxZex1l1yGYAEjOfOvanZAaaxnMk%2FdOxSVcnxY9R4zo4C%2BBrXLm1weU04xZEXJyl4t8qSDLTHt%2Fn26%2FT8F1SqvFTTYJ6GmjuxAFMOMrmtSsLjt6q%2Fk2OD4uthwXy0bXqQVqSHCu0dmT1qp2YQ%3D%3D",
    "posted_at": "2025-06-08T11:33:09+00:00"
   },
   {
    "title": "CARTE MÈRE POUR MACBOOK PRO 13\" A1502 (2015) I5-8GB /2.7 Fonctionnelle 100%",
    "price_raw": "49.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236880597978?_skw=carte+m%C3%A8re&hash=item37272f13da:g:nOgAAOSwYRJoRd5z&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL84FPbnPMLVoSJWgHbO7UOBuJCMeqNdAoCndpSwSK5BaKkF1EHbAGA7hy1fxLSZnAkx0B2TfwG98hvzcKF1M0ik%2BEelvbkdqUKNGhNkAeNK3uCzvG3U0Lgx0pFvaLiCVCgOF%2FubbkajrFfXJuF%2BamKZi7wGiu0TAUbdrkRKUcOUMpY1cTCwkvTgakGbxCtB%2BayXowytTGXKhJbsjsIfjkCchUH8ZhclH9rzjmR5jzKXqaEOk5FDMyegno9%2BoJxQxTzHMxuDUn%2BwEdruKtmJRn70X%2Bj4p1oIKc2oByl3C0NJA%3D%3D",
+   "url": "https://www.ebay.fr/itm/236880597978?_skw=carte+m%C3%A8re&hash=item37272f13da:g:nOgAAOSwYRJoRd5z&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL84FPbnPMLVoSJWgHbO7UOBuJCMeqNdAoCndpSwSK5BaKkF1EHbAGA7hy1fxLSZnAkx0B2TfwG98hvzcKF1M0ik%2BEelvbkdqUKNGhNkAeNK3uCzvG3U0Lgx0pFvaLiCVCoUHKrVPl8tSXlmgxvRuRlVZSU4617OoFETywO8zWE1s7LkqYRV3yV905mbyRP2Ai%2BI1xw9F5DNkl%2Bt%2BvaWG0wh8cn%2FdFNPGNQGiKQ6TrsfI%2BJ3cEhE7KE4GO3W%2FAkyJS8yj9SormcEjpVkFpV29c5Qyfhk%2BhPBtqahuOvdjQqVA%3D%3D",
    "posted_at": "2026-06-16T14:42:05+00:00"
   },
   {
@@ -819,7 +853,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1572,
-  "models_with_reference": 67
+  "listings_seen": 1568,
+  "models_with_reference": 68
  }
 }
