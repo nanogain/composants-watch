@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-22T02:38:00Z",
+ "generated_at": "2026-12-22T03:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 329,
-   "last_ok": "2026-12-22T02:38:00.675771+00:00"
+   "last_ok": "2026-12-22T03:08:00.672939+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 352,
-   "last_ok": "2026-12-22T02:38:00.675771+00:00"
+   "items": 360,
+   "last_ok": "2026-12-22T03:08:00.672939+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-22T02:38:00.675771+00:00"
+   "items": 77,
+   "last_ok": "2026-12-22T03:08:00.672939+00:00"
   }
  },
  "watchlist": [
@@ -41,21 +41,21 @@
  ],
  "opportunities": [
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
+   "title": "Mémoire RAM Lenovo 8 Go DDR4 3200 MHz SO-DIMM – Neuve",
+   "model": "RAM:DDR4-8Go-3200",
+   "category": "RAM",
    "condition": "new",
-   "price_eur": 28.99,
+   "price_eur": 45.0,
    "shipping_eur": 0.0,
-   "effective_eur": 28.99,
-   "median_eur": 87.34,
-   "discount_pct": 66.8,
+   "effective_eur": 45.0,
+   "median_eur": 128.24,
+   "discount_pct": 64.9,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
+   "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlfujAfh7ck19RR98fRyxizDE8Uq5pj9Emsa%2BhLD03m7tnWzhKimdEE44Iy%2B9%2Ff%2FAdOTXH6d8wendR7lFbunuKuV04BMIxDGSR350e%2BqUbw01n9oyFIxwvXe%2BOanMFuLAmrG0X34%2FRnhnDxGJA9YjWIl",
+   "posted_at": "2026-11-24T14:51:28+00:00"
   },
   {
    "title": "Écran PC gaming 27\" Acer Nitro VG272UW2bmiipx - QHD, Dalle IPS, 240Hz",
@@ -73,6 +73,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-acer-nitro-vg272u-w2-27-qhd-ips-240-hz-05-ms-3486455?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-pc-acer-nitro-vg272u-w2-27-qhd-ips-240-hz-05-ms-3486455",
    "posted_at": "2026-12-15T11:19:58+00:00"
+  },
+  {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 40.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 40.99,
+   "median_eur": 87.34,
+   "discount_pct": 53.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
    "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
@@ -107,6 +124,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
    "posted_at": "2026-09-26T13:49:06+00:00"
+  },
+  {
+   "title": "Barrette DDR5 Sodimm Patriot Signature 32Go (Gb) 5600Mhz CL46 Neuve",
+   "model": "RAM:DDR5-32Go-5600",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 379.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 379.0,
+   "median_eur": 598.13,
+   "discount_pct": 36.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · apoas79 (100,0 %, 102 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168941125129?_skw=ddr5&hash=item2755acfe09:g:GkEAAeSwSFNrKVNh",
+   "posted_at": "2026-12-21T16:30:58+00:00"
   },
   {
    "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
@@ -258,7 +292,7 @@
    "suspect": false,
    "merchant": "eBay · infotech-93 (99,5 %, 386 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhnw%2FCma429ztfzXcJQ7cOy1jdwly2S8Lv3euKHMXGLkj%2Fhu8lrAmISs77hwNyrV0tYLRSRPcVeravjhvV%2FnDHocLb1duHgVziN2yXbFUyAhQZKpogVW0iMtXoemN2ixVpXE29nI2%2B4DgKCzcRWFlDhEc",
+   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhnwMiphmxHNx7dWIk049ZpFVbCY1LjIZiQybJkKT69hcQnlBYUg%2F5XRXivO2%2FM0bQr8oF0s5jXEMLfUtqbjSc6fYD2mylEn3y8EaPLpWhqvQSTznbXO7rMNTE7%2B9%2BJGHhUvtUkj7hvQDjaHhelfRfSVR",
    "posted_at": "2026-12-05T02:22:37+00:00"
   },
   {
@@ -411,8 +445,25 @@
    "suspect": false,
    "merchant": "eBay · neoretroshop (100,0 %, 367 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtY8uxwQAxfYk%2BAhFdal%2BPFOYy1ho6xM7OuTNcGEXQ08u3dVhvJwxZcfhPWkO2MgSG3z4RQSU8i3RobQF1ZuvkumEARaQEmJpF0G4Vxlk%2F%2ByDcdxVVTsaul1HUhpbt0CDrsFHh55Kxv5VXGvGwUBUOAy",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtZgrRNpSnliQ8Q%2Fc5G17c09xz67HfavmgrG61lOCR8pAwKEamAuvvEAc7H%2Fmxb%2FDNDtWyY%2Be%2FOgaqVGn57RYfT0Ug%2F8GjX9lj6OC%2FBZy3HSMwq4Ar827jJH4uHYBAjykqiHv5iNy%2FkCuo1s%2Fud9VRD6",
    "posted_at": "2026-12-15T09:56:12+00:00"
+  },
+  {
+   "title": "Barrette DDR5 Sodimm Micron / Crucial 32Go (Gb) 5600Mhz CL46 (fabriquée 08/2025)",
+   "model": "RAM:DDR5-32Go-5600",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 339.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 339.0,
+   "median_eur": 399.9,
+   "discount_pct": 15.2,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · apoas79 (100,0 %, 102 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168933895571?_skw=ddr5&hash=item27553ead93:g:NV0AAeSw73FrIaSb",
+   "posted_at": "2026-12-17T19:33:04+00:00"
   },
   {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
@@ -640,14 +691,14 @@
    "title": "Carte mère MacBook Pro retina 15'' A1398 2013 2014 2.5, 16Go 820-3787-A Emc 2881",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236624521768?_skw=carte+m%C3%A8re&hash=item3717ebaa28:g:0MgAAOSwo7hnDACL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLIqpgoLQyMXqj25CfBva7HJ6D2CvUBVdV4RuN1ITnhj%2FRTCWutm71LqJe253GnQuWYCkFMSj2i5%2BUWQdzP5YnIdedF89SAc8MhnCFe5baOHKXZ9JJyleJjcOmpC%2Be93FSS36%2FxY04ucKSARPfSQ6f1A6yHXxR0g1ZdOubVuAhBXPCN%2Fc5GkVQFSXw4Uu%2F1VpkZKW5hk9tfvJ9l3qRsAlt2IKjFNDNzbIn4llmtz2NrIgGT9GvYnuk6cUTxyATWn%2BleT4G2MP2OAGNqMfVSa6b4PRif2iG8WjBSe8uEXXblBA%3D%3D",
+   "url": "https://www.ebay.fr/itm/236624521768?_skw=carte+m%C3%A8re&hash=item3717ebaa28:g:0MgAAOSwo7hnDACL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLIqpgoLQyMXqj25CfBva7HJ6D2CvUBVdV4RuN1ITnhj%2FRTCWutm71LqJe253GnQuWYCkFMSj2i5%2BUWQdzP5YnIdedF89SAc8MhnCFe5baOHKXZ9JJyleJjcOmpC%2Be93FQdM2uGycSDzYFPf4bG5C13nX5vw9XdNTnJ7rgkItpgYzdDe7fV3ty8qOwRuvS3rgJymN4Iah%2BaXQxi%2BUIv%2FmG%2BZWhuUVE%2FePKI3lvUgrIAs43re9k0g7fTOEkBuUbnfnWYQ3sE1%2FwrAbj5ghEzjCw7eVu3WS0Vr%2FO6OY3XfcHsgA%3D%3D",
    "posted_at": "2026-02-08T12:30:45+00:00"
   },
   {
    "title": "CARTE MÈRE POUR MACBOOK PRO 13\" A1502 (2015) I5-8GB /2.7 Fonctionnelle 100%",
    "price_raw": "49.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236880597978?_skw=carte+m%C3%A8re&hash=item37272f13da:g:nOgAAOSwYRJoRd5z&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL84FPbnPMLVoSJWgHbO7UOBuJCMeqNdAoCndpSwSK5BaKkF1EHbAGA7hy1fxLSZnAkx0B2TfwG98hvzcKF1M0ik%2BEelvbkdqUKNGhNkAeNK3uCzvG3U0Lgx0pFvaLiCVC%2B6xw3W3Juo48kslFC8rPN8efrWk%2FYUJoNllPcaR%2Bg1ZxmDVg4t4FAobUF--366Luvz2k59mGo12M%2BKg93FY3Y%2Fm5cwHy1jVe0eVErJNmHgDzDEqD7Gy%2FYC1jWqhmYG24fruYiJ3K1aw%2BBV8ZxgyNW%2BP%2BK%2F6JdhEhjoomPQcM68w%3D%3D",
+   "url": "https://www.ebay.fr/itm/236880597978?_skw=carte+m%C3%A8re&hash=item37272f13da:g:nOgAAOSwYRJoRd5z&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL84FPbnPMLVoSJWgHbO7UOBuJCMeqNdAoCndpSwSK5BaKkF1EHbAGA7hy1fxLSZnAkx0B2TfwG98hvzcKF1M0ik%2BEelvbkdqUKNGhNkAeNK3uCzvG3U0Lgx0pFvaLiCVBPQLLM2WzlZ4dICR3dHNCEey1w3dVQgOsaBv37%2FMZDjGs5w5XRecatUa8UDJ%2B%2F81TrynYhtN%2FW2yugfj0%2FBrtyVb565vC7gxOWnlz0WnePQJLT%2F408clwzirJytmBJ%2BwYTc90dZGHK3aVoh%2FslYv2KRh8%2FFwKO%2BFHlHSnL6ShY9w%3D%3D",
    "posted_at": "2026-06-16T14:42:05+00:00"
   },
   {
@@ -785,7 +836,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1566,
-  "models_with_reference": 68
+  "listings_seen": 1567,
+  "models_with_reference": 71
  }
 }
