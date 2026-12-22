@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-22T10:08:00Z",
+ "generated_at": "2026-12-22T10:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 324,
-   "last_ok": "2026-12-22T10:08:00.625156+00:00"
+   "last_ok": "2026-12-22T10:38:00.628897+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 352,
-   "last_ok": "2026-12-22T10:08:00.625156+00:00"
+   "items": 353,
+   "last_ok": "2026-12-22T10:38:00.628897+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-22T10:08:00.625156+00:00"
+   "items": 3,
+   "last_ok": "2026-12-22T10:38:00.628897+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlfi%2BZJAJxI22ArQ8dNH5aSzv0%2FLvI66Ln6H%2FFOjkuY7t2WdbE5fAV1oHxYrPf1yNzrS3PcCSCftmbJLh9%2FsRdj1jz6F15%2FYS1k0XVI10A1xTPMjGEAO3hJFOl9eSBVorVzsBwL%2BYOcxJXo60kv5bVvP",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlexzkibdm%2FdG8RYo69kWqBDsV%2BL4Tn2fuyAr6atCtkfoGpkTN6Fab6I%2FYeHfCS5f3xT1vgy0vJGaFUUJjsMU%2FW77bRI5eKTIzNLpwAk%2BaNmYVDy7tTXBOwH64v%2Bk316snf8UOmLqnSwR6UUSUC9B%2FUG",
    "posted_at": "2026-11-24T14:51:28+00:00"
   },
   {
@@ -109,6 +109,23 @@
    "posted_at": "2026-12-15T11:19:58+00:00"
   },
   {
+   "title": "Crucial RAM 8Go DDR4-3200 SO-DIMM CT8G4SFRA32A.8FE1 CL22 260 Broches",
+   "model": "RAM:DDR4-8Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 57.9,
+   "shipping_eur": 4.99,
+   "effective_eur": 62.89,
+   "median_eur": 128.24,
+   "discount_pct": 51.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · kaixo_bakea (100,0 %, 97 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840180198075?_skw=ddr4&hash=itemc39ea46abb:g:OUAAAeSwXS1qt6li&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKPBjHVb08YDK9Ki5UXqFssKKafYkdaXjgL9mJyZjPjPB427au55mSWWn64R8DuxKJj9toJPUSKISdEUIRsQnEflsCP9PCiOc97KsvAYdelXO%2FBah5Nc83CKUyRpLII0Jdx8XvTzZFIZX1OuM7CJUjo6V9GLNLsD%2FYUuOUM%2BU4%2Fq3fHiwIx%2B9LjRD78wl6NCWRu%2BOkyOsUfv0G5ZN%2BNxLmJtYqdsT6ClWND7owZiYF4324xIcydl2u6rOopTXJv2zOBDupOyAvArI9pCPZjnNlv",
+   "posted_at": "2026-11-30T23:02:32+00:00"
+  },
+  {
    "title": "boitier alimentation PC  EDEN 500W",
    "model": "PSU:500W",
    "category": "PSU",
@@ -137,27 +154,10 @@
    "discount_pct": 36.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · apoas79 (100,0 %, 102 avis)",
+   "merchant": "eBay · apoas79 (100,0 %, 101 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168941125129?_skw=ddr5&hash=item2755acfe09:g:GkEAAeSwSFNrKVNh",
    "posted_at": "2026-12-21T16:30:58+00:00"
-  },
-  {
-   "title": "Kingston 16 Go (2x8) DDR4 SO-DIMM PC4-21300 2666 MHz KVR26S19S8/8 testé ok",
-   "model": "RAM:DDR4-16Go-2666",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 47.5,
-   "shipping_eur": 0.0,
-   "effective_eur": 47.5,
-   "median_eur": 74.05,
-   "discount_pct": 35.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · nicky_larson82 (100,0 %, 69 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880227314778?_skw=ddr4&hash=itemccf1a2ec5a:g:QfUAAeSwzeRrKhp1",
-   "posted_at": "2026-12-22T06:38:07+00:00"
   },
   {
    "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
@@ -222,7 +222,7 @@
    "discount_pct": 31.8,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 227 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -292,7 +292,7 @@
    "suspect": false,
    "merchant": "eBay · infotech-93 (99,5 %, 387 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhnxieh27MGkTj7NPfJzRI%2FIL1hdaTDnmwW635MAzgGMC1H2F71wZHlx2cCowaOU%2FtMYJLOZwmSlUK36KI3juxQTh3I%2BKiG0leQRk2M0VItMgPv8aGt9EY7WEsWr%2Ff4IWUgclgThxkVQSSVAMjJIQjXPt",
+   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB",
    "posted_at": "2026-12-05T02:22:37+00:00"
   },
   {
@@ -462,7 +462,7 @@
    "suspect": false,
    "merchant": "eBay · neoretroshop (100,0 %, 367 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtbpIc44d4ecrageyWyy%2B6W7GYglNUPLt0QyhiyHQjHE1s%2Bwyywcb%2FGms98uj7M%2BwzWO3VICsfdiz026NyQ8d%2FyLGc3T61jMcv4EKayavgtQ6EUZc%2FeGiBDYQ9lwRQHc44giQyQcGZXku5oViwUuH8id",
+   "url": "https://www.ebay.fr/itm/168928577763?_skw=ddr4&hash=item2754ed88e3:g:IcAAAeSwaVVq~KSU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLO5ob5IluoGBdpyvdJ8iQgiQ%2Bv9EwrjaZZF4g2itXL4It0iSS4zRzvjxVUYJdjVarAzPWtGG5083%2BzzmM2jiQIYIeFkyOWmsZq2KswviKq4Wjs8%2ByIK22mrENcqH0yQtbx77RgeRYx2YYgP99POnSB9z2AJMgrlF9cNuKbp2xYtAxt5GWbkvLay1ZnRq4043uwO9CweIqPXEDgDGnsVVTMVMup41J2eJ%2FqPq6pUdka2w8fSuwLhAFyadSGGg4HXZDGKclkObu2usP9ms3Te7gS",
    "posted_at": "2026-12-15T09:56:12+00:00"
   },
   {
@@ -477,7 +477,7 @@
    "discount_pct": 15.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · apoas79 (100,0 %, 102 avis)",
+   "merchant": "eBay · apoas79 (100,0 %, 101 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168933895571?_skw=ddr5&hash=item27553ead93:g:NV0AAeSw73FrIaSb",
    "posted_at": "2026-12-17T19:33:04+00:00"
@@ -498,9 +498,40 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168932524513?_skw=RTX+4070+Super&hash=item275529c1e1:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-17T05:38:47+00:00"
+  },
+  {
+   "title": "Barrette mémoire PNY 8Go Performance DDR4-3200 CL22 (MN8GSD43200-TB)",
+   "model": "RAM:DDR4-8Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 34.9,
+   "shipping_eur": 0.0,
+   "effective_eur": 34.9,
+   "median_eur": 128.24,
+   "discount_pct": 72.8,
+   "target_hit": false,
+   "suspect": true,
+   "merchant": "eBay · kokakujin (100,0 %, 264 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/188462326595?_skw=ddr4&hash=item2be13ae343:g:jjwAAeSwknNqI8v9",
+   "posted_at": "2026-06-03T17:31:59+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "Carte graphique AMD FirePro V5900 2 Go GDDR5 PCIe DisplayPort DVI CAO",
+   "price_raw": "25.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287811512414?_skw=carte+graphique&hash=item4302e7285e:g:k6gAAOSwxL1nXB0K",
+   "posted_at": "2026-12-22T10:11:41+00:00"
+  },
+  {
+   "title": "Carte graphique XFX NVIDIA GeForce 7500 LE PV-T72F-RA2B PCIe DVI VGA TV-Out",
+   "price_raw": "29.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287811508671?_skw=carte+graphique&hash=item4302e719bf:g:6fUAAeSwcXFqhJVk",
+   "posted_at": "2026-12-22T10:10:20+00:00"
+  },
   {
    "title": "ASUS TUF Gaming VG246H1A écran plat de PC 60,5 cm (23.8\") 1920 x 1080 pixel...",
    "price_raw": "119.99 EUR",
@@ -652,7 +683,7 @@
    "title": "Moniteur IPS 15,6'' Yodoit – Écran Portable avec HDR, idéal pour PC et Consoles",
    "price_raw": "139.98 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820414078733?_skw=%C3%A9cran+pc&hash=itembf047d5f0d:g:mWQAAeSw6S5qJxbL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKl%2Fvo9zqRh08bGdIlZUwiL7eVZRorotCBVUWzI3veo9hBKK9rNkgnue2jLewKu4P%2B0VPwzyScbCMqKbX7Xdq3qoSRPU3Gg1lKtdqj1fpvWJrFK%2FXldDG8%2FPQ1MjVzbtsAzxJrpwL7W4%2F%2BK67TxszTtWvJaFPncDThvke3J2HsKLPIf9tQnGkyINXhr9AXeLs%2B5b6iDKa%2FLTD3lp589W3nnc%2BOcHujbtvBvqEEFaKpPHa%2BxJFSGI%2BGPNyYV5UNOyz%2FBPONSxdCyYX8W0zbJ9Zqw87XXCSkDeN64%2F1H%2FFRxXbA%3D%3D",
+   "url": "https://www.ebay.fr/itm/820414078733?_skw=%C3%A9cran+pc&hash=itembf047d5f0d:g:mWQAAeSw6S5qJxbL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKl%2Fvo9zqRh08bGdIlZUwiL7eVZRorotCBVUWzI3veo9hBKK9rNkgnue2jLewKu4P%2B0VPwzyScbCMqKbX7Xdq3qoSRPU3Gg1lKtdqj1fpvWJrFK%2FXldDG8%2FPQ1MjVzbtsASSrkq1ItC%2BRU655N70KjCmArhsC2GZkLk4M%2FRq6v%2FJ0GqMstJygllZLMHv0%2BJbNcLNa14fjOxDMWpEw3S6ob4cgN7uKffsexqlwplI%2Bsq9iSyg9%2FribJAy3LM2jBvWqHAROJtEiZTyrHC6tu%2FKPkvKzQslcFwRI9XuL8W4AJn5Q%3D%3D",
    "posted_at": "2026-11-29T19:16:39+00:00"
   },
   {
@@ -736,7 +767,7 @@
    "title": "EVGA 1000 GQ 80+ GOLD 1000W comme neuf alimentation PC ordinateur gamer / minage",
    "price_raw": "78.60 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307346029764?_skw=alimentation+pc&hash=item478f403cc4:g:4L0AAeSwycNp1Rgf&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKCDyFXBU59r9OXNB69aMy6HHjib0KCHlLE260uCVR2t7Ap5kfHD8rJKb--z6eRpusO9EDE6wMYvjpmx9HHUVu3IapTnrxDKCUThfhRc83cbAbUyd2xeZfXy3S64kgNYcmQj0ccUzjaOvDfMpAWzvLzXbsJekdLpLGm2VO5DziwG39VOuEPdLq%2BmDhoPMpJZfcwhPlse9Wg07OylLAoCHUv4jB9uzGHHflglJbxoxBb3cljGA%2BsSy7HOskoB5SBlRukEyQA4%2BBPSa2u89XLjkQa4UgqPD1ydffcM4b5rAFMwA%3D%3D",
+   "url": "https://www.ebay.fr/itm/307346029764?_skw=alimentation+pc&hash=item478f403cc4:g:4L0AAeSwycNp1Rgf",
    "posted_at": "2026-12-21T10:46:47+00:00"
   },
   {
@@ -799,7 +830,7 @@
    "title": "Carte mère MacBook Pro retina 15'' A1398 2013 2014 2.5, 16Go 820-3787-A Emc 2881",
    "price_raw": "69.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/236624521768?_skw=carte+m%C3%A8re&hash=item3717ebaa28:g:0MgAAOSwo7hnDACL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLIqpgoLQyMXqj25CfBva7HJ6D2CvUBVdV4RuN1ITnhj%2FRTCWutm71LqJe253GnQuWYCkFMSj2i5%2BUWQdzP5YnIdedF89SAc8MhnCFe5baOHKXZ9JJyleJjcOmpC%2Be93FRA0JvJt9%2BAbFNmOVr7YF33PFwjTJKZXUT80wgzuQnMLK8Oks0t7vJNndslLbWtJM0OTf8LWMTbT%2FI%2BqVecUwvYkBcm02v9iahm8mu%2FsBmBawEgWnfeNWAWO71Q72fDiXmuh1lVh7V1cDA1FQpfBaRy3SRjzwT7y3Lk1S%2FOBkrVHg%3D%3D",
+   "url": "https://www.ebay.fr/itm/236624521768?_skw=carte+m%C3%A8re&hash=item3717ebaa28:g:0MgAAOSwo7hnDACL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLIqpgoLQyMXqj25CfBva7HJ6D2CvUBVdV4RuN1ITnhj%2FRTCWutm71LqJe253GnQuWYCkFMSj2i5%2BUWQdzP5YnIdedF89SAc8MhnCFe5baOHKXZ9JJyleJjcOmpC%2Be93FTT31j7oKI%2Bux4nl1BaVMrA8RTifKKHZ%2F1ctfyfZVRJ1izCN2p94SZfnanBcNPNfRGgTOpOcla9tSDwOE%2BiO%2F3eHyZWDGJjyh82gCayObIny6bd6uh82ONCsVx%2FwhzrxLkL5m%2BtlWgDHuHiz5jXENSO0Q7WKzCqFDkzE%2Fvhe5GaKQ%3D%3D",
    "posted_at": "2026-02-08T12:30:45+00:00"
   },
   {
@@ -836,24 +867,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/amazon-kids-tablet-11-nouvelle-generation-bleu-turquoise-3490235?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=amazon-kids-tablet-11-nouvelle-generation-bleu-turquoise-3490235",
    "posted_at": "2026-12-20T21:52:38+00:00"
-  },
-  {
-   "title": "Serveur NAS Synology DiskStation DS225+ - 2 Baies, Sans Disque Dur",
-   "price_raw": "359,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/synology-diskstation-ds225-2-baies-3490214?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=synology-diskstation-ds225-2-baies-3490214",
-   "posted_at": "2026-12-20T21:03:23+00:00"
-  },
-  {
-   "title": "Ecran PC 27\" ASUS TUF Gaming Series 5 VG27AQML5A - 300Hz, AMD FreeSync, 0.3ms",
-   "price_raw": "259€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/asus-ecran-27-pouce-300hz-3490213?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=asus-ecran-27-pouce-300hz-3490213",
-   "posted_at": "2026-12-20T21:01:40+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1576,
-  "models_with_reference": 67
+  "listings_seen": 1574,
+  "models_with_reference": 66
  }
 }
