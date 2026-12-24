@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T20:38:00Z",
+ "generated_at": "2026-12-24T21:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 332,
-   "last_ok": "2026-12-24T20:38:00.683855+00:00"
+   "items": 331,
+   "last_ok": "2026-12-24T21:08:00.678614+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 347,
-   "last_ok": "2026-12-24T20:38:00.683855+00:00"
+   "items": 344,
+   "last_ok": "2026-12-24T21:08:00.678614+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 26,
-   "last_ok": "2026-12-24T20:38:00.683855+00:00"
+   "items": 1,
+   "last_ok": "2026-12-24T21:08:00.678614+00:00"
   }
  },
  "watchlist": [
@@ -54,7 +54,7 @@
    "suspect": false,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnldKdzWzqUHXazBE3oKL%2Fewx8ZCqZz%2BOApuH2%2BsGc9HfzGVDvmnkU0%2Bz0JUIdC%2BT%2BGqLJ6sUhDm7oP3GqoAz0xMZ%2BalUG%2BYTdbvfAaSJ0bn%2FI1zdCfdj3iwC73fBVYhbP2lRfLhwJGFZtHmbQQNgQLCL",
    "posted_at": "2026-11-24T14:51:28+00:00"
   },
   {
@@ -75,23 +75,6 @@
    "posted_at": "2026-12-22T08:21:08+00:00"
   },
   {
-   "title": "boitier alimentation PC  EDEN 500W",
-   "model": "PSU:500W",
-   "category": "PSU",
-   "condition": "used",
-   "price_eur": 10.79,
-   "shipping_eur": 6.9,
-   "effective_eur": 17.69,
-   "median_eur": 30.49,
-   "discount_pct": 42.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanfan67370 (100,0 %, 1 004 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/178530181411?_skw=alimentation+pc&hash=item29913a6123:g:3ywAAeSwj3xojf~b",
-   "posted_at": "2026-09-26T13:49:06+00:00"
-  },
-  {
    "title": "Barrette DDR5 Sodimm Patriot Signature 32Go (Gb) 5600Mhz CL46 Neuve",
    "model": "RAM:DDR5-32Go-5600",
    "category": "RAM",
@@ -103,7 +86,7 @@
    "discount_pct": 36.7,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · apoas79 (100,0 %, 102 avis)",
+   "merchant": "eBay · apoas79 (100,0 %, 101 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168941125129?_skw=ddr5&hash=item2755acfe09:g:GkEAAeSwSFNrKVNh",
    "posted_at": "2026-12-21T16:30:58+00:00"
@@ -173,7 +156,7 @@
    "suspect": false,
    "merchant": "eBay · fik-8981 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIn68ThAybGsJmOWV1s%2FRdZz%2B2kH1wqnulL9EQV1Ha5QelTsNy4wAZrMCOf2fKb4C34%2B6enfwzT9PbzxCzYc3cRmrBpZsqJOAptIbqztLhT88FYXtSCerMWskvzcnYrNjhfMqmRBCZHL5ekAZqfMlv%2B5CJ6rJbogAn0JGR64ta0pcnFU%2FGnh8FRUwKzQss5w3gzOCR63c8kWiF8FB4OEOYCcumOIEcLyxxpKyJb3O%2FQs5l3%2FnCx1OAxQNwH85O0rl40nVF%2FL%2FdxwxvqPT4fDvql",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
    "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
@@ -205,7 +188,7 @@
    "discount_pct": 21.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 142 avis)",
+   "merchant": "eBay · letresup (100,0 %, 141 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
@@ -332,10 +315,31 @@
  ],
  "unclassified": [
   {
+   "title": "[Adhérents FNAC+] PC Portable 16\" Asus ROG Strix G16 STRIX-G16-G614PR-DRV160W - FHD+ 165 Hz, R9, 16 Go RAM, 1 To SSD, RTX 5070 Ti",
+   "price_raw": "1 869,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/asus-rog-strix-g16-strix-g16-8890hx-16go-1to-5070ti-3492612?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-graphiques&utm_content=asus-rog-strix-g16-strix-g16-8890hx-16go-1to-5070ti-3492612",
+   "posted_at": "2026-12-24T20:43:14+00:00"
+  },
+  {
+   "title": "RAM Kingston FURY Beast KF560C36BBE2A-16 16 Go DDR5 6000MT/s CL36 RGB Noir DIMM",
+   "price_raw": "246.30 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198890092134?_skw=ddr5&hash=item2e4ec5f666:g:4msAAeSwE3RrLU~7",
+   "posted_at": "2026-12-24T21:01:25+00:00"
+  },
+  {
+   "title": "GeeekPi Boîtier Raspberry Pi 4 3 2 avec Ventilateur et Dissipateurs",
+   "price_raw": "37.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860262869930?_skw=boitier+pc&hash=itemc84ba9abaa:g:YkIAAeSwiwZrLYU5",
+   "posted_at": "2026-12-24T20:49:13+00:00"
+  },
+  {
    "title": "SSD interne Samsung 870 EVO SATA III 2.5\" pour PC portable et bureau",
    "price_raw": "139.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/388239573628?_skw=ssd&hash=item5a64e1c27c:g:8FAAAOSwKdtn-Q1P&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIOPcTc3QOZvB9uM7mf7cBteDu7Wup3rDmDQaMVw0EX4z%2BaI6M3vqz69g7W16mrn052o09JEU%2BkZMwnSPDczwl0wzgtqtZhyFoisHIsqcbmjeA98VuMSzJv938Y1FcNqPYhoDWiYw3GdRTs6UKknUJJ4EnnsHpwHpgv%2Fpep%2B6upljO6%2FVTd1fxmSBPhcdSL9v1iK6kyyse2Nn2PPGvotvW5D2O7wAucP8ARpiqIXwOZ3LM3K58B%2Fr1QaEOPzmrc2tQRBgn9JCibYVoFrxUo%2BQdJ",
+   "url": "https://www.ebay.fr/itm/388239573628?_skw=ssd&hash=item5a64e1c27c:g:8FAAAOSwKdtn-Q1P&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIOPcTc3QOZvB9uM7mf7cBteDu7Wup3rDmDQaMVw0EX4z%2BaI6M3vqz69g7W16mrn052o09JEU%2BkZMwnSPDczwl0wzgtqtZhyFoisHIsqcbmjeA98VuMSzJv938Y1FcNqPZAKr9%2F3xHPdIYsKF6MU531d%2BFEoUd0MzTS0Dxvibjs9CGqMQlZjGIJno9vcbTn21ibEZZa6vp58vitinlSCBexqByBTUaI8jHa1HEkhrrGQIQf%2BbUdXGt%2F7UOCNLX9dDpnCzqPAAVkg%2Bzwub7MyzHw",
    "posted_at": "2025-04-11T11:13:31+00:00"
   },
   {
@@ -386,13 +390,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/flashforge-creator-5-pro-629eur-avec-coupon-de-70eur-a-activer-3492582?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=flashforge-creator-5-pro-629eur-avec-coupon-de-70eur-a-activer-3492582",
    "posted_at": "2026-12-24T16:49:49+00:00"
-  },
-  {
-   "title": "RAM Kingston FURY Beast KF560C36BBE2A-16 16 Go DDR5 6000MT/s CL36 RGB Noir DIMM",
-   "price_raw": "246.30 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198889738868?_skw=ddr5&hash=item2e4ec09274:g:4msAAeSwE3RrLU~7",
-   "posted_at": "2026-12-24T17:02:02+00:00"
   },
   {
    "title": "[Adhérents FNAC+] PC Portable 18\" Gigabyte A18 Pro DYJG3FRBC4SH - WQXGA 165Hz, RTX 5080, I7 240H, 32 Go RAM, 1 To SSD (via retrait mag.)",
@@ -458,13 +455,6 @@
    "posted_at": "2026-12-24T11:53:09+00:00"
   },
   {
-   "title": "RAM SK Hynix 16 Go (2x8 Go) DDR4 2666 MHz SO-DIMM – PC portable / Mini PC",
-   "price_raw": "52.70 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128267869624?_skw=ddr4&hash=item1ddd5c5db8:g:l1oAAeSwJD5rLQLb",
-   "posted_at": "2026-12-24T11:34:51+00:00"
-  },
-  {
    "title": "Manette filaire 8Bitdo SN30 Pro USB Grey Edition - Nintendo Switch, PC Windows & Raspberry Pi, vibrations, turbo",
    "price_raw": "24,99€",
    "source": "dealabs",
@@ -477,13 +467,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/117580071708?_skw=carte+m%C3%A8re&hash=item1b6051831c:g:Z60AAeSwWMdrLLnk",
    "posted_at": "2026-12-24T06:26:29+00:00"
-  },
-  {
-   "title": "PC Boîtier ATX Eatx Gamer Midi Tower Mesh Verre Noir Sans Ventilateur Broonbee",
-   "price_raw": "78.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168945751586?_skw=boitier+pc&hash=item2755f39622:g:gkUAAeSwna1rLLl2",
-   "posted_at": "2026-12-24T06:22:52+00:00"
   },
   {
    "title": "carte graphique NVIDIA Quadro 2000    1 Go GDDR5",
@@ -683,7 +666,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1408,
-  "models_with_reference": 60
+  "listings_seen": 1409,
+  "models_with_reference": 59
  }
 }
