@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-25T17:08:00Z",
+ "generated_at": "2026-12-25T17:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 332,
-   "last_ok": "2026-12-25T17:08:00.676508+00:00"
+   "last_ok": "2026-12-25T17:38:00.673656+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 350,
-   "last_ok": "2026-12-25T17:08:00.676508+00:00"
+   "last_ok": "2026-12-25T17:38:00.673656+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 5,
-   "last_ok": "2026-12-25T17:08:00.676508+00:00"
+   "items": 61,
+   "last_ok": "2026-12-25T17:38:00.673656+00:00"
   }
  },
  "watchlist": [
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnldVcAv1MJsx%2BeJhwZbN9f35ZQvuK%2B7tNOf%2BQCDOpbdEGiLl7LG7elR8Z1Ygg8hV--rB%2FcOcEqbN3Rfr%2FRiQQRCZrqMsC6CTzLkfxGU0lCcZsyoVI63IuAyscvpumJO0XNwcXYCgQnp6km4tKJaZlUDb",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU",
    "posted_at": "2026-11-24T14:51:28+00:00"
   },
   {
@@ -137,7 +137,7 @@
    "discount_pct": 36.7,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · apoas79 (100,0 %, 102 avis)",
+   "merchant": "eBay · apoas79 (100,0 %, 101 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168941125129?_skw=ddr5&hash=item2755acfe09:g:GkEAAeSwSFNrKVNh",
    "posted_at": "2026-12-21T16:30:58+00:00"
@@ -188,7 +188,7 @@
    "discount_pct": 27.7,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · nostalgeek49 (100,0 %, 1 137 avis)",
+   "merchant": "eBay · nostalgeek49 (100,0 %, 1 136 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/128062310784?_skw=ddr5&hash=item1dd11bc980:g:yGUAAeSwvlRrC8Qe",
    "posted_at": "2026-09-04T20:59:21+00:00"
@@ -207,7 +207,7 @@
    "suspect": false,
    "merchant": "eBay · infotech-93 (99,5 %, 389 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhnxE%2F5%2FJmX%2BVRgPCTiKLsRAgtsdeShFoFoRnhEMsVFDsyy7uNc38LivgZQERWbFYK0tDyo%2BXEg1oWVeWZ%2BzayIDrgNx9n0SWgP96Do2vESWh0wheIX76lQF%2BaKngcGka3DmZO1sqMmxdWMHNb%2FFgI%2FZY",
+   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhnywwJQHUZtgQN3%2FDUa5ej%2FT6lTexmH45mAy2K7UTsRfyenb48gpUM1t1r4uaxETs%2FxEPdKK09xs9xA0LLQU3f4iw5bgq0FedJ2KhFhMLfotd6678y5lSlaxdAJua7x1bQvgubKgoI91hRChbI5z9uZu",
    "posted_at": "2026-12-05T02:22:37+00:00"
   },
   {
@@ -256,7 +256,7 @@
    "discount_pct": 21.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 141 avis)",
+   "merchant": "eBay · letresup (100,0 %, 142 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
@@ -366,6 +366,13 @@
  ],
  "unclassified": [
   {
+   "title": "LOGITECH SOLAR KEYBOARD FOLIO CLAVIER IPAD NOIR BLACK NEUF SCELLÉ NEW AZERTY",
+   "price_raw": "34.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267882287722?_skw=clavier&hash=item3e5f07526a:g:Of0AAeSw1MxqJtpJ",
+   "posted_at": "2026-12-25T17:32:56+00:00"
+  },
+  {
    "title": "Routeur 5G Wi-Fi 6 Cudy P4 AX3000 - 3 Ports Gigabit, Nano SIM, VPN, Antennes SMA (Vendeur tiers)",
    "price_raw": "204,90€",
    "source": "dealabs",
@@ -397,7 +404,7 @@
    "title": "MICRON 16Go DDR4 RDIMM ECC PC4-2133P WORKING",
    "price_raw": "57.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287816604053?_skw=ddr4&hash=item430334d995:g:jrYAAeSwaLJrLoyu",
+   "url": "https://www.ebay.fr/itm/287816604053?_skw=ddr4&hash=item430334d995:g:jrYAAeSwaLJrLoyu&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJQFQAGqlMXaZ%2BhdOomiKW4k65IegfI8qg2ZCks2zTcmizvYobv2MoOofikLB3h6RfnqpQiI7%2BnqY0pffFzBTHfV2jHgFrMbLxRxgtLaXZnyaL1TPGZ76LGHOlXMGNAULQ298ElgyZlAltfiLDKY629byWcDlGNLikcTHcHj9kkbWgEWwBgMTwUaYYbN5uGfI5YQXrqX2qk4j3Wbh3baWLx%2FbZHq1HcnNXcO6PpjTN9HN2eh8r36B--yIC57pDaLVvGx3Dzyc26XgfK5gPJCNNl",
    "posted_at": "2026-12-25T15:31:49+00:00"
   },
   {
@@ -453,7 +460,7 @@
    "title": "ASUS MAXIMUS VI HERO +Core I7+16go DDR3",
    "price_raw": "109.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147730737432?_skw=carte+m%C3%A8re&hash=item2265702918:g:RfMAAeSwam1rIVTL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiI1uk6Sm0deJSDrHDyvQo8qWtYApTLmuqxXhaUjyXJTASeQMXyEdj4eVqyQewuwq1FbYWrwdv%2Bmi1ITzuQ46LdFg3GZG1hhGBsqr9LfTpQcUtjgWE02avFl781cbMh%2B0yVGbQj2jMelL%2BD5Sye19p2LdeJ7HLj9kRqA1DTRADMc464rcktpgCFmsLCHB3QeU2d9DFfZpYV9FyEtKOrNJAbJuOL41BeXhgbMz%2FGpd8IwIdNL60D4CpJArZj9hFGlXlHj8IspOIH4D78AyVlpuCqA3bHu1L2WU9lUpQgB3YcP1Q%3D%3D",
+   "url": "https://www.ebay.fr/itm/147730737432?_skw=carte+m%C3%A8re&hash=item2265702918:g:RfMAAeSwam1rIVTL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiI1uk6Sm0deJSDrHDyvQo8qWtYApTLmuqxXhaUjyXJTASeQMXyEdj4eVqyQewuwq1FbYWrwdv%2Bmi1ITzuQ46LdFg3GZG1hhGBsqr9LfTpQcUtjgWE02avFl781cbMh%2B0yWd82w%2F3HmmOku%2BluucxLvnrSdMsOZ8Q4kQ02VkajBZcGgXE5k2f5LWTWczaF6Lz2rMMZ4YXHYCfIhWWEgRm19eCn5kcCGY9N1umrLBEvpI%2BCcNjYUhXYWNSJynGIN27tac7stqlb55lsqB%2BzYuYehLHgkRPEprAZ9AdvTY4KUccA%3D%3D",
    "posted_at": "2026-12-15T15:06:49+00:00"
   },
   {
@@ -600,7 +607,7 @@
    "title": "ASRock J3455-ITX Carte Mère Mini-ITX Intel Celeron J3455 Quad Core DDR3L HDMI",
    "price_raw": "52.45 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227675279759?_skw=carte+m%C3%A8re&hash=item350281118f:g:KBsAAeSwHtFrLCkx&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiI9ZOxV4VZufQvLlbzVn3nvMlV85x4VYiOcfdzsVyD7gTJASP%2Fh7J2h3r9JuKDgB%2BaQgmAB%2B7c3XsoJZlRMGuyAh5kNnhupOLK%2BQ0v7OuPcElGjVRCsDhTXxnonXsbfnIsDLuUy%2Bdx5MoTSanrWCNsxDA5AGlz0Pg%2BDAEt3AlrrXCqlOelMaPhtb2uBwV%2F7RO2Z%2BsIzRSoaw8CFULaSeUF5wjfqz5hIW%2BRJ4o6aIntmW%2BAD7shRbJ%2BXP4CRBnRQAN7RFdmBrblPwb4V8A%2FD77pyCT92x0%2FTx%2F8V8Ltfp8Rdrg%3D%3D",
+   "url": "https://www.ebay.fr/itm/227675279759?_skw=carte+m%C3%A8re&hash=item350281118f:g:KBsAAeSwHtFrLCkx&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiI9ZOxV4VZufQvLlbzVn3nvMlV85x4VYiOcfdzsVyD7gTJASP%2Fh7J2h3r9JuKDgB%2BaQgmAB%2B7c3XsoJZlRMGuyAh5kNnhupOLK%2BQ0v7OuPcElGjVRCsDhTXxnonXsbfnIsxYXdSPGYkUfwZocPhISVSZ90EtS4EaxvbzIekwi6jYxytJ0RV5LF4We6e6S0o%2FIdBHRgqznPTtzI9VrsY27WnHO5Tha2RbY%2FF8wiI8PswbdXO%2Fuswd9vXzpdF6bKPfflFQDJcSAkNF%2F%2BtdUcQTT1N3p%2BUvsc9MsjkVprX%2Bm5e9w%3D%3D",
    "posted_at": "2026-12-23T20:03:58+00:00"
   },
   {
@@ -707,17 +714,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/asus-vivobook-17-core-5-320-8go-ddr5-ssd-256-ips-pave-numerique-retroeclaire-windows-11-3491800?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=asus-vivobook-17-core-5-320-8go-ddr5-ssd-256-ips-pave-numerique-retroeclaire-windows-11-3491800",
    "posted_at": "2026-12-23T09:29:19+00:00"
-  },
-  {
-   "title": "Prises CPL TP-Link G.hn2400 PG2400P KIT - Gigabit, Plug & Play",
-   "price_raw": "75,34€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/prises-cpl-tp-link-ghn2400-pg2400p-kit-gigabit-plug-play-3491786?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=prises-cpl-tp-link-ghn2400-pg2400p-kit-gigabit-plug-play-3491786",
-   "posted_at": "2026-12-23T09:08:30+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1380,
+  "listings_seen": 1378,
   "models_with_reference": 60
  }
 }
