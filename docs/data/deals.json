@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-26T02:08:00Z",
+ "generated_at": "2026-12-26T02:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 332,
-   "last_ok": "2026-12-26T02:08:00.654355+00:00"
+   "last_ok": "2026-12-26T02:38:00.682375+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 351,
-   "last_ok": "2026-12-26T02:08:00.654355+00:00"
+   "items": 348,
+   "last_ok": "2026-12-26T02:38:00.682375+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-26T02:08:00.654355+00:00"
+   "items": 31,
+   "last_ok": "2026-12-26T02:38:00.682375+00:00"
   }
  },
  "watchlist": [
@@ -40,6 +40,23 @@
   }
  ],
  "opportunities": [
+  {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 28.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 28.99,
+   "median_eur": 94.99,
+   "discount_pct": 69.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
   {
    "title": "Mémoire RAM Lenovo 8 Go DDR4 3200 MHz SO-DIMM – Neuve",
    "model": "RAM:DDR4-8Go-3200",
@@ -73,23 +90,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-soyo-amd-b550m-ryzen-r3-r5-r7-3000-4000-5000-am4-usb31-m2-nvme-sata-3-ddr4-double-canal-3491094?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=carte-mere-soyo-amd-b550m-ryzen-r3-r5-r7-3000-4000-5000-am4-usb31-m2-nvme-sata-3-ddr4-double-canal-3491094",
    "posted_at": "2026-12-22T08:21:08+00:00"
-  },
-  {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 40.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 40.99,
-   "median_eur": 94.99,
-   "discount_pct": 56.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
    "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
@@ -173,7 +173,7 @@
    "suspect": false,
    "merchant": "eBay · infotech-93 (99,5 %, 389 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhnywzjChpx2VGQL%2F2z7mmsf%2FV8bnQrxtlUCEB87JdG4Rq6bM21daNwGqAXn9x1jgn6srbJz8EZNoTV%2BmaOiGVS0HoEsgK5MbK4Zv9tDYmRxh0fF%2F4q0cLYeSzImZVsbkf%2B8YtfEINBWKrMRHJ5yKepPB",
+   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB",
    "posted_at": "2026-12-05T02:22:37+00:00"
   },
   {
@@ -192,23 +192,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/128062310784?_skw=ddr5&hash=item1dd11bc980:g:yGUAAeSwvlRrC8Qe",
    "posted_at": "2026-09-04T20:59:21+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 69.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 69.99,
-   "median_eur": 94.99,
-   "discount_pct": 26.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
@@ -239,7 +222,7 @@
    "discount_pct": 21.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 141 avis)",
+   "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
@@ -290,7 +273,7 @@
    "discount_pct": 18.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · yann921 (100,0 %, 2 045 avis)",
+   "merchant": "eBay · yann921 (100,0 %, 2 044 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/117571081099?_skw=carte+m%C3%A8re&hash=item1b5fc8538b:g:w8cAAeSwUlNrIo2Q",
    "posted_at": "2026-12-16T13:12:37+00:00"
@@ -450,7 +433,7 @@
    "title": "MICRON 16Go DDR4 RDIMM ECC PC4-2133P WORKING",
    "price_raw": "57.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287816604053?_skw=ddr4&hash=item430334d995:g:jrYAAeSwaLJrLoyu&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJQFQAGqlMXaZ%2BhdOomiKW4k65IegfI8qg2ZCks2zTcmizvYobv2MoOofikLB3h6RfnqpQiI7%2BnqY0pffFzBTHfV2jHgFrMbLxRxgtLaXZnyaL1TPGZ76LGHOlXMGNAULRlmwi4TExdUAUVJq6tDa5%2F8ipv%2FA%2F1S%2BRPs3KiruCijSZ5ZaA%2FxVF%2FboBvra9clpiGypWUVwJ60V8%2FrsP98TEupE2V%2BdmTIYNFSgNT7QvvWVJa5TDjlQXuTex7v0pw8KhAdtkrH358KUhyUnnVC9hx",
+   "url": "https://www.ebay.fr/itm/287816604053?_skw=ddr4&hash=item430334d995:g:jrYAAeSwaLJrLoyu&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJQFQAGqlMXaZ%2BhdOomiKW4k65IegfI8qg2ZCks2zTcmizvYobv2MoOofikLB3h6RfnqpQiI7%2BnqY0pffFzBTHfV2jHgFrMbLxRxgtLaXZnyaL1TPGZ76LGHOlXMGNAULQvTiNNKMULfHz%2B4xcl8S6WCpVrtrRgelz3gRH%2B6%2BPOcQIBiI2qad5mX7eOCVVCiFqC05lIUBEZh5gDg6XrjUocuSNmI8FaChgUOmVmgA5xOPG0Gn8eL5CDRfMcqKYYVPV7dfQHeUCZUMt05JeGaXXv",
    "posted_at": "2026-12-25T15:31:49+00:00"
   },
   {
@@ -499,7 +482,7 @@
    "title": "ASUS MAXIMUS VI HERO +Core I7+16go DDR3",
    "price_raw": "109.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147730737432?_skw=carte+m%C3%A8re&hash=item2265702918:g:RfMAAeSwam1rIVTL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiI1uk6Sm0deJSDrHDyvQo8qWtYApTLmuqxXhaUjyXJTASeQMXyEdj4eVqyQewuwq1FbYWrwdv%2Bmi1ITzuQ46LdFg3GZG1hhGBsqr9LfTpQcUtjgWE02avFl781cbMh%2B0yW4ssWsytkmck%2BFcJDf%2BXHkB2qoKE62QvCk7NbVsvEJtbKJzFBYEY1f7gExCBvOOwYJNROzZzYG8L%2FizWbCNqp45DDepyd8DUFIKmx7i4PLMwDjUSN4OwYG2uS3aonms9Ahes3zRsI2UMjO1EN3WgC2wCT13%2Bc66ndKN5BfdPZS5g%3D%3D",
+   "url": "https://www.ebay.fr/itm/147730737432?_skw=carte+m%C3%A8re&hash=item2265702918:g:RfMAAeSwam1rIVTL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiI1uk6Sm0deJSDrHDyvQo8qWtYApTLmuqxXhaUjyXJTASeQMXyEdj4eVqyQewuwq1FbYWrwdv%2Bmi1ITzuQ46LdFg3GZG1hhGBsqr9LfTpQcUtjgWE02avFl781cbMh%2B0yWjRJMkRYr%2BblVQ7pyDt1RCPu50AFtae5YpkQGEq40Qw3%2BccEVH4IpsETtELlrCJlC5Wwai5UIXC9Ws6MJ0lKt5Js09ruWbC1SgGzFSLzjHIzEwCP0a1yg0qolFxwHVL7J9g7%2BPxDkETuiVeC98dVRzE0ZNfa%2B0kqXICviJ0hH3lQ%3D%3D",
    "posted_at": "2026-12-15T15:06:49+00:00"
   },
   {
@@ -700,7 +683,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1358,
+  "listings_seen": 1359,
   "models_with_reference": 59
  }
 }
