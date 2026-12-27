@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T02:38:00Z",
+ "generated_at": "2026-12-27T03:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 333,
-   "last_ok": "2026-12-27T02:38:00.627839+00:00"
+   "last_ok": "2026-12-27T03:08:00.620023+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 328,
-   "last_ok": "2026-12-27T02:38:00.627839+00:00"
+   "items": 331,
+   "last_ok": "2026-12-27T03:08:00.620023+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 65,
-   "last_ok": "2026-12-27T02:38:00.627839+00:00"
+   "items": 0,
+   "last_ok": "2026-12-27T03:08:00.620023+00:00"
   }
  },
  "watchlist": [
@@ -54,7 +54,7 @@
    "suspect": false,
    "merchant": "eBay · fik-8981 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIn68ThAybGsJmOWV1s%2FRdZz%2B2kH1wqnulL9EQV1Ha5QelTsNy4wAZrMCOf2fKb4C34%2B6enfwzT9PbzxCzYc3cRmrBpZsqJOAptIbqztLhT88FYXtSCerMWskvzcnYrNjgUQasVE62zub0P4PUaGfsqlA1zTuHrZ0T0tJkA%2BX2lzkF3H2%2BegU6a4Qo8oqYzvk%2BFRsjL%2BQh0K5qCYc2V8FzE31xwDFF6nvLIESHE1c8yrajm9hXDD4t62YbtmN%2Bv%2BVkVjaESa00UTZJhBP7nWQ6X",
    "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
@@ -71,7 +71,7 @@
    "suspect": false,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnld75duHymacHKHzzskvdSX4ffbMEfSm6%2BBuLwaibJ5vregb40WOqeQ83NpPwGV%2FrzcO30DSB9xZ5%2BXtxCtZhWedDZRYYhBh%2BTKLs2ffriw2b0XGHqwpy4jTn5gFjOosY8gXCjgiQLa5wEap13G626Mn",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlcMpFy%2BKUqYlwUil9wdL9cHugLXQIvzlAJFxp78DPo%2F0KDYcQC68D6p6llPuVjqJkBszDRzwlra2iez9L5s91y%2BWBTsiJv50f06vHJPjhiUxQdIugxtOfrJFfUYr9pUJ9PCFbX4NzkDvacqrW0JuhyY",
    "posted_at": "2026-11-24T14:51:28+00:00"
   },
   {
@@ -120,7 +120,7 @@
    "discount_pct": 40.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · apoas79 (100,0 %, 102 avis)",
+   "merchant": "eBay · apoas79 (100,0 %, 101 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168941125129?_skw=ddr5&hash=item2755acfe09:g:GkEAAeSwSFNrKVNh",
    "posted_at": "2026-12-21T16:30:58+00:00"
@@ -190,8 +190,25 @@
    "suspect": false,
    "merchant": "eBay · infotech-93 (99,5 %, 389 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhnzFFJeOisQkEGD8G8YEp8wW8SK4GpFu4g%2FySynMBjobI0%2BBpkfMkzc3rBmndubNEgK%2FyinLESCL%2B%2Fo5Gvkxva11I2DDBaG9%2BVgR6oDTkKLig290nc5412i0ufd%2FYDqlgMJZG020gmKwWYkw%2BH4ijud2",
+   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhnyI%2BeloUHzArWLRnXbEcdmoBgZ2gL%2FuysQHzUIszPwapXVGJJ4eXNQZq9icBVIFJpv5PNMzNJmVuZXVrWaBGJB8YpDugOeOMMmYvSCVcAUd%2FjTt5SyMAJyyQdE32YJ9T%2BBNmo0shxBT0hgXyP7DYyDG",
    "posted_at": "2026-12-05T02:22:37+00:00"
+  },
+  {
+   "title": "Fanxiang Disque Dur SSD Interne M.2 2280 NVMe PCIe 4.0 1To 2To 4To PS5 PC 7300Mo",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 109.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 109.99,
+   "median_eur": 149.94,
+   "discount_pct": 26.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/297290109613?_skw=ssd&hash=item4537df12ad:g:bacAAOSwV8Jmj2r6",
+   "posted_at": "2025-05-09T06:24:05+00:00"
   },
   {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
@@ -274,7 +291,7 @@
    "title": "Alimentation interne pour ordinateur BESTEC ATX-300-12Z 200-240V",
    "price_raw": "30.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/202978375554?_skw=alimentation+pc&hash=item2f42743782:g:qM0AAOSwwzBhl4J~&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJvZMXAf9EARkeViC04jCxDL2Jzo735WMXPWzie4AwysmBLRKgBPOopfopGvFxyufhso7GVtIHLpQRXUIkr%2Fua1e68w%2F3e4uK7Z46GV7bcVklAnZ1z7h9Ycp8nwoTMn0hbsUedrhw%2F15EaqnzC3YFNty9zHjb21pn1pp7bIPwGxAu9M22kNPbIaUsP%2FUFd5PWks1ae5%2B1ICca43ZCEPR8eXeD9rB5lAu1BgldwFN4ejqyezivLXABfA%2B0UIn1jmXwEaGREAjhTfGxTfT%2BmOSVR3WVkAue0449bBUQwQtcmERg%3D%3D",
+   "url": "https://www.ebay.fr/itm/202978375554?_skw=alimentation+pc&hash=item2f42743782:g:qM0AAOSwwzBhl4J~&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJvZMXAf9EARkeViC04jCxDL2Jzo735WMXPWzie4AwysmBLRKgBPOopfopGvFxyufhso7GVtIHLpQRXUIkr%2Fua1e68w%2F3e4uK7Z46GV7bcVklAnZ1z7h9Ycp8nwoTMn0hZKIAfhjSnvv%2B%2BIC8I%2Fm0p5n3wxfCu66tZw0BiESYuppFpDeZSTkDW4e%2BIMrH%2FJLgEr3XgT22DsbBEg5La0qccmmZnS9%2FQ6FqMbHkxGWrz19ebRUjIUXRvV%2FmMmfiy7Rku7Z%2BkwY%2F3kPB1XGAKmjXFEi2Qiy2MOYO1P8Dw3msRt4w%3D%3D",
    "posted_at": "2020-04-29T14:51:39+00:00"
   },
   {
@@ -341,11 +358,11 @@
    "posted_at": "2026-12-26T17:57:00+00:00"
   },
   {
-   "title": "Acer Nitro KG242YX1 Écran PC Gamer 23.8 Pouces Full HD IPS 200Hz 1ms FreeSync",
-   "price_raw": "137.99 EUR",
+   "title": "Miuzei Boîtier Raspberry Pi 4B avec Ventilateur et Alimentation USB-C",
+   "price_raw": "33.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820528399417?_skw=%C3%A9cran+pc&hash=itembf0b4dc439:g:HusAAeSw8X1rL~fe&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL4Tvu%2FDx6gIG1fQ3PnqB89rm%2FHAlxgX9sOVL0%2BhqWpVBwnxd2gEItjlTdmbCBtui5VSh0BbdK9DulOqE1%2FBEI66%2FNtCOq1Ne56YAeIIUwU8u%2F3%2BJhqE3SECdQyCq41ZGMN%2FJ0F2unsNUW82cO6JA3no0eSb8Cr9PTy8uxNoNxW1XbKe6ZzDuSFHURWqXNI4FUPyrgpBxztBcwWrPdT1px%2BEtT1Wmc6fmFIqxytHcNLeDABWU4cGRVSEulzhkdxnltAcbH0GR6BaNMzhtyl8%2BOX0ylL0OsRvExGPImwJQXCfA%3D%3D",
-   "posted_at": "2026-12-26T17:22:35+00:00"
+   "url": "https://www.ebay.fr/itm/920295011984?_skw=boitier+pc&hash=itemd645db7690:g:XRkAAeSwpEprL9pq",
+   "posted_at": "2026-12-26T15:17:10+00:00"
   },
   {
    "title": "[Adhérents Fnac] PC portable Asus Vivobook 16\" Ryzen 5, 16 Go RAM, 256 Go SSD",
@@ -360,13 +377,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168949764878?_skw=carte+graphique&hash=item275630d30e:g:PnQAAeSwQqJrL8re",
    "posted_at": "2026-12-26T14:16:32+00:00"
-  },
-  {
-   "title": "Carte Mère MSI/Medion MS-7616 + Intelcore i7-878 2.9 GHz + radiateur ventilateur",
-   "price_raw": "16.15 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168949725520?_skw=carte+m%C3%A8re&hash=item2756303950:g:ZUsAAeSwsxtrL8Mu",
-   "posted_at": "2026-12-26T13:47:59+00:00"
   },
   {
    "title": "PC Portable 15\" Microsoft Surface Laptop - Snapdragon X Elite, 16 Go RAM, 1 To SSD, Noir",
@@ -526,7 +536,7 @@
    "title": "ASUS MAXIMUS VI HERO +Core I7+16go DDR3",
    "price_raw": "109.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/147730737432?_skw=carte+m%C3%A8re&hash=item2265702918:g:RfMAAeSwam1rIVTL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiI1uk6Sm0deJSDrHDyvQo8qWtYApTLmuqxXhaUjyXJTASeQMXyEdj4eVqyQewuwq1FbYWrwdv%2Bmi1ITzuQ46LdFg3GZG1hhGBsqr9LfTpQcUtjgWE02avFl781cbMh%2B0yUumPW5YwB7WCvD8cTAl5HrmQV7q%2FY44hJQzFBHJ6yyt%2BEXxbUYfXrV%2FhDDojtWMFPNuJaZfz9RoARjLs6HUjBqiTzN3%2BFIkS%2FYixcVvPXDb%2BQr%2FCMXAYcARnZDZYKVaXchQSiFECSAIBIWUP5RKFFe%2BYcaa0sd0muv3wlj22rKoA%3D%3D",
+   "url": "https://www.ebay.fr/itm/147730737432?_skw=carte+m%C3%A8re&hash=item2265702918:g:RfMAAeSwam1rIVTL&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiI1uk6Sm0deJSDrHDyvQo8qWtYApTLmuqxXhaUjyXJTASeQMXyEdj4eVqyQewuwq1FbYWrwdv%2Bmi1ITzuQ46LdFg3GZG1hhGBsqr9LfTpQcUtjgWE02avFl781cbMh%2B0yW8Zb%2BX0UgSi1VEbrcxN7alg43S13FCtjOdfcsUaEe%2B7D1oxusgwzAHIvnDj7SIO73Ee9pL0IT%2FwvxRpQdQyPbwt6PKPHuTGrZrxUy82jjjSe3v1mLHp01Ho65hhTu%2BMZA8RLrUh2kw52bwRL07htHgFcXdlZhUbsntsIPf6iM4WQ%3D%3D",
    "posted_at": "2026-12-15T15:06:49+00:00"
   },
   {
@@ -612,6 +622,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960345666012?_skw=boitier+pc&hash=itemdf990ff1dc:g:ltgAAeSwl3VrLLl7",
    "posted_at": "2026-12-24T06:22:50+00:00"
+  },
+  {
+   "title": "Crucial BX500 SSD interne 2,5\" SATA III 3D NAND pour PC et portable",
+   "price_raw": "277.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/860226699008?_skw=ssd&hash=itemc84981bf00:g:JnoAAeSwbuFrHPHF&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLKQ8w0wtjxUAFeY4gwTf2gkO1eTRquKoOXUyTRQj3Rv13nBFnzVswNkZJH5SU%2B5oLBhkrkMMzh0wCKXK65Lz8xPAiipFNNqvqa4yQQiB5tcfERNGE182hHpF0vesLUkW0Ua8r6JDCeksAFTo4hNHzarJvuT5W1Ycm9aD1HQPVWhO23tL1xT6CSLAzXH8y%2BxJzmm2%2B4kXhcUr9jUwbJv5r%2B%2F%2BduwvUwHXDwh7veDze0GuBCPWF7vBPbqBkRAPs0njCdxkXk%2BxKLQ2PXwIcb8lF8",
+   "posted_at": "2026-12-12T07:04:24+00:00"
   }
  ],
  "stats": {
