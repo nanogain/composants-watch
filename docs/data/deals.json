@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T13:38:00Z",
+ "generated_at": "2026-12-28T14:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 333,
-   "last_ok": "2026-12-28T13:38:00.623442+00:00"
+   "last_ok": "2026-12-28T14:08:00.673756+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 348,
-   "last_ok": "2026-12-28T13:38:00.623442+00:00"
+   "items": 349,
+   "last_ok": "2026-12-28T14:08:00.673756+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-28T13:38:00.623442+00:00"
+   "items": 63,
+   "last_ok": "2026-12-28T14:08:00.673756+00:00"
   }
  },
  "watchlist": [
@@ -116,8 +116,8 @@
    "price_eur": 18.68,
    "shipping_eur": 0.0,
    "effective_eur": 18.68,
-   "median_eur": 29.0,
-   "discount_pct": 35.6,
+   "median_eur": 29.07,
+   "discount_pct": 35.7,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · rajasud22 (pro)",
@@ -139,7 +139,7 @@
    "suspect": false,
    "merchant": "eBay · infotech-93 (99,5 %, 389 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhnwvfuhnLow3nx42cymiy8gaWS7UPWwuEoWX1gDswWoAqmdaRfhehitqjdAnKtG7%2FZN%2FV9wQIc7AF3eBhszjZhhojk%2Bp0BLOE6XMqgWT79VmrJpR07XA%2B2NquDIhPBQwLekGySB6wsNk5wyZAs1DnB8%2F",
+   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhny8BnkZa8hNrjzNbbR25Zw%2B2qsOmFHKq1bUXOKcPbAP4snBZ19zCUElhUwoMGBrfeVdh%2FfdPc7sq5vdaicsBVr7H1mo2hYzgKRhqQZ%2Bo525zld7xJe%2FE5YRO4JPacxZURURvgYGRXYAhA6uPhlm7mXq",
    "posted_at": "2026-12-05T02:22:37+00:00"
   },
   {
@@ -156,7 +156,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG",
+   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiItNInXpCfavtJc7zFoNio8NWLC3ym0IuFcOwKyXkicBJn%2BJ3uyaXM0jKZGkqGt89BCJPriX%2BGIg9UsayIyJxsvutVgEk94uwMtU5gnfFyljQa1w57AUyqRUNNBwDyzSW0hlFAvTBe7%2FKzhOCAp%2BBMzOi056zzK2w7uKGFe2kQefqojzqSysJ%2F57C1BSTp40tvHpBUnkWSOcePr6jXIlZmNGywIGc1gVThMu8GXQTlQEEoHaWicXAytD96ZoBb0Jz%2BQDdAKrIgZRMSagMsqa4AX",
    "posted_at": "2026-12-12T13:37:37+00:00"
   },
   {
@@ -275,7 +275,7 @@
    "suspect": false,
    "merchant": "eBay · fanxiang-brand-store (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/298360655779?_skw=ssd&hash=item4577ae4fa3:g:y7IAAeSwaZBqF7bg&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLlONghbQQRq1T3OkTQrwukv2MPm1hbiqDZOHEIRoyiD0OWLu8r3%2BsEQCDZqV8QmW6bq6AIei54ec1yVkJ44FkZGPcpUpde5wdods5IgycMXUVVZt4gkJIJTCH5UdezWRVvmVeZjjLpn%2FmKnIHlcyjhuZk2PGPw%2B51diQVpfkrBfYKBi0fnnBmMq%2FjY1k%2FUW8Axl9q7Xu9QD4U6JftcqAGe6VQmoBnOlhiINf0kVDCEoFF0zzVxLKTps%2Bn2U6BZCkOwLTb9QlfJnf6xk9MsI0tG",
+   "url": "https://www.ebay.fr/itm/298360655779?_skw=ssd&hash=item4577ae4fa3:g:y7IAAeSwaZBqF7bg&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLlONghbQQRq1T3OkTQrwukv2MPm1hbiqDZOHEIRoyiD0OWLu8r3%2BsEQCDZqV8QmW6bq6AIei54ec1yVkJ44FkZGPcpUpde5wdods5IgycMXUVVZt4gkJIJTCH5UdezWRU6ShA3RLkji8zxu3NNFhiKb%2FMpRhlErsP4G524lUZQShHo0X1S70i%2Buqs2t0Pv0O8hT9hoglI3IFtjFmmBGZXtTWcplb33O63%2B1BhHGcnGKP8rAfHkqeWYuxXGKfxfcLms0kcnaLb%2BkMJ27DMhung8",
    "posted_at": "2026-05-28T03:38:40+00:00"
   },
   {
@@ -324,7 +324,7 @@
    "discount_pct": 93.8,
    "target_hit": true,
    "suspect": true,
-   "merchant": "eBay · tchillk (100,0 %, 450 avis)",
+   "merchant": "eBay · tchillk (100,0 %, 449 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168932524513?_skw=RTX+4070+Super&hash=item275529c1e1:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-17T05:38:47+00:00"
@@ -377,11 +377,39 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnleJhzkYWz4ZW48t5ENXY%2Bk%2Bw8F6zDFPGV34GQrBtFJ4ql4%2FXkixj%2BiiKoZVgz7HeoEmEqVRSJaBBqUfJUGsZEtGk3scxyCVn%2FqFC35SCAZjHjwlvOuS40HR0DYNfSqjNxpEnQgb4DHAFBu5jIbbmUPn",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlcMwTSLqkJ73yxK0BWX1LPGvmzd4Iq8nuXcV3zCt7u1JxVb%2BG1MCceP%2B0PD%2FHtS7YSAKPhgZ1XoCs9OdXGeFTCou6ixzq1h5ebMXVzRJRkQf%2FkX0FgIvyri28h4Surf%2FyDsCSBndoJ9jFBGlbJSeD%2Bd",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "Samsung 8 Go DDR4 SO-DIMM 260 broches PC4-2666V M471A1K43CB1-CTD",
+   "price_raw": "33.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206796027923?_skw=ddr4&hash=item302600f813:g:FBAAAeSwb75q~eya",
+   "posted_at": "2026-12-28T13:46:47+00:00"
+  },
+  {
+   "title": "SK hynix 8 Go DDR4 SO-DIMM 260 broches PC4-2400T HMA81GS6AFR8N-UH",
+   "price_raw": "33.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206796017516?_skw=ddr4&hash=item302600cf6c:g:xjEAAeSweZpq4wnp",
+   "posted_at": "2026-12-28T13:36:25+00:00"
+  },
+  {
+   "title": "Micron 8 Go DDR4 SO-DIMM 260 broches PC4-2666V MTA8ATF1G64HZ-2G6E1",
+   "price_raw": "33.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206796023020?_skw=ddr4&hash=item302600e4ec:g:Y~8AAeSwkphrFt63",
+   "posted_at": "2026-12-28T13:43:47+00:00"
+  },
+  {
+   "title": "Kingston 8 Go DDR4 SDRAM SO-DIMM PC4-2666V 1 module 9995624-060.A00G MEMTEST OK",
+   "price_raw": "32.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206796029309?_skw=ddr4&hash=item302600fd7d:g:YNoAAeSw3b5rBG0F",
+   "posted_at": "2026-12-28T13:48:58+00:00"
+  },
   {
    "title": "Imprimante multifonctions jet d'encre Canon Pixma TS3750i",
    "price_raw": "39,99€",
@@ -405,9 +433,9 @@
   },
   {
    "title": "Kingston RAM 32 Go DDR5 SO-DIMM PC5-5600 262 broches Non ECC (5M31L87445)",
-   "price_raw": "363.70 EUR",
+   "price_raw": "291.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327530373955?_skw=ddr5&hash=item4c4254e343:g:brUAAeSwY35rMjte&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLRGi8y%2F6ZIgnNQ1KyOItDPHeJKHBmEAAA9s2Ncfm%2FO5jsKgwHaoBU1ABJ%2F7%2FlfmNXXVBH%2FJj6t%2Bn2GPvC%2FIJPPfAxefNmqJhodEmQNEBBZYxSi4px%2FwNZ67OCoN1cGQpOCchkFB%2BHNBcNcX08pX7Ay%2Bn4pl6NyX%2B%2F1KTpDSWC7YJHeWnE64bPpsyZZIKgdqBZ3k%2BpdPmzGdaU0VxrKJy0Qs47sYkB%2B%2FabG992XR1BkZ2%2FW9CxoNTMzwm%2FoVHXtqaNrFunBhMDlD%2BCk4sQP5sfc",
+   "url": "https://www.ebay.fr/itm/327530373955?_skw=ddr5&hash=item4c4254e343:g:brUAAeSwY35rMjte&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLRGi8y%2F6ZIgnNQ1KyOItDPHeJKHBmEAAA9s2Ncfm%2FO5jsKgwHaoBU1ABJ%2F7%2FlfmNXXVBH%2FJj6t%2Bn2GPvC%2FIJPPfAxefNmqJhodEmQNEBBZYxSi4px%2FwNZ67OCoN1cGQpOGeg76gV74j1qQ4l5b5WafZ0LJPL5Z02LAvmx15J7R16j1qwnJLuHZ5DZNtve9om2IcBkkb4mUqQl6UpTNVgd936YJAugjOvpG4jg0Tc5049RmnlrT4ke3DpdUVXI8uOEx5EyRx%2Btwx7wgOz0PWCZo",
    "posted_at": "2026-12-28T10:41:23+00:00"
   },
   {
@@ -430,13 +458,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-pc-gamer-oled-265-legion-lenovo-3494162?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ecran-pc-gamer-oled-265-legion-lenovo-3494162",
    "posted_at": "2026-12-28T08:42:51+00:00"
-  },
-  {
-   "title": "Carte graphique NVIDIA Quadro FX 580 512MB GDDR3 Displayport DVI PCIE",
-   "price_raw": "43.95 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/206795654594?_skw=carte+graphique&hash=item3025fb45c2:g:sZAAAOSwufdnNO5p",
-   "posted_at": "2026-12-28T09:04:31+00:00"
   },
   {
    "title": "HyperX FURY DDR4 SDRAM 16 Go DIMM RAM Module 1x16 Go HX424C15FB/16",
@@ -479,6 +500,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/128254265284?_skw=%C3%A9cran+pc&hash=item1ddc8cc7c4:g:sSEAAeSwl2xrIlrF",
    "posted_at": "2026-12-16T09:32:49+00:00"
+  },
+  {
+   "title": "Ecran PC Gamer - ASUS - 27 - 4K UHD 3840x2160 - 310Hz - IPS - 0.3ms - VG27UQEL5A",
+   "price_raw": "348.78 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/128253169398?_skw=%C3%A9cran+pc&hash=item1ddc7c0ef6:g:BQEAAeSwmDdrIZnR",
+   "posted_at": "2026-12-15T19:49:35+00:00"
   },
   {
    "title": "ROCCAT Magma Clavier de Jeu Mécanique - Noir German Layout",
@@ -533,7 +561,7 @@
    "title": "KOORUI E2412F Écran PC 24 Pouces Moniteur Full HD 100Hz VA HDMI VGA VESA 1080p",
    "price_raw": "167.99 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/820532522601?_skw=%C3%A9cran+pc&hash=itembf0b8cae69:g:9HkAAeSwhdxrMWDT&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJ5s8noxQLeGpl12Z1CChL2M%2FoMDsnqcMA2HCKlQyBGDvk53QHVs7lSOnYtl5cm7I7xA3nSe3XpOieyXTBr9P1abEcX%2Fct9kwAXpJDmRGa%2BFpZ%2FLQQ%2BnGuOepbBhZbQy%2FL3Pim%2FqinzzBYF1cv%2BSIn%2BjjFGyNhxd6ZKPt39saMXqfo15zRtvng44EoJi65Ll%2FU8vuenoLuT%2BdNShGc5%2F9hoBjgQQfhBgZYrnYB975tn8%2BCznXe0BviOY%2F6YYsKY7lZ6IRCpOuJRXAKkaDJrO7g3u%2Fj2Ig7NoMYuiBrQK2Y3GA%3D%3D",
+   "url": "https://www.ebay.fr/itm/820532522601?_skw=%C3%A9cran+pc&hash=itembf0b8cae69:g:9HkAAeSwhdxrMWDT&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJ5s8noxQLeGpl12Z1CChL2M%2FoMDsnqcMA2HCKlQyBGDvk53QHVs7lSOnYtl5cm7I7xA3nSe3XpOieyXTBr9P1abEcX%2Fct9kwAXpJDmRGa%2BFpZ%2FLQQ%2BnGuOepbBhZbQy%2FLt8YWiXnGCKBu4PZcMXnhdzxazvhKIWfm1kSf68%2BNF4VgrYW%2BxigE48F4SE%2FJQpD4vPkERR%2FgxT7IkbQEvUvWtdZNok9ZBNTdhwZiwjeushnnFjBU0F%2BQIRp9NNV%2BaS5ErDGgMFjlDqRT3ZNXTDuaPU1l9QFjs58Ma6lGL0MmSjA%3D%3D",
    "posted_at": "2026-12-27T19:02:41+00:00"
   },
   {
@@ -652,7 +680,7 @@
    "title": "Barrette mémoire Kingston PC portable DDR4 3200 - 8Go",
    "price_raw": "38.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168951352151?_skw=ddr4&hash=item2756490b57:g:jAAAAeSwZ9prMOBb",
+   "url": "https://www.ebay.fr/itm/168951352151?_skw=ddr4&hash=item2756490b57:g:jAAAAeSwZ9prMOBb&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKctozL4Kn4CuYZV3kC3F5QiSORSyBo9dpYIQGI3Ak%2FhtzQ2TkaXvzseuHvMA4aoq2jnxlvs2OJ7WFBc3LAIV1pgTt9NAvj8IgW5OvFqx8unKFzNeqeXT22dsLkqJxj%2F0%2FM2BgYM9mDugjigkMfxcyA5MuNuxgw8r67lubxc1j%2Bj4x9dvRHcXdoBbZamNFR2PnNNftOihsqNeR7o3j2INSP8K9a2qLertuhlDHdpbpV2%2FJuCVxp9uGqEM3vYoA3Ow%2FdBoK1ipjeeue%2F8NPfunHN",
    "posted_at": "2026-12-27T09:56:31+00:00"
   },
   {
@@ -703,38 +731,10 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168949989797?_skw=ddr4&hash=item27563441a5:g:bqYAAeSwJ1VrD~On",
    "posted_at": "2026-12-26T17:13:30+00:00"
-  },
-  {
-   "title": "PC Portable 15\" Microsoft Surface Laptop - Snapdragon X Elite, 16 Go RAM, 1 To SSD, Noir",
-   "price_raw": "1 199€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/pc-portable-15-microsoft-surface-laptop-snapdragon-x-elite-16-go-ram-1-to-ssd-noir-3493294?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-15-microsoft-surface-laptop-snapdragon-x-elite-16-go-ram-1-to-ssd-noir-3493294",
-   "posted_at": "2026-12-26T12:43:20+00:00"
-  },
-  {
-   "title": "13 packs de créateurs gratuits pour Les Sims 4 (Dématérialisé - PC, Mac & Consoles)",
-   "price_raw": "",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/13-packs-de-createurs-gratuits-pour-les-sims-4-dematerialise-pc-mac-consoles-3493292?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=13-packs-de-createurs-gratuits-pour-les-sims-4-dematerialise-pc-mac-consoles-3493292",
-   "posted_at": "2026-12-26T12:31:31+00:00"
-  },
-  {
-   "title": "Intel Pentium Processeur CPU Pentium G620 Modèle Intel Pentium G620",
-   "price_raw": "8.35 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/117582658502?_skw=processeur&hash=item1b6078fbc6:g:fwYAAeSw1m1rL6HZ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK9RhN7PFR7keMEroCfWPYzNfxlVkBvpIx8HtySBBa7ljJ3t0CI3R6O%2B4f7CMlj6Vu%2FKGYLMNodXwdJWmCWGmQ6SVcw64VV6YtuwpaKPLP25DZp4XyjK7pX389Y%2Bv%2BWU4OLLyxAu8h9xlPpUDe5ykgBqvTX5ewGpUB%2BhuqsvbuilLPGgj27ZBDQA5N4w%2BJ9KTVKGZHJqq6G0tT66JKeUzicWx5yJ71vQdLVKIqv6SRYFq5wpcmgNcwzKSaXL0G%2FhiyCIbk18Qq1BuFXDiE28H3rCeDqIv0ZH9tPquU7OMCUyw%3D%3D",
-   "posted_at": "2026-12-26T11:18:07+00:00"
-  },
-  {
-   "title": "Watercooling AIO MSI MAG CORELIQUID P360 Kit  CPU Pompe de Radiateur Intégrée #W",
-   "price_raw": "99.50 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237166805748?_skw=watercooling&hash=item37383e42f4:g:ddkAAeSwmeNptAY3",
-   "posted_at": "2026-11-06T06:34:41+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1282,
-  "models_with_reference": 59
+  "listings_seen": 1287,
+  "models_with_reference": 60
  }
 }
