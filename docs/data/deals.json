@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T23:08:00Z",
+ "generated_at": "2026-12-28T23:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 332,
-   "last_ok": "2026-12-28T23:08:00.620148+00:00"
+   "last_ok": "2026-12-28T23:38:00.682314+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 349,
-   "last_ok": "2026-12-28T23:08:00.620148+00:00"
+   "items": 348,
+   "last_ok": "2026-12-28T23:38:00.682314+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 4,
-   "last_ok": "2026-12-28T23:08:00.620148+00:00"
+   "items": 8,
+   "last_ok": "2026-12-28T23:38:00.682314+00:00"
   }
  },
  "watchlist": [
@@ -41,38 +41,21 @@
  ],
  "opportunities": [
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
    "model": "SSD:SATA-1To",
    "category": "SSD",
    "condition": "new",
-   "price_eur": 28.99,
+   "price_eur": 25.99,
    "shipping_eur": 0.0,
-   "effective_eur": 28.99,
+   "effective_eur": 25.99,
    "median_eur": 86.68,
-   "discount_pct": 66.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
-   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 83.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 83.99,
-   "median_eur": 175.99,
-   "discount_pct": 52.3,
+   "discount_pct": 70.0,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · fanxiang-brand-store (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
-   "posted_at": "2024-01-03T08:31:08+00:00"
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
   },
   {
    "title": "[NEW] Motherboard Jginyue B650M Gaming Plus",
@@ -86,7 +69,7 @@
    "discount_pct": 37.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 237 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -137,10 +120,27 @@
    "discount_pct": 33.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fraresc78 (100,0 %, 982 avis)",
+   "merchant": "eBay · fraresc78 (100,0 %, 985 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/820535812008?_skw=ssd&hash=itembf0bbedfa8:g:gBQAAeSw~BNrMnTO",
    "posted_at": "2026-12-28T14:44:44+00:00"
+  },
+  {
+   "title": "1 barrette de 8go de ddr Kingston ref: KSM24RS8/8HAI PC4-19200 (DDR4-2400) DIMM ",
+   "model": "RAM:DDR4-8Go-2400",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 23.58,
+   "shipping_eur": 2.78,
+   "effective_eur": 26.36,
+   "median_eur": 38.85,
+   "discount_pct": 32.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · letresup (100,0 %, 143 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG",
+   "posted_at": "2026-12-12T13:37:37+00:00"
   },
   {
    "title": "MICRON .. MEMOIRE 16Go (2x8Go) DDR4 3200MHZ PC4-3200AA-UC0-11 MTA4ATF1G64AZ",
@@ -160,23 +160,6 @@
    "posted_at": "2026-12-23T10:53:17+00:00"
   },
   {
-   "title": "1 barrette de 8go de ddr Kingston ref: KSM24RS8/8HAI PC4-19200 (DDR4-2400) DIMM ",
-   "model": "RAM:DDR4-8Go-2400",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 23.58,
-   "shipping_eur": 2.78,
-   "effective_eur": 26.36,
-   "median_eur": 37.8,
-   "discount_pct": 30.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 141 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG",
-   "posted_at": "2026-12-12T13:37:37+00:00"
-  },
-  {
    "title": "Barrette RAM 32 Go DDR4 2666 MHz – Samsung / SK Hynix – SO-DIMM",
    "model": "RAM:DDR4-32Go-2666",
    "category": "RAM",
@@ -190,7 +173,7 @@
    "suspect": false,
    "merchant": "eBay · infotech-93 (99,5 %, 389 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhnwGxZSBlL%2Bl5mOWFxeHQTa8m9chvGVI%2F3LAhxP%2F2fJ9YZXdiwPts8JRrKLEoi5i3EiFvOTiIKnXJz6wWvdoqA6LCkxZE7ASUyBqqaDVjx7fl7J%2FMNflbHvu5dHk4mjrUVMFA0NGIz9pG53Vgk7VLVRG",
+   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhnw5uebvLkammnKqtZJIK6vwYWT9gx%2FsjUq9m3arDtZZ8T61gyO64I49x0HUjzClJXbve9N31xOA%2BTQLeZaiRvn5FmZkcPWzNfCNhQf%2FRUWjyWhgIUK82lzHoMvKpbZWtH26GLh1vuW9Q1%2BEXJoTWr8%2B",
    "posted_at": "2026-12-05T02:22:37+00:00"
   },
   {
@@ -201,8 +184,8 @@
    "price_eur": 48.0,
    "shipping_eur": 3.47,
    "effective_eur": 51.47,
-   "median_eur": 70.95,
-   "discount_pct": 27.5,
+   "median_eur": 70.47,
+   "discount_pct": 27.0,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · yashimomura (100,0 %, 3 144 avis)",
@@ -228,6 +211,23 @@
    "posted_at": "2026-12-21T22:41:22+00:00"
   },
   {
+   "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
+   "model": "RAM:DDR4-8Go-2400",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 26.7,
+   "shipping_eur": 2.78,
+   "effective_eur": 29.48,
+   "median_eur": 38.85,
+   "discount_pct": 24.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · letresup (100,0 %, 143 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
+   "posted_at": "2026-10-03T18:54:25+00:00"
+  },
+  {
    "title": "DISQUE SSD SATA 2.5 120GO 120GB CRUCIAL BX500 2.5 SSD SATA-6GB/S CT120BX500SSD1",
    "model": "SSD:SATA-120Go",
    "category": "SSD",
@@ -239,7 +239,7 @@
    "discount_pct": 22.7,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fraresc78 (100,0 %, 982 avis)",
+   "merchant": "eBay · fraresc78 (100,0 %, 985 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/820535132379?_skw=ssd&hash=itembf0bb480db:g:NkAAAeSwG4lrMkO8",
    "posted_at": "2026-12-28T11:22:28+00:00"
@@ -262,21 +262,21 @@
    "posted_at": "2025-12-16T09:14:44+00:00"
   },
   {
-   "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
-   "model": "RAM:DDR4-8Go-2400",
+   "title": "Barrette DDR5 Sodimm Micron / Crucial 32Go (Gb) 5600Mhz CL46 (fabriquée 08/2025)",
+   "model": "RAM:DDR5-32Go-5600",
    "category": "RAM",
    "condition": "used",
-   "price_eur": 26.7,
-   "shipping_eur": 2.78,
-   "effective_eur": 29.48,
-   "median_eur": 37.8,
-   "discount_pct": 22.0,
+   "price_eur": 319.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 319.0,
+   "median_eur": 403.7,
+   "discount_pct": 21.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 141 avis)",
+   "merchant": "eBay · apoas79 (100,0 %, 103 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
-   "posted_at": "2026-10-03T18:54:25+00:00"
+   "url": "https://www.ebay.fr/itm/168954487247?_skw=ddr5&hash=item275678e1cf:g:NV0AAeSw73FrIaSb",
+   "posted_at": "2026-12-28T22:54:07+00:00"
   },
   {
    "title": "Crucial MX500 SATA SSD 2TB 2000GB 2.5 inches CT2000MX500SSD1",
@@ -347,40 +347,6 @@
    "posted_at": "2026-12-28T11:36:18+00:00"
   },
   {
-   "title": "Barrette DDR5 Sodimm Micron / Crucial 32Go (Gb) 5600Mhz CL46 (fabriquée 08/2025)",
-   "model": "RAM:DDR5-32Go-5600",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 329.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 329.0,
-   "median_eur": 403.7,
-   "discount_pct": 18.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · apoas79 (100,0 %, 103 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168954487247?_skw=ddr5&hash=item275678e1cf:g:NV0AAeSw73FrIaSb",
-   "posted_at": "2026-12-28T22:54:07+00:00"
-  },
-  {
-   "title": "SSD Interne 2 To Fanxiang S880E M.2 NVMe PCIe Gen4 7300Mo/s Pour PS5 PC Gaming",
-   "model": "SSD:NVMe-2To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 279.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 279.99,
-   "median_eur": 343.3,
-   "discount_pct": 18.4,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/298360655779?_skw=ssd&hash=item4577ae4fa3:g:y7IAAeSwaZBqF7bg&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLlONghbQQRq1T3OkTQrwukv2MPm1hbiqDZOHEIRoyiD0OWLu8r3%2BsEQCDZqV8QmW6bq6AIei54ec1yVkJ44FkZGPcpUpde5wdods5IgycMXUVVZt4gkJIJTCH5UdezWRXYfkROSORh9U3v%2BccDS9RkZIBCcp39l3cp8c8nLFj%2Br14zaV%2BmZl8wzah%2Bzo8u%2F%2BdwahwgGY2t1Q5Vf5yMy4cWgc3zm%2Bl10FhI4%2FtfWtaiws3fHVy9YnZekAi3op%2FUyGBjfz8vm%2FMC1tZXBmfy9szp",
-   "posted_at": "2026-05-28T03:38:40+00:00"
-  },
-  {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
    "model": "GPU:RTX 4070 Super",
    "category": "GPU",
@@ -428,11 +394,18 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlcrR2HKy6tYjoPP6RnyZljommaJDkxi0RF%2BPhVdaoYSGwvtivwxt1pMX9EjUk4hNY7%2FeZFEx4HJhdDFDdjBT%2BSSdD%2FSdD3yvIl9nFARCNEeToqeZD2piyRWOdtH9lWkzKP6PNzJujdUaJUG3GLFeGZQ",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlduzM6SHCWSJqbu6VVyPmuIvg8Wbh4bKZLI2SrpgmOrrlGm0vF%2FXMe1T0oLQUK8rz%2Ba1Fc3yHMqyn8otlCr4zK%2B%2FrsAzja8TPFrfWGjSqkCqK%2BlQ2xOe9JTGKz9JJOt6BRkl7EiH%2B0z1jPSvMmKzMMV",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "Processeur Dual-Core Intel Pentium G3250 2x 3,20GHz Socket 1150",
+   "price_raw": "10.94 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/237283122050?_skw=processeur&hash=item373f2d1b82:g:bOoAAOSwANhia-Hr",
+   "posted_at": "2026-12-28T23:12:51+00:00"
+  },
   {
    "title": "Sac à dos en toile pour ordinateur portable jusqu'à 15\" Amazon Basics - (38 cm), rouge profond",
    "price_raw": "9,99€",
@@ -446,13 +419,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-24-asus-vy249hg2-144hz-ips-1ms-3494687?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ecran-24-asus-vy249hg2-144hz-ips-1ms-3494687",
    "posted_at": "2026-12-28T22:45:28+00:00"
-  },
-  {
-   "title": "SSD Interne Acer Predator GM7 M.2 NVMe PCIe 4.0 7400 Mo/s pour PC PS5",
-   "price_raw": "179.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960239895322?_skw=ssd&hash=itemdf92c2031a:g:Zz8AAeSwxURrBkOa&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiK31K35tu588tVRMn3%2F%2B52YPQM7dIIttrYUpfCX0ChbMMqQaMQPOHZN6YSpuYMLwDs7hqg5zL59vP2DX8414WcTsAm%2BXR8JeohuxhwabSidx5EJio8iSYeMQfAO8FjlW%2B0319cd97NuxSzg%2Bp%2B598QmIPN4vrweEXPMy3wZiV%2FKBVBLeu3raJQQjOHgxe5swLlNBYFyTF6c0%2BwElp5cllGBbZUGZc7ARP2NOXUak5bsWd0lC5xcShnSFZmRRkzRWt1oEoQxpsGgw%2BQF5cGMOW49",
-   "posted_at": "2026-11-25T02:11:33+00:00"
   },
   {
    "title": "Kit Mémoire Ordinateur Portable Corsair Vengeance - 48Go (2x24Go) DDR5 4800MHz CL40 SODIMM",
@@ -619,7 +585,7 @@
    "title": "Kingston RAM 32 Go DDR5 SO-DIMM PC5-5600 262 broches Non ECC (5M31L87445)",
    "price_raw": "291.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327530373955?_skw=ddr5&hash=item4c4254e343:g:brUAAeSwY35rMjte&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLRGi8y%2F6ZIgnNQ1KyOItDPHeJKHBmEAAA9s2Ncfm%2FO5jsKgwHaoBU1ABJ%2F7%2FlfmNXXVBH%2FJj6t%2Bn2GPvC%2FIJPPfAxefNmqJhodEmQNEBBZYxSi4px%2FwNZ67OCoN1cGQpOt0rPFwI8dPuZwOl9b9WuUqTAkOeuGzB7BZMpnY1D5K75UW0OhPaid2h37GzeV6%2BRSJj4KUgPws6wvtMdNDJYoXd%2FMB2HJd%2BoGM1EBy0mvCcSC%2FOBoIRMpeoNCurlt1XSWFAtUUNHmhRjZA9EK0OeP",
+   "url": "https://www.ebay.fr/itm/327530373955?_skw=ddr5&hash=item4c4254e343:g:brUAAeSwY35rMjte&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLRGi8y%2F6ZIgnNQ1KyOItDPHeJKHBmEAAA9s2Ncfm%2FO5jsKgwHaoBU1ABJ%2F7%2FlfmNXXVBH%2FJj6t%2Bn2GPvC%2FIJPPfAxefNmqJhodEmQNEBBZYxSi4px%2FwNZ67OCoN1cGQpO2NyjqMxeDz35VPk0TNH1shAQEArt1YhWMS4v4IZ8Hs0D5C3XfwxMNch1ACOxmrQ%2BEquFSGBVTrSNhVr0lIS08TcMginpW%2BCS0BqGrdNXsatVOlFsFhzUXPhixq5TjH9eMoTMq0kuh5%2FZzdvXJgkcN",
    "posted_at": "2026-12-28T10:41:23+00:00"
   },
   {
@@ -785,7 +751,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1314,
-  "models_with_reference": 61
+  "listings_seen": 1315,
+  "models_with_reference": 63
  }
 }
