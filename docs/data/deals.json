@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T07:08:00Z",
+ "generated_at": "2026-12-30T07:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 333,
-   "last_ok": "2026-12-30T07:08:00.635449+00:00"
+   "last_ok": "2026-12-30T07:38:00.625402+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 353,
-   "last_ok": "2026-12-30T07:08:00.635449+00:00"
+   "items": 350,
+   "last_ok": "2026-12-30T07:38:00.625402+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 5,
-   "last_ok": "2026-12-30T07:08:00.635449+00:00"
+   "items": 72,
+   "last_ok": "2026-12-30T07:38:00.625402+00:00"
   }
  },
  "watchlist": [
@@ -54,7 +54,7 @@
    "suspect": false,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlfD%2Ffu2zgg4TF0ZYSLJw2nscxbuTh%2BuwR4uBGOo0C4NzdDOee9mCuWOGnENAoviFXR15N0ne4z0eRfxCfV8onPKYtSjLVykudczo5LcmSwACRUWMrb5827QVJivmLwviQYe8W2JkkR0YsvWqelMnCv6",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlcyZz22FedEX16Sq5n8YyecQga3ihfGIvLW%2BazR21TTl5xlHNLBzdgFTF64MLjfnP0hOFXHqJIqVaOt69ax1yw5WXx%2BdJNIHJnqgbNoY6wYcNjYZWzjK%2FWA2xwggxKHv4ciGdWcOvK5SXBM35qgV7Jh",
    "posted_at": "2026-11-24T14:51:28+00:00"
   },
   {
@@ -120,7 +120,7 @@
    "discount_pct": 36.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 240 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -472,13 +472,6 @@
    "posted_at": "2026-12-30T06:22:09+00:00"
   },
   {
-   "title": "Boîtier PC Darkflash A290 (noir) + 3 ventilateurs",
-   "price_raw": "67.09 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/880247549214?_skw=boitier+pc&hash=itemccf2d7ad1e:g:8P0AAeSw0klrMjC~",
-   "posted_at": "2026-12-30T06:18:36+00:00"
-  },
-  {
    "title": "Carte graphique NVIDIA GeForce KFA2 GTX 1050 Ti 4 Go 128bits",
    "price_raw": "83.90 EUR",
    "source": "ebay",
@@ -491,13 +484,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/237157633281?_skw=carte+graphique&hash=item3737b24d01:g:8lcAAeSwyeNq6KLF",
    "posted_at": "2026-11-02T14:51:01+00:00"
-  },
-  {
-   "title": "Carte Mère GIGABYTE GA-890GPA-UD3H Socket AM3 DDR3 ATX USB 3.0 + Plaque I/O",
-   "price_raw": "33.14 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227646668850?_skw=carte+m%C3%A8re&hash=item3500cc8032:g:UXAAAeSwHA5rEtc1",
-   "posted_at": "2026-12-04T15:14:36+00:00"
   },
   {
    "title": "Sélection de SSD Portables Netac Z Slim en Promotion (USB 3.2 Gen2, 30g) - Ex : 1 To (Vendeur Tiers Netac)",
@@ -799,10 +785,24 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/hp-omnibook-ultra-14-snapdragon-x-elite-2-64go-ram-2-to-chargeur-3494511?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=hp-omnibook-ultra-14-snapdragon-x-elite-2-64go-ram-2-to-chargeur-3494511",
    "posted_at": "2026-12-28T17:27:57+00:00"
+  },
+  {
+   "title": "Souris sans fil HyperX Pulsefire Haste 2 Core - Noir",
+   "price_raw": "29,74€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/souris-gaming-hyperx-pulsefire-haste-2-core-souris-gaming-sans-fil-noir-3494497?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-gaming-hyperx-pulsefire-haste-2-core-souris-gaming-sans-fil-noir-3494497",
+   "posted_at": "2026-12-28T17:00:49+00:00"
+  },
+  {
+   "title": "Ecran PC LED HP 22f, 22\",  Full HD, IPS, Ultra Fin, HDMI / VGA, 4",
+   "price_raw": "49.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/206796331687?_skw=%C3%A9cran+pc&hash=item3026059aa7:g:51kAAeSw4oJrMoLU",
+   "posted_at": "2026-12-28T15:42:18+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1306,
+  "listings_seen": 1302,
   "models_with_reference": 53
  }
 }
