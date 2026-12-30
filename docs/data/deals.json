@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T03:08:00Z",
+ "generated_at": "2026-12-30T03:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 332,
-   "last_ok": "2026-12-30T03:08:00.626951+00:00"
+   "last_ok": "2026-12-30T03:38:00.675974+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 349,
-   "last_ok": "2026-12-30T03:08:00.626951+00:00"
+   "items": 348,
+   "last_ok": "2026-12-30T03:38:00.675974+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-30T03:08:00.626951+00:00"
+   "items": 3,
+   "last_ok": "2026-12-30T03:38:00.675974+00:00"
   }
  },
  "watchlist": [
@@ -54,7 +54,7 @@
    "suspect": false,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlcsiSFEveCDShQ8GCMnO9Tx1%2BzbgOAe%2FGJx54HH2F7dLRp36kRQAn3IXYlEysar3QA8feX%2FW7O0v0mqe%2FOj8Hc83YvCSOI%2BDDgDcjdDlsQHcay2iakzCHBtmAJunTrIBMQqxHGOerAwyfi41scJ63sf",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnle8aFF4AWE7fLTapkiPCk7Xz%2FarXuDLEMAO3C5VBjbP%2B%2BP%2FNWgMrsqpUYZY6sku5UXkeRe2vwc6MOrGET0X0PMgjZy3CWgM4xbiqzPC%2F8QJVTvG%2Bxff5GJO3amwlAZjVtWAsnZXkD%2Fc3oHHFIqeCvje",
    "posted_at": "2026-11-24T14:51:28+00:00"
   },
   {
@@ -218,31 +218,14 @@
    "price_eur": 23.58,
    "shipping_eur": 2.78,
    "effective_eur": 26.36,
-   "median_eur": 37.8,
-   "discount_pct": 30.3,
+   "median_eur": 37.45,
+   "discount_pct": 29.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 143 avis)",
+   "merchant": "eBay · letresup (100,0 %, 141 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-12-12T13:37:37+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 69.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 69.99,
-   "median_eur": 99.27,
-   "discount_pct": 29.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "Barrette RAM 32 Go DDR4 2666 MHz – Samsung / SK Hynix – SO-DIMM",
@@ -258,7 +241,7 @@
    "suspect": false,
    "merchant": "eBay · infotech-93 (99,5 %, 390 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhnx7BxJqeTLAmJlRZOK1i1dHN1yY2mXlzniLWhdxdPL8TMOEMYEc9WID3CVPWxK03GKl5mJ6ZBRx7J4F3hdm2OoJOU2xiVw9HHiCb32VGZcTojZhQR%2B2Luc0yjI7HmHDhMFXDAQjttaF0gCHneuUDrNV",
+   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhnwvZyn6CGf7eXBMCMEQXUQdujF2SE8Lgb0tHW9L0Uyo7GkVNmYXm6w63IG1kX5ojArZ8MYdiS%2BU1HGWxMUuEAt8XBubry8UMi8bduQhN4yrays5hWGsB3qa0BBAd%2BXTIuy0brubg%2BOVrf0nKoALx7%2B2",
    "posted_at": "2026-12-05T02:22:37+00:00"
   },
   {
@@ -269,11 +252,11 @@
    "price_eur": 26.7,
    "shipping_eur": 2.78,
    "effective_eur": 29.48,
-   "median_eur": 37.8,
-   "discount_pct": 22.0,
+   "median_eur": 37.45,
+   "discount_pct": 21.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 143 avis)",
+   "merchant": "eBay · letresup (100,0 %, 141 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
@@ -430,6 +413,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/188462326595?_skw=ddr4&hash=item2be13ae343:g:jjwAAeSwknNqI8v9",
    "posted_at": "2026-06-03T17:31:59+00:00"
+  },
+  {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 25.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 25.99,
+   "median_eur": 99.27,
+   "discount_pct": 73.8,
+   "target_hit": false,
+   "suspect": true,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
   }
  ],
  "unclassified": [
@@ -766,7 +766,7 @@
    "title": "SK hynix DDR5 SODIMM 16GB PC5-4800B-SA0-1010-XT",
    "price_raw": "169.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327531071268?_skw=ddr5&hash=item4c425f8724:g:H2MAAeSwvE9rFp2L&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIh5dXQa119%2BXsUvxx0fqzQNj7uE82VkdAufCDzJeKCg010dhvFmE7Qi6PjXLWAIS%2BQfQvj63R2lhsGXQpVWrB7JfbJ637T89yjujLJ%2B%2B7oMVRza5FpGr4%2B92%2F2o064Po4jMmQa07ndjJCN46dDy9ueHTYsB1AIIavrTk1Emy4RC%2FZqszF9AjPBNDP2S%2BQgm9gx9cd5LhfT%2B%2BC2b0kNEPCvDAa6FY82QAS%2Bp4a7II8fGZ6d3BVl1bG0ZFG1ecIaIIzg3buGV8xGegqJ6AeISKab",
+   "url": "https://www.ebay.fr/itm/327531071268?_skw=ddr5&hash=item4c425f8724:g:H2MAAeSwvE9rFp2L&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIh5dXQa119%2BXsUvxx0fqzQNj7uE82VkdAufCDzJeKCg010dhvFmE7Qi6PjXLWAIS%2BQfQvj63R2lhsGXQpVWrB7JfbJ637T89yjujLJ%2B%2B7oMVRza5FpGr4%2B92%2F2o064Po7Rqcv%2Br%2FagRUPwgpiNR6pgOlF4kQse0Xp%2FSR0q9cSYfKGF4EerOEq49IY%2FtgPdtYVxfZPlAOvcfaEf5ZtVDBG39Ql65kaCNUpp7b3LqzrHOQArkzHX5gKVAwphaUFF6YBjXN7XqWOQgrOHm1OX26UK",
    "posted_at": "2026-12-28T20:51:36+00:00"
   },
   {
@@ -785,7 +785,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1309,
-  "models_with_reference": 50
+  "listings_seen": 1306,
+  "models_with_reference": 51
  }
 }
