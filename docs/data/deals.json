@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T13:08:00Z",
+ "generated_at": "2026-12-30T13:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 339,
-   "last_ok": "2026-12-30T13:08:00.630655+00:00"
+   "last_ok": "2026-12-30T13:38:00.623449+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 348,
-   "last_ok": "2026-12-30T13:08:00.630655+00:00"
+   "items": 347,
+   "last_ok": "2026-12-30T13:38:00.623449+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 2,
-   "last_ok": "2026-12-30T13:08:00.630655+00:00"
+   "items": 3,
+   "last_ok": "2026-12-30T13:38:00.623449+00:00"
   }
  },
  "watchlist": [
@@ -58,23 +58,6 @@
    "posted_at": "2026-12-29T07:43:57+00:00"
   },
   {
-   "title": "Mémoire RAM Lexar Thor 16GB (2 x 8Go) DDR5 6000MHz CL38 AMD EXPO Zwart (Frontaliers Belgique)",
-   "model": "RAM:DDR5-16Go-6000",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 187.99,
-   "shipping_eur": null,
-   "effective_eur": 187.99,
-   "median_eur": 468.96,
-   "discount_pct": 59.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "PcComponentes",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/memoire-ram-ram-lexar-thor-16gb-2x8gb-ddr5-6000mhz-cl38-amd-expo-zwart-3495595?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=memoire-ram-ram-lexar-thor-16gb-2x8gb-ddr5-6000mhz-cl38-amd-expo-zwart-3495595",
-   "posted_at": "2026-12-30T09:50:28+00:00"
-  },
-  {
    "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -82,14 +65,31 @@
    "price_eur": 83.99,
    "shipping_eur": 0.0,
    "effective_eur": 83.99,
-   "median_eur": 175.99,
-   "discount_pct": 52.3,
+   "median_eur": 176.75,
+   "discount_pct": 52.5,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · fanxiang-brand-store (pro)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
    "posted_at": "2024-01-03T08:31:08+00:00"
+  },
+  {
+   "title": "Acer FA100 SSD NVMe PCIe 3.0 M.2 2280 1 To, disque interne Gen3x4 pour PC",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 98.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 98.99,
+   "median_eur": 176.75,
+   "discount_pct": 44.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · stphcoh_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/900200051501?_skw=ssd&hash=itemd1981ab32d:g:aVgAAeSwTH1rMD3g",
+   "posted_at": "2026-12-26T22:23:04+00:00"
   },
   {
    "title": "Écran PC 27\" Lenovo Legion - QHD, 240Hz",
@@ -160,6 +160,23 @@
    "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
+   "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
+   "model": "MB:B450",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 53.24,
+   "shipping_eur": 0.0,
+   "effective_eur": 53.24,
+   "median_eur": 81.43,
+   "discount_pct": 34.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · alpha38 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840240132135?_skw=carte+m%C3%A8re&hash=itemc3a236f027:g:WF0AAeSwxIZrF-au",
+   "posted_at": "2026-12-21T22:41:22+00:00"
+  },
+  {
    "title": "DISQUE SSD 256GO 256GB MICRON 2450 M.2 2242 NVME PCIe Gen4 MTFDKCD256TFK-1BC15AB",
    "model": "SSD:NVMe-256Go",
    "category": "SSD",
@@ -171,7 +188,7 @@
    "discount_pct": 32.9,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fraresc78 (100,0 %, 985 avis)",
+   "merchant": "eBay · fraresc78 (100,0 %, 982 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/820543340115?_skw=ssd&hash=itembf0c31be53:g:6e8AAeSw8X1rNOR1",
    "posted_at": "2026-12-30T11:06:33+00:00"
@@ -192,40 +209,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-12-12T13:37:37+00:00"
-  },
-  {
-   "title": "Western Digital WD Blue SN550 1 To SSD interne M.2 NVMe WDS100T2B0C",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 85.98,
-   "shipping_eur": 3.47,
-   "effective_eur": 89.45,
-   "median_eur": 127.9,
-   "discount_pct": 30.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · makinfo (100,0 %, 99 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377777086685?_skw=ssd&hash=item57f544e0dd:g:uKUAAeSwnKVrNNCd",
-   "posted_at": "2026-12-30T09:38:47+00:00"
-  },
-  {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 69.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 69.99,
-   "median_eur": 99.27,
-   "discount_pct": 29.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-03T08:24:17+00:00"
   },
   {
    "title": "Barrette RAM 32 Go DDR4 2666 MHz – Samsung / SK Hynix – SO-DIMM",
@@ -375,7 +358,7 @@
    "discount_pct": 93.8,
    "target_hit": true,
    "suspect": true,
-   "merchant": "eBay · tchillk (100,0 %, 449 avis)",
+   "merchant": "eBay · tchillk (100,0 %, 451 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168932524513?_skw=RTX+4070+Super&hash=item275529c1e1:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-17T05:38:47+00:00"
@@ -428,11 +411,25 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlc5%2FhsMM6Zcge3s1SNBBGsTjrMsCbIVw69JrCWUWxeCP3Bv2kmhma2ybOv0Gp2mHdvdUQQg7pmOh4mMxD%2Fb2SeeCaEoK78XQeZtHZjcoYi%2F99PlkkL4aGITnMIgMx5p3fgOS0XpylLchlquTIWnmA95",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlcVfV66a7vKm700N2olY3rMOl85KURzqOu8bouyXSsOdkeiKXiAGKyW%2B67dzOrT%2BzkPtjqWFfxJz7rb%2F5ydpbIOvA8OcLTdZZIfo%2Bb0o%2BZjMgLCGrdQCFzGZ9XLDKBBuedrt%2Bwko7YKNpU1YA5Q8XMg",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "Souris filaire Logitech G502 Hero - RGB, Noir",
+   "price_raw": "39,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/logitech-g502-hero-filaire-rgb-noir-3495785?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=logitech-g502-hero-filaire-rgb-noir-3495785",
+   "posted_at": "2026-12-30T13:30:25+00:00"
+  },
+  {
+   "title": "Microsoft Surface Pro 13 Clavier AZERTY + Slim Pen 8X8-00144 Noir Neuf Copilot",
+   "price_raw": "179.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/940205219167?_skw=clavier&hash=itemdae8991d5f:g:kFoAAeSwHi5rNQGV",
+   "posted_at": "2026-12-30T13:06:15+00:00"
+  },
   {
    "title": "Processeur CPU Intel Core 2 Duo E7500 2.93Ghz 3Mo 1066Mhz Socket LGA775 SLB9Z",
    "price_raw": "11.95 EUR",
@@ -661,7 +658,7 @@
    "title": "Écran PC 27\" Gigabyte GS27FA - LED SS-IPS, Full-HD, 180 Hz, FreeSync",
    "price_raw": "99,16€",
    "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ecran-pc-gigabyte-gs27fa-27-led-ss-ips-fullhd-180-hz-freesync-3495195?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ecran-pc-gigabyte-gs27fa-27-led-ss-ips-fullhd-180-hz-freesync-3495195",
+   "url": "https://www.dealabs.com/bons-plans/ecran-pc-gigabyte-gs27fa-27-led-ss-ips-fullhd-180-hz-freesync-3495195?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-pc-gigabyte-gs27fa-27-led-ss-ips-fullhd-180-hz-freesync-3495195",
    "posted_at": "2026-12-29T17:33:33+00:00"
   },
   {
@@ -670,13 +667,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/407464340073?_skw=clavier&hash=item5edec46a69:g:ZVkAAeSwpCtrM-kj",
    "posted_at": "2026-12-29T17:08:48+00:00"
-  },
-  {
-   "title": "Keyz Hydrogen WL Clavier Gamer sans Fil 60% RGB Noir AZERTY FR Jeu Contemporain",
-   "price_raw": "37.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407464342982?_skw=clavier&hash=item5edec475c6:g:OfsAAeSwjtRrM-lP",
-   "posted_at": "2026-12-29T17:09:33+00:00"
   },
   {
    "title": "R98 Pro Clavier Mécanique Filaire Clavier Gamer 96% AZERTY Noir Switch Creamy",
@@ -775,17 +765,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/boitier-msi-mpg-velox-300r-airflow-pz-blanc-a-8799-eur-livre-3494781?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=boitier-msi-mpg-velox-300r-airflow-pz-blanc-a-8799-eur-livre-3494781",
    "posted_at": "2026-12-29T07:02:55+00:00"
-  },
-  {
-   "title": "Carte graphique NVIDIA GeForce4 MX 4000 AGP 64 Mo DDR MX4000 TV PC rétro",
-   "price_raw": "19.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257899368919?_skw=carte+graphique&hash=item3c0c0011d7:g:Y-MAAOSwJvZncAva&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL6fYFrOqQzqVzvVIUuB32wmAZ%2FKDJXjA13XV5UNVFe8CA7q5p9gUnD2xZfdRZVJ8FoKJnyLu1bP5yuL1rmGQ%2BAXWznvWlIHJsWzbmR3aOwPFFb1aOq07CufouZ3MrX4yRS8eGIwgEJkVPJ0Uya%2F4cqr0HyhW3tAwg4mpXyKr3amfxiE6IzWQtflgkQKnB3SDM6CmuVLHwoNfr0XggihN6WgumE033NnpfQ6cKFmv3a0oR2k0FdoVWfOy0aHa1za3YTC3mY%2BY9x4jpFS1sP1%2FC5s02qXgOms3dA43DsFtyFfQ%3D%3D",
-   "posted_at": "2026-12-15T15:16:57+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1303,
-  "models_with_reference": 49
+  "listings_seen": 1307,
+  "models_with_reference": 48
  }
 }
