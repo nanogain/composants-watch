@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T23:08:00Z",
+ "generated_at": "2026-12-30T23:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 339,
-   "last_ok": "2026-12-30T23:08:00.680427+00:00"
+   "last_ok": "2026-12-30T23:38:00.676383+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 342,
-   "last_ok": "2026-12-30T23:08:00.680427+00:00"
+   "items": 340,
+   "last_ok": "2026-12-30T23:38:00.676383+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 9,
-   "last_ok": "2026-12-30T23:08:00.680427+00:00"
+   "items": 0,
+   "last_ok": "2026-12-30T23:38:00.676383+00:00"
   }
  },
  "watchlist": [
@@ -58,6 +58,23 @@
    "posted_at": "2026-12-29T07:43:57+00:00"
   },
   {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 39.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 39.99,
+   "median_eur": 99.27,
+   "discount_pct": 59.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
    "title": "Kit Mémoire RAM G.Skill Ripjaws - 16 Go (2x8 Go), DDR4 3200 MHz",
    "model": "RAM:DDR4-16Go-3200",
    "category": "RAM",
@@ -73,23 +90,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/kit-memoire-ram-gskill-ripjaws-16-go-2x8-go-ddr4-3200-mhz-3496045?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=kit-memoire-ram-gskill-ripjaws-16-go-2x8-go-ddr4-3200-mhz-3496045",
    "posted_at": "2026-12-30T21:25:37+00:00"
-  },
-  {
-   "title": "Acer FA100 SSD NVMe PCIe 3.0 M.2 2280 1 To, disque interne Gen3x4 pour PC",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 98.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 98.99,
-   "median_eur": 176.75,
-   "discount_pct": 44.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · stphcoh_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900200051501?_skw=ssd&hash=itemd1981ab32d:g:aVgAAeSwTH1rMD3g",
-   "posted_at": "2026-12-26T22:23:04+00:00"
   },
   {
    "title": "Écran PC 27\" Lenovo Legion - QHD, 240Hz",
@@ -239,7 +239,7 @@
    "discount_pct": 24.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · makinfo (100,0 %, 98 avis)",
+   "merchant": "eBay · makinfo (100,0 %, 99 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/377777086685?_skw=ssd&hash=item57f544e0dd:g:uKUAAeSwnKVrNNCd",
    "posted_at": "2026-12-30T09:38:47+00:00"
@@ -364,6 +364,23 @@
    "posted_at": "2026-12-29T16:09:28+00:00"
   },
   {
+   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 149.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 149.99,
+   "median_eur": 176.75,
+   "discount_pct": 15.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
+   "posted_at": "2024-01-03T08:31:08+00:00"
+  },
+  {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
    "model": "GPU:RTX 4070 Super",
    "category": "GPU",
@@ -375,7 +392,7 @@
    "discount_pct": 93.8,
    "target_hit": true,
    "suspect": true,
-   "merchant": "eBay · tchillk (100,0 %, 451 avis)",
+   "merchant": "eBay · tchillk (100,0 %, 449 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168932524513?_skw=RTX+4070+Super&hash=item275529c1e1:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-17T05:38:47+00:00"
@@ -398,23 +415,6 @@
    "posted_at": "2026-06-03T17:31:59+00:00"
   },
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 25.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 25.99,
-   "median_eur": 99.27,
-   "discount_pct": 73.8,
-   "target_hit": false,
-   "suspect": true,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIn68ThAybGsJmOWV1s%2FRdZz%2B2kH1wqnulL9EQV1Ha5QelTsNy4wAZrMCOf2fKb4C34%2B6enfwzT9PbzxCzYc3cRmrBpZsqJOAptIbqztLhT88FYXtSCerMWskvzcnYrNjhVSDNCs7E6WR09uYWcSx%2F4raT3c06tHCl3sljKUAZMIHEHc%2BHPTLof3bSUKhKZNq4hagQH%2F67W38Vlo0oW05i0d5hTEI3n88rvEsRWPxZHgMYU2BA7K2QTirika69qTZvuVsHX7YG1h4zNRQNHAInA",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
    "title": "Mémoire RAM Lenovo 8 Go DDR4 3200 MHz SO-DIMM – Neuve",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -428,11 +428,18 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnleKuM%2BettYxvBaWDvFwWD0zR85LXxLSRK6uZBSE06mkENz6aJ8yVEPbXsn3mxY5zBjULOzkZWZlxodinw5ndAwtHV27VuiOi0XlIYICJ8EQc47MPv7teilHX9wGnW8XCDBTvLwdbs354nzsWw%2FL7tLa",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlchoMjFWUdRUTbC%2FOBkpnF1knyhlBkGtRm6ePNleXzhcC5p1Qd1q%2BompcxPDECV8hr%2BqOBpSFQOrQ5%2F9jbQ1y8l6xnqZ4Vwv7ggkcvvf7wgrfJtf8W6Shav1kYSBBGG45dWl04xgZIOD7GQXU0LbXYd",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "Thermalright AXP90-X47 ventirad CPU profil bas blanc 90 mm 4 caloducs",
+   "price_raw": "43.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/900210952197?_skw=ventirad&hash=itemd198c10805:g:N5IAAeSwLWxrNZKI",
+   "posted_at": "2026-12-30T23:24:49+00:00"
+  },
   {
    "title": "Tablette graphique Gaomon S620, stylet sans pile (Vendeur Tiers)",
    "price_raw": "26,83€",
@@ -679,6 +686,13 @@
    "posted_at": "2026-12-29T18:19:39+00:00"
   },
   {
+   "title": "boitier pc Z9 zalman d occasion",
+   "price_raw": "31.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/117586643898?_skw=boitier+pc&hash=item1b60b5cbba:g:lYsAAeSwvBxrM~Mc",
+   "posted_at": "2026-12-29T20:35:11+00:00"
+  },
+  {
    "title": "PC portable 17,3'' Core 3 Vivobook 17 ASUS X1704MA-AU081W C3 - Intel Core 3 304, RAM 8 Go, SSD 128 Go",
    "price_raw": "499,99€",
    "source": "dealabs",
@@ -768,24 +782,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/imprimante-3d-bambu-lab-p1s-avec-ams-3494947?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-3d-bambu-lab-p1s-avec-ams-3494947",
    "posted_at": "2026-12-29T10:40:09+00:00"
-  },
-  {
-   "title": "Écran Professionnel MSI Pro MP165 E6 15.6\" FHD",
-   "price_raw": "88,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/msi-pro-mp165-e6-ecran-professionnel-156-fhd-3494907?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=msi-pro-mp165-e6-ecran-professionnel-156-fhd-3494907",
-   "posted_at": "2026-12-29T10:03:56+00:00"
-  },
-  {
-   "title": "Souris Gaming Filaire Logitech G G502 Hero - Capteur Gaming Hero 25K, RVB, Poids Ajustable, Boutons Programmables (via 30€ cagnottés)",
-   "price_raw": "29,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-gaming-filaire-logitech-g-g502-hero-capteur-gaming-hero-25k-rvb-poids-ajustable-boutons-programmables-via-30eur-cagnottes-3494904?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-gaming-filaire-logitech-g-g502-hero-capteur-gaming-hero-25k-rvb-poids-ajustable-boutons-programmables-via-30eur-cagnottes-3494904",
-   "posted_at": "2026-12-29T09:59:29+00:00"
   }
  ],
  "stats": {
   "listings_seen": 1302,
-  "models_with_reference": 52
+  "models_with_reference": 51
  }
 }
