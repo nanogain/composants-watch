@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T09:38:00Z",
+ "generated_at": "2026-12-30T10:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 334,
-   "last_ok": "2026-12-30T09:38:00.729418+00:00"
+   "last_ok": "2026-12-30T10:08:00.631235+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 349,
-   "last_ok": "2026-12-30T09:38:00.729418+00:00"
+   "last_ok": "2026-12-30T10:08:00.631235+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 2,
-   "last_ok": "2026-12-30T09:38:00.729418+00:00"
+   "items": 1,
+   "last_ok": "2026-12-30T10:08:00.631235+00:00"
   }
  },
  "watchlist": [
@@ -58,6 +58,23 @@
    "posted_at": "2026-12-29T07:43:57+00:00"
   },
   {
+   "title": "Mémoire RAM Lexar Thor 16GB (2 x 8Go) DDR5 6000MHz CL38 AMD EXPO Zwart",
+   "model": "RAM:DDR5-16Go-6000",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 187.99,
+   "shipping_eur": null,
+   "effective_eur": 187.99,
+   "median_eur": 468.96,
+   "discount_pct": 59.9,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/memoire-ram-ram-lexar-thor-16gb-2x8gb-ddr5-6000mhz-cl38-amd-expo-zwart-3495595?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=memoire-ram-ram-lexar-thor-16gb-2x8gb-ddr5-6000mhz-cl38-amd-expo-zwart-3495595",
+   "posted_at": "2026-12-30T09:50:28+00:00"
+  },
+  {
    "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -73,23 +90,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
    "posted_at": "2024-01-03T08:31:08+00:00"
-  },
-  {
-   "title": "Acer FA100 SSD NVMe PCIe 3.0 M.2 2280 1 To, disque interne Gen3x4 pour PC",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 98.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 98.99,
-   "median_eur": 175.99,
-   "discount_pct": 43.8,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · stphcoh_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900200051501?_skw=ssd&hash=itemd1981ab32d:g:aVgAAeSwTH1rMD3g",
-   "posted_at": "2026-12-26T22:23:04+00:00"
   },
   {
    "title": "Écran PC 27\" Lenovo Legion - QHD, 240Hz",
@@ -120,7 +120,7 @@
    "discount_pct": 36.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 240 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -226,6 +226,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB",
    "posted_at": "2026-12-05T02:22:37+00:00"
+  },
+  {
+   "title": "Western Digital WD Blue SN550 1 To SSD interne M.2 NVMe WDS100T2B0C",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 85.98,
+   "shipping_eur": 3.47,
+   "effective_eur": 89.45,
+   "median_eur": 120.19,
+   "discount_pct": 25.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · makinfo (100,0 %, 99 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/377777086685?_skw=ssd&hash=item57f544e0dd:g:uKUAAeSwnKVrNNCd",
+   "posted_at": "2026-12-30T09:38:47+00:00"
   },
   {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
@@ -375,7 +392,7 @@
    "discount_pct": 93.8,
    "target_hit": true,
    "suspect": true,
-   "merchant": "eBay · tchillk (100,0 %, 449 avis)",
+   "merchant": "eBay · tchillk (100,0 %, 451 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168932524513?_skw=RTX+4070+Super&hash=item275529c1e1:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-17T05:38:47+00:00"
@@ -415,23 +432,6 @@
    "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 25.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 25.99,
-   "median_eur": 99.27,
-   "discount_pct": 73.8,
-   "target_hit": false,
-   "suspect": true,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
-  },
-  {
    "title": "Mémoire RAM Lenovo 8 Go DDR4 3200 MHz SO-DIMM – Neuve",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -445,11 +445,18 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnle56ktc0hZUqyfb3J2p5oJpRwE2rH%2FgZHfRDJPUEOG7QELpUh1oFr4QeNn40Cyg1TAbGBqxj%2FsjQophWavCgnRhIg%2FuZJ3VHzjk%2FFr6qzu1o9SBV8OefV%2BMxkRFAvfBgb1hrA%2FeG%2BapndZSWVfj%2FdbN",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlel2ZFi56jGbs%2BMpJbA%2BA1wZgzIV5hNURFrdpqaTM8dINHk8%2B%2F1%2ByzwPOys%2BeSRFkZxgpMjno7prOK9519wdetKx9GfKlzWoV9%2F4SSaJxmhwK3o6W3kV3nMfoO5s2ykjJPbLi%2F3f3EJFZTbFMr8xAlo",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "CARTE GRAPHIQUE NVIDIA GEFORCE GT 530 GT530 1GO 1GB DDR3 VGA DVI HDMI",
+   "price_raw": "14.01 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820543133947?_skw=carte+graphique&hash=itembf0c2e98fb:g:by8AAeSwFQBrNNFK",
+   "posted_at": "2026-12-30T09:47:40+00:00"
+  },
   {
    "title": "PC Portable 14\" Bvate - Celeron N4020, RAM 6 Go, SSD 256 Go, Wi-Fi, AZERTY Membrane, Argent, Windows 11 (Vendeur Tiers)",
    "price_raw": "209,99€",
@@ -491,13 +498,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840203979299?_skw=carte+graphique&hash=itemc3a00f4a23:g:4ZkAAeSwy-JrGHvb",
    "posted_at": "2026-12-08T21:51:35+00:00"
-  },
-  {
-   "title": "Carte Mère GIGABYTE GA-890GPA-UD3H Socket AM3 DDR3 ATX USB 3.0 + Plaque I/O",
-   "price_raw": "33.14 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227646668850?_skw=carte+m%C3%A8re&hash=item3500cc8032:g:UXAAAeSwHA5rEtc1",
-   "posted_at": "2026-12-04T15:14:36+00:00"
   },
   {
    "title": "Sélection de SSD Portables Netac Z Slim en Promotion (USB 3.2 Gen2, 30g) - Ex : 1 To (Vendeur Tiers Netac)",
@@ -802,7 +802,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1293,
-  "models_with_reference": 50
+  "listings_seen": 1294,
+  "models_with_reference": 51
  }
 }
