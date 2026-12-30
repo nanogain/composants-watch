@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T10:08:00Z",
+ "generated_at": "2026-12-30T10:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 334,
-   "last_ok": "2026-12-30T10:08:00.631235+00:00"
+   "items": 337,
+   "last_ok": "2026-12-30T10:38:00.663102+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 349,
-   "last_ok": "2026-12-30T10:08:00.631235+00:00"
+   "items": 352,
+   "last_ok": "2026-12-30T10:38:00.663102+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2026-12-30T10:08:00.631235+00:00"
+   "items": 74,
+   "last_ok": "2026-12-30T10:38:00.663102+00:00"
   }
  },
  "watchlist": [
@@ -58,7 +58,7 @@
    "posted_at": "2026-12-29T07:43:57+00:00"
   },
   {
-   "title": "Mémoire RAM Lexar Thor 16GB (2 x 8Go) DDR5 6000MHz CL38 AMD EXPO Zwart",
+   "title": "Mémoire RAM Lexar Thor 16GB (2 x 8Go) DDR5 6000MHz CL38 AMD EXPO Zwart (Frontaliers Belgique)",
    "model": "RAM:DDR5-16Go-6000",
    "category": "RAM",
    "condition": "new",
@@ -69,27 +69,61 @@
    "discount_pct": 59.9,
    "target_hit": false,
    "suspect": false,
-   "merchant": "",
+   "merchant": "PcComponentes",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/memoire-ram-ram-lexar-thor-16gb-2x8gb-ddr5-6000mhz-cl38-amd-expo-zwart-3495595?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=memoire-ram-ram-lexar-thor-16gb-2x8gb-ddr5-6000mhz-cl38-amd-expo-zwart-3495595",
    "posted_at": "2026-12-30T09:50:28+00:00"
   },
   {
-   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 39.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 39.99,
+   "median_eur": 99.27,
+   "discount_pct": 59.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
+   "title": "Acer FA100 SSD NVMe PCIe 3.0 M.2 2280 1 To, disque interne Gen3x4 pour PC",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
    "condition": "new",
-   "price_eur": 83.99,
+   "price_eur": 98.99,
    "shipping_eur": 0.0,
-   "effective_eur": 83.99,
+   "effective_eur": 98.99,
    "median_eur": 175.99,
-   "discount_pct": 52.3,
+   "discount_pct": 43.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · stphcoh_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/900200051501?_skw=ssd&hash=itemd1981ab32d:g:aVgAAeSwTH1rMD3g",
+   "posted_at": "2026-12-26T22:23:04+00:00"
+  },
+  {
+   "title": "Fanxiang Disque Dur SSD Interne M.2 2280 NVMe PCIe 4.0 1To 2To 4To PS5 PC 7300Mo",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 99.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 99.99,
+   "median_eur": 175.99,
+   "discount_pct": 43.2,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · fanxiang-brand-store (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
-   "posted_at": "2024-01-03T08:31:08+00:00"
+   "url": "https://www.ebay.fr/itm/297290109613?_skw=ssd&hash=item4537df12ad:g:bacAAOSwV8Jmj2r6",
+   "posted_at": "2025-05-09T06:24:05+00:00"
   },
   {
    "title": "Écran PC 27\" Lenovo Legion - QHD, 240Hz",
@@ -120,7 +154,7 @@
    "discount_pct": 36.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 240 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -239,7 +273,7 @@
    "discount_pct": 25.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · makinfo (100,0 %, 99 avis)",
+   "merchant": "eBay · makinfo (100,0 %, 98 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/377777086685?_skw=ssd&hash=item57f544e0dd:g:uKUAAeSwnKVrNNCd",
    "posted_at": "2026-12-30T09:38:47+00:00"
@@ -392,7 +426,7 @@
    "discount_pct": 93.8,
    "target_hit": true,
    "suspect": true,
-   "merchant": "eBay · tchillk (100,0 %, 451 avis)",
+   "merchant": "eBay · tchillk (100,0 %, 449 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168932524513?_skw=RTX+4070+Super&hash=item275529c1e1:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-17T05:38:47+00:00"
@@ -415,23 +449,6 @@
    "posted_at": "2026-06-03T17:31:59+00:00"
   },
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 25.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 25.99,
-   "median_eur": 99.27,
-   "discount_pct": 73.8,
-   "target_hit": false,
-   "suspect": true,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
    "title": "Mémoire RAM Lenovo 8 Go DDR4 3200 MHz SO-DIMM – Neuve",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -445,11 +462,53 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlel2ZFi56jGbs%2BMpJbA%2BA1wZgzIV5hNURFrdpqaTM8dINHk8%2B%2F1%2ByzwPOys%2BeSRFkZxgpMjno7prOK9519wdetKx9GfKlzWoV9%2F4SSaJxmhwK3o6W3kV3nMfoO5s2ykjJPbLi%2F3f3EJFZTbFMr8xAlo",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlf%2BiMHpFY8ilz3%2F4X2u7N7iY3uCbJ2xTnDEST%2BOT7c2iI5UWeRIG6GFocjwMBXzKaVkQjfbm2lPetSV3ikR%2B3LAPwsv1dXUCOQpm80VqiJFswYs9AJNRv85JUwwGWo9W95%2Fe5qNba2dLGQAOFYTCr82",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "Reconditionné : Imprimante 3D Bambu Lab P2S Combo Officielle AMS 2 Pro (Remis à neuf)",
+   "price_raw": "593,95€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/bambu-lab-p2s-combo-reconditionnee-officielle-ams-2-pro-3495633?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=bambu-lab-p2s-combo-reconditionnee-officielle-ams-2-pro-3495633",
+   "posted_at": "2026-12-30T10:22:46+00:00"
+  },
+  {
+   "title": "Imprimante 3D Bambu Lab A2L Combo",
+   "price_raw": "452,77€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/imprimante-3d-bambu-lab-a2l-combo-3495624?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-3d-bambu-lab-a2l-combo-3495624",
+   "posted_at": "2026-12-30T10:15:27+00:00"
+  },
+  {
+   "title": "PC portable 15,3\" Apple MacBook Air 15 avec Puce M5 : Écran Liquid Retina, Mémoire unifiée - 16 Go, SSD 512 Go, Ciel",
+   "price_raw": "1 473€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/apple-macbook-air-15-pouces-portable-avec-puce-m5-ecran-liquid-retina-153-pouces-memoire-unifiee-16-go-ssd-512-go-ciel-3495615?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=apple-macbook-air-15-pouces-portable-avec-puce-m5-ecran-liquid-retina-153-pouces-memoire-unifiee-16-go-ssd-512-go-ciel-3495615",
+   "posted_at": "2026-12-30T10:08:19+00:00"
+  },
+  {
+   "title": "Reconditionné : Imprimante 3D Bambu Lab A1 (Remis à Neuf)",
+   "price_raw": "220,84€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/bambu-lab-a1-reconditionnee-3495612?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=bambu-lab-a1-reconditionnee-3495612",
+   "posted_at": "2026-12-30T10:06:18+00:00"
+  },
+  {
+   "title": "KingBank 32 Go DDR5 5600 MHz SO-DIMM Notebook RAM Mémoire vive 262 broches...",
+   "price_raw": "509.49 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/801099092499?_skw=ddr5&hash=itemba853a1213:g:mKoAAeSw4bRq5Hic",
+   "posted_at": "2026-12-30T10:17:08+00:00"
+  },
+  {
+   "title": "CARTE MERE MAINBOARD + CPU INTEL INTEL I3-2120 ACER H61H2-AD PACKARD BELL S3840",
+   "price_raw": "31.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820543232771?_skw=carte+m%C3%A8re&hash=itembf0c301b03:g:6G0AAeSw6dJrNNmr",
+   "posted_at": "2026-12-30T10:26:41+00:00"
+  },
   {
    "title": "CARTE GRAPHIQUE NVIDIA GEFORCE GT 530 GT530 1GO 1GB DDR3 VGA DVI HDMI",
    "price_raw": "14.01 EUR",
@@ -498,6 +557,20 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840203979299?_skw=carte+graphique&hash=itemc3a00f4a23:g:4ZkAAeSwy-JrGHvb",
    "posted_at": "2026-12-08T21:51:35+00:00"
+  },
+  {
+   "title": "Carte graphique NVIDIA Quadro FX 1500M – GPU pour ordinateur portable",
+   "price_raw": "26.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/237157633281?_skw=carte+graphique&hash=item3737b24d01:g:8lcAAeSwyeNq6KLF",
+   "posted_at": "2026-11-02T14:51:01+00:00"
+  },
+  {
+   "title": "Carte Mère GIGABYTE GA-890GPA-UD3H Socket AM3 DDR3 ATX USB 3.0 + Plaque I/O",
+   "price_raw": "33.14 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227646668850?_skw=carte+m%C3%A8re&hash=item3500cc8032:g:UXAAAeSwHA5rEtc1",
+   "posted_at": "2026-12-04T15:14:36+00:00"
   },
   {
    "title": "Sélection de SSD Portables Netac Z Slim en Promotion (USB 3.2 Gen2, 30g) - Ex : 1 To (Vendeur Tiers Netac)",
@@ -743,66 +816,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-24-asus-vy249hg2-144hz-ips-1ms-3494687?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-24-asus-vy249hg2-144hz-ips-1ms-3494687",
    "posted_at": "2026-12-28T22:45:28+00:00"
-  },
-  {
-   "title": "Kit Mémoire Ordinateur Portable Corsair Vengeance - 48Go (2x24Go) DDR5 4800MHz CL40 SODIMM",
-   "price_raw": "599€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/corsair-vengeance-48gb-2x24gb-ddr5-4800mhz-cl40-sodimm-3494665?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=corsair-vengeance-48gb-2x24gb-ddr5-4800mhz-cl40-sodimm-3494665",
-   "posted_at": "2026-12-28T21:59:00+00:00"
-  },
-  {
-   "title": "Commutateur Shelly 1 Mini Gen4 (shellyparts.de)",
-   "price_raw": "50,41€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/shelly-1-mini-gen4-3494667?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=shelly-1-mini-gen4-3494667",
-   "posted_at": "2026-12-28T22:07:17+00:00"
-  },
-  {
-   "title": "Kit Watercooling MSI mag Coreliquid M360 AIO CPU",
-   "price_raw": "77,20€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/msi-mag-coreliquid-m360-kit-aio-watercooling-cpu-3494660?utm_source=rss&utm_medium=rss&utm_campaign=group-watercooling&utm_content=msi-mag-coreliquid-m360-kit-aio-watercooling-cpu-3494660",
-   "posted_at": "2026-12-28T21:42:50+00:00"
-  },
-  {
-   "title": "Imprimante 3D Multicolore Anycubic x Joybuy Kobra S1 ACE 2 Pro Combo",
-   "price_raw": "429€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/anycubicxjoybuy-kobra-s1-ace-2-pro-combo-imprimante-3d-multicolore-3494647?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=anycubicxjoybuy-kobra-s1-ace-2-pro-combo-imprimante-3d-multicolore-3494647",
-   "posted_at": "2026-12-28T21:12:27+00:00"
-  },
-  {
-   "title": "SK hynix DDR5 SODIMM 16GB PC5-4800B-SA0-1010-XT",
-   "price_raw": "169.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/327531071268?_skw=ddr5&hash=item4c425f8724:g:H2MAAeSwvE9rFp2L",
-   "posted_at": "2026-12-28T20:51:36+00:00"
-  },
-  {
-   "title": "Souris sans fil Ugreen Rechargeable (BT + 2,4 GHz) - 4 000 DPI, Silencieuse, 70 Jours (vendeur tiers)",
-   "price_raw": "15,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-ugreen-rechargeable-bt-24-ghz-4-000-dpi-silencieuse-70-jours-vendeur-tiers-3494599?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-ugreen-rechargeable-bt-24-ghz-4-000-dpi-silencieuse-70-jours-vendeur-tiers-3494599",
-   "posted_at": "2026-12-28T19:44:37+00:00"
-  },
-  {
-   "title": "Console Portable 7\" MSI Claw 7 AI+ A2VM-021FR - 258V, 32GB LPDDR5x 8500Mhz, 512Go, 1080p 120hz IPS",
-   "price_raw": "740,22€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/msi-claw-7-ai-a2vm-021fr-258v-32gb-lpddr5x-8500mhz-512go-7-1080p-120hz-ips-3494581?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=msi-claw-7-ai-a2vm-021fr-258v-32gb-lpddr5x-8500mhz-512go-7-1080p-120hz-ips-3494581",
-   "posted_at": "2026-12-28T19:11:52+00:00"
-  },
-  {
-   "title": "PC Portable 14\" HP omnibook ultra 14-kg0000nf - Snapdragon X Elite 2, 64Go Ram, 2 To + Chargeur",
-   "price_raw": "2 571,65€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/hp-omnibook-ultra-14-snapdragon-x-elite-2-64go-ram-2-to-chargeur-3494511?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=hp-omnibook-ultra-14-snapdragon-x-elite-2-64go-ram-2-to-chargeur-3494511",
-   "posted_at": "2026-12-28T17:27:57+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1294,
-  "models_with_reference": 51
+  "listings_seen": 1296,
+  "models_with_reference": 50
  }
 }
