@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T14:08:00Z",
+ "generated_at": "2026-12-30T14:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 339,
-   "last_ok": "2026-12-30T14:08:00.675356+00:00"
+   "last_ok": "2026-12-30T14:38:00.619258+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 350,
-   "last_ok": "2026-12-30T14:08:00.675356+00:00"
+   "items": 348,
+   "last_ok": "2026-12-30T14:38:00.619258+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 80,
-   "last_ok": "2026-12-30T14:08:00.675356+00:00"
+   "items": 23,
+   "last_ok": "2026-12-30T14:38:00.619258+00:00"
   }
  },
  "watchlist": [
@@ -103,7 +103,7 @@
    "discount_pct": 36.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 241 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -133,31 +133,14 @@
    "price_eur": 18.68,
    "shipping_eur": 0.0,
    "effective_eur": 18.68,
-   "median_eur": 28.84,
-   "discount_pct": 35.2,
+   "median_eur": 28.68,
+   "discount_pct": 34.9,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · rajasud22 (pro)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/377488282039?_skw=ssd&hash=item57e40e11b7:g:BK8AAeSw1Gpqo9ZQ",
    "posted_at": "2026-09-12T22:24:41+00:00"
-  },
-  {
-   "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
-   "model": "MB:B450",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 53.24,
-   "shipping_eur": 0.0,
-   "effective_eur": 53.24,
-   "median_eur": 81.43,
-   "discount_pct": 34.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · alpha38 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840240132135?_skw=carte+m%C3%A8re&hash=itemc3a236f027:g:WF0AAeSwxIZrF-au",
-   "posted_at": "2026-12-21T22:41:22+00:00"
   },
   {
    "title": "1 barrette de 8go de ddr Kingston ref: KSM24RS8/8HAI PC4-19200 (DDR4-2400) DIMM ",
@@ -184,8 +167,8 @@
    "price_eur": 19.36,
    "shipping_eur": 0.0,
    "effective_eur": 19.36,
-   "median_eur": 28.84,
-   "discount_pct": 32.9,
+   "median_eur": 28.68,
+   "discount_pct": 32.5,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · fraresc78 (100,0 %, 985 avis)",
@@ -241,8 +224,25 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJkfUA2Ark1PdTM3fUtu02bSg6JBGjY1zUCHCadtQveADs8st1B5RRvj1HvabZxzz2lOms5Ok4yfCXNV%2Bce9bCDRxjUxjEeEeBRs8h823vTgmgmhFyR1NIUOsOJmmEDp0rou5qWLzpO56m8LYdBAniTO3elEin0yh5qVT03m%2F9wuCU3E9j%2FipXBBrS%2FXZCY3z9FWOe8gDuA1sSOKEVXc2yd7te%2B9LzPkEDx--gyVP6ngMvnkb7nvo4TJytm1A8hsBEgiAW5gv1834fzNDEp3l%2BB",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJkfUA2Ark1PdTM3fUtu02bSg6JBGjY1zUCHCadtQveADs8st1B5RRvj1HvabZxzz2lOms5Ok4yfCXNV%2Bce9bCDRxjUxjEeEeBRs8h823vTgmgmhFyR1NIUOsOJmmEDp0qib0xdC3klMFoUis43Kr0dsuWBkwz0NKxlpuKOiTNvj4yllkplg7JdQSzjhX9E5TqSQ%2BgPGvrZbGTo%2B0jPmLVbg8Wr38hD3MtMIPiWUnjPEQggHPYOjwIIaRm%2Bxc8EnXkNyl5DQi4NGTlzJFzMrnew",
    "posted_at": "2026-10-03T18:54:25+00:00"
+  },
+  {
+   "title": "SSD KIOXIA 512 Go NVMe M.2 2230",
+   "model": "SSD:NVMe-512Go",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 42.3,
+   "shipping_eur": 3.47,
+   "effective_eur": 45.77,
+   "median_eur": 56.76,
+   "discount_pct": 19.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · ed.laforce (100,0 %, 593 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267878548099?_skw=ssd&hash=item3e5ece4283:g:a5oAAeSwRmRrM7y7",
+   "posted_at": "2026-12-21T15:18:13+00:00"
   },
   {
    "title": "Intel Core i7-4770 SR149 Processeur CPU 3,40 GHz Socket 1150 LGA",
@@ -277,23 +277,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/gigabyte-b650m-s2h-carte-mere-3494302?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=gigabyte-b650m-s2h-carte-mere-3494302",
    "posted_at": "2026-12-28T11:36:18+00:00"
-  },
-  {
-   "title": "SSD KIOXIA 512 Go NVMe M.2 2230",
-   "model": "SSD:NVMe-512Go",
-   "category": "SSD",
-   "condition": "used",
-   "price_eur": 42.3,
-   "shipping_eur": 3.47,
-   "effective_eur": 45.77,
-   "median_eur": 55.82,
-   "discount_pct": 18.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · ed.laforce (100,0 %, 593 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/267878548099?_skw=ssd&hash=item3e5ece4283:g:a5oAAeSwRmRrM7y7",
-   "posted_at": "2026-12-21T15:18:13+00:00"
   },
   {
    "title": "Carte Mère Asus Prime B850M-A WIFI AM5 micro-ATX DDR5 Wi-Fi 6E (90MB1LN0-M0EAY0)",
@@ -375,7 +358,7 @@
    "discount_pct": 93.8,
    "target_hit": true,
    "suspect": true,
-   "merchant": "eBay · tchillk (100,0 %, 449 avis)",
+   "merchant": "eBay · tchillk (100,0 %, 451 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168932524513?_skw=RTX+4070+Super&hash=item275529c1e1:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-17T05:38:47+00:00"
@@ -411,7 +394,7 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlfo5iIAYHzCfasGN2obVAaugPSvnAGICkBdMWRXeO83EC%2BAyPjDzAl%2FdJGXufhcTlB0sCRJTkok0K3B3JvhnAAb%2BpySO503G8ITupq17WpY1l8B7p%2FHakVJ6S3rZ4IV4pPUbaoJde8a%2FLmGrpVKZuQh",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlcqRBKNq3axcj8BzbBe3AC94JWKLOSQE7%2FJUGDIZWoq7ejTXCN1FLvCJZgGv8vyDQx2Pij83uiPguGr%2B9nY%2FXO299M9%2FjpGWGHtoS4P1ikipxsGTWhZSwviBAoxwcQU%2BTVUm9U2hVV70ZCMd1ZOfzTM",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
@@ -436,13 +419,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/940205219167?_skw=clavier&hash=itemdae8991d5f:g:kFoAAeSwHi5rNQGV",
    "posted_at": "2026-12-30T13:06:15+00:00"
-  },
-  {
-   "title": "Processeur CPU Intel Core 2 Duo E7500 2.93Ghz 3Mo 1066Mhz Socket LGA775 SLB9Z",
-   "price_raw": "11.95 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/303979309556?_skw=processeur&hash=item46c69429f4:g:UKAAAeSwU0lrNP05",
-   "posted_at": "2021-04-30T00:33:43+00:00"
   },
   {
    "title": "GPU Carte Graphique RX470 4g Sapphire Mining Edition AMD Mining ONLY - NO GAMING",
@@ -578,11 +554,11 @@
    "posted_at": "2026-12-30T06:22:09+00:00"
   },
   {
-   "title": "Carte graphique NVIDIA Quadro FX 1500M – GPU pour ordinateur portable",
-   "price_raw": "26.00 EUR",
+   "title": "Carte Mère GIGABYTE GA-890GPA-UD3H Socket AM3 DDR3 ATX USB 3.0 + Plaque I/O",
+   "price_raw": "33.14 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237157633281?_skw=carte+graphique&hash=item3737b24d01:g:8lcAAeSwyeNq6KLF",
-   "posted_at": "2026-11-02T14:51:01+00:00"
+   "url": "https://www.ebay.fr/itm/227646668850?_skw=carte+m%C3%A8re&hash=item3500cc8032:g:UXAAAeSwHA5rEtc1",
+   "posted_at": "2026-12-04T15:14:36+00:00"
   },
   {
    "title": "Sélection de SSD Portables Netac Z Slim en Promotion (USB 3.2 Gen2, 30g) - Ex : 1 To (Vendeur Tiers Netac)",
@@ -662,13 +638,6 @@
    "posted_at": "2026-12-29T17:33:33+00:00"
   },
   {
-   "title": "K55 Core RGB Clavier de Jeu Filaire à Membrane AZERTY FR Noir Antidéversement",
-   "price_raw": "56.99 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/407464340073?_skw=clavier&hash=item5edec46a69:g:ZVkAAeSwpCtrM-kj",
-   "posted_at": "2026-12-29T17:08:48+00:00"
-  },
-  {
    "title": "R98 Pro Clavier Mécanique Filaire Clavier Gamer 96% AZERTY Noir Switch Creamy",
    "price_raw": "110.99 EUR",
    "source": "ebay",
@@ -725,6 +694,13 @@
    "posted_at": "2026-12-29T13:15:09+00:00"
   },
   {
+   "title": "Carte graphique NVIDIA RTX PRO 4500 32GB Blackwell",
+   "price_raw": "3990.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/257923093290?_skw=carte+graphique&hash=item3c0d6a132a:g:Vw0AAeSwNidrM5Im",
+   "posted_at": "2026-12-29T12:44:45+00:00"
+  },
+  {
    "title": "Souris Gamer Logitech G G305 Lightspeed - sans Fil, 6 Boutons, 12 000 PPP, Ultra-Léger",
    "price_raw": "33,50€",
    "source": "dealabs",
@@ -765,10 +741,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/boitier-msi-mpg-velox-300r-airflow-pz-blanc-a-8799-eur-livre-3494781?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=boitier-msi-mpg-velox-300r-airflow-pz-blanc-a-8799-eur-livre-3494781",
    "posted_at": "2026-12-29T07:02:55+00:00"
+  },
+  {
+   "title": "Carte graphique NVIDIA GeForce4 MX 4000 AGP 64 Mo DDR MX4000 TV PC rétro",
+   "price_raw": "19.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/257899368919?_skw=carte+graphique&hash=item3c0c0011d7:g:Y-MAAOSwJvZncAva&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiL6fYFrOqQzqVzvVIUuB32wmAZ%2FKDJXjA13XV5UNVFe8CA7q5p9gUnD2xZfdRZVJ8FoKJnyLu1bP5yuL1rmGQ%2BAXWznvWlIHJsWzbmR3aOwPFFb1aOq07CufouZ3MrX4yT1VOco%2FVBkKwpP5s5sajGG2EjfenNGrtxj27t8h8%2FPaRFAUQFSXFYOIWQ8wfz%2FqsH2dogDwQ1dPeQXjJaLpUe0shMwZkwtDqZZiwIc4TF3eJ4mByHUapzVQPqwQoB5E9idWFBVy1NebWB%2Beqzbc1MqSJ%2BIqUxeI%2FYQqQmdZQoRYw%3D%3D",
+   "posted_at": "2026-12-15T15:16:57+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1317,
+  "listings_seen": 1318,
   "models_with_reference": 50
  }
 }
