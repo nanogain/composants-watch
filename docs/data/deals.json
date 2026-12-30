@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T08:38:00Z",
+ "generated_at": "2026-12-30T09:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 333,
-   "last_ok": "2026-12-30T08:38:00.650042+00:00"
+   "last_ok": "2026-12-30T09:08:00.656343+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 353,
-   "last_ok": "2026-12-30T08:38:00.650042+00:00"
+   "items": 351,
+   "last_ok": "2026-12-30T09:08:00.656343+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-30T08:38:00.650042+00:00"
+   "items": 16,
+   "last_ok": "2026-12-30T09:08:00.656343+00:00"
   }
  },
  "watchlist": [
@@ -54,7 +54,7 @@
    "suspect": false,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlfEfT1pZf%2Fk2He9iUz6WU1B7SJCYAPAFqKE7jf3VepE%2FXugnxwN%2ByhER92oV7l%2BJxRge0i7hn0lo5t%2FATFkalOZm5nZZHNlL8BGQKXtEGz7EN0PuksgwIagdXBHhJgUTTPGczlPRAzm%2BKULTv%2BLrq5e",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlfbkOQm7FNKJddRo8g1m1%2BZerLQxUJUDJ%2FvMo8aop7DZn9%2Bf5PVXT9Fto2p1lABgzvlaU2kuwzollDWAYZWDSA3GSSA%2FChkbL9XxgzEA6C%2FesJSvUaLEE1czWtCSYRmvN6%2Fvf9a97anSSPiqdvinfsf",
    "posted_at": "2026-11-24T14:51:28+00:00"
   },
   {
@@ -75,21 +75,21 @@
    "posted_at": "2026-12-29T07:43:57+00:00"
   },
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
+   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
+   "model": "SSD:NVMe-1To",
    "category": "SSD",
    "condition": "new",
-   "price_eur": 39.99,
+   "price_eur": 83.99,
    "shipping_eur": 0.0,
-   "effective_eur": 39.99,
-   "median_eur": 99.27,
-   "discount_pct": 59.7,
+   "effective_eur": 83.99,
+   "median_eur": 175.99,
+   "discount_pct": 52.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
+   "merchant": "eBay · fanxiang-brand-store (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
+   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Acer FA100 SSD NVMe PCIe 3.0 M.2 2280 1 To, disque interne Gen3x4 pour PC",
@@ -107,23 +107,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/900200051501?_skw=ssd&hash=itemd1981ab32d:g:aVgAAeSwTH1rMD3g",
    "posted_at": "2026-12-26T22:23:04+00:00"
-  },
-  {
-   "title": "Fanxiang Disque Dur SSD Interne M.2 2280 NVMe PCIe 4.0 1To 2To 4To PS5 PC 7300Mo",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 99.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 99.99,
-   "median_eur": 175.99,
-   "discount_pct": 43.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/297290109613?_skw=ssd&hash=item4537df12ad:g:bacAAOSwV8Jmj2r6",
-   "posted_at": "2025-05-09T06:24:05+00:00"
   },
   {
    "title": "Écran PC 27\" Lenovo Legion - QHD, 240Hz",
@@ -175,23 +158,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336805843270?_skw=carte+m%C3%A8re&hash=item4e6b315146:g:SPEAAeSw0-xqanCc",
    "posted_at": "2026-09-21T18:45:28+00:00"
-  },
-  {
-   "title": "Carte mère COLORFUL COLORFIRE B850M-MEOW WIFI7 V14",
-   "model": "MB:B850",
-   "category": "MB",
-   "condition": "new",
-   "price_eur": 114.69,
-   "shipping_eur": null,
-   "effective_eur": 114.69,
-   "median_eur": 178.99,
-   "discount_pct": 35.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "JoyBuy",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/carte-mere-colorful-colorfire-b850m-meow-wifi7-v14-3495431?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=carte-mere-colorful-colorfire-b850m-meow-wifi7-v14-3495431",
-   "posted_at": "2026-12-30T01:44:25+00:00"
   },
   {
    "title": "SSD Samsung 256 Go – MZ-KPW2560/0A7 – 655-1993J",
@@ -294,23 +260,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
-  },
-  {
-   "title": "Carte mère COLORFUL BATTLE-AX B650M-WHITE WIFI V15",
-   "model": "MB:B650",
-   "category": "MB",
-   "condition": "new",
-   "price_eur": 84.99,
-   "shipping_eur": null,
-   "effective_eur": 84.99,
-   "median_eur": 106.49,
-   "discount_pct": 20.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "JoyBuy",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/carte-mere-colorful-battle-ax-b650m-white-wifi-v15-3495433?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=carte-mere-colorful-battle-ax-b650m-white-wifi-v15-3495433",
-   "posted_at": "2026-12-30T01:51:33+00:00"
   },
   {
    "title": "Intel Core i7-4770 SR149 Processeur CPU 3,40 GHz Socket 1150 LGA",
@@ -443,7 +392,7 @@
    "discount_pct": 93.8,
    "target_hit": true,
    "suspect": true,
-   "merchant": "eBay · tchillk (100,0 %, 451 avis)",
+   "merchant": "eBay · tchillk (100,0 %, 449 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168932524513?_skw=RTX+4070+Super&hash=item275529c1e1:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-17T05:38:47+00:00"
@@ -464,6 +413,40 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/188462326595?_skw=ddr4&hash=item2be13ae343:g:jjwAAeSwknNqI8v9",
    "posted_at": "2026-06-03T17:31:59+00:00"
+  },
+  {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 25.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 25.99,
+   "median_eur": 99.27,
+   "discount_pct": 73.8,
+   "target_hit": false,
+   "suspect": true,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 25.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 25.99,
+   "median_eur": 99.27,
+   "discount_pct": 73.8,
+   "target_hit": false,
+   "suspect": true,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
   }
  ],
  "unclassified": [
@@ -819,7 +802,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1303,
+  "listings_seen": 1297,
   "models_with_reference": 50
  }
 }
