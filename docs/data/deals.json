@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T12:08:00Z",
+ "generated_at": "2026-12-30T12:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 339,
-   "last_ok": "2026-12-30T12:08:00.664869+00:00"
+   "last_ok": "2026-12-30T12:38:00.679711+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 348,
-   "last_ok": "2026-12-30T12:08:00.664869+00:00"
+   "last_ok": "2026-12-30T12:38:00.679711+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 14,
-   "last_ok": "2026-12-30T12:08:00.664869+00:00"
+   "items": 0,
+   "last_ok": "2026-12-30T12:38:00.679711+00:00"
   }
  },
  "watchlist": [
@@ -75,23 +75,6 @@
    "posted_at": "2026-12-30T09:50:28+00:00"
   },
   {
-   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 83.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 83.99,
-   "median_eur": 175.99,
-   "discount_pct": 52.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
-   "posted_at": "2024-01-03T08:31:08+00:00"
-  },
-  {
    "title": "Acer FA100 SSD NVMe PCIe 3.0 M.2 2280 1 To, disque interne Gen3x4 pour PC",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -107,6 +90,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/900200051501?_skw=ssd&hash=itemd1981ab32d:g:aVgAAeSwTH1rMD3g",
    "posted_at": "2026-12-26T22:23:04+00:00"
+  },
+  {
+   "title": "Fanxiang Disque Dur SSD Interne M.2 2280 NVMe PCIe 4.0 1To 2To 4To PS5 PC 7300Mo",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 99.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 99.99,
+   "median_eur": 175.99,
+   "discount_pct": 43.2,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/297290109613?_skw=ssd&hash=item4537df12ad:g:bacAAOSwV8Jmj2r6",
+   "posted_at": "2025-05-09T06:24:05+00:00"
   },
   {
    "title": "Écran PC 27\" Lenovo Legion - QHD, 240Hz",
@@ -137,7 +137,7 @@
    "discount_pct": 36.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 240 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -205,7 +205,7 @@
    "discount_pct": 32.9,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · fraresc78 (100,0 %, 985 avis)",
+   "merchant": "eBay · fraresc78 (100,0 %, 982 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/820543340115?_skw=ssd&hash=itembf0c31be53:g:6e8AAeSw8X1rNOR1",
    "posted_at": "2026-12-30T11:06:33+00:00"
@@ -222,7 +222,7 @@
    "discount_pct": 30.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 141 avis)",
+   "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-12-12T13:37:37+00:00"
@@ -256,7 +256,7 @@
    "discount_pct": 25.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · makinfo (100,0 %, 99 avis)",
+   "merchant": "eBay · makinfo (100,0 %, 98 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/377777086685?_skw=ssd&hash=item57f544e0dd:g:uKUAAeSwnKVrNNCd",
    "posted_at": "2026-12-30T09:38:47+00:00"
@@ -273,7 +273,7 @@
    "discount_pct": 22.0,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 141 avis)",
+   "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
@@ -449,23 +449,6 @@
    "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
-   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 25.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 25.99,
-   "median_eur": 99.27,
-   "discount_pct": 73.8,
-   "target_hit": false,
-   "suspect": true,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
-   "posted_at": "2024-01-02T08:24:05+00:00"
-  },
-  {
    "title": "Mémoire RAM Lenovo 8 Go DDR4 3200 MHz SO-DIMM – Neuve",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -479,11 +462,25 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlf2gXn8ssADRYutnIaAroHJh%2FvGACm7FImasD%2BAESYGnHpXCZLgmFbTo6q0GGLwy9WQGJxaBQoOiMLOtauss3H3XlVyFMGfPRgW9ww2L8RGehAWYDJoxsavyDUqWQwiNvMB8%2Bd8YWOY5YwDdo6svZ7y",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlf%2FYOR4R97%2BrY3LAag2eUJ6rfsHxa2oa5w1qJjOFLLKfHuHMRwhPGdQXj1f3Rxk4px6KK60gZqRc9QPYCdNb6Knh1Ic0YbyD8AFuUFPWGsBGRsApJo2xdj9VABbfD1Ynde0dTr3JhghmTkAI6Tw7jnS",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "GPU Carte Graphique RX470 4g Sapphire Mining Edition AMD Mining ONLY - NO GAMING",
+   "price_raw": "29.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/356628803043?_skw=carte+graphique&hash=item5308bbade3:g:FuUAAOSwRSdmjTQO",
+   "posted_at": "2025-03-03T06:04:27+00:00"
+  },
+  {
+   "title": "Processeur Intel Core i5 3,30 GHz 3,70 GHz Turbo LGA 1150 Haswell",
+   "price_raw": "7.59 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840228302723?_skw=processeur&hash=itemc3a1826f83:g:8JQAAeSwEJdrI7tQ",
+   "posted_at": "2026-12-17T10:37:10+00:00"
+  },
   {
    "title": "🟢Mémoire SO-DIMM DDR4 8 Go PC4 3200AA SK Hynix 1Rx8 Occasion 1 pièce",
    "price_raw": "30.00 EUR",
@@ -616,6 +613,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840203979299?_skw=carte+graphique&hash=itemc3a00f4a23:g:4ZkAAeSwy-JrGHvb",
    "posted_at": "2026-12-08T21:51:35+00:00"
+  },
+  {
+   "title": "Carte Mère GIGABYTE GA-890GPA-UD3H Socket AM3 DDR3 ATX USB 3.0 + Plaque I/O",
+   "price_raw": "33.14 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227646668850?_skw=carte+m%C3%A8re&hash=item3500cc8032:g:UXAAAeSwHA5rEtc1",
+   "posted_at": "2026-12-04T15:14:36+00:00"
   },
   {
    "title": "Sélection de SSD Portables Netac Z Slim en Promotion (USB 3.2 Gen2, 30g) - Ex : 1 To (Vendeur Tiers Netac)",
@@ -812,31 +816,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/adherents-fnac-pc-portable-2-en-1-14-oled-tactile-hp-omnibook-x-flip-14-fm0007nfx-intel-core-ultra-7-arc-140v-16-go-ram-512-go-ssd-3494902?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=adherents-fnac-pc-portable-2-en-1-14-oled-tactile-hp-omnibook-x-flip-14-fm0007nfx-intel-core-ultra-7-arc-140v-16-go-ram-512-go-ssd-3494902",
    "posted_at": "2026-12-29T09:57:46+00:00"
-  },
-  {
-   "title": "Boîtier MSI MPG Velox 300R Airflow PZ - Blanc",
-   "price_raw": "87,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/boitier-msi-mpg-velox-300r-airflow-pz-blanc-a-8799-eur-livre-3494781?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=boitier-msi-mpg-velox-300r-airflow-pz-blanc-a-8799-eur-livre-3494781",
-   "posted_at": "2026-12-29T07:02:55+00:00"
-  },
-  {
-   "title": "Processeur CPU Intel Core i5-750 (SLBLC) 2.66 GHz",
-   "price_raw": "9.73 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/137649364378?_skw=processeur&hash=item200c8a9d9a:g:5K0AAeSwhthqiX1b",
-   "posted_at": "2026-08-22T10:44:54+00:00"
-  },
-  {
-   "title": "Clé WiFi 6 TP-Link Archer TX20U Plus - AX1800 USB, Antennes 5 dBi",
-   "price_raw": "22,79€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/tp-link-cle-wifi-6-ax1800-usb-antennes-5-dbi-archer-tx20u-plus-3494726?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tp-link-cle-wifi-6-ax1800-usb-antennes-5-dbi-archer-tx20u-plus-3494726",
-   "posted_at": "2026-12-29T00:22:46+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1303,
+  "listings_seen": 1301,
   "models_with_reference": 51
  }
 }
