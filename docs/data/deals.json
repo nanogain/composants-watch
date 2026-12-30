@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T11:38:00Z",
+ "generated_at": "2026-12-30T12:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 339,
-   "last_ok": "2026-12-30T11:38:00.620608+00:00"
+   "last_ok": "2026-12-30T12:08:00.664869+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 349,
-   "last_ok": "2026-12-30T11:38:00.620608+00:00"
+   "items": 348,
+   "last_ok": "2026-12-30T12:08:00.664869+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 0,
-   "last_ok": "2026-12-30T11:38:00.620608+00:00"
+   "items": 14,
+   "last_ok": "2026-12-30T12:08:00.664869+00:00"
   }
  },
  "watchlist": [
@@ -92,6 +92,23 @@
    "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
+   "title": "Acer FA100 SSD NVMe PCIe 3.0 M.2 2280 1 To, disque interne Gen3x4 pour PC",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 98.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 98.99,
+   "median_eur": 175.99,
+   "discount_pct": 43.8,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · stphcoh_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/900200051501?_skw=ssd&hash=itemd1981ab32d:g:aVgAAeSwTH1rMD3g",
+   "posted_at": "2026-12-26T22:23:04+00:00"
+  },
+  {
    "title": "Écran PC 27\" Lenovo Legion - QHD, 240Hz",
    "model": "MON:27-QHD-240Hz",
    "category": "MON",
@@ -120,7 +137,7 @@
    "discount_pct": 36.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 240 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -222,7 +239,7 @@
    "discount_pct": 28.6,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · infotech-93 (99,5 %, 390 avis)",
+   "merchant": "eBay · infotech-93 (99,5 %, 391 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB",
    "posted_at": "2026-12-05T02:22:37+00:00"
@@ -432,6 +449,23 @@
    "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 25.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 25.99,
+   "median_eur": 99.27,
+   "discount_pct": 73.8,
+   "target_hit": false,
+   "suspect": true,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
+  },
+  {
    "title": "Mémoire RAM Lenovo 8 Go DDR4 3200 MHz SO-DIMM – Neuve",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -445,7 +479,7 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnld7tON0DP1HND3zpTCJbzB%2ByaRtiiUhvQ4Tbmk%2F9qgwVQf7tq%2FjfNalY2CPBVjVtGpDX50oiv960--xa3wIJXpGB5Vie0ihKCNBSkqL8Ob%2BEbq8JYxL0JkWPbPOKR5IqQZN%2FbNS6AwKvACIKo%2BU%2F8Rv",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlf2gXn8ssADRYutnIaAroHJh%2FvGACm7FImasD%2BAESYGnHpXCZLgmFbTo6q0GGLwy9WQGJxaBQoOiMLOtauss3H3XlVyFMGfPRgW9ww2L8RGehAWYDJoxsavyDUqWQwiNvMB8%2Bd8YWOY5YwDdo6svZ7y",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
@@ -494,14 +528,14 @@
   },
   {
    "title": "Lenovo Calliope G2 Clavier USB QWERTY UK Anglais Noir 5D50U84471 Fullsize",
-   "price_raw": "16.49 EUR",
+   "price_raw": "19.99 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/801099209162?_skw=clavier&hash=itemba853bd9ca:g:jTQAAeSwgNJq4fP1",
    "posted_at": "2026-12-30T11:02:43+00:00"
   },
   {
    "title": "Lenovo Calliope G1 Clavier USB QWERTY UK Anglais Noir Filaire 00XH625",
-   "price_raw": "12.99 EUR",
+   "price_raw": "16.49 EUR",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/801099229443?_skw=clavier&hash=itemba853c2903:g:RVIAAeSwSq1q0id5",
    "posted_at": "2026-12-30T11:05:06+00:00"
@@ -582,13 +616,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840203979299?_skw=carte+graphique&hash=itemc3a00f4a23:g:4ZkAAeSwy-JrGHvb",
    "posted_at": "2026-12-08T21:51:35+00:00"
-  },
-  {
-   "title": "Carte Mère GIGABYTE GA-890GPA-UD3H Socket AM3 DDR3 ATX USB 3.0 + Plaque I/O",
-   "price_raw": "33.14 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227646668850?_skw=carte+m%C3%A8re&hash=item3500cc8032:g:UXAAAeSwHA5rEtc1",
-   "posted_at": "2026-12-04T15:14:36+00:00"
   },
   {
    "title": "Sélection de SSD Portables Netac Z Slim en Promotion (USB 3.2 Gen2, 30g) - Ex : 1 To (Vendeur Tiers Netac)",
@@ -799,10 +826,17 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/137649364378?_skw=processeur&hash=item200c8a9d9a:g:5K0AAeSwhthqiX1b",
    "posted_at": "2026-08-22T10:44:54+00:00"
+  },
+  {
+   "title": "Clé WiFi 6 TP-Link Archer TX20U Plus - AX1800 USB, Antennes 5 dBi",
+   "price_raw": "22,79€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/tp-link-cle-wifi-6-ax1800-usb-antennes-5-dbi-archer-tx20u-plus-3494726?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tp-link-cle-wifi-6-ax1800-usb-antennes-5-dbi-archer-tx20u-plus-3494726",
+   "posted_at": "2026-12-29T00:22:46+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1306,
+  "listings_seen": 1303,
   "models_with_reference": 51
  }
 }
