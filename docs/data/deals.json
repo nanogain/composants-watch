@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T04:38:00Z",
+ "generated_at": "2026-12-31T05:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 338,
-   "last_ok": "2026-12-31T04:38:00.674117+00:00"
+   "last_ok": "2026-12-31T05:08:00.621181+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 347,
-   "last_ok": "2026-12-31T04:38:00.674117+00:00"
+   "items": 351,
+   "last_ok": "2026-12-31T05:08:00.621181+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
    "items": 1,
-   "last_ok": "2026-12-31T04:38:00.674117+00:00"
+   "last_ok": "2026-12-31T05:08:00.621181+00:00"
   }
  },
  "watchlist": [
@@ -75,21 +75,21 @@
    "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
-   "title": "Acer FA100 SSD NVMe PCIe 3.0 M.2 2280 1 To, disque interne Gen3x4 pour PC",
+   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
    "condition": "new",
-   "price_eur": 98.99,
+   "price_eur": 83.99,
    "shipping_eur": 0.0,
-   "effective_eur": 98.99,
+   "effective_eur": 83.99,
    "median_eur": 177.5,
-   "discount_pct": 44.2,
+   "discount_pct": 52.7,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · stphcoh_0 (pro)",
+   "merchant": "eBay · fanxiang-brand-store (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900200051501?_skw=ssd&hash=itemd1981ab32d:g:aVgAAeSwTH1rMD3g",
-   "posted_at": "2026-12-26T22:23:04+00:00"
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
+   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Écran PC 27\" Lenovo Legion - QHD, 240Hz",
@@ -188,7 +188,7 @@
    "discount_pct": 33.9,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 141 avis)",
+   "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-12-12T13:37:37+00:00"
@@ -239,27 +239,10 @@
    "discount_pct": 26.1,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 141 avis)",
+   "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
-  },
-  {
-   "title": "Corsair Vengeance LPX RAM DDR4 2x16GB 3200MHz CMK32GX4M2E3200C16",
-   "model": "RAM:DDR4-32Go-3200",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 213.9,
-   "shipping_eur": 0.0,
-   "effective_eur": 213.9,
-   "median_eur": 275.06,
-   "discount_pct": 22.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · pascalterry (100,0 %, 157 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168958274469?_skw=ddr4&hash=item2756b2aba5:g:7pcAAeSwAAVrNTkQ",
-   "posted_at": "2026-12-30T17:13:19+00:00"
   },
   {
    "title": "Carte mère ASUS PRIME B760M-A WIFI D4 – micro-ATX, Intel LGA 1700, DDR4, Wi-Fi 6, 2 emplacements M.2",
@@ -294,23 +277,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/900201838548?_skw=processeur&hash=itemd19835f7d4:g:9w0AAeSwEPFrMSt3",
    "posted_at": "2026-12-27T15:18:40+00:00"
-  },
-  {
-   "title": "MSI MPG Z390 Gaming Plus",
-   "model": "MB:Z390",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 129.0,
-   "shipping_eur": 5.0,
-   "effective_eur": 134.0,
-   "median_eur": 165.73,
-   "discount_pct": 19.1,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · celercards (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960333637092?_skw=carte+m%C3%A8re&hash=itemdf985865e4:g:eg8AAeSwiCFrJ~j1",
-   "posted_at": "2026-12-20T15:54:30+00:00"
   },
   {
    "title": "Carte mère Gigabyte B650M S2H",
@@ -364,23 +330,6 @@
    "posted_at": "2026-12-29T16:09:28+00:00"
   },
   {
-   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 149.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 149.99,
-   "median_eur": 177.5,
-   "discount_pct": 15.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
-   "posted_at": "2024-01-03T08:31:08+00:00"
-  },
-  {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
    "model": "GPU:RTX 4070 Super",
    "category": "GPU",
@@ -428,17 +377,17 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlfnSPMkPNLLVObIFsKM5bE3yBIzvdOKqSSwg1PqM8MqPcA%2FaFnQtTBXlLVxYk17%2FdiLN8z0kGUPJWYiw5yZo1xAXythd4ojslvNoyULhM6hD3DxBap%2FjfAPRAq3IP6tchriO8R1kMtsJZUMNiPDjpWL",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlfwPnmd6mHTk%2Fp6UBc56IPh%2BhBdisgQwx8bp3binQaSFdPb9oisJNpTfQj%2FS0GLu4wTvDOVIWZ%2FEXWiM6ytFo9m2E1vU5MWl6PEqxonOG0jLZ4RcdOh%2F57uLFFW9sO1ZYRVQ8Hq8ZMFKq8JDMXqHOUv",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
  "unclassified": [
   {
-   "title": "NVIDIA Nvidia GRID K2 8 Go GDDR5 PCIe Carte Graphique",
-   "price_raw": "92.63 EUR",
+   "title": "carte graphique ATI HD 5770",
+   "price_raw": "21.50 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840189724352?_skw=carte+graphique&hash=itemc39f35c6c0:g:KmYAAOSwkXdisub6",
-   "posted_at": "2026-12-03T22:29:53+00:00"
+   "url": "https://www.ebay.fr/itm/257653106138?_skw=carte+graphique&hash=item3bfd5265da:g:Zt8AAeSw2MxqbNLt",
+   "posted_at": "2026-07-31T16:57:53+00:00"
   },
   {
    "title": "TECURS Clavier Filaire Mac AZERTY Français Compact USB-A Type-C",
@@ -553,6 +502,13 @@
    "posted_at": "2026-12-17T10:37:10+00:00"
   },
   {
+   "title": "Samsung RAM Sodimm DDR5 4800 2x8G",
+   "price_raw": "155.66 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/257924687748?_skw=ddr5&hash=item3c0d826784:g:7lAAAeSw9FBrNOg4",
+   "posted_at": "2026-12-30T11:20:48+00:00"
+  },
+  {
    "title": "PC Portable 14\" HP EliteBook 6 G1q - Écran IPS, Snapdragon X, 16 Go RAM, SSD 512 Go",
    "price_raw": "1 019€",
    "source": "dealabs",
@@ -635,13 +591,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/etui-kobo-basic-sleepcover-pour-kobo-libra-colour-vert-jardin-3495460?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=etui-kobo-basic-sleepcover-pour-kobo-libra-colour-vert-jardin-3495460",
    "posted_at": "2026-12-30T06:22:09+00:00"
-  },
-  {
-   "title": "Carte graphique NVIDIA Quadro FX 1500M – GPU pour ordinateur portable",
-   "price_raw": "26.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/237157633281?_skw=carte+graphique&hash=item3737b24d01:g:8lcAAeSwyeNq6KLF",
-   "posted_at": "2026-11-02T14:51:01+00:00"
   },
   {
    "title": "Carte Mère GIGABYTE GA-890GPA-UD3H Socket AM3 DDR3 ATX USB 3.0 + Plaque I/O",
@@ -785,7 +734,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1301,
-  "models_with_reference": 55
+  "listings_seen": 1303,
+  "models_with_reference": 53
  }
 }
