@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T13:38:00Z",
+ "generated_at": "2026-12-31T14:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 328,
-   "last_ok": "2026-12-31T13:38:00.638537+00:00"
+   "last_ok": "2026-12-31T14:08:00.674489+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 344,
-   "last_ok": "2026-12-31T13:38:00.638537+00:00"
+   "items": 342,
+   "last_ok": "2026-12-31T14:08:00.674489+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 78,
-   "last_ok": "2026-12-31T13:38:00.638537+00:00"
+   "items": 41,
+   "last_ok": "2026-12-31T14:08:00.674489+00:00"
   }
  },
  "watchlist": [
@@ -56,6 +56,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/module-memoire-8-gb-gskill-ddr4-3200-mhz-noir-3494798?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=module-memoire-8-gb-gskill-ddr4-3200-mhz-noir-3494798",
    "posted_at": "2026-12-29T07:43:57+00:00"
+  },
+  {
+   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 83.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 83.99,
+   "median_eur": 176.75,
+   "discount_pct": 52.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
+   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Écran PC 27\" Lenovo Legion - QHD, 240Hz",
@@ -190,7 +207,7 @@
    "suspect": false,
    "merchant": "eBay · infotech-93 (99,5 %, 391 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB",
+   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhnz%2F2IJaumLGbm6yezAVDDQsO2PW%2BJ6kvzgVZFX24e9m0PnEXt%2FnDsh1HHEOWfuhwRLffGkvPt1KiOVQ%2FnQ0W%2FUFBZc5F05H52l%2FXyhD6%2Bw6n%2FrGAXWH3rGHbDGtNDpRpFc0CkKDhSDZtuq%2Fc1tMnHtj",
    "posted_at": "2026-12-05T02:22:37+00:00"
   },
   {
@@ -347,6 +364,23 @@
    "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 25.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 25.99,
+   "median_eur": 99.27,
+   "discount_pct": 73.8,
+   "target_hit": false,
+   "suspect": true,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-02T08:24:05+00:00"
+  },
+  {
    "title": "Mémoire RAM Lenovo 8 Go DDR4 3200 MHz SO-DIMM – Neuve",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -360,17 +394,17 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlefODNeqmNb7LPjHRhS7sGG%2F5vPtvHSgpRHn%2BT5sUwvr7Ok4OxrkI%2FG7sZVQWgdbWzU9SUd%2FWjncm01M01TGSRmhew%2FWHHw6nVIUlVc6bkiWkERnm2g0P1GO%2BVxiE3OG64V1W2gZw66rBtP1lYJK9uL",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlc1L4Q6aJtkzNgHNu1dqyWWEBR8SlzMvn30%2B29CMdYd9t%2FdBXNFTFQw9scwxF8AdvNE%2BIbfzx%2B%2FM0t0ZfhZnoT10m4Fea043cSemn5%2BrVgrNvSkpvqXB3lVTZxZytPwRiIes7keor5KA4xsDOnntpwk",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
  "unclassified": [
   {
-   "title": "COOLER MASTER Boîtier PC moyen tour MASTERFRAME-600-ATX",
-   "price_raw": "238.92 EUR",
+   "title": "Carte Mère Logic Board 2.9 GHz i5 820-3482 Apple iMac 21.5\" A1418 2013 Original",
+   "price_raw": "59.88 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840018989340?_skw=boitier+pc&hash=itemc39508911c:g:m8wAAeSwgw1qzqrE",
-   "posted_at": "2026-10-13T22:01:11+00:00"
+   "url": "https://www.ebay.fr/itm/188190737253?_skw=carte+m%C3%A8re&hash=item2bd10ac365:g:B80AAeSwxwNq2KGC",
+   "posted_at": "2026-03-21T09:45:47+00:00"
   },
   {
    "title": "Processeur Intel Xeon Silver 4215 SRFBA - 2.50GHz - 8 Coeurs - LGA3647",
@@ -385,13 +419,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/206802365602?_skw=processeur&hash=item302661aca2:g:CEUAAeSwertrNkdD",
    "posted_at": "2026-12-31T12:21:45+00:00"
-  },
-  {
-   "title": "Le clavier 4C TKL clavier mécanique US #QWERTY# Cherry MX marron noir",
-   "price_raw": "48.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168959956446?_skw=clavier&hash=item2756cc55de:g:WvEAAeSwAYJrNj6R",
-   "posted_at": "2026-12-31T11:37:52+00:00"
   },
   {
    "title": "Imprimante Multifonction Epson Ecotank ET-2911",
@@ -434,13 +461,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/377780150315?_skw=carte+graphique&hash=item57f573a02b:g:CwcAAeSw4aZrNiY6",
    "posted_at": "2026-12-31T09:56:07+00:00"
-  },
-  {
-   "title": "Disque Dur Interne 512 Go Ediloca ES580E - Sata 2,5\" (Vendeur Tiers)",
-   "price_raw": "56,85€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/disque-dur-ediloca-es580e-ssd-sata-512-go-25-vendeur-tiers-3496290?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=disque-dur-ediloca-es580e-ssd-sata-512-go-25-vendeur-tiers-3496290",
-   "posted_at": "2026-12-31T09:36:05+00:00"
   },
   {
    "title": "Souris filaire HyperX Pulsefire Haste 3",
@@ -714,10 +734,24 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/imprimante-3d-elegoo-mars-5-ultra-3495353?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-3d-elegoo-mars-5-ultra-3495353",
    "posted_at": "2026-12-29T22:21:14+00:00"
+  },
+  {
+   "title": "Souris sans fil Tronic -, 2000 dpi",
+   "price_raw": "4,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/souris-sans-fil-tronic-silencieuse-2000-dpi-3495229?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-sans-fil-tronic-silencieuse-2000-dpi-3495229",
+   "posted_at": "2026-12-29T18:19:39+00:00"
+  },
+  {
+   "title": "PC portable 17,3'' Core 3 Vivobook 17 ASUS X1704MA-AU081W C3 - Intel Core 3 304, RAM 8 Go, SSD 128 Go",
+   "price_raw": "499,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/pc-portable-173-core-3-vivobook-17-x1704ma-au081w-c3-asus-3495294?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-173-core-3-vivobook-17-x1704ma-au081w-c3-asus-3495294",
+   "posted_at": "2026-12-29T19:57:24+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1310,
-  "models_with_reference": 54
+  "listings_seen": 1314,
+  "models_with_reference": 55
  }
 }
