@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T00:08:00Z",
+ "generated_at": "2026-12-31T00:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 339,
-   "last_ok": "2026-12-31T00:08:00.690513+00:00"
+   "last_ok": "2026-12-31T00:38:00.626460+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 339,
-   "last_ok": "2026-12-31T00:08:00.690513+00:00"
+   "items": 338,
+   "last_ok": "2026-12-31T00:38:00.626460+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 78,
-   "last_ok": "2026-12-31T00:08:00.690513+00:00"
+   "items": 0,
+   "last_ok": "2026-12-31T00:38:00.626460+00:00"
   }
  },
  "watchlist": [
@@ -75,21 +75,38 @@
    "posted_at": "2026-12-30T21:25:37+00:00"
   },
   {
-   "title": "Acer FA100 SSD NVMe PCIe 3.0 M.2 2280 1 To, disque interne Gen3x4 pour PC",
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 39.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 39.99,
+   "median_eur": 99.27,
+   "discount_pct": 59.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
+   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
    "condition": "new",
-   "price_eur": 98.99,
+   "price_eur": 83.99,
    "shipping_eur": 0.0,
-   "effective_eur": 98.99,
-   "median_eur": 176.75,
-   "discount_pct": 44.0,
+   "effective_eur": 83.99,
+   "median_eur": 177.5,
+   "discount_pct": 52.7,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · stphcoh_0 (pro)",
+   "merchant": "eBay · fanxiang-brand-store (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900200051501?_skw=ssd&hash=itemd1981ab32d:g:aVgAAeSwTH1rMD3g",
-   "posted_at": "2026-12-26T22:23:04+00:00"
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
+   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Écran PC 27\" Lenovo Legion - QHD, 240Hz",
@@ -120,7 +137,7 @@
    "discount_pct": 36.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 244 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -207,7 +224,7 @@
    "suspect": false,
    "merchant": "eBay · infotech-93 (99,5 %, 391 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhnyJPQV4V8dy448JxDK%2BWPZlS6ieRdqYltWIDiUuOwcVSjdj5C5zKllmjM9RYhTWAV97j%2FRqzloikgUZtK8yH0XVbbNqHmbCTTcSsNR1uEHr85jqfKozOXqYslflUjOBTSczuRz%2FzfXKHc3llLyhi%2FDE",
+   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhnxWmb3E1Sc5kyOtY0SPxSt9B%2FJ%2Fw9wQYHOT1QsuwJfSNr5GUMmJlWVuyjPvWxDt%2FnwHO3TMNzok%2FtMQJeSiSQRbQjuGzv5OGhQWFeTSwEDd%2BFUhlMZlIpTJ8FmbeA4F%2Fg1dyiSlulj0qVy2AOnKT7d8",
    "posted_at": "2026-12-05T02:22:37+00:00"
   },
   {
@@ -398,23 +415,6 @@
    "posted_at": "2026-06-03T17:31:59+00:00"
   },
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 25.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 25.99,
-   "median_eur": 99.27,
-   "discount_pct": 73.8,
-   "target_hit": false,
-   "suspect": true,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIn68ThAybGsJmOWV1s%2FRdZz%2B2kH1wqnulL9EQV1Ha5QelTsNy4wAZrMCOf2fKb4C34%2B6enfwzT9PbzxCzYc3cRmrBpZsqJOAptIbqztLhT88FYXtSCerMWskvzcnYrNjjd8JXxUj3NJyFvkuVvEcHkQzz7f0QrY%2BLYuii8J6oe%2BKb7XRah6Ryl3xhs5d%2BpMPCTP17saBQ6uiCyIYtpJjwSou8mN7CZlKLQu6LscChsbx9Zhl3oeIGUyBGp1gmjWl3fQgW5apYyQqRFgkTNPBp5",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
    "title": "Mémoire RAM Lenovo 8 Go DDR4 3200 MHz SO-DIMM – Neuve",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -428,7 +428,7 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlfZ0PHIymdEWbM1RVT2cg3kUM8GmnSyvyGYR9wcXW3qp%2BIv3oyd%2BZrti2ln3QXYDqSBj0q%2BTLSp%2F5QdQfJWL4sjigtRrCQvQ3vFSkLKk2iTUwlWsq12FLrTd06G%2FjFcc2l4BfUJBuiPt8LJopUUZPNy",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlds9w8yyaqohMBEy23nwc0UFN3PJ863LxAGuYJoiaEa%2FQjr6vGzNJisRqCXjjIN60qoq9tyCVnU4O1KLWxHiuLA4GYmJscIs1ww%2BLMQUJi2zFfymFtX03B%2FB%2By9xH8S%2FMbvb8hrVn2Urs2GGqhCeyVR",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
@@ -453,13 +453,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/tablette-graphique-gaomon-s620-stylet-sans-pile-8192-niveaux-3496051?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-graphique-gaomon-s620-stylet-sans-pile-8192-niveaux-3496051",
    "posted_at": "2026-12-30T21:47:08+00:00"
-  },
-  {
-   "title": "Crucial 8 Go (2x4 Go) DDR4 2400 MHz SODIMM RAM PC Portable CL17 CT2K4G4SFS824A",
-   "price_raw": "39.97 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/940206017713?_skw=ddr4&hash=itemdae8a54cb1:g:A3wAAeSwZ9prNW1k",
-   "posted_at": "2026-12-30T20:54:19+00:00"
   },
   {
    "title": "Station d’accueil Ugreen 11-en-1 pour Mac avec Boîtier SSD NVMe",
@@ -651,13 +644,6 @@
    "posted_at": "2026-11-02T14:51:01+00:00"
   },
   {
-   "title": "Carte Mère GIGABYTE GA-890GPA-UD3H Socket AM3 DDR3 ATX USB 3.0 + Plaque I/O",
-   "price_raw": "33.14 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/227646668850?_skw=carte+m%C3%A8re&hash=item3500cc8032:g:UXAAAeSwHA5rEtc1",
-   "posted_at": "2026-12-04T15:14:36+00:00"
-  },
-  {
    "title": "Sélection de SSD Portables Netac Z Slim en Promotion (USB 3.2 Gen2, 30g) - Ex : 1 To (Vendeur Tiers Netac)",
    "price_raw": "98,90€",
    "source": "dealabs",
@@ -782,10 +768,24 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-gamer-logitech-g-g305-lightspeed-sans-fil-6-boutons-12-000-ppp-ultra-leger-3495032?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-gamer-logitech-g-g305-lightspeed-sans-fil-6-boutons-12-000-ppp-ultra-leger-3495032",
    "posted_at": "2026-12-29T12:34:20+00:00"
+  },
+  {
+   "title": "Imprimante 3D Bambu Lab P1S (avec AMS)",
+   "price_raw": "469€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/imprimante-3d-bambu-lab-p1s-avec-ams-3494947?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-3d-bambu-lab-p1s-avec-ams-3494947",
+   "posted_at": "2026-12-29T10:40:09+00:00"
+  },
+  {
+   "title": "Écran Professionnel MSI Pro MP165 E6 15.6\" FHD",
+   "price_raw": "88,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/msi-pro-mp165-e6-ecran-professionnel-156-fhd-3494907?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=msi-pro-mp165-e6-ecran-professionnel-156-fhd-3494907",
+   "posted_at": "2026-12-29T10:03:56+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1301,
+  "listings_seen": 1302,
   "models_with_reference": 52
  }
 }
