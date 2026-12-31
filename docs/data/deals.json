@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T04:08:00Z",
+ "generated_at": "2026-12-31T04:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 339,
-   "last_ok": "2026-12-31T04:08:00.687632+00:00"
+   "items": 338,
+   "last_ok": "2026-12-31T04:38:00.674117+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 347,
-   "last_ok": "2026-12-31T04:08:00.687632+00:00"
+   "last_ok": "2026-12-31T04:38:00.674117+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 34,
-   "last_ok": "2026-12-31T04:08:00.687632+00:00"
+   "items": 1,
+   "last_ok": "2026-12-31T04:38:00.674117+00:00"
   }
  },
  "watchlist": [
@@ -71,25 +71,8 @@
    "suspect": false,
    "merchant": "eBay · fik-8981 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIn68ThAybGsJmOWV1s%2FRdZz%2B2kH1wqnulL9EQV1Ha5QelTsNy4wAZrMCOf2fKb4C34%2B6enfwzT9PbzxCzYc3cRmrBpZsqJOAptIbqztLhT88FYXtSCerMWskvzcnYrNjg1bX5xBmxzanqs%2FlXst0YEVqm774ku6lJZJJXivIYV43oRUYmA0oX9180si6dlvHsfu3WWs4WIwjbEMXbe%2FHNvyx5IDxNqYruUb19U1pnR9a0LOReZMRlC67pW6f%2BxEUWto9fvUjqcz6voZpdKPBl0",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
    "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
-   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 83.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 83.99,
-   "median_eur": 177.5,
-   "discount_pct": 52.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
-   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "Acer FA100 SSD NVMe PCIe 3.0 M.2 2280 1 To, disque interne Gen3x4 pour PC",
@@ -205,10 +188,27 @@
    "discount_pct": 33.9,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 143 avis)",
+   "merchant": "eBay · letresup (100,0 %, 141 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-12-12T13:37:37+00:00"
+  },
+  {
+   "title": "Carte mère COLORFUL COLORFIRE B850M-MEOW WIFI7 V14",
+   "model": "MB:B850",
+   "category": "MB",
+   "condition": "new",
+   "price_eur": 113.0,
+   "shipping_eur": null,
+   "effective_eur": 113.0,
+   "median_eur": 166.99,
+   "discount_pct": 32.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "JoyBuy",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/carte-mere-colorful-colorfire-b850m-meow-wifi7-v14-3496164?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=carte-mere-colorful-colorfire-b850m-meow-wifi7-v14-3496164",
+   "posted_at": "2026-12-31T04:19:25+00:00"
   },
   {
    "title": "Barrette RAM 32 Go DDR4 2666 MHz – Samsung / SK Hynix – SO-DIMM",
@@ -239,7 +239,7 @@
    "discount_pct": 26.1,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 143 avis)",
+   "merchant": "eBay · letresup (100,0 %, 141 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
@@ -330,40 +330,6 @@
    "posted_at": "2026-12-28T11:36:18+00:00"
   },
   {
-   "title": "Carte Mère Asus Prime B850M-A WIFI AM5 micro-ATX DDR5 Wi-Fi 6E (90MB1LN0-M0EAY0)",
-   "model": "MB:B850",
-   "category": "MB",
-   "condition": "new",
-   "price_eur": 148.75,
-   "shipping_eur": null,
-   "effective_eur": 148.75,
-   "median_eur": 178.99,
-   "discount_pct": 16.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "PcComponentes",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/carte-mere-asus-prime-b850m-a-wifi-am5-micro-atx-ddr5-wi-fi-6e-3495340?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=carte-mere-asus-prime-b850m-a-wifi-am5-micro-atx-ddr5-wi-fi-6e-3495340",
-   "posted_at": "2026-12-29T21:45:58+00:00"
-  },
-  {
-   "title": "Carte mère ASUS PRIME B850-PLUS WIFI AM5 DDR5",
-   "model": "MB:B850",
-   "category": "MB",
-   "condition": "new",
-   "price_eur": 148.75,
-   "shipping_eur": null,
-   "effective_eur": 148.75,
-   "median_eur": 178.99,
-   "discount_pct": 16.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "PcComponentes",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/carte-mere-asus-prime-b850-plus-wifi-am5-ddr5-a-14875-eur-livree-3494772?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=carte-mere-asus-prime-b850-plus-wifi-am5-ddr5-a-14875-eur-livree-3494772",
-   "posted_at": "2026-12-29T06:35:58+00:00"
-  },
-  {
    "title": "Crucial P1 1TB M.2 2280 NVMe SSD PCIe 3.0 x4  CT1000P1SSD8",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -396,6 +362,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/asus-dual-radeon-rx-9060-xt-8gb-gddr6-3495156?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-graphiques&utm_content=asus-dual-radeon-rx-9060-xt-8gb-gddr6-3495156",
    "posted_at": "2026-12-29T16:09:28+00:00"
+  },
+  {
+   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 149.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 149.99,
+   "median_eur": 177.5,
+   "discount_pct": 15.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
+   "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
    "title": "✔  Bundle pour  GeForce RTX™ 4070 SUPER MSI VENTUS  2X 12G",
@@ -445,11 +428,25 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnldqBpusaoKw%2BTiGAySJ6os%2FJiiS36tRyH4enZzageiftNvlD3IkpV5Tmtgu4XY1SyF8NW3mO8fmUrGAo%2FZQTzqTS42qma4vdlBo1iBL2HJlMVIX5oVnIG2qS5Qyr%2FUTpJwOe4my%2BvKzqQJuaomi25M9",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlfnSPMkPNLLVObIFsKM5bE3yBIzvdOKqSSwg1PqM8MqPcA%2FaFnQtTBXlLVxYk17%2FdiLN8z0kGUPJWYiw5yZo1xAXythd4ojslvNoyULhM6hD3DxBap%2FjfAPRAq3IP6tchriO8R1kMtsJZUMNiPDjpWL",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "NVIDIA Nvidia GRID K2 8 Go GDDR5 PCIe Carte Graphique",
+   "price_raw": "92.63 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840189724352?_skw=carte+graphique&hash=itemc39f35c6c0:g:KmYAAOSwkXdisub6",
+   "posted_at": "2026-12-03T22:29:53+00:00"
+  },
+  {
+   "title": "TECURS Clavier Filaire Mac AZERTY Français Compact USB-A Type-C",
+   "price_raw": "40.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820546237472?_skw=clavier&hash=itembf0c5df420:g:yL8AAeSwMmxrNdrj",
+   "posted_at": "2026-12-31T04:32:46+00:00"
+  },
   {
    "title": "Écran PC 27\" Asus ROG Strix XG27UCSR - Fast IPS, Dual Mode",
    "price_raw": "339,99€",
@@ -554,13 +551,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/840228302723?_skw=processeur&hash=itemc3a1826f83:g:8JQAAeSwEJdrI7tQ",
    "posted_at": "2026-12-17T10:37:10+00:00"
-  },
-  {
-   "title": "Samsung RAM Sodimm DDR5 4800 2x8G",
-   "price_raw": "155.66 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257924687748?_skw=ddr5&hash=item3c0d826784:g:7lAAAeSw9FBrNOg4",
-   "posted_at": "2026-12-30T11:20:48+00:00"
   },
   {
    "title": "PC Portable 14\" HP EliteBook 6 G1q - Écran IPS, Snapdragon X, 16 Go RAM, SSD 512 Go",
@@ -745,6 +735,13 @@
    "posted_at": "2026-12-29T16:31:20+00:00"
   },
   {
+   "title": "Apple A1314 Clavier sans fil Bluetooth Keyboard AZERTY en aluminium PC/MAC Testé",
+   "price_raw": "34.98 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307359200984?_skw=clavier&hash=item47900936d8:g:M-QAAeSwWolrM92Y",
+   "posted_at": "2026-12-29T16:25:15+00:00"
+  },
+  {
    "title": "Console portable Lenovo Legion Go 2 - AMD Ryzen Z2 Extreme 32 Go de RAM, SSD 1 To (Vendeur tiers)",
    "price_raw": "1 598,60€",
    "source": "dealabs",
@@ -785,24 +782,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-gamer-logitech-g-g305-lightspeed-sans-fil-6-boutons-12-000-ppp-ultra-leger-3495032?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-gamer-logitech-g-g305-lightspeed-sans-fil-6-boutons-12-000-ppp-ultra-leger-3495032",
    "posted_at": "2026-12-29T12:34:20+00:00"
-  },
-  {
-   "title": "Imprimante 3D Bambu Lab P1S (avec AMS)",
-   "price_raw": "469€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-3d-bambu-lab-p1s-avec-ams-3494947?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-3d-bambu-lab-p1s-avec-ams-3494947",
-   "posted_at": "2026-12-29T10:40:09+00:00"
-  },
-  {
-   "title": "Écran Professionnel MSI Pro MP165 E6 15.6\" FHD",
-   "price_raw": "88,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/msi-pro-mp165-e6-ecran-professionnel-156-fhd-3494907?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=msi-pro-mp165-e6-ecran-professionnel-156-fhd-3494907",
-   "posted_at": "2026-12-29T10:03:56+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1296,
-  "models_with_reference": 53
+  "listings_seen": 1301,
+  "models_with_reference": 55
  }
 }
