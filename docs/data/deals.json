@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T07:08:00Z",
+ "generated_at": "2026-12-31T07:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 335,
-   "last_ok": "2026-12-31T07:08:00.626246+00:00"
+   "items": 336,
+   "last_ok": "2026-12-31T07:38:00.661230+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 344,
-   "last_ok": "2026-12-31T07:08:00.626246+00:00"
+   "items": 345,
+   "last_ok": "2026-12-31T07:38:00.661230+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 78,
-   "last_ok": "2026-12-31T07:08:00.626246+00:00"
+   "items": 36,
+   "last_ok": "2026-12-31T07:38:00.661230+00:00"
   }
  },
  "watchlist": [
@@ -75,23 +75,6 @@
    "posted_at": "2024-01-03T08:31:08+00:00"
   },
   {
-   "title": "Acer FA100 SSD NVMe PCIe 3.0 M.2 2280 1 To, disque interne Gen3x4 pour PC",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 98.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 98.99,
-   "median_eur": 177.5,
-   "discount_pct": 44.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · stphcoh_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900200051501?_skw=ssd&hash=itemd1981ab32d:g:aVgAAeSwTH1rMD3g",
-   "posted_at": "2026-12-26T22:23:04+00:00"
-  },
-  {
    "title": "Écran PC 27\" Lenovo Legion - QHD, 240Hz",
    "model": "MON:27-QHD-240Hz",
    "category": "MON",
@@ -137,7 +120,7 @@
    "discount_pct": 36.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 244 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -194,6 +177,23 @@
    "posted_at": "2026-12-21T22:41:22+00:00"
   },
   {
+   "title": "Carte Mère Colorful Colorfire B850M-Meow Wi-Fi 7 V14 - Blanc",
+   "model": "MB:B850",
+   "category": "MB",
+   "condition": "new",
+   "price_eur": 109.99,
+   "shipping_eur": null,
+   "effective_eur": 109.99,
+   "median_eur": 166.99,
+   "discount_pct": 34.1,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "JoyBuy",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/carte-mere-colorful-colorfire-b850m-meow-wifi7-v14-3496164?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=carte-mere-colorful-colorfire-b850m-meow-wifi7-v14-3496164",
+   "posted_at": "2026-12-31T04:19:25+00:00"
+  },
+  {
    "title": "1 barrette de 8go de ddr Kingston ref: KSM24RS8/8HAI PC4-19200 (DDR4-2400) DIMM ",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -205,27 +205,10 @@
    "discount_pct": 33.9,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 141 avis)",
+   "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-12-12T13:37:37+00:00"
-  },
-  {
-   "title": "Carte mère COLORFUL COLORFIRE B850M-MEOW WIFI7 V14",
-   "model": "MB:B850",
-   "category": "MB",
-   "condition": "new",
-   "price_eur": 113.0,
-   "shipping_eur": null,
-   "effective_eur": 113.0,
-   "median_eur": 166.99,
-   "discount_pct": 32.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "JoyBuy",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/carte-mere-colorful-colorfire-b850m-meow-wifi7-v14-3496164?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=carte-mere-colorful-colorfire-b850m-meow-wifi7-v14-3496164",
-   "posted_at": "2026-12-31T04:19:25+00:00"
   },
   {
    "title": "Barrette RAM 32 Go DDR4 2666 MHz – Samsung / SK Hynix – SO-DIMM",
@@ -241,7 +224,7 @@
    "suspect": false,
    "merchant": "eBay · infotech-93 (99,5 %, 391 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhnyjMRW4JAcmfSyCWoBLrO2Rdr9TgnGLK9uBKzHe48AZxiblto61g0ClbtlblkgWKPni0oWoQY6%2F4Ax59RQKdqNozC%2B0dcaGW1BFQEyjaePhiUC2VhpynLbNuR4YGVsig1JTukT5yvtP%2B1ew6kT3cnSI",
+   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIrmKZMvC8kcUtyxX9mNiwyxEoZUIbHJixZWpKr3xET9HJo16KKnJRSsSYIFY4F3h%2BjQKPwwtXB86tdZgEGPaOp6tqYLS%2BXajRvmaZehp0CqAgBbjZhsjHc8ZJJ6TcLhnwBgcwkZRpqrz19AGejLGsSWmRZ3lAbddIHHEzCmGT15I%2BCGNGNS2tzsduVAg6Rg1SyooJW6YgcH2cpCGSWd2ZDuNxnFj4aEGlrI87s1SV7XF3pXZXYZ%2Bd0WN6oBKLoyuXh%2FEtRkRPNEy5H4lMj9VU1",
    "posted_at": "2026-12-05T02:22:37+00:00"
   },
   {
@@ -256,13 +239,13 @@
    "discount_pct": 26.1,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 141 avis)",
+   "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
-   "title": "Carte mère ASUS PRIME B760M-A WIFI D4 – micro-ATX, Intel LGA 1700, DDR4, Wi-Fi 6, 2 emplacements M.2",
+   "title": "Carte Mère Asus Prime B760M-A Wi-Fi D4 - Micro-ATX, Intel LGA 1700, DDR4, Wi-Fi 6, 2 Emplacements M.2",
    "model": "MB:B760",
    "category": "MB",
    "condition": "new",
@@ -394,7 +377,7 @@
    "suspect": true,
    "merchant": "eBay · fik-8981 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIn68ThAybGsJmOWV1s%2FRdZz%2B2kH1wqnulL9EQV1Ha5QelTsNy4wAZrMCOf2fKb4C34%2B6enfwzT9PbzxCzYc3cRmrBpZsqJOAptIbqztLhT88FYXtSCerMWskvzcnYrNjgaM2R1uWcPxJsmzanM46aGWVJL3uSnDhDQUC4J2--21LwJ61N6KtXd1FSQuvjbTFZEwc10X%2Fues6ASEilqEqecInrgLF%2Bua0%2FvIc3xi8E4RdtO%2BPfs4mj%2Fudp0R1xYsB16BEQxT5IsGz15PtMjyWiF",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIn68ThAybGsJmOWV1s%2FRdZz%2B2kH1wqnulL9EQV1Ha5QelTsNy4wAZrMCOf2fKb4C34%2B6enfwzT9PbzxCzYc3cRmrBpZsqJOAptIbqztLhT88FYXtSCerMWskvzcnYrNjjkHxhhQIkBXg4w1E%2BcZaMenaVLCRwkcwZv1PWRL5oMbVQyrL2cW%2FpMVwpGL8f%2F8FDxl7izFI2olewvg%2FZqQGRl5Td7Tu%2BW%2B4Rr%2FmUdJykWAqkc%2BPjN667Ely3vaxbExKBpEY1jxyr55XeU4Zmf%2BfBo",
    "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
@@ -411,11 +394,39 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlebOxWTUiHxs2GnuiSxz5DVlboUi0lhNj05YyeY3RRKdW1kWQOsDkPkzcWo4gEyC6JqPlLGbzmidBUx9xrGH7rP0XbOBsSX8cxP7KOy73OgGQ1GhLQ5m8IeaLnVXiN%2FqoCNfoRJAWwqXBTEap7aZrP7",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlfc0%2BgkzqczY6yRadHymy4IsvDdX%2FngIqBiSnyju%2FxdM2TnoifRUi120e%2BtS5zmb5Z8rxouw4YqHB0l8mAHv%2BY2DUpva3IvtwyANtmF1wNsS7RJliu%2Bo4WdlqCUzIppBQ1uKLQFWulu%2Fdy6HxsZBUqm",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "Étui clavier Pro Belkin pour iPad 10e génération avec support magnétique, Rétroéclairé, Touches multipoints, Clavier sans fil AZERTY",
+   "price_raw": "49,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/etui-clavier-pro-belkin-pour-ipad-10e-generation-avec-support-magnetique-retroeclaire-touches-multipoints-clavier-sans-fil-azerty-3496207?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=etui-clavier-pro-belkin-pour-ipad-10e-generation-avec-support-magnetique-retroeclaire-touches-multipoints-clavier-sans-fil-azerty-3496207",
+   "posted_at": "2026-12-31T07:29:15+00:00"
+  },
+  {
+   "title": "Bobine d'1 Kg de Filament FDM PLA+ Bio CaiLab - Bleu Glace, pour Imprimante 3D",
+   "price_raw": "6,99€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/filament-fdm-pla-bio-cailab-bleu-glace-3496168?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=filament-fdm-pla-bio-cailab-bleu-glace-3496168",
+   "posted_at": "2026-12-31T05:44:48+00:00"
+  },
+  {
+   "title": "Disque Dur Interne 1 To Ediloca ES106 - SATA III 2,5\" (Vendeur Tiers)",
+   "price_raw": "99,27€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ediloca-es106-ssd-1to-disque-dur-interne-sata-iii-25-3496188?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ediloca-es106-ssd-1to-disque-dur-interne-sata-iii-25-3496188",
+   "posted_at": "2026-12-31T06:45:02+00:00"
+  },
+  {
+   "title": "PC Portable 14\" Dell Pro 14 Essential PV14250 Full Hd Plus - 60 HZ INTEL CORE 3 8 GO RAM 512 GO SSD NOIR DE CHARBON (Vendeur Tiers)",
+   "price_raw": "598,61€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/dell-pro-14-essential-pv14250-14-full-hd-plus-60-hz-intel-core-3-8-go-ram-512-go-ssd-noir-de-charbon-3496174?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=dell-pro-14-essential-pv14250-14-full-hd-plus-60-hz-intel-core-3-8-go-ram-512-go-ssd-noir-de-charbon-3496174",
+   "posted_at": "2026-12-31T06:08:35+00:00"
+  },
   {
    "title": "Écran PC 27\" Asus ROG Strix XG27UCSR - Fast IPS, Dual Mode",
    "price_raw": "339,99€",
@@ -606,6 +617,13 @@
    "posted_at": "2026-11-02T14:51:01+00:00"
   },
   {
+   "title": "Carte Mère GIGABYTE GA-890GPA-UD3H Socket AM3 DDR3 ATX USB 3.0 + Plaque I/O",
+   "price_raw": "33.14 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/227646668850?_skw=carte+m%C3%A8re&hash=item3500cc8032:g:UXAAAeSwHA5rEtc1",
+   "posted_at": "2026-12-04T15:14:36+00:00"
+  },
+  {
    "title": "Sélection de SSD Portables Netac Z Slim en Promotion (USB 3.2 Gen2, 30g) - Ex : 1 To (Vendeur Tiers Netac)",
    "price_raw": "98,90€",
    "source": "dealabs",
@@ -730,45 +748,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-gamer-logitech-g-g305-lightspeed-sans-fil-6-boutons-12-000-ppp-ultra-leger-3495032?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-gamer-logitech-g-g305-lightspeed-sans-fil-6-boutons-12-000-ppp-ultra-leger-3495032",
    "posted_at": "2026-12-29T12:34:20+00:00"
-  },
-  {
-   "title": "Imprimante 3D Bambu Lab P1S (avec AMS)",
-   "price_raw": "469€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/imprimante-3d-bambu-lab-p1s-avec-ams-3494947?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-3d-bambu-lab-p1s-avec-ams-3494947",
-   "posted_at": "2026-12-29T10:40:09+00:00"
-  },
-  {
-   "title": "Écran Professionnel MSI Pro MP165 E6 15.6\" FHD",
-   "price_raw": "88,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/msi-pro-mp165-e6-ecran-professionnel-156-fhd-3494907?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=msi-pro-mp165-e6-ecran-professionnel-156-fhd-3494907",
-   "posted_at": "2026-12-29T10:03:56+00:00"
-  },
-  {
-   "title": "Souris Gaming Filaire Logitech G G502 Hero - Capteur Gaming Hero 25K, RVB, Poids Ajustable, Boutons Programmables (via 30€ cagnottés)",
-   "price_raw": "29,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/souris-gaming-filaire-logitech-g-g502-hero-capteur-gaming-hero-25k-rvb-poids-ajustable-boutons-programmables-via-30eur-cagnottes-3494904?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-gaming-filaire-logitech-g-g502-hero-capteur-gaming-hero-25k-rvb-poids-ajustable-boutons-programmables-via-30eur-cagnottes-3494904",
-   "posted_at": "2026-12-29T09:59:29+00:00"
-  },
-  {
-   "title": "[Adhérents Fnac] PC Portable 2-en-1 14\" HP OmniBook X Flip 14-FM0007NFX - Intel Core Ultra 7, Arc 140V, RAM 16 Go, SSD 512 Go, OLED Tactile",
-   "price_raw": "999€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/adherents-fnac-pc-portable-2-en-1-14-oled-tactile-hp-omnibook-x-flip-14-fm0007nfx-intel-core-ultra-7-arc-140v-16-go-ram-512-go-ssd-3494902?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=adherents-fnac-pc-portable-2-en-1-14-oled-tactile-hp-omnibook-x-flip-14-fm0007nfx-intel-core-ultra-7-arc-140v-16-go-ram-512-go-ssd-3494902",
-   "posted_at": "2026-12-29T09:57:46+00:00"
-  },
-  {
-   "title": "Boîtier MSI MPG Velox 300R Airflow PZ - Blanc",
-   "price_raw": "87,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/boitier-msi-mpg-velox-300r-airflow-pz-blanc-a-8799-eur-livre-3494781?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=boitier-msi-mpg-velox-300r-airflow-pz-blanc-a-8799-eur-livre-3494781",
-   "posted_at": "2026-12-29T07:02:55+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1303,
+  "listings_seen": 1302,
   "models_with_reference": 55
  }
 }
