@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T07:08:00Z",
+ "generated_at": "2027-01-01T07:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 327,
-   "last_ok": "2027-01-01T07:08:00.670561+00:00"
+   "items": 326,
+   "last_ok": "2027-01-01T07:38:00.665891+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 362,
-   "last_ok": "2027-01-01T07:08:00.670561+00:00"
+   "items": 358,
+   "last_ok": "2027-01-01T07:38:00.665891+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2027-01-01T07:08:00.670561+00:00"
+   "items": 51,
+   "last_ok": "2027-01-01T07:38:00.665891+00:00"
   }
  },
  "watchlist": [
@@ -58,6 +58,40 @@
    "posted_at": "2026-12-29T07:43:57+00:00"
   },
   {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 39.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 39.99,
+   "median_eur": 99.27,
+   "discount_pct": 59.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
+   "title": "Fanxiang Disque Dur SSD Interne M.2 2280 NVMe PCIe 4.0 1To 2To 4To PS5 PC 7300Mo",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 99.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 99.99,
+   "median_eur": 171.03,
+   "discount_pct": 41.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/297290109613?_skw=ssd&hash=item4537df12ad:g:bacAAOSwV8Jmj2r6",
+   "posted_at": "2025-05-09T06:24:05+00:00"
+  },
+  {
    "title": "[NEW] Motherboard Jginyue B650M Gaming Plus",
    "model": "MB:B650",
    "category": "MB",
@@ -69,7 +103,7 @@
    "discount_pct": 36.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 244 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -120,7 +154,7 @@
    "discount_pct": 34.1,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 143 avis)",
+   "merchant": "eBay · letresup (100,0 %, 141 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-12-12T13:37:37+00:00"
@@ -143,6 +177,23 @@
    "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
+   "title": "Fanxiang interne SSD SATA III 2,5\" 6Gb/s Disque dur 1To 2To 4To HARD DISK Lot",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 69.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 69.99,
+   "median_eur": 99.27,
+   "discount_pct": 29.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fanxiang-brand-store (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/296141122976?_skw=ssd&hash=item44f362eda0:g:7x8AAOSwsIVljNHM",
+   "posted_at": "2024-01-03T08:24:17+00:00"
+  },
+  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -154,9 +205,9 @@
    "discount_pct": 26.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 143 avis)",
+   "merchant": "eBay · letresup (100,0 %, 141 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJkfUA2Ark1PdTM3fUtu02bSg6JBGjY1zUCHCadtQveADs8st1B5RRvj1HvabZxzz2lOms5Ok4yfCXNV%2Bce9bCDRxjUxjEeEeBRs8h823vTgmgmhFyR1NIUOsOJmmEDp0o1%2F3KEggq4Ne0VEeA7GRz40NC%2FMBDeHAmX2rzueUObUKX8H3zFkkNABi3TJqH1XQOU33QdSWBAyQGgozmQosz7%2Frvuco1azeDwl3vott5bVrpVmsx7GwYzMFIbSWyMw1AxJj1oshhbwU2W73g1Mu%2FJ",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJkfUA2Ark1PdTM3fUtu02bSg6JBGjY1zUCHCadtQveADs8st1B5RRvj1HvabZxzz2lOms5Ok4yfCXNV%2Bce9bCDRxjUxjEeEeBRs8h823vTgmgmhFyR1NIUOsOJmmEDp0okvIC1n1PUa8vSn1d8lVaW2VDJiiTc3ibiSrJeSWDOHnPV8prws4ConUNdH8iz%2Bqey6hrNI%2BijQ54%2BQx0AXdlAoWskFadMF1U45fZ7LiZx2axNMLKGFKIXvElp%2Fd2vnvDw%2FdXs51CCir1ieQmr3Oei",
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
@@ -290,7 +341,7 @@
    "discount_pct": 93.8,
    "target_hit": true,
    "suspect": true,
-   "merchant": "eBay · tchillk (100,0 %, 451 avis)",
+   "merchant": "eBay · tchillk (100,0 %, 449 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168932524513?_skw=RTX+4070+Super&hash=item275529c1e1:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-17T05:38:47+00:00"
@@ -313,23 +364,6 @@
    "posted_at": "2026-06-03T17:31:59+00:00"
   },
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 25.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 25.99,
-   "median_eur": 99.27,
-   "discount_pct": 73.8,
-   "target_hit": false,
-   "suspect": true,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
    "title": "Mémoire RAM Lenovo 8 Go DDR4 3200 MHz SO-DIMM – Neuve",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -343,7 +377,7 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlfL6uDBku55pW6jI7YlS34Ah9bVWPZ0G5GoEPF9Ia%2FCvvFg6OH%2Bxb%2F79nY6tTohi8hhC9p5zwDh7AMICSuF1C2k5whenP1e9zr8VGuwgVCJ9%2BJ3UWl2yDUtdPbmLhMx8Ad9ZQpYcOYqt5Vwr1k2UBTF",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnle1Ms%2BdV263QPKTPNDU8KMuSqYJjqobKEiJcvl0DZstSzF9hB7hWsFuG2mqf%2BLzrA2dGQ5UsyCINb7toVVhS8naQJKi1eAVy1AG9myPLQ0bqkk30COfOF7rq8YMkpzUUGYzTgYW%2FJ1gVrSGEG0QlTsL",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
@@ -368,6 +402,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/801099313494?_skw=ssd&hash=itemba853d7156:g:t0sAAeSw~-drMBtN",
    "posted_at": "2027-01-01T06:00:01+00:00"
+  },
+  {
+   "title": "Boîtier PC Fractal Design North Blanc Chalk Verre Trempé En Chêne Assente",
+   "price_raw": "109.90 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/307319239902?_skw=boitier+pc&hash=item478da774de:g:F9QAAeSwzOlq7L1V",
+   "posted_at": "2026-12-05T02:50:43+00:00"
   },
   {
    "title": "Lot de 3 Ventilateurs de Boitier PC Arctic P12 Pro Reverse A-RGB - 120mm, Noir (Vendeur Tiers)",
@@ -657,13 +698,6 @@
    "posted_at": "2026-12-30T13:30:25+00:00"
   },
   {
-   "title": "Processeur CPU Intel Core 2 Duo E7500 2.93Ghz 3Mo 1066Mhz Socket LGA775 SLB9Z",
-   "price_raw": "11.95 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/303979309556?_skw=processeur&hash=item46c69429f4:g:eNoAAeSwVFtrN0te",
-   "posted_at": "2021-04-30T00:33:43+00:00"
-  },
-  {
    "title": "GPU Carte Graphique RX470 4g Sapphire Mining Edition AMD Mining ONLY - NO GAMING",
    "price_raw": "29.90 EUR",
    "source": "ebay",
@@ -701,6 +735,6 @@
  ],
  "stats": {
   "listings_seen": 1327,
-  "models_with_reference": 56
+  "models_with_reference": 54
  }
 }
