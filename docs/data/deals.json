@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T15:08:00Z",
+ "generated_at": "2027-01-01T15:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 332,
-   "last_ok": "2027-01-01T15:08:00.619493+00:00"
+   "last_ok": "2027-01-01T15:38:00.676007+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 347,
-   "last_ok": "2027-01-01T15:08:00.619493+00:00"
+   "items": 345,
+   "last_ok": "2027-01-01T15:38:00.676007+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 9,
-   "last_ok": "2027-01-01T15:08:00.619493+00:00"
+   "items": 29,
+   "last_ok": "2027-01-01T15:38:00.676007+00:00"
   }
  },
  "watchlist": [
@@ -40,23 +40,6 @@
   }
  ],
  "opportunities": [
-  {
-   "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 83.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 83.99,
-   "median_eur": 171.03,
-   "discount_pct": 50.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fanxiang-brand-store (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/296141132047?_skw=ssd&hash=item44f363110f:g:YBYAAOSwexplfWoG",
-   "posted_at": "2024-01-03T08:31:08+00:00"
-  },
   {
    "title": "RAM 16GB DDR5 5600 Mhz CL46",
    "model": "RAM:DDR5-16Go-5600",
@@ -194,6 +177,23 @@
    "posted_at": "2026-12-31T04:19:25+00:00"
   },
   {
+   "title": "Acer FA100 SSD NVMe PCIe 3.0 M.2 2280 1 To, disque interne Gen3x4 pour PC",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 113.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 113.99,
+   "median_eur": 175.99,
+   "discount_pct": 35.2,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · stphcoh_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/900200051501?_skw=ssd&hash=itemd1981ab32d:g:aVgAAeSwTH1rMD3g&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJfQfWRXxdxbKkB0TG98%2Fhx%2F9VWrmvQ0ElDEdUHmMXW1UfIAMO%2BnHqirlNdSw6W5HKz3C%2FAwnnlaCFSbBDPuYhP9kxqSPwv%2BS%2Fn9xk%2Fiam%2ByHixpygjl0CQrfcBPBYqZHZHjKg4e9EDdVDm1otvPWIOADBpdw2jspa94eKyQDVSfMOjVsOplTx6Ul2GrgKQbwRUWVOwVRYzYv82g%2B1m3T5sMcXrGqIwEMo2qTXbgG3lY%2Bf6xaXcR1sFmv%2FCxTDbISbDEAMjGhjSef4NiG%2BkdwP6",
+   "posted_at": "2026-12-26T22:23:04+00:00"
+  },
+  {
    "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
    "model": "MB:B450",
    "category": "MB",
@@ -224,7 +224,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJkfUA2Ark1PdTM3fUtu02bSg6JBGjY1zUCHCadtQveADs8st1B5RRvj1HvabZxzz2lOms5Ok4yfCXNV%2Bce9bCDRxjUxjEeEeBRs8h823vTgmgmhFyR1NIUOsOJmmEDp0oHx9pBxri%2F7h3nsmRYl8zSLLpNetbYpdyTXumxDrcodhUVR865hRPiKtNIGbV2HkQftD37uljRxuoIvSrUwoP4BbJ%2F7c6JmEFU2Ea5S7uxUtvlC4OHYasc4u%2BS35R9OGU2DxjVNhUQieVeL6Z5J2Yx",
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
@@ -275,7 +275,7 @@
    "suspect": false,
    "merchant": "eBay · fanxiang-brand-store (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/298360655779?_skw=ssd&hash=item4577ae4fa3:g:y7IAAeSwaZBqF7bg&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLlONghbQQRq1T3OkTQrwukv2MPm1hbiqDZOHEIRoyiD0OWLu8r3%2BsEQCDZqV8QmW6bq6AIei54ec1yVkJ44FkZGPcpUpde5wdods5IgycMXUVVZt4gkJIJTCH5UdezWRX7La%2B4YS9k5TFVJHSyXW7hZ--yAYwo1thOl0awCSHHzrJuGE6KogFS1qMzrAy%2FJr8%2Bnas0JLAoeqkXim1%2BSXV886Fm%2B1FSkfqzqCmHfgFEjTkUvfGK4FluzaXBH%2FI2qrh8IRClss8r5k9Vyd2CncYz",
+   "url": "https://www.ebay.fr/itm/298360655779?_skw=ssd&hash=item4577ae4fa3:g:y7IAAeSwaZBqF7bg&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiLlONghbQQRq1T3OkTQrwukv2MPm1hbiqDZOHEIRoyiD0OWLu8r3%2BsEQCDZqV8QmW6bq6AIei54ec1yVkJ44FkZGPcpUpde5wdods5IgycMXUVVZt4gkJIJTCH5UdezWRX6m7y%2BO9HIIAfd%2Fog5yovyXV68ldD5OHrlNK1ijMA9krCkQqx6z%2BQoOtbWRYjwaZ2CDAyHcRedEZ%2FrDRxVA9ofsQu%2BT9B%2FvX79Zvv8Rzg9WtxN2y0E3rkC%2BzEwUq7%2BR5noxB%2F9ol8LOqYxKZNTTqdx",
    "posted_at": "2026-05-28T03:38:40+00:00"
   },
   {
@@ -360,7 +360,7 @@
    "suspect": true,
    "merchant": "eBay · fik-8981 (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIn68ThAybGsJmOWV1s%2FRdZz%2B2kH1wqnulL9EQV1Ha5QelTsNy4wAZrMCOf2fKb4C34%2B6enfwzT9PbzxCzYc3cRmrBpZsqJOAptIbqztLhT88FYXtSCerMWskvzcnYrNjhjG%2FfBKSVNgq4OIHNAMZctqWsAge4vBmkUlWXgCruW9XRas1S0LXO5mZ32La%2Byw8M2thvfSv3QDQksLAtdZi99qXfkMCBpYmO%2F7Vi49QS2XfSo80blz%2Bb8Spxyc%2Ff0Goc0g5LFWSrvq3hlw0iLRHcw",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIn68ThAybGsJmOWV1s%2FRdZz%2B2kH1wqnulL9EQV1Ha5QelTsNy4wAZrMCOf2fKb4C34%2B6enfwzT9PbzxCzYc3cRmrBpZsqJOAptIbqztLhT88FYXtSCerMWskvzcnYrNjjZJGP2ouQVUu204aZuSVm3%2BXOhs5KtgSmornF4ZNnfXd37iRd1uWmQWMc8fnHcLEnUd2uRsD6dU6RN0G7xB%2Bkzb6NQd%2Bfehi77THTM3nXcMs4rl29YS8IqijbFtnXD91zOZuiW5uzfyzO0RhRFsDs6",
    "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
@@ -377,11 +377,39 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnldWVs6682svB8wB2pzu1jLwyl1nQdSNtFkSZ%2FSQHr9k8T7tW%2Bjm%2Bh49FpR5I0NOhcHgV%2F2OuXirr%2BaANSxtkK4IGO%2BIMM6kBWIXMNWT%2BIGnhGId4RXvgPagRr9YSQN9IbkWwAuMeUxp%2BG37EVjpcpnb",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlfG19UFnj87K%2Bc6Wxnd6pT%2FAUW36XjZBB5ZQOX5pAnH4T6uVA1FMjWzmchrmT8Du9bO3Per8ze4JqYBVwTbWhqWy%2FPWcJdhJIsc%2F3dB6Lu7I%2B8wpc6iRMlyM6MJmWedEzBR9WGaqh1frmxRI2gAbzcQ",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "lot de 5 Cartes Graphique toutes marques ( voir photo ) de 1 Giga fonctionnelles",
+   "price_raw": "100.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168962470019?_skw=carte+graphique&hash=item2756f2b083:g:1C8AAeSwTLxrN8Lw",
+   "posted_at": "2027-01-01T15:15:41+00:00"
+  },
+  {
+   "title": "Carte Graphique msi GT 640 de 2 Giga / n640 2gd3/v1 GDDR3",
+   "price_raw": "55.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168962475581?_skw=carte+graphique&hash=item2756f2c63d:g:pcgAAeSwkStrN8OW",
+   "posted_at": "2027-01-01T15:20:25+00:00"
+  },
+  {
+   "title": "lot de 2 barrettes mémoires SK hynix 4 Go DDR4 SO-DIMM PC4-3200AA",
+   "price_raw": "34.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198906290185?_skw=ddr4&hash=item2e4fbd2009:g:GsYAAeSwM0lrN8Vz",
+   "posted_at": "2027-01-01T15:29:39+00:00"
+  },
+  {
+   "title": "SK hynix lot de 2 barrettes 8 Go DDR4 DIMM PC4-2400T 1Rx8",
+   "price_raw": "51.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/198906260789?_skw=ddr4&hash=item2e4fbcad35:g:4FsAAeSw4GlrN8Jv",
+   "posted_at": "2027-01-01T15:18:25+00:00"
+  },
   {
    "title": "Carte Graphique MSI Geforce GT 1030 AERO ITX 2 Giga OC GDDR5 Nvidia",
    "price_raw": "55.00 EUR",
@@ -703,38 +731,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/boitier-pc-thermaltake-view-380-xl-tg-argb-jaune-3496237?utm_source=rss&utm_medium=rss&utm_campaign=group-boitiers-pc&utm_content=boitier-pc-thermaltake-view-380-xl-tg-argb-jaune-3496237",
    "posted_at": "2026-12-31T08:29:48+00:00"
-  },
-  {
-   "title": "Refroidissement PC Watercooling 360mm PCCooler DS360Pro Digital - avec Moniteur Numérique, TDP 315W (Vendeur Tiers)",
-   "price_raw": "52,79€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/watercooling-360mm-pccooler-ds360pro-digital-refroidissement-avec-moniteur-numeriquetdp-315w-3496214?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=watercooling-360mm-pccooler-ds360pro-digital-refroidissement-avec-moniteur-numeriquetdp-315w-3496214",
-   "posted_at": "2026-12-31T07:42:01+00:00"
-  },
-  {
-   "title": "Étui Clavier Pro Belkin Pour Ipad 10e Génération avec Support Magnétique - Rétroéclairé, Touches multipoints, Clavier sans fil AZERTY",
-   "price_raw": "49,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/etui-clavier-pro-belkin-pour-ipad-10e-generation-avec-support-magnetique-retroeclaire-touches-multipoints-clavier-sans-fil-azerty-3496207?utm_source=rss&utm_medium=rss&utm_campaign=group-claviers&utm_content=etui-clavier-pro-belkin-pour-ipad-10e-generation-avec-support-magnetique-retroeclaire-touches-multipoints-clavier-sans-fil-azerty-3496207",
-   "posted_at": "2026-12-31T07:29:15+00:00"
-  },
-  {
-   "title": "Bobine d'1 Kg de Filament FDM PLA+ Bio CaiLab - Bleu Glace, pour Imprimante 3D",
-   "price_raw": "6,99€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/filament-fdm-pla-bio-cailab-bleu-glace-3496168?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=filament-fdm-pla-bio-cailab-bleu-glace-3496168",
-   "posted_at": "2026-12-31T05:44:48+00:00"
-  },
-  {
-   "title": "Disque Dur Interne 1 To Ediloca ES106 - SATA III 2,5\" (Vendeur Tiers)",
-   "price_raw": "99,27€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ediloca-es106-ssd-1to-disque-dur-interne-sata-iii-25-3496188?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ediloca-es106-ssd-1to-disque-dur-interne-sata-iii-25-3496188",
-   "posted_at": "2026-12-31T06:45:02+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1360,
+  "listings_seen": 1364,
   "models_with_reference": 51
  }
 }
