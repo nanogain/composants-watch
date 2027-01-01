@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T08:08:00Z",
+ "generated_at": "2027-01-01T08:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 326,
-   "last_ok": "2027-01-01T08:08:00.619205+00:00"
+   "items": 328,
+   "last_ok": "2027-01-01T08:38:00.679605+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 363,
-   "last_ok": "2027-01-01T08:08:00.619205+00:00"
+   "items": 361,
+   "last_ok": "2027-01-01T08:38:00.679605+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2027-01-01T08:08:00.619205+00:00"
+   "items": 29,
+   "last_ok": "2027-01-01T08:38:00.679605+00:00"
   }
  },
  "watchlist": [
@@ -126,23 +126,6 @@
    "posted_at": "2026-12-31T04:19:25+00:00"
   },
   {
-   "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
-   "model": "MB:B450",
-   "category": "MB",
-   "condition": "used",
-   "price_eur": 53.24,
-   "shipping_eur": 0.0,
-   "effective_eur": 53.24,
-   "median_eur": 81.43,
-   "discount_pct": 34.6,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · alpha38 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840240132135?_skw=carte+m%C3%A8re&hash=itemc3a236f027:g:WF0AAeSwxIZrF-au",
-   "posted_at": "2026-12-21T22:41:22+00:00"
-  },
-  {
    "title": "1 barrette de 8go de ddr Kingston ref: KSM24RS8/8HAI PC4-19200 (DDR4-2400) DIMM ",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -177,6 +160,23 @@
    "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
+   "title": "Barrette RAM 32 Go DDR4 2666 MHz – Samsung / SK Hynix – SO-DIMM",
+   "model": "RAM:DDR4-32Go-2666",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 161.9,
+   "shipping_eur": 0.0,
+   "effective_eur": 161.9,
+   "median_eur": 232.43,
+   "discount_pct": 30.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · infotech-93 (99,5 %, 393 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB",
+   "posted_at": "2026-12-05T02:22:37+00:00"
+  },
+  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -190,7 +190,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJkfUA2Ark1PdTM3fUtu02bSg6JBGjY1zUCHCadtQveADs8st1B5RRvj1HvabZxzz2lOms5Ok4yfCXNV%2Bce9bCDRxjUxjEeEeBRs8h823vTgmgmhFyR1NIUOsOJmmEDp0of74YmS7KTY5%2F%2BRdEF9atf6IMzk%2FFM0h6I4SMYJAhZr2qLm56QhTDhUWcOJYAZrthAehdw38RWMef8haKFDHQHVpprgTwwqv2VRvXUJ%2FcmuCczUEXJ%2B2vHUkLleCrzn5L9jUFLxEuoKFDLpnkWyLf%2B",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJkfUA2Ark1PdTM3fUtu02bSg6JBGjY1zUCHCadtQveADs8st1B5RRvj1HvabZxzz2lOms5Ok4yfCXNV%2Bce9bCDRxjUxjEeEeBRs8h823vTgmgmhFyR1NIUOsOJmmEDp0oHgsBbF6%2FdbM8crlqZeAhzNFJMj0DSv3%2FxQoy5y59Dpc0QlterJMX7XXRO57g8n%2B1hMAAZoF1vTit1ka%2F192ZHaAYZd6IbCusf%2BDAPUlmTufz6aHTUts3mvYdcVM9qr943Os1DnbQsnFFy0aKwA1Lm",
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
@@ -228,6 +228,23 @@
    "posted_at": "2026-10-22T13:48:07+00:00"
   },
   {
+   "title": "SSD Huawei eKitStor Xtreme 200E 1 To NVMe PCIe Gen4 – Peu Servi",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "used",
+   "price_eur": 93.26,
+   "shipping_eur": 0.0,
+   "effective_eur": 93.26,
+   "median_eur": 118.66,
+   "discount_pct": 21.4,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fugilada (100,0 %, 63 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/407468651616?_skw=ssd&hash=item5edf063460:g:oRcAAeSwiwZrNo5z",
+   "posted_at": "2026-12-31T17:20:49+00:00"
+  },
+  {
    "title": "DDR5 Sodimm Ramaxel (puces Micron) 32Go (Gb) 5600Mhz CL46 (Fabriquée 12/26)",
    "model": "RAM:DDR5-32Go-5600",
    "category": "RAM",
@@ -239,7 +256,7 @@
    "discount_pct": 20.7,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · apoas79 (100,0 %, 101 avis)",
+   "merchant": "eBay · apoas79 (100,0 %, 107 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168943011217?_skw=ddr5&hash=item2755c9c591:g:0TkAAeSw63drKrW6",
    "posted_at": "2026-12-22T17:38:32+00:00"
@@ -330,6 +347,23 @@
    "posted_at": "2026-06-03T17:31:59+00:00"
   },
   {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 25.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 25.99,
+   "median_eur": 99.27,
+   "discount_pct": 73.8,
+   "target_hit": false,
+   "suspect": true,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
    "title": "Mémoire RAM Lenovo 8 Go DDR4 3200 MHz SO-DIMM – Neuve",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -343,11 +377,25 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlcMFCgyIjmgjBn9m1HfiuXlYLD8v0X49PEwV6Lar5FTLZi94V%2B5nWuRUuuGV5l2HuyHy1mvusswg5CIq0Vlar8Kv5awwS4eZrNHsVxdgUCAQME%2BLdIMcUUa3OmfM%2BZNQjssRpe2kEHOVq%2BeQ5ANeuCs",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnldqrMUPmSrYVPz9phUSU48z2Y6LCLsOWoPW8fuVLiAiFItsYebetrSswaYeTpsxZ5TkFIa17vxGTcsCsGUgNlGxmrBjn1%2FS6N%2BRDfZNgzHA3B%2FdwD%2B6PN2MzInGvyYM9ItpXjI%2F%2BeVVZAWkAPTicKum",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "Tablette POCO Pad X1 version globale - 8 Go de RAM, 512 Go de stockage",
+   "price_raw": "243,69€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/poco-pad-x1-version-globale-8-go-de-ram-512-go-de-stockage-3496860?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=poco-pad-x1-version-globale-8-go-de-ram-512-go-de-stockage-3496860",
+   "posted_at": "2027-01-01T08:34:41+00:00"
+  },
+  {
+   "title": "Tablette 9,7\" Honor Pad X7b - RAM 4 Go, 128 Go, Gris, Version UE",
+   "price_raw": "145,38€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/honor-pad-x7b-tablette-version-ue-4gb128gb-3496848?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=honor-pad-x7b-tablette-version-ue-4gb128gb-3496848",
+   "posted_at": "2027-01-01T08:09:34+00:00"
+  },
   {
    "title": "Mini PC Barebone GMKtec K12 AMD Ryzen7 H 255 Oculink NO RAM DDR5 NO ROM NO OS WIFI6E",
    "price_raw": "263,39€",
@@ -382,13 +430,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/lot-de-3-ventilateurs-de-boitier-pc-arctic-p12-pro-reverse-a-rgb-120-mm-vendeur-tiers-3496787?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=lot-de-3-ventilateurs-de-boitier-pc-arctic-p12-pro-reverse-a-rgb-120-mm-vendeur-tiers-3496787",
    "posted_at": "2027-01-01T02:31:28+00:00"
-  },
-  {
-   "title": "Anna's Quest gratuit sur GOG - PC/Mac/Linux, sans DRM (Dématérialisé)",
-   "price_raw": "",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/dematerialise-annas-quest-gratuit-sur-gog-pcmaclinux-sans-drm-3496773?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=dematerialise-annas-quest-gratuit-sur-gog-pcmaclinux-sans-drm-3496773",
-   "posted_at": "2027-01-01T01:15:30+00:00"
   },
   {
    "title": "Dell SNPWTHG4C/16G 16GB DDR4-3200 Laptop RAM SO-DIMM – Brand New Sealed OEM",
@@ -447,13 +488,6 @@
    "posted_at": "2026-12-31T18:21:05+00:00"
   },
   {
-   "title": "Carte graphique NVIDIA Quadro p2200 5G GDDR5 high Profile",
-   "price_raw": "62.06 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307362825895?_skw=carte+graphique&hash=item47904086a7:g:mNwAAeSwFPprNp4j",
-   "posted_at": "2026-12-31T18:28:36+00:00"
-  },
-  {
    "title": "Souris Logitech G Pro X Superlight 2 SE - Blanc",
    "price_raw": "79,99€",
    "source": "dealabs",
@@ -480,6 +514,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/138043058209?_skw=processeur&hash=item202401e821:g:pAMAAeSwCRJrNmlz",
    "posted_at": "2026-12-31T14:42:51+00:00"
+  },
+  {
+   "title": "Carte Mère Logic Board 2.9 GHz i5 820-3482 Apple iMac 21.5\" A1418 2013 Original",
+   "price_raw": "59.88 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/188190737253?_skw=carte+m%C3%A8re&hash=item2bd10ac365:g:B80AAeSwxwNq2KGC",
+   "posted_at": "2026-03-21T09:45:47+00:00"
   },
   {
    "title": "Processeur Intel Xeon Silver 4215 SRFBA - 2.50GHz - 8 Coeurs - LGA3647",
@@ -690,17 +731,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-15-microsoft-surface-laptop-7-copilot-pc-ecran-tactile-120hz-snapdragon-x-elite-16-go-ram-ssd-256-go-platine-3495656?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-15-microsoft-surface-laptop-7-copilot-pc-ecran-tactile-120hz-snapdragon-x-elite-16-go-ram-ssd-256-go-platine-3495656",
    "posted_at": "2026-12-30T10:50:00+00:00"
-  },
-  {
-   "title": "PC portable 16\" Samsung Galaxy Book4 Edge, Amoled tactile, Qualcomm Snapdragon X Elite - 16 Go / 512 GO",
-   "price_raw": "1 073,20€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/samsung-galaxy-book4-edge-16-amoled-tactile-qualcomm-snapdragon-x-elite-16-go-512-go-3495644?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=samsung-galaxy-book4-edge-16-amoled-tactile-qualcomm-snapdragon-x-elite-16-go-512-go-3495644",
-   "posted_at": "2026-12-30T10:37:11+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1328,
-  "models_with_reference": 55
+  "listings_seen": 1327,
+  "models_with_reference": 56
  }
 }
