@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T08:38:00Z",
+ "generated_at": "2027-01-01T09:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 328,
-   "last_ok": "2027-01-01T08:38:00.679605+00:00"
+   "last_ok": "2027-01-01T09:08:00.670104+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 361,
-   "last_ok": "2027-01-01T08:38:00.679605+00:00"
+   "items": 360,
+   "last_ok": "2027-01-01T09:08:00.670104+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 29,
-   "last_ok": "2027-01-01T08:38:00.679605+00:00"
+   "items": 80,
+   "last_ok": "2027-01-01T09:08:00.670104+00:00"
   }
  },
  "watchlist": [
@@ -58,6 +58,23 @@
    "posted_at": "2026-12-29T07:43:57+00:00"
   },
   {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 39.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 39.99,
+   "median_eur": 99.27,
+   "discount_pct": 59.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
    "title": "RAM 16GB DDR5 5600 Mhz CL46",
    "model": "RAM:DDR5-16Go-5600",
    "category": "RAM",
@@ -86,7 +103,7 @@
    "discount_pct": 36.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 244 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -126,6 +143,23 @@
    "posted_at": "2026-12-31T04:19:25+00:00"
   },
   {
+   "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
+   "model": "MB:B450",
+   "category": "MB",
+   "condition": "used",
+   "price_eur": 53.24,
+   "shipping_eur": 0.0,
+   "effective_eur": 53.24,
+   "median_eur": 81.43,
+   "discount_pct": 34.6,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · alpha38 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840240132135?_skw=carte+m%C3%A8re&hash=itemc3a236f027:g:WF0AAeSwxIZrF-au",
+   "posted_at": "2026-12-21T22:41:22+00:00"
+  },
+  {
    "title": "1 barrette de 8go de ddr Kingston ref: KSM24RS8/8HAI PC4-19200 (DDR4-2400) DIMM ",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -137,7 +171,7 @@
    "discount_pct": 34.1,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 143 avis)",
+   "merchant": "eBay · letresup (100,0 %, 141 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-12-12T13:37:37+00:00"
@@ -160,23 +194,6 @@
    "posted_at": "2026-09-12T22:24:41+00:00"
   },
   {
-   "title": "Barrette RAM 32 Go DDR4 2666 MHz – Samsung / SK Hynix – SO-DIMM",
-   "model": "RAM:DDR4-32Go-2666",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 161.9,
-   "shipping_eur": 0.0,
-   "effective_eur": 161.9,
-   "median_eur": 232.43,
-   "discount_pct": 30.3,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · infotech-93 (99,5 %, 393 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/287780540277?_skw=ddr4&hash=item43010e8f75:g:nkcAAeSwVltrE3TB",
-   "posted_at": "2026-12-05T02:22:37+00:00"
-  },
-  {
    "title": "Kingston KSM24RS8/8HAI/8 8 Go PC4-19200 (DDR4-2400) DIMM Mémoire RAM memoire ECC",
    "model": "RAM:DDR4-8Go-2400",
    "category": "RAM",
@@ -188,9 +205,9 @@
    "discount_pct": 26.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 143 avis)",
+   "merchant": "eBay · letresup (100,0 %, 141 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJkfUA2Ark1PdTM3fUtu02bSg6JBGjY1zUCHCadtQveADs8st1B5RRvj1HvabZxzz2lOms5Ok4yfCXNV%2Bce9bCDRxjUxjEeEeBRs8h823vTgmgmhFyR1NIUOsOJmmEDp0oHgsBbF6%2FdbM8crlqZeAhzNFJMj0DSv3%2FxQoy5y59Dpc0QlterJMX7XXRO57g8n%2B1hMAAZoF1vTit1ka%2F192ZHaAYZd6IbCusf%2BDAPUlmTufz6aHTUts3mvYdcVM9qr943Os1DnbQsnFFy0aKwA1Lm",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJkfUA2Ark1PdTM3fUtu02bSg6JBGjY1zUCHCadtQveADs8st1B5RRvj1HvabZxzz2lOms5Ok4yfCXNV%2Bce9bCDRxjUxjEeEeBRs8h823vTgmgmhFyR1NIUOsOJmmEDp0ra0IsX8I7AxdNxwUms%2F0Fmu5PLcKOhW0ep7e%2BvqmetfyIvp05%2Bsq5kPRWvcvxPSieF6EsaNBaP%2FE5nLx4CNF1ZVihBtkQKdhF26Lr8XCxEiLSw9WM1HhC9DMDOsgqz5C7gPgFfA8fcgRUlD43d0wTA",
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
@@ -324,7 +341,7 @@
    "discount_pct": 93.8,
    "target_hit": true,
    "suspect": true,
-   "merchant": "eBay · tchillk (100,0 %, 451 avis)",
+   "merchant": "eBay · tchillk (100,0 %, 449 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168932524513?_skw=RTX+4070+Super&hash=item275529c1e1:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-17T05:38:47+00:00"
@@ -347,23 +364,6 @@
    "posted_at": "2026-06-03T17:31:59+00:00"
   },
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 25.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 25.99,
-   "median_eur": 99.27,
-   "discount_pct": 73.8,
-   "target_hit": false,
-   "suspect": true,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
    "title": "Mémoire RAM Lenovo 8 Go DDR4 3200 MHz SO-DIMM – Neuve",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -377,11 +377,39 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnldqrMUPmSrYVPz9phUSU48z2Y6LCLsOWoPW8fuVLiAiFItsYebetrSswaYeTpsxZ5TkFIa17vxGTcsCsGUgNlGxmrBjn1%2FS6N%2BRDfZNgzHA3B%2FdwD%2B6PN2MzInGvyYM9ItpXjI%2F%2BeVVZAWkAPTicKum",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlelxh7CFz9x%2FoNhHWJ%2FGaob5FG%2BjUTDemYDwp73qOxgF2ewJKoVu5lfKO3ZeKmTsDNYgP3nlBEsIznZyvlkazPWyHgdTxTuBxifK7U14wxEAdp4AFN1J8MF8fW6urpvkaeBZffjmQS5qIA8J9eEMsYC",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "Mini PC CHUWI LarkBox X, Intel i3-1220P, 8 Go de RAM, SSD 256 Go, WiFi 6, ordinateur de bureau",
+   "price_raw": "200,70€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/mini-pc-chuwi-larkbox-x-intel-i3-1220p-8-go-de-ram-ssd-256-go-wifi-6-ordinateur-de-bureau-3496884?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=mini-pc-chuwi-larkbox-x-intel-i3-1220p-8-go-de-ram-ssd-256-go-wifi-6-ordinateur-de-bureau-3496884",
+   "posted_at": "2027-01-01T09:04:25+00:00"
+  },
+  {
+   "title": "Processeur CPU Intel Core I3-4160 2X 3.60GHz Socket 1150 Dual-Core Ordinateur",
+   "price_raw": "7.51 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/237290881884?_skw=processeur&hash=item373fa3835c:g:fuAAAOSwYoxgONs0",
+   "posted_at": "2027-01-01T08:41:11+00:00"
+  },
+  {
+   "title": "Processeur Dual-Core Intel Pentium Gold G5420 2X 3.80GHz Socket 1151",
+   "price_raw": "19.11 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/237290881921?_skw=processeur&hash=item373fa38381:g:rA4AAOSwA7lnhRka",
+   "posted_at": "2027-01-01T08:41:12+00:00"
+  },
+  {
+   "title": "CARTE MERE MAINBOARD + CPU INTEL INTEL I3-2120 ACER H61H2-AD PACKARD BELL S3840",
+   "price_raw": "29.82 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/820550805488?_skw=carte+m%C3%A8re&hash=itembf0ca3a7f0:g:6G0AAeSw6dJrNNmr",
+   "posted_at": "2027-01-01T08:41:20+00:00"
+  },
   {
    "title": "Tablette POCO Pad X1 version globale - 8 Go de RAM, 512 Go de stockage",
    "price_raw": "243,69€",
@@ -418,13 +446,6 @@
    "posted_at": "2027-01-01T06:00:01+00:00"
   },
   {
-   "title": "Boîtier PC Fractal Design North Blanc Chalk Verre Trempé En Chêne Assente",
-   "price_raw": "109.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/307319239902?_skw=boitier+pc&hash=item478da774de:g:F9QAAeSwzOlq7L1V",
-   "posted_at": "2026-12-05T02:50:43+00:00"
-  },
-  {
    "title": "Lot de 3 Ventilateurs de Boitier PC Arctic P12 Pro Reverse A-RGB - 120mm, Noir (Vendeur Tiers)",
    "price_raw": "30,85€",
    "source": "dealabs",
@@ -453,18 +474,11 @@
    "posted_at": "2026-12-31T23:38:57+00:00"
   },
   {
-   "title": "PC Portable 14\" Ninkear S15 - AMD Ryzen 5 6600U, RAM 16 Go, SSD 512 Go, Écran FHD, IPS, QWERTY, Windows 11 (via Paypal)",
+   "title": "PC Portable 14\" Ninkear S14 - AMD Ryzen 5 6600U, RAM 16 Go, SSD 512 Go, Écran FHD, IPS, QWERTY, Windows 11 (Via Paiement Paypal)",
    "price_raw": "394,36€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-14-ninkear-s15-amd-ryzen-5-6600u-ram-16-go-ssd-512-go-ecran-fhd-ips-qwerty-windows-11-paiement-via-paypal-3496721?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-14-ninkear-s15-amd-ryzen-5-6600u-ram-16-go-ssd-512-go-ecran-fhd-ips-qwerty-windows-11-paiement-via-paypal-3496721",
    "posted_at": "2026-12-31T23:17:27+00:00"
-  },
-  {
-   "title": "Radiateur Ventirad Heatsink ASUS F555L X555L X555LD 13NB0651AM020",
-   "price_raw": "9.73 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/377781710271?_skw=ventirad&hash=item57f58b6dbf:g:crsAAeSwqeNrNsz5",
-   "posted_at": "2026-12-31T21:45:58+00:00"
   },
   {
    "title": "Reconditionné : Watercooling Corsair Nautilus 360 RS ARGB Liquid Cooling 360mm",
@@ -516,13 +530,6 @@
    "posted_at": "2026-12-31T14:42:51+00:00"
   },
   {
-   "title": "Carte Mère Logic Board 2.9 GHz i5 820-3482 Apple iMac 21.5\" A1418 2013 Original",
-   "price_raw": "59.88 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/188190737253?_skw=carte+m%C3%A8re&hash=item2bd10ac365:g:B80AAeSwxwNq2KGC",
-   "posted_at": "2026-03-21T09:45:47+00:00"
-  },
-  {
    "title": "Processeur Intel Xeon Silver 4215 SRFBA - 2.50GHz - 8 Coeurs - LGA3647",
    "price_raw": "29.95 EUR",
    "source": "ebay",
@@ -540,7 +547,7 @@
    "title": "MARS GAMING MCPU33 FRGB Ventirad CPU INTEL - AMD Ventilateur 110mm",
    "price_raw": "20.90 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840264655513?_skw=ventirad&hash=itemc3a3ad2299:g:8I8AAeSwbdZrNjOU",
+   "url": "https://www.ebay.fr/itm/840264655513?_skw=ventirad&hash=itemc3a3ad2299:g:ud4AAeSwSmFrN2vz",
    "posted_at": "2026-12-31T10:42:26+00:00"
   },
   {
@@ -698,13 +705,6 @@
    "posted_at": "2026-12-30T13:30:25+00:00"
   },
   {
-   "title": "Processeur CPU Intel Core 2 Duo E7500 2.93Ghz 3Mo 1066Mhz Socket LGA775 SLB9Z",
-   "price_raw": "11.95 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/303979309556?_skw=processeur&hash=item46c69429f4:g:eNoAAeSwVFtrN0te",
-   "posted_at": "2021-04-30T00:33:43+00:00"
-  },
-  {
    "title": "GPU Carte Graphique RX470 4g Sapphire Mining Edition AMD Mining ONLY - NO GAMING",
    "price_raw": "29.90 EUR",
    "source": "ebay",
@@ -734,7 +734,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1327,
-  "models_with_reference": 56
+  "listings_seen": 1332,
+  "models_with_reference": 54
  }
 }
