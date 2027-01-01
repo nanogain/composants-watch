@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T06:08:00Z",
+ "generated_at": "2027-01-01T06:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 328,
-   "last_ok": "2027-01-01T06:08:00.678079+00:00"
+   "items": 327,
+   "last_ok": "2027-01-01T06:38:00.673980+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 362,
-   "last_ok": "2027-01-01T06:08:00.678079+00:00"
+   "items": 357,
+   "last_ok": "2027-01-01T06:38:00.673980+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 3,
-   "last_ok": "2027-01-01T06:08:00.678079+00:00"
+   "items": 1,
+   "last_ok": "2027-01-01T06:38:00.673980+00:00"
   }
  },
  "watchlist": [
@@ -58,6 +58,23 @@
    "posted_at": "2026-12-29T07:43:57+00:00"
   },
   {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 39.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 39.99,
+   "median_eur": 99.27,
+   "discount_pct": 59.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
+  {
    "title": "[NEW] Motherboard Jginyue B650M Gaming Plus",
    "model": "MB:B650",
    "category": "MB",
@@ -69,7 +86,7 @@
    "discount_pct": 36.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · llam3622 (100,0 %, 244 avis)",
+   "merchant": "eBay · llam3622 (100,0 %, 225 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/960136607250?_skw=carte+m%C3%A8re&hash=itemdf8c99f612:g:9OMAAeSwCYhq5c-w",
    "posted_at": "2026-10-31T11:30:16+00:00"
@@ -156,7 +173,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJkfUA2Ark1PdTM3fUtu02bSg6JBGjY1zUCHCadtQveADs8st1B5RRvj1HvabZxzz2lOms5Ok4yfCXNV%2Bce9bCDRxjUxjEeEeBRs8h823vTgmgmhFyR1NIUOsOJmmEDp0rFX0dDHGDT2GFdmrIv%2FtGqVxH28iUesrHOoIakBrojIEozJUEkzY7%2BJgoJD9QRez0i3r7HeyE%2B%2BPsgMGNtyCgZYzXFfxDps5Pd56G5wasJEQh%2Fq7OmQmPAPGFzjlko%2Bm3mrX0Kp5pbVrCJVU0qzU9d",
+   "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJkfUA2Ark1PdTM3fUtu02bSg6JBGjY1zUCHCadtQveADs8st1B5RRvj1HvabZxzz2lOms5Ok4yfCXNV%2Bce9bCDRxjUxjEeEeBRs8h823vTgmgmhFyR1NIUOsOJmmEDp0raaxCDUiSWErKwFMGZ0tZpwXDFG3evvp3bf0nbaH3WhQ%2F4PA75l6QHV3txDs2mKPWjtMww27HUFDHioQpyV8BHOXp1BYGkrrhl5a8bta6Rsp1THNmlISzH2UpAO4yfhisp5zg4vrB1ZkQjE9FjaEGQ",
    "posted_at": "2026-10-03T18:54:25+00:00"
   },
   {
@@ -175,23 +192,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ecran-gaming-lenovo-legion-27-qhd-240-hz-a-18999-eur-chez-fnac-3495033?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=ecran-gaming-lenovo-legion-27-qhd-240-hz-a-18999-eur-chez-fnac-3495033",
    "posted_at": "2026-12-29T12:34:14+00:00"
-  },
-  {
-   "title": "G.SKILL Ripjaws S5 DDR5 6000 CL36 16 ou 32 Go RAM PC Neuve",
-   "model": "RAM:DDR5-32Go-6000",
-   "category": "RAM",
-   "condition": "new",
-   "price_eur": 369.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 369.99,
-   "median_eur": 486.0,
-   "discount_pct": 23.9,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · dr.click_34 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366733566271?_skw=ddr5&hash=item556306213f:g:jVcAAeSwG2Vqz25G",
-   "posted_at": "2026-10-14T12:03:59+00:00"
   },
   {
    "title": "16GB DDR4 2400MHz 2Rx8 PC4-19200 ECC Reg 0HNDJ7 SNPHNDJ7C/16G A8711887 370-ACNX",
@@ -307,7 +307,7 @@
    "discount_pct": 93.8,
    "target_hit": true,
    "suspect": true,
-   "merchant": "eBay · tchillk (100,0 %, 451 avis)",
+   "merchant": "eBay · tchillk (100,0 %, 449 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168932524513?_skw=RTX+4070+Super&hash=item275529c1e1:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-17T05:38:47+00:00"
@@ -330,23 +330,6 @@
    "posted_at": "2026-06-03T17:31:59+00:00"
   },
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 25.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 25.99,
-   "median_eur": 99.27,
-   "discount_pct": 73.8,
-   "target_hit": false,
-   "suspect": true,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
    "title": "Mémoire RAM Lenovo 8 Go DDR4 3200 MHz SO-DIMM – Neuve",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -360,7 +343,7 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnle6t8VABhfW3uW1hWxGBJ44pPCQofqSw3KY5CRBl6vi15WbO92tVU5fdDoxcwyOczP%2F63rBTc3MXdKZZotXeR%2FsaJkxspsinyppZ1kmQAJduTDKIxTr6rb60xvBQ74XvFcmEqCiKXoQhXlMj4NbeAxY",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlfeAinD5gMNapdL%2FqRQXoXcGTZnp1EOGYeWC9PAIrwlC6%2Blsvf0tjiou45o2pJeKxThcpXwVKaQY0QkkaVNsHULrRDJ0tYCsTF0HcmclI0I1zvyh7eBP8r2KHDxxFBBxY2rMBtJ0EBVQYHVV3lzA8bA",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
@@ -380,14 +363,14 @@
    "posted_at": "2027-01-01T06:00:01+00:00"
   },
   {
-   "title": "Lot de 3 Ventilateurs de Boitier PC Arctic P12 Pro Reverse A-RGB 120 mm (Vendeur Tiers)",
-   "price_raw": "31,49€",
+   "title": "Lot de 3 Ventilateurs de Boitier PC Arctic P12 Pro Reverse A-RGB - 120mm, Noir (Vendeur Tiers)",
+   "price_raw": "30,85€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/lot-de-3-ventilateurs-de-boitier-pc-arctic-p12-pro-reverse-a-rgb-120-mm-vendeur-tiers-3496787?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=lot-de-3-ventilateurs-de-boitier-pc-arctic-p12-pro-reverse-a-rgb-120-mm-vendeur-tiers-3496787",
    "posted_at": "2027-01-01T02:31:28+00:00"
   },
   {
-   "title": "[Dématérialisé] Anna's Quest gratuit sur GOG (PC/Mac/Linux, sans DRM)",
+   "title": "Anna's Quest gratuit sur GOG - PC/Mac/Linux, sans DRM (Dématérialisé)",
    "price_raw": "",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/dematerialise-annas-quest-gratuit-sur-gog-pcmaclinux-sans-drm-3496773?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=dematerialise-annas-quest-gratuit-sur-gog-pcmaclinux-sans-drm-3496773",
@@ -717,7 +700,7 @@
   }
  ],
  "stats": {
-  "listings_seen": 1326,
+  "listings_seen": 1327,
   "models_with_reference": 56
  }
 }
