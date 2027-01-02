@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-02T14:08:00Z",
+ "generated_at": "2027-01-02T14:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 332,
-   "last_ok": "2027-01-02T14:08:00.677684+00:00"
+   "last_ok": "2027-01-02T14:38:00.633149+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 357,
-   "last_ok": "2027-01-02T14:08:00.677684+00:00"
+   "last_ok": "2027-01-02T14:38:00.633149+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 3,
-   "last_ok": "2027-01-02T14:08:00.677684+00:00"
+   "items": 28,
+   "last_ok": "2027-01-02T14:38:00.633149+00:00"
   }
  },
  "watchlist": [
@@ -56,6 +56,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-de-jeu-soyo-amd-b550m-usb31-m2-nvme-sata3-ddr4-3497625?utm_source=rss&utm_medium=rss&utm_campaign=group-ram&utm_content=carte-mere-de-jeu-soyo-amd-b550m-usb31-m2-nvme-sata3-ddr4-3497625",
    "posted_at": "2027-01-02T09:40:18+00:00"
+  },
+  {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 39.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 39.99,
+   "median_eur": 92.97,
+   "discount_pct": 57.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
    "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
@@ -154,7 +171,7 @@
    "discount_pct": 39.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 141 avis)",
+   "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-12-12T13:37:37+00:00"
@@ -205,7 +222,7 @@
    "discount_pct": 32.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 141 avis)",
+   "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
@@ -262,6 +279,40 @@
    "posted_at": "2026-12-29T09:50:47+00:00"
   },
   {
+   "title": "Kit RAM 16Gb (2 x 8Gb) DDR4 3200MHZ SODIMM — SK Hynix (1Rx16 / PC4-3200AA)",
+   "model": "RAM:DDR4-16Go-3200",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 65.0,
+   "shipping_eur": 2.78,
+   "effective_eur": 67.78,
+   "median_eur": 97.3,
+   "discount_pct": 30.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · wrekse (100,0 %, 131 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840270810927?_skw=ddr4&hash=itemc3a40b0f2f:g:J8cAAeSwIuVrOQme",
+   "posted_at": "2027-01-02T14:30:57+00:00"
+  },
+  {
+   "title": "RAM 16Gb (1 x 16Gb) DDR4 3200MHZ SODIMM — SK Hynix (1Rx8 / PC4-3200AA) ! NEUF !",
+   "model": "RAM:DDR4-16Go-3200",
+   "category": "RAM",
+   "condition": "new",
+   "price_eur": 69.0,
+   "shipping_eur": 4.1,
+   "effective_eur": 73.1,
+   "median_eur": 100.5,
+   "discount_pct": 27.3,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · wrekse (100,0 %, 131 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840270790234?_skw=ddr4&hash=itemc3a40abe5a:g:S8YAAeSwjaxrOQhU",
+   "posted_at": "2027-01-02T14:27:44+00:00"
+  },
+  {
    "title": "SSD Interne Netac NVME M2 - 1 To, NV3000",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -277,6 +328,23 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/ssd-netac-nvme-m2-1to-3497480?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=ssd-netac-nvme-m2-1to-3497480",
    "posted_at": "2027-01-01T23:21:41+00:00"
+  },
+  {
+   "title": "Kit RAM 16Gb (2 x 8Gb) DDR4 2666MHZ SODIMM — Kingston (1Rx8 / PC4-2666AA)",
+   "model": "RAM:DDR4-16Go-2666",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 59.0,
+   "shipping_eur": 2.78,
+   "effective_eur": 61.78,
+   "median_eur": 80.73,
+   "discount_pct": 23.5,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · wrekse (100,0 %, 131 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/840270815986?_skw=ddr4&hash=itemc3a40b22f2:g:03IAAeSwK0ZrOQpc",
+   "posted_at": "2027-01-02T14:33:37+00:00"
   },
   {
    "title": "16GB DDR4 2400MHz 2Rx8 PC4-19200 ECC Reg 0HNDJ7 SNPHNDJ7C/16G A8711887 370-ACNX",
@@ -347,23 +415,6 @@
    "posted_at": "2026-12-17T05:38:47+00:00"
   },
   {
-   "title": "OWC 64 Go (2x32 Go) DIMM OWC2933D4MP32GB DDR4 2933 MHz barrette mémoire RAM",
-   "model": "RAM:DDR4-64Go-2933",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 455.5,
-   "shipping_eur": 2.9,
-   "effective_eur": 458.4,
-   "median_eur": 4090.66,
-   "discount_pct": 88.8,
-   "target_hit": false,
-   "suspect": true,
-   "merchant": "eBay · neoretroshop (100,0 %, 366 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168964236656?_skw=ddr4&hash=item27570da570:g:0rEAAeSwGlVrF92F",
-   "posted_at": "2027-01-02T11:04:50+00:00"
-  },
-  {
    "title": "Barrette mémoire PNY 8Go Performance DDR4-3200 CL22 (MN8GSD43200-TB)",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -381,23 +432,6 @@
    "posted_at": "2026-06-03T17:31:59+00:00"
   },
   {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 25.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 25.99,
-   "median_eur": 92.97,
-   "discount_pct": 72.0,
-   "target_hit": false,
-   "suspect": true,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
-  },
-  {
    "title": "Mémoire RAM Lenovo 8 Go DDR4 3200 MHz SO-DIMM – Neuve",
    "model": "RAM:DDR4-8Go-3200",
    "category": "RAM",
@@ -411,11 +445,25 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnldttNb72NYZODJWzhW7CyOcaIpevU%2FN6tYBdyDdHVmbg814TAQJdGD867qjY6eqcyR9vrw%2BC44emx0P%2BwRcQAtMC9FI%2Fgyyw8IA%2FsRmdYlBybSf3UZmAM%2FR%2FqN4kbja0UoazW5rYTk50kLvrKz%2B7Zsg",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlcFewqPb4V0fgnhXpzMpWVAWPsy%2F0hHkc3rLeBoTfhohuvGEOyqCQmr5piIuo19FgeFF9n5X8%2Bh5A0XC3nnj%2B55CBfhcy6AZM2h56KT8aUp6Jaur4g%2BoOJKI8hXZnMWSdIMfSZebebho5AC7gzgbreb",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
  "unclassified": [
+  {
+   "title": "SK hynix 16Go DDR4 SDRAM DIMM PC4-2133P 288 broches HMA42GR7MFR4N-TF",
+   "price_raw": "42.30 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/327538791042?_skw=ddr4&hash=item4c42d55282:g:DfsAAeSwsxhrOQgr",
+   "posted_at": "2027-01-02T14:30:44+00:00"
+  },
+  {
+   "title": "Trust Taro Clavier Filaire USB AZERTY Français Touches Plates Noir",
+   "price_raw": "22.99 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/287830920327?_skw=clavier&hash=item43040f4c87:g:iSMAAeSwQTprOQXK",
+   "posted_at": "2027-01-02T14:12:37+00:00"
+  },
   {
    "title": "Télécommande Air Mouse BLOW KS-5 Clavier QWERTY Rétroéclairé Smart TV PC",
    "price_raw": "24.99 EUR",
@@ -450,6 +498,13 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/880246173545?_skw=boitier+pc&hash=itemccf2c2af69:g:JxEAAeSwZ4trLjnD",
    "posted_at": "2026-12-29T18:02:53+00:00"
+  },
+  {
+   "title": "Samsung Portable SSD T7 2 To USB Type-C 1050MB/s Gris MU-PC2T0T/WW NEUF",
+   "price_raw": "259.66 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267888973288?_skw=ssd&hash=item3e5f6d55e8:g:qogAAeSwg8BrOOjX",
+   "posted_at": "2027-01-02T12:19:17+00:00"
   },
   {
    "title": "PC Portable 14\" Acer Aspire 14 AI, A14-A71M",
@@ -539,7 +594,7 @@
    "title": "lot de 5 Cartes Graphique toutes marques ( voir photo ) de 1 Giga fonctionnelles",
    "price_raw": "100.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962470019?_skw=carte+graphique&hash=item2756f2b083:g:1C8AAeSwTLxrN8Lw&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiI%2FmsqFjdb17gD4awRKOizPkjhkRM8j9VQO71KmFUjhfmAksVUR%2FNuaUGJADMFzDlf6j1qOPG95jJidB5FTLQF7CBjjp1zn7dwWdC8NAecF1kMiADzjSnZMYb1RyxHu0NZtHRCzWz0U7xpc%2B1k4z%2F6ScQKynfFfqK8LZvGnZc%2BWXSaWNfGe6MfmV0QX%2Bfk5boh3EDPKAHELUJ9CaPC5cH75WZiRisTM%2BMGpoU%2BzpKRyzPZmSq2uh3xxDyCfWkrpSjep3nsZYy4eEusZ2Sjsp8gAb0Y6eP%2F0A%2Fg1cvXRq1Z81A%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962470019?_skw=carte+graphique&hash=item2756f2b083:g:1C8AAeSwTLxrN8Lw&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiI%2FmsqFjdb17gD4awRKOizPkjhkRM8j9VQO71KmFUjhfmAksVUR%2FNuaUGJADMFzDlf6j1qOPG95jJidB5FTLQF7CBjjp1zn7dwWdC8NAecF1kMiADzjSnZMYb1RyxHu0NYljAvy7zPVWKGgAhS%2BFXyV4EB%2BAlb7Hcq7p%2BwhA0wIrFqQxrDu%2Fc%2BrCpgaPX1PkPcnWvBFaAs6lffLUu0f0A06Z%2FgW6Fle4UOBNwmefbibWRQIXOEVkRitUQINl%2B7YTEMqK2UaGD1vtnzA0t808T82uvWmoLg7EYG5dSgstm7Sdg%3D%3D",
    "posted_at": "2027-01-01T15:15:41+00:00"
   },
   {
@@ -553,21 +608,21 @@
    "title": "Carte Graphique msi twin frozr GTX 750 TI n750ti 2 Giga OC GDDR5 Nvidia",
    "price_raw": "50.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962429678?_skw=carte+graphique&hash=item2756f212ee:g:zCsAAeSw0mxrN7yY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIl9FzEM3xZKfaPC8TjizZKij1WkOhwDVggKmp91yAx%2BmzIdDWsWL0kwiSrCoknnTcirdh1Qn51oexzW9wN1L5l60n1MPsyXKE6Ax%2F8vq2uA%2B8JC8N4duybstZ6Y%2FG7OdGNacEmvPrf0I1mF6yEXq4Echx1KDpx9gcHM9X5nK%2BuHf8%2FoLCOGspjFhysYtllv3xk8kJE0HnasvXzf%2Fx4d6e%2BimbHZ7wugQuK%2Fg9bjS3CcvsxOxrsL7APoohmWVgDgXkv%2FPma9JnQDYG258Ujk2jG62b7YaVvHQJY3D8U0eDEMg%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962429678?_skw=carte+graphique&hash=item2756f212ee:g:zCsAAeSw0mxrN7yY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIl9FzEM3xZKfaPC8TjizZKij1WkOhwDVggKmp91yAx%2BmzIdDWsWL0kwiSrCoknnTcirdh1Qn51oexzW9wN1L5l60n1MPsyXKE6Ax%2F8vq2uA%2B8JC8N4duybstZ6Y%2FG7OdH45t6X41N8G%2FOn%2F3k1Kr8DuWsVX0qkhBiMC4BqNDi0%2BrBTeB%2BRlQ7dQh%2B7sz6%2Bwa3bN2R%2FSVwuX2mhnXLdoJce7G%2B04XWdMwD2SEFoZzYxhMnPoCRmC7eqyVIWhqXEDL07RpCVvLEqUbLAxkjGAE%2F7s6MJzfQ8HX29GcWbnxsEuw%3D%3D",
    "posted_at": "2027-01-01T14:50:53+00:00"
   },
   {
    "title": "Carte Graphique Inno3D iChill GTX 960 2GB Ultra asus",
    "price_raw": "60.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962363584?_skw=carte+graphique&hash=item2756f110c0:g:jbUAAeSwVRZrN7Ha&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK2hBrtNfQNVDvqMxo11VFbH4lFiq5ITp2aSUMhSSeOIT%2FGipPRHVp2Dc%2B6Ebh3dYfs2trNSFZIe1ThQv2KjnzM77nAUU%2B8J%2BFVB6hiGGsdgpi0eDFJf8eGJuWZLN5%2F7x8eBKjP7EzGB5tgvHSTbVdlGMrN9%2FpU3vbJVH%2BxDUXjtxpnNPmvAwtks4%2FzPxVMvrfa%2BaPw9AzXZGITLOaH9YPXt%2FYyOwpjKH0eaitqZAjh1MKhgf0vFefzIRxmDRO8NgkOvTKxcLga4QpWIuFEl5VG%2BU7vb7aX43WD449VSZnXVQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962363584?_skw=carte+graphique&hash=item2756f110c0:g:jbUAAeSwVRZrN7Ha&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK2hBrtNfQNVDvqMxo11VFbH4lFiq5ITp2aSUMhSSeOIT%2FGipPRHVp2Dc%2B6Ebh3dYfs2trNSFZIe1ThQv2KjnzM77nAUU%2B8J%2BFVB6hiGGsdgpi0eDFJf8eGJuWZLN5%2F7x96qfPIXjCa1b%2F1gS0J0I9aho0DUy%2BJFilxZA5BAEskWCeEJXEjhAtz6EeH4wDU02VfveQzdPAYHXvfmk%2F7SyHdWnPHcipbWYjjFXbqWNNHi6met6BTvmfumcHDLcL9VOIRNzWuBtQQX0GYIV8WEEQqZilmJDapX5DKfdmJbAUFwg%3D%3D",
    "posted_at": "2027-01-01T14:12:59+00:00"
   },
   {
    "title": "Carte Graphique Gigabyte GeForce GTX 750 Ti OC 2GB GDDR5",
    "price_raw": "55.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962334217?_skw=carte+graphique&hash=item2756f09e09:g:e1IAAeSwzOhrN6~M&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLnxNxh4jX35iZm0VDuf7k1sIkwLU0qWSRc%2Fay4m%2B9eXxo5KuDVEqBwbYGsuw7ahVrfBv7SkmneL2GkMyAy4qhb2xHuUf2bFWOk30jt4I1oVQOycMquBGD6nZEgMdCSf3wAhwr%2F2yow0ulR3uKREm0O8Ha3qxz3bX%2BFQLJQCNxDSVlpC4FPOysBbNiJ%2FnTp2meZ4gcwAgxw9IKKM3Knw0OgbDdjJFZYCOPTK9%2F3xDwn1zdAyZUGnK1Cj39ElZyD8COB5lIr1voQe3RkU1USsjdoHSomsmNgqVHc1e3wy%2FNaew%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962334217?_skw=carte+graphique&hash=item2756f09e09:g:e1IAAeSwzOhrN6~M&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLnxNxh4jX35iZm0VDuf7k1sIkwLU0qWSRc%2Fay4m%2B9eXxo5KuDVEqBwbYGsuw7ahVrfBv7SkmneL2GkMyAy4qhb2xHuUf2bFWOk30jt4I1oVQOycMquBGD6nZEgMdCSf3xt4lREKbe6wCANnMCQjZWaOB7t4Khb3PjZrxt2EtYyED%2BjXS8t8%2FFrAizIk5nqIA--EmqtxKBftHRU%2FVREHvGd%2FEMhXHVjm478L6jJFLqirTz28Xx4VaYYkpbfzQqtfvKph4FxnU%2FojnwPVYjm%2BG79fy40HR0YLuGJRduCOvWHKg%3D%3D",
    "posted_at": "2027-01-01T13:53:25+00:00"
   },
   {
@@ -744,31 +799,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/souris-gaming-sans-fil-logitech-g-pro-x-superlight-2-se-lightspeed-blanche-3496625?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=souris-gaming-sans-fil-logitech-g-pro-x-superlight-2-se-lightspeed-blanche-3496625",
    "posted_at": "2026-12-31T18:04:41+00:00"
-  },
-  {
-   "title": "Mark of the Deep Gratuit sur Mobile (Dématérialisé)",
-   "price_raw": "",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/epic-games-mark-of-the-deep-gratuit-sur-mobile-dematerialise-3496541?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=epic-games-mark-of-the-deep-gratuit-sur-mobile-dematerialise-3496541",
-   "posted_at": "2026-12-31T15:20:51+00:00"
-  },
-  {
-   "title": "Processeur AMD Althon 64 3500+ 2.2Ghz Socket 939 - ADA3500DAA4BP",
-   "price_raw": "7.59 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/138043058209?_skw=processeur&hash=item202401e821:g:pAMAAeSwCRJrNmlz",
-   "posted_at": "2026-12-31T14:42:51+00:00"
-  },
-  {
-   "title": "Processeur Intel Xeon Silver 4215 SRFBA - 2.50GHz - 8 Coeurs - LGA3647",
-   "price_raw": "29.95 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/257714359108?_skw=processeur&hash=item3c00f90b44:g:RY4AAeSw9XJqlYAv",
-   "posted_at": "2026-08-31T13:27:04+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1376,
-  "models_with_reference": 51
+  "listings_seen": 1381,
+  "models_with_reference": 52
  }
 }
