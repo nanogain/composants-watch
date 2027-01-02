@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-02T09:08:00Z",
+ "generated_at": "2027-01-02T09:38:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 331,
-   "last_ok": "2027-01-02T09:08:00.677222+00:00"
+   "last_ok": "2027-01-02T09:38:00.643477+00:00"
   },
   "reddit": {
    "status": "down",
@@ -15,12 +15,12 @@
   "ebay": {
    "status": "ok",
    "items": 354,
-   "last_ok": "2027-01-02T09:08:00.677222+00:00"
+   "last_ok": "2027-01-02T09:38:00.643477+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 78,
-   "last_ok": "2027-01-02T09:08:00.677222+00:00"
+   "items": 53,
+   "last_ok": "2027-01-02T09:38:00.643477+00:00"
   }
  },
  "watchlist": [
@@ -65,8 +65,8 @@
    "price_eur": 83.99,
    "shipping_eur": 0.0,
    "effective_eur": 83.99,
-   "median_eur": 164.11,
-   "discount_pct": 48.8,
+   "median_eur": 162.05,
+   "discount_pct": 48.2,
    "target_hit": false,
    "suspect": false,
    "merchant": "eBay · fanxiang-brand-store (pro)",
@@ -139,7 +139,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiItNInXpCfavtJc7zFoNio8NWLC3ym0IuFcOwKyXkicBJn%2BJ3uyaXM0jKZGkqGt89BCJPriX%2BGIg9UsayIyJxsvutVgEk94uwMtU5gnfFyljQa1w57AUyqRUNNBwDyzSW0LP%2FRDuIyNbepBiVtJIJeDqn47Jj2yFmmooKNEsGB5mWx3kVQZeTiZ7jrnHO7aUspF8%2B2ZvASnB0eumRYUHNG57JH9QywnbocjLBwXe1K5BqdEEqCTU6%2Bq15orCQcjuONGRpzLBB95ueVU7%2Fe2FbpV",
+   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiItNInXpCfavtJc7zFoNio8NWLC3ym0IuFcOwKyXkicBJn%2BJ3uyaXM0jKZGkqGt89BCJPriX%2BGIg9UsayIyJxsvutVgEk94uwMtU5gnfFyljQa1w57AUyqRUNNBwDyzSW3er4hIg%2FJUpaDRPK7Upt9leiuO%2FHooiLVel1ZfnvlTPMeBvcjhFuI%2FnxQZzuslcelVZIOhNBVkRTZQ8DdpQya5o01aQgu5perlFgqvstw2DzdCZFbFJV2ABRZpKdn9xdb7Juby9qkCpQeQMvLFPkPp",
    "posted_at": "2026-12-12T13:37:37+00:00"
   },
   {
@@ -262,23 +262,6 @@
    "posted_at": "2026-12-21T22:41:22+00:00"
   },
   {
-   "title": "SSD Interne Netac NVME M2 - 1 To, NV3000",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 124.38,
-   "shipping_eur": null,
-   "effective_eur": 124.38,
-   "median_eur": 164.11,
-   "discount_pct": 24.2,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "AliExpress",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/ssd-netac-nvme-m2-1to-3497480?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=ssd-netac-nvme-m2-1to-3497480",
-   "posted_at": "2027-01-01T23:21:41+00:00"
-  },
-  {
    "title": "SSD Interne Netac NV7000-t - 2 To, NVMe 1.4, M.2 PCIe 4.0 (Vendeur Tiers)",
    "model": "SSD:NVMe-2To",
    "category": "SSD",
@@ -313,21 +296,21 @@
    "posted_at": "2026-10-22T13:48:07+00:00"
   },
   {
-   "title": "DDR5 Sodimm Ramaxel (puces Micron) 32Go (Gb) 5600Mhz CL46 (Fabriquée 12/26)",
-   "model": "RAM:DDR5-32Go-5600",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 329.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 329.0,
-   "median_eur": 414.7,
-   "discount_pct": 20.7,
+   "title": "SSD Interne Netac NVME M2 - 1 To, NV3000",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 124.38,
+   "shipping_eur": null,
+   "effective_eur": 124.38,
+   "median_eur": 162.05,
+   "discount_pct": 23.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · apoas79 (100,0 %, 107 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168943011217?_skw=ddr5&hash=item2755c9c591:g:0TkAAeSw63drKrW6",
-   "posted_at": "2026-12-22T17:38:32+00:00"
+   "merchant": "AliExpress",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/ssd-netac-nvme-m2-1to-3497480?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=ssd-netac-nvme-m2-1to-3497480",
+   "posted_at": "2027-01-01T23:21:41+00:00"
   },
   {
    "title": "Crucial P1 1TB M.2 2280 NVMe SSD PCIe 3.0 x4  CT1000P1SSD8",
@@ -375,7 +358,7 @@
    "discount_pct": 93.8,
    "target_hit": true,
    "suspect": true,
-   "merchant": "eBay · tchillk (100,0 %, 449 avis)",
+   "merchant": "eBay · tchillk (100,0 %, 451 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168932524513?_skw=RTX+4070+Super&hash=item275529c1e1:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-17T05:38:47+00:00"
@@ -411,7 +394,7 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlc%2B%2FHxepuuwrp0XRjOUqyfT3C1Z0fCZghmHERKv57VOofBA1ppoAT4UUgsV%2BD4gTCCcZEkd2bbixY7lUq%2B7IseqLWF5Rn49QXy70wCTYI4gTD9cOGgzKC%2Bgo78GOdSBK1Y3n5dm15GLFO9LxwcTk7mi",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlfaD5%2BHvRuYEl%2B26lUHevaViKFgCfpxkXE8gsM88Xf8A3CcCn940vAK7DUXSMXsHLhihePZg2NUuy6dw%2FpwkAoJUDRX%2FcPqWUPpiJHFdxktg%2BMyNjOPpKQyIjxvxtdyyVoZrJN%2FWbi3FO9oKaRRc1yB",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
@@ -511,7 +494,7 @@
    "title": "lot de 5 Cartes Graphique toutes marques ( voir photo ) de 1 Giga fonctionnelles",
    "price_raw": "100.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962470019?_skw=carte+graphique&hash=item2756f2b083:g:1C8AAeSwTLxrN8Lw&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiI%2FmsqFjdb17gD4awRKOizPkjhkRM8j9VQO71KmFUjhfmAksVUR%2FNuaUGJADMFzDlf6j1qOPG95jJidB5FTLQF7CBjjp1zn7dwWdC8NAecF1kMiADzjSnZMYb1RyxHu0NaJgyC%2BsZGU0ni%2FFsvP6hqoiDQDEyOq0jme%2Bc7zs70Kda19nEIUtNI8IA6GaWFoVzIosFqVAoFPp4d8vwuzVpJMWAFNPrFukqJnNDk5D1CL12c6YQl5hLQCzMo%2BZVFtR893PzhZOW25u1seI4xJgbyYF0YrHChE8mOqBjwAa7M7sA%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962470019?_skw=carte+graphique&hash=item2756f2b083:g:1C8AAeSwTLxrN8Lw&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiI%2FmsqFjdb17gD4awRKOizPkjhkRM8j9VQO71KmFUjhfmAksVUR%2FNuaUGJADMFzDlf6j1qOPG95jJidB5FTLQF7CBjjp1zn7dwWdC8NAecF1kMiADzjSnZMYb1RyxHu0NZGyju5hTmOb6554pTdPwSii9sBUOxKOIBlfbcwgQvMifR67MCsHtCHPggtUC%2Fb3lX1wrDth7iwnAHsyIKYFdF1DZOo54YsKX6H2af9t6pLEPZ9ZT%2Fa9aYFEfQDOFeRDRFBPyI2kQyGi4zKtLaAUmJ0Hyqz%2FcaG22hmYSd6A41Mnw%3D%3D",
    "posted_at": "2027-01-01T15:15:41+00:00"
   },
   {
@@ -525,28 +508,21 @@
    "title": "Carte Graphique msi twin frozr GTX 750 TI n750ti 2 Giga OC GDDR5 Nvidia",
    "price_raw": "50.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962429678?_skw=carte+graphique&hash=item2756f212ee:g:zCsAAeSw0mxrN7yY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIl9FzEM3xZKfaPC8TjizZKij1WkOhwDVggKmp91yAx%2BmzIdDWsWL0kwiSrCoknnTcirdh1Qn51oexzW9wN1L5l60n1MPsyXKE6Ax%2F8vq2uA%2B8JC8N4duybstZ6Y%2FG7OdF983PEJCbb4hpIkNngAh1JEIhQsHbH0U5dVX8aC1R%2BzwKBcqrDEKcaCQ7Kiq1n4ZX8NNW49DEbeNDtsj2x5%2FJtj3HoimMPsQjNnQNIqcM9v83%2FayfIOERY%2FSexaTzotlzuaVzv04ivog%2BAoB1G08i%2BVlTftjCC4bP%2FdavodTSt2A%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962429678?_skw=carte+graphique&hash=item2756f212ee:g:zCsAAeSw0mxrN7yY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIl9FzEM3xZKfaPC8TjizZKij1WkOhwDVggKmp91yAx%2BmzIdDWsWL0kwiSrCoknnTcirdh1Qn51oexzW9wN1L5l60n1MPsyXKE6Ax%2F8vq2uA%2B8JC8N4duybstZ6Y%2FG7OdGmJjYx5OOkTCrhTV9nKQwNCDsef30qyptonLYIQKFF2YVZRh4ro5cPdgwtuDNiRC4nTdsZ%2F9WNr7aipBcLbZerJr7eWEzOzAHQHCY2f2dKItX71n6%2FoAdKoa0U9J4AoHtOaVDmEhTr2QBK%2BAX9XpUD6N1lz07t8ArkDq%2Bx0XqbIw%3D%3D",
    "posted_at": "2027-01-01T14:50:53+00:00"
-  },
-  {
-   "title": "Boitier SSD NVME et SATA ZEC ZoraVson, 15- RVB 1 x câble USB A vers USB C, 1 x câble USB C vers USB C (Vendeur Tiers)",
-   "price_raw": "17,62€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/boitier-ssd-nvme-et-sata-zec-15-rvb-1-x-cable-usb-a-vers-usb-c-1-x-cable-usb-c-vers-usb-c-vendeur-tiers-3497162?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=boitier-ssd-nvme-et-sata-zec-15-rvb-1-x-cable-usb-a-vers-usb-c-1-x-cable-usb-c-vers-usb-c-vendeur-tiers-3497162",
-   "posted_at": "2027-01-01T14:17:47+00:00"
   },
   {
    "title": "Carte Graphique Inno3D iChill GTX 960 2GB Ultra asus",
    "price_raw": "60.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962363584?_skw=carte+graphique&hash=item2756f110c0:g:jbUAAeSwVRZrN7Ha",
+   "url": "https://www.ebay.fr/itm/168962363584?_skw=carte+graphique&hash=item2756f110c0:g:jbUAAeSwVRZrN7Ha&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK2hBrtNfQNVDvqMxo11VFbH4lFiq5ITp2aSUMhSSeOIT%2FGipPRHVp2Dc%2B6Ebh3dYfs2trNSFZIe1ThQv2KjnzM77nAUU%2B8J%2BFVB6hiGGsdgpi0eDFJf8eGJuWZLN5%2F7x%2BpuJPRckfQyi1U92mSywvXd2dHhzWfNkgjregJzIVYcQjGOPKPzCqXhmBHacN1S28W3d1U4OmK4yqwrJd%2B3GTqr%2BIjwynDMIiHSKBqYTGiWIrHbFNEkwzY8XIOxbgw%2BaCwF6JtxDBFyINjc4JokS6COFfeWNHIpbUXda0WWQ42uA%3D%3D",
    "posted_at": "2027-01-01T14:12:59+00:00"
   },
   {
    "title": "Carte Graphique Gigabyte GeForce GTX 750 Ti OC 2GB GDDR5",
    "price_raw": "55.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962334217?_skw=carte+graphique&hash=item2756f09e09:g:e1IAAeSwzOhrN6~M&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLnxNxh4jX35iZm0VDuf7k1sIkwLU0qWSRc%2Fay4m%2B9eXxo5KuDVEqBwbYGsuw7ahVrfBv7SkmneL2GkMyAy4qhb2xHuUf2bFWOk30jt4I1oVQOycMquBGD6nZEgMdCSf3xnoaqa58EVxEswkHVcJDgiVVAIi1xbNi3wWIl9WPNWq9%2FXYBrTJAKhulv1Tnj%2FqHoPnPC7J7flQ1GAugbCGsZBBI5rRN6%2BgiTPcIaptXEexqQtXY3iX8XphlqlK3EQE2ueUCLMXD3ozjv9Y0FpvfLTJAZYT6V4Cfs8wCwW%2FQnp2A%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962334217?_skw=carte+graphique&hash=item2756f09e09:g:e1IAAeSwzOhrN6~M&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLnxNxh4jX35iZm0VDuf7k1sIkwLU0qWSRc%2Fay4m%2B9eXxo5KuDVEqBwbYGsuw7ahVrfBv7SkmneL2GkMyAy4qhb2xHuUf2bFWOk30jt4I1oVQOycMquBGD6nZEgMdCSf3yWvfBvayaqx1zeO7Q%2FNt%2Fm9q3zXtv59cIsKyHuwFPfZddKyQ6wUFBAqFw1sPe2MDpQ%2F4wmX4CCLRC97SvPh4iOnoU8m7ph3WMKmANpq19tISjuCXOifCxy055i5103RPHU4xLnakSTpS9rBpQM3vA%2BlfMMma9JQ72PVIvWIjGDNQ%3D%3D",
    "posted_at": "2027-01-01T13:53:25+00:00"
   },
   {
@@ -676,7 +652,7 @@
    "posted_at": "2027-01-01T02:31:28+00:00"
   },
   {
-   "title": "Coffret 4K Game of Thrones (Le Trône de Fer) - L'Intégrale des Saisons 1 à 8",
+   "title": "4K Ultra HD Coffret Game of Thrones (Le Trône de Fer) - L'Intégrale des Saisons 1 à 8",
    "price_raw": "134,44€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/coffret-4k-game-of-thrones-le-trone-de-fer-lintegrale-des-saisons-1-a-8-3496746?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=coffret-4k-game-of-thrones-le-trone-de-fer-lintegrale-des-saisons-1-a-8-3496746",
@@ -765,10 +741,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/imprimante-multifonction-epson-ecotank-et-2911-3496359?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-multifonction-epson-ecotank-et-2911-3496359",
    "posted_at": "2026-12-31T11:29:53+00:00"
+  },
+  {
+   "title": "Lot de 4 prises connectées SONOFF S60ZBTPF – Zigbee 3.0, 16 A, suivi de consommation, répéteur Zigbee",
+   "price_raw": "39,39€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/lot-de-4-prises-connectees-sonoff-s60zbtpf-zigbee-30-16-a-suivi-de-consommation-repeteur-zigbee-3496350?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=lot-de-4-prises-connectees-sonoff-s60zbtpf-zigbee-30-16-a-suivi-de-consommation-repeteur-zigbee-3496350",
+   "posted_at": "2026-12-31T10:34:51+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1357,
-  "models_with_reference": 52
+  "listings_seen": 1356,
+  "models_with_reference": 51
  }
 }
