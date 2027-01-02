@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-02T05:38:00Z",
+ "generated_at": "2027-01-02T06:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 332,
-   "last_ok": "2027-01-02T05:38:00.626266+00:00"
+   "last_ok": "2027-01-02T06:08:00.632125+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 357,
-   "last_ok": "2027-01-02T05:38:00.626266+00:00"
+   "items": 356,
+   "last_ok": "2027-01-02T06:08:00.632125+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 1,
-   "last_ok": "2027-01-02T05:38:00.626266+00:00"
+   "items": 79,
+   "last_ok": "2027-01-02T06:08:00.632125+00:00"
   }
  },
  "watchlist": [
@@ -40,6 +40,23 @@
   }
  ],
  "opportunities": [
+  {
+   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
+   "model": "SSD:SATA-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 39.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 39.99,
+   "median_eur": 92.97,
+   "discount_pct": 57.0,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · fik-8981 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
+   "posted_at": "2026-09-11T06:05:29+00:00"
+  },
   {
    "title": "Fanxiang 3500Mo/s Disque Dur Interne SSD M.2 NVMe 1To 2To 4To PCIe 3.0 pour PC",
    "model": "SSD:NVMe-1To",
@@ -122,7 +139,7 @@
    "suspect": false,
    "merchant": "eBay · letresup (100,0 %, 141 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiItNInXpCfavtJc7zFoNio8NWLC3ym0IuFcOwKyXkicBJn%2BJ3uyaXM0jKZGkqGt89BCJPriX%2BGIg9UsayIyJxsvutVgEk94uwMtU5gnfFyljQa1w57AUyqRUNNBwDyzSW0D5ItiSrf841wAWn%2BG%2B00TTdfZB4UQ2hjo%2FkUYQm4zekznBeIIYeVKN741yfRgyvojYJmHmTmrLtFt1DjMpnbC5kdXdmFpnuMqn2C88%2BckMd2wYRtRyfIENL4xSBa%2F2NCk6500X4Otl50YzWyYW%2FdU",
+   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-12-12T13:37:37+00:00"
   },
   {
@@ -158,23 +175,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/carte-mere-colorful-colorfire-b850m-meow-wifi7-v14-3496164?utm_source=rss&utm_medium=rss&utm_campaign=group-cartes-meres&utm_content=carte-mere-colorful-colorfire-b850m-meow-wifi7-v14-3496164",
    "posted_at": "2026-12-31T04:19:25+00:00"
-  },
-  {
-   "title": "FIKWOT SSD SATA III 6Go/s Disque SSD SATA 2,5 Pouces 256Go 512Go 1To 2To 4To LOT",
-   "model": "SSD:SATA-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 59.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 59.99,
-   "median_eur": 92.97,
-   "discount_pct": 35.5,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · fik-8981 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/366661908866?_skw=ssd&hash=item555ec0b982:g:l8wAAeSwRRNqctvs",
-   "posted_at": "2026-09-11T06:05:29+00:00"
   },
   {
    "title": "SSD Interne 2 To Patriot P300 - NVme M.2, PCI Express 3.0",
@@ -245,23 +245,6 @@
    "posted_at": "2026-12-29T09:50:47+00:00"
   },
   {
-   "title": "Acer FA100 SSD NVMe PCIe 3.0 M.2 2280 1 To, disque interne Gen3x4 pour PC",
-   "model": "SSD:NVMe-1To",
-   "category": "SSD",
-   "condition": "new",
-   "price_eur": 113.99,
-   "shipping_eur": 0.0,
-   "effective_eur": 113.99,
-   "median_eur": 165.09,
-   "discount_pct": 31.0,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · stphcoh_0 (pro)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900200051501?_skw=ssd&hash=itemd1981ab32d:g:aVgAAeSwTH1rMD3g&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJfQfWRXxdxbKkB0TG98%2Fhx%2F9VWrmvQ0ElDEdUHmMXW1UfIAMO%2BnHqirlNdSw6W5HKz3C%2FAwnnlaCFSbBDPuYhP9kxqSPwv%2BS%2Fn9xk%2Fiam%2ByHixpygjl0CQrfcBPBYqZHY%2Fj1m%2B2ChCkXCyOcCTjBPIB%2FxpfyXJckbh1%2FHKAvxkEVoOANbcGPb15dy0yf9gncsDZSB6UJNkPiTZZfbK%2F3lKEv%2BEPLot%2Bg6b4s8XVLN2nwJlAUhtB66jGPYlFoSEHMiRKMTiD8Okqv4BCOmCl2LI",
-   "posted_at": "2026-12-26T22:23:04+00:00"
-  },
-  {
    "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
    "model": "MB:B450",
    "category": "MB",
@@ -330,23 +313,6 @@
    "posted_at": "2026-10-22T13:48:07+00:00"
   },
   {
-   "title": "DDR5 Sodimm Ramaxel (puces Micron) 32Go (Gb) 5600Mhz CL46 (Fabriquée 12/26)",
-   "model": "RAM:DDR5-32Go-5600",
-   "category": "RAM",
-   "condition": "used",
-   "price_eur": 329.0,
-   "shipping_eur": 0.0,
-   "effective_eur": 329.0,
-   "median_eur": 414.7,
-   "discount_pct": 20.7,
-   "target_hit": false,
-   "suspect": false,
-   "merchant": "eBay · apoas79 (100,0 %, 101 avis)",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168943011217?_skw=ddr5&hash=item2755c9c591:g:0TkAAeSw63drKrW6",
-   "posted_at": "2026-12-22T17:38:32+00:00"
-  },
-  {
    "title": "Crucial P1 1TB M.2 2280 NVMe SSD PCIe 3.0 x4  CT1000P1SSD8",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -392,7 +358,7 @@
    "discount_pct": 93.8,
    "target_hit": true,
    "suspect": true,
-   "merchant": "eBay · tchillk (100,0 %, 451 avis)",
+   "merchant": "eBay · tchillk (100,0 %, 449 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168932524513?_skw=RTX+4070+Super&hash=item275529c1e1:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-17T05:38:47+00:00"
@@ -428,7 +394,7 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnle93WIXRs2gOW0I9RvpblZhH2qEoZYL%2BwhMKsQgAcCQEvj1WsVjUopiOBpnnyK43IWCsmmctCzcp5BIhi7G8SXOC1NTJQ%2F7TnG1cqnRurdZmYPuRstaWQy6P1%2BKKdBK1VedkrfQ0YgWUe4lU%2BusG0hK",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlcZOGlyCDCyW7fjcQlRdV1tWMwN0j41HQeK%2F5HkMMGpi1Oje0YH2UlBmCOt3hfwLRaiwGrGJbSegq10T%2BGp2%2BE9y29y07r%2F2vTN%2F2UvN8Kxv4V2IdiUBcXpDlBuS1%2FnG23AEaMSweOg48gi04HyC0%2Bp",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
@@ -493,7 +459,7 @@
    "title": "de 3 barrettes de mémoire vive (RAM) DDR4 pour PC fixe (24 go)",
    "price_raw": "99.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/900216049690?_skw=ddr4&hash=itemd1990ed01a:g:gBAAAeSwwZRrOCXM&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJzCvY1xJsD97FU2Ul7xWg0aSdBUPYCp%2FbbB%2Fulv%2FzIuvNsWNF1UUxl52gl9pPd3UR4SYprEqhqYT7AeVo%2BseQgS0GhE%2Bl2x0SKy7zMWpbLdi7q9J161YsNKyUTS04%2FxegBjyfPvR7c8H5zF6iA92w7S4YkAZnb2RfPCh3L9gyenm6jBeCl%2F5GOet6LO7kw%2FDfGOluLGm9SFcX%2FR6P%2F4l9xtv8%2FL4tBjAjT9ggYyeRSqsfIRk6n9wzpwJ3%2BrwaGNKKyTt23kiCwjCEUzZBVICAh",
+   "url": "https://www.ebay.fr/itm/900216049690?_skw=ddr4&hash=itemd1990ed01a:g:gBAAAeSwwZRrOCXM&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJzCvY1xJsD97FU2Ul7xWg0aSdBUPYCp%2FbbB%2Fulv%2FzIuvNsWNF1UUxl52gl9pPd3UR4SYprEqhqYT7AeVo%2BseQgS0GhE%2Bl2x0SKy7zMWpbLdi7q9J161YsNKyUTS04%2Fxegki%2F%2BpUflAJGIoE7PEsbKUvOJGmsYMZsKGsWY%2Bbflqs1yE5qXloxE4Sef9AKIYrgRMhdyQ2PMK1R4JI4GTTM0Hwbj4qzEt5fj2tWiC4cltIS0GHzVJZu28ulXPNHy55uJX0i243cbOaDpuA%2FYz0rKy",
    "posted_at": "2027-01-01T22:17:13+00:00"
   },
   {
@@ -523,13 +489,6 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/336974344569?_skw=carte+graphique&hash=item4e753c7179:g:-Z8AAeSwk3NrOBoi",
    "posted_at": "2027-01-01T20:50:33+00:00"
-  },
-  {
-   "title": "Mémoire Samsung 32GB DDR4 PC4-2400T ECC Registered RDIMM M393A4K40BB1-CRC0Q",
-   "price_raw": "99.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/960376204837?_skw=ddr4&hash=itemdf9ae1ee25:g:ImgAAeSwBjVrKOUZ",
-   "posted_at": "2027-01-01T19:52:46+00:00"
   },
   {
    "title": "Carte mere ASUS H81M-K/K31ADE REV 1.00 socket 1150",
@@ -591,15 +550,8 @@
    "title": "lot de 5 Cartes Graphique toutes marques ( voir photo ) de 1 Giga fonctionnelles",
    "price_raw": "100.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962470019?_skw=carte+graphique&hash=item2756f2b083:g:1C8AAeSwTLxrN8Lw&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiI%2FmsqFjdb17gD4awRKOizPkjhkRM8j9VQO71KmFUjhfmAksVUR%2FNuaUGJADMFzDlf6j1qOPG95jJidB5FTLQF7CBjjp1zn7dwWdC8NAecF1kMiADzjSnZMYb1RyxHu0NY6Gn5%2FUgYsZ0gCG%2BU62Sas%2FHOhHiTs184IP1E95KMAXCp96Hp0q95e3AWU9nqjs7rgXVTqj16POgADbh7dznkc5AlII8J18fQXuU4U7pEOHu8KUk3%2FHzX%2FAwPu1AyIKAjmiAyfpKRa4ZWQ7vw8lRqTXbPuV%2F8QJL2x%2FbCOA4ha0A%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962470019?_skw=carte+graphique&hash=item2756f2b083:g:1C8AAeSwTLxrN8Lw&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiI%2FmsqFjdb17gD4awRKOizPkjhkRM8j9VQO71KmFUjhfmAksVUR%2FNuaUGJADMFzDlf6j1qOPG95jJidB5FTLQF7CBjjp1zn7dwWdC8NAecF1kMiADzjSnZMYb1RyxHu0NYhEqD72fKzGgm0xqGSkJne1FXPNUSvbS2nFZfW35XMtpl1S4LzmwCimXmJGbUkGDe0%2FPA3zgz%2FPDwKpVMF4dA23klJpLR7irs71B1AzJCIcVU8nTTtthrmY4QFePdQb3enTiy%2BgTUlzjVh16%2BZGIcNTX39%2FqPpGihPkycXZinIbw%3D%3D",
    "posted_at": "2027-01-01T15:15:41+00:00"
-  },
-  {
-   "title": "Carte Graphique msi GT 640 de 2 Giga / n640 2gd3/v1 GDDR3",
-   "price_raw": "55.00 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962475581?_skw=carte+graphique&hash=item2756f2c63d:g:pcgAAeSwkStrN8OW&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIzz4YE0t%2Fr9iSp1ZishuH2tv0YQZ65DgQev9j7Qw4JIZoVDbtKKq4jb2ALhiDwVwzJYhVbJVQslg4KhRu%2BZwD3IgwaPGbynr4ph1TqHZ03WmZ0BBkuW8JAf199nABwoEYapkQiAOFr7qw64ROFkjE5Jxzyx16o4HE6OlCyIoqVy2EoorTyz1S%2FUur6PzLYZyMR1Oiv5VyjGePiKmzcLLYOC8%2F1UY0yKyFUz4cT7b4dmTxGq1%2Fj4e3effQOpweVCKI8r3TEWLCD2z8rRrDADw9XGN4MgZcWY4yeVIgFlrO0Ig%3D%3D",
-   "posted_at": "2027-01-01T15:20:25+00:00"
   },
   {
    "title": "Carte Graphique MSI Geforce GT 1030 AERO ITX 2 Giga OC GDDR5 Nvidia",
@@ -612,7 +564,7 @@
    "title": "Carte Graphique msi twin frozr GTX 750 TI n750ti 2 Giga OC GDDR5 Nvidia",
    "price_raw": "50.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962429678?_skw=carte+graphique&hash=item2756f212ee:g:zCsAAeSw0mxrN7yY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIl9FzEM3xZKfaPC8TjizZKij1WkOhwDVggKmp91yAx%2BmzIdDWsWL0kwiSrCoknnTcirdh1Qn51oexzW9wN1L5l60n1MPsyXKE6Ax%2F8vq2uA%2B8JC8N4duybstZ6Y%2FG7OdHCfPtckM8I44tTSXtUavqIBKgVNlHB1l46f5VSqmvX6PtJcp1%2FzTNcNqCIp7BRkkPf93iCpQMnWsVg%2BwYucrYxb1LsJjl13RBl4rXV0yV58bCuUQuyMf7GRtRHtx3l6T1eTAtEhiebC2iht8A4%2BfGmKpEGl0YxDHzOHHgOxqVoCA%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962429678?_skw=carte+graphique&hash=item2756f212ee:g:zCsAAeSw0mxrN7yY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIl9FzEM3xZKfaPC8TjizZKij1WkOhwDVggKmp91yAx%2BmzIdDWsWL0kwiSrCoknnTcirdh1Qn51oexzW9wN1L5l60n1MPsyXKE6Ax%2F8vq2uA%2B8JC8N4duybstZ6Y%2FG7OdEEJSAyHc6U5Q4mDxwmTUzSsQFMILnAsOq2vNQzM%2F4wcUdd1hCqjr2zoiDOeGrG3La%2BSWyfR7KeQG9sTqan71thKjJIFMQEEPTteXfSCoP3QXfAM2Ns4TXdc2Mj%2F8EcPDyEg1qd%2B8TQEo3OIecsjKiC0kA1pWaT%2BkkHqtaQ0csROQ%3D%3D",
    "posted_at": "2027-01-01T14:50:53+00:00"
   },
   {
@@ -626,14 +578,21 @@
    "title": "Carte Graphique Inno3D iChill GTX 960 2GB Ultra asus",
    "price_raw": "60.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962363584?_skw=carte+graphique&hash=item2756f110c0:g:jbUAAeSwVRZrN7Ha&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK2hBrtNfQNVDvqMxo11VFbH4lFiq5ITp2aSUMhSSeOIT%2FGipPRHVp2Dc%2B6Ebh3dYfs2trNSFZIe1ThQv2KjnzM77nAUU%2B8J%2BFVB6hiGGsdgpi0eDFJf8eGJuWZLN5%2F7x9oGsXGe3hZvyj7i1PcI2%2FmkINYkMS4G4vc4qTfs97mPqNJXHOkZCDRjN0ufvkFjYbh93GzuH53CadJNIlq23gEf6RCpSCEXdD%2BPiRjLkrHejGI9jffCCPhEXZozIWHCSTebbO4P6UsHKhbKzIpUkjasw9NY7987W5FU3FcSGpWCw%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962363584?_skw=carte+graphique&hash=item2756f110c0:g:jbUAAeSwVRZrN7Ha",
    "posted_at": "2027-01-01T14:12:59+00:00"
+  },
+  {
+   "title": "Carte graphique - ATI Radeon Sapphire HD 5770 1 Go",
+   "price_raw": "30.00 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168962387808?_skw=carte+graphique&hash=item2756f16f60:g:CPUAAeSw1UNrN7aY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLcgu7A3MqrYEqzC9Q07XDkpbMIAi9CEltEzOqNm80iyUUgq1Mn68rTi3O9RwDMpJcTAP4SAGsKlP77yv70y8XZlQ4VnA77vEHG%2FixP1xwruRZ%2FuCtog57oNQBXB3SWET0hnLdRl9WA0pqV4nQBihQktDM39ND%2Fe5UX9s8Ry16y7EeSIpx2tVc9E9I0J2EgmPId3ECyVyWvIqT4gJtmLITuK7N%2FBV4yna54Q6IgjSgIWtr%2BSVdvVxMYrZ9Nr7EJeaWf0qefdO92%2BOrIGdPog%2FHZdGzH%2FHEgTOWPWco29o2nzg%3D%3D",
+   "posted_at": "2027-01-01T14:28:03+00:00"
   },
   {
    "title": "Carte Graphique Gigabyte GeForce GTX 750 Ti OC 2GB GDDR5",
    "price_raw": "55.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962334217?_skw=carte+graphique&hash=item2756f09e09:g:e1IAAeSwzOhrN6~M&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLnxNxh4jX35iZm0VDuf7k1sIkwLU0qWSRc%2Fay4m%2B9eXxo5KuDVEqBwbYGsuw7ahVrfBv7SkmneL2GkMyAy4qhb2xHuUf2bFWOk30jt4I1oVQOycMquBGD6nZEgMdCSf3xB105EOzLGUDlPmMZKwKf7SN7uIZNRfgxhC4nsvtB%2BSr%2BNlnhdOcJEMe0r8AdDMsCG0O0rac5XVphwElIXgcF5KH7%2F5YvKm%2BlTPIN%2B4UfHE5EM3484eL2NCYb7Iakm9GME0z9igxn64oSImIj6oFv78fYb41shaTAP2FlB%2B5lQsg%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962334217?_skw=carte+graphique&hash=item2756f09e09:g:e1IAAeSwzOhrN6~M&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLnxNxh4jX35iZm0VDuf7k1sIkwLU0qWSRc%2Fay4m%2B9eXxo5KuDVEqBwbYGsuw7ahVrfBv7SkmneL2GkMyAy4qhb2xHuUf2bFWOk30jt4I1oVQOycMquBGD6nZEgMdCSf3xPvf2Oxe85KjPEq7q6jRoSALjslgGGZ5thWGeHR3Qs3746%2FtSSsi8BUh0u1EFKu3Z9e35fiusLJp8vEBtVnSgDEG1e9JR4WDjZRkma3o9vOXAjuvAMverRK%2FEd%2F6YU57gXu46je0kLWQzscQRYAHmGmvcA1X44DtaHO6awyCZpQw%3D%3D",
    "posted_at": "2027-01-01T13:53:25+00:00"
   },
   {
@@ -782,10 +741,17 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-14-ninkear-s15-amd-ryzen-5-6600u-ram-16-go-ssd-512-go-ecran-fhd-ips-qwerty-windows-11-paiement-via-paypal-3496721?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-14-ninkear-s15-amd-ryzen-5-6600u-ram-16-go-ssd-512-go-ecran-fhd-ips-qwerty-windows-11-paiement-via-paypal-3496721",
    "posted_at": "2026-12-31T23:17:27+00:00"
+  },
+  {
+   "title": "Reconditionné : Watercooling Corsair Nautilus 360 RS ARGB Liquid Cooling 360mm",
+   "price_raw": "69,94€",
+   "source": "dealabs",
+   "url": "https://www.dealabs.com/bons-plans/watercooling-nautilus-360-rs-rgb-3496633?utm_source=rss&utm_medium=rss&utm_campaign=group-watercooling&utm_content=watercooling-nautilus-360-rs-rgb-3496633",
+   "posted_at": "2026-12-31T18:46:09+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1362,
-  "models_with_reference": 53
+  "listings_seen": 1359,
+  "models_with_reference": 52
  }
 }
