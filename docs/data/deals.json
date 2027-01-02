@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-02T08:38:00Z",
+ "generated_at": "2027-01-02T09:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
-   "items": 332,
-   "last_ok": "2027-01-02T08:38:00.653486+00:00"
+   "items": 331,
+   "last_ok": "2027-01-02T09:08:00.677222+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 338,
-   "last_ok": "2027-01-02T08:38:00.653486+00:00"
+   "items": 354,
+   "last_ok": "2027-01-02T09:08:00.677222+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 2,
-   "last_ok": "2027-01-02T08:38:00.653486+00:00"
+   "items": 78,
+   "last_ok": "2027-01-02T09:08:00.677222+00:00"
   }
  },
  "watchlist": [
@@ -137,9 +137,9 @@
    "discount_pct": 39.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 141 avis)",
+   "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiItNInXpCfavtJc7zFoNio8NWLC3ym0IuFcOwKyXkicBJn%2BJ3uyaXM0jKZGkqGt89BCJPriX%2BGIg9UsayIyJxsvutVgEk94uwMtU5gnfFyljQa1w57AUyqRUNNBwDyzSW0QtMbDiXGNETlMO9LFt3t9ZCSvfvcX2vAmN6365nhaw4JSWscjCFwYN0BxA3RTPaQ38uvpKs3cDrU6SdPzmSR40XBTJ%2F9aruGUqSiinQ19jPvYOhQdKrfxbZpTOTNAPBectouyhqQzQS2vks7HTrac",
+   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiItNInXpCfavtJc7zFoNio8NWLC3ym0IuFcOwKyXkicBJn%2BJ3uyaXM0jKZGkqGt89BCJPriX%2BGIg9UsayIyJxsvutVgEk94uwMtU5gnfFyljQa1w57AUyqRUNNBwDyzSW0LP%2FRDuIyNbepBiVtJIJeDqn47Jj2yFmmooKNEsGB5mWx3kVQZeTiZ7jrnHO7aUspF8%2B2ZvASnB0eumRYUHNG57JH9QywnbocjLBwXe1K5BqdEEqCTU6%2Bq15orCQcjuONGRpzLBB95ueVU7%2Fe2FbpV",
    "posted_at": "2026-12-12T13:37:37+00:00"
   },
   {
@@ -205,7 +205,7 @@
    "discount_pct": 32.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 141 avis)",
+   "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
@@ -313,6 +313,23 @@
    "posted_at": "2026-10-22T13:48:07+00:00"
   },
   {
+   "title": "DDR5 Sodimm Ramaxel (puces Micron) 32Go (Gb) 5600Mhz CL46 (Fabriquée 12/26)",
+   "model": "RAM:DDR5-32Go-5600",
+   "category": "RAM",
+   "condition": "used",
+   "price_eur": 329.0,
+   "shipping_eur": 0.0,
+   "effective_eur": 329.0,
+   "median_eur": 414.7,
+   "discount_pct": 20.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · apoas79 (100,0 %, 107 avis)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/168943011217?_skw=ddr5&hash=item2755c9c591:g:0TkAAeSw63drKrW6",
+   "posted_at": "2026-12-22T17:38:32+00:00"
+  },
+  {
    "title": "Crucial P1 1TB M.2 2280 NVMe SSD PCIe 3.0 x4  CT1000P1SSD8",
    "model": "SSD:NVMe-1To",
    "category": "SSD",
@@ -394,7 +411,7 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnldmlwLU%2Fk1%2BDmtNIM8E8nJn29Ag9y6FvDYj1%2BY5YfhtG2%2B11Zlr59sD0tmgoULmoZz9lI0H8pEziai0Yf69c0qU6j9afRHQeigAxhqeDjzSHHT0t6jGCOX0RkAVRV2a80yJZaUcDKusTWlRz6Cy%2BClX",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlc%2B%2FHxepuuwrp0XRjOUqyfT3C1Z0fCZghmHERKv57VOofBA1ppoAT4UUgsV%2BD4gTCCcZEkd2bbixY7lUq%2B7IseqLWF5Rn49QXy70wCTYI4gTD9cOGgzKC%2Bgo78GOdSBK1Y3n5dm15GLFO9LxwcTk7mi",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
@@ -494,7 +511,7 @@
    "title": "lot de 5 Cartes Graphique toutes marques ( voir photo ) de 1 Giga fonctionnelles",
    "price_raw": "100.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962470019?_skw=carte+graphique&hash=item2756f2b083:g:1C8AAeSwTLxrN8Lw&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiI%2FmsqFjdb17gD4awRKOizPkjhkRM8j9VQO71KmFUjhfmAksVUR%2FNuaUGJADMFzDlf6j1qOPG95jJidB5FTLQF7CBjjp1zn7dwWdC8NAecF1kMiADzjSnZMYb1RyxHu0Naan3UxxAoWaX5aN%2FJ4Xyebc7iT4e3pMAM5d7RsGwz%2B03MZddZqUuvp9vD%2B%2Fjt84hqnILYog374u9IEa3P9O80CTQCPJI9UGE3CfKSHwoo5T6UklBDAHk1e5GdEtdr%2FUBwL720C%2FTYWLUGYqTPWQAKodZHn6LXoC%2BWIzbI3IKlO5w%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962470019?_skw=carte+graphique&hash=item2756f2b083:g:1C8AAeSwTLxrN8Lw&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiI%2FmsqFjdb17gD4awRKOizPkjhkRM8j9VQO71KmFUjhfmAksVUR%2FNuaUGJADMFzDlf6j1qOPG95jJidB5FTLQF7CBjjp1zn7dwWdC8NAecF1kMiADzjSnZMYb1RyxHu0NaJgyC%2BsZGU0ni%2FFsvP6hqoiDQDEyOq0jme%2Bc7zs70Kda19nEIUtNI8IA6GaWFoVzIosFqVAoFPp4d8vwuzVpJMWAFNPrFukqJnNDk5D1CL12c6YQl5hLQCzMo%2BZVFtR893PzhZOW25u1seI4xJgbyYF0YrHChE8mOqBjwAa7M7sA%3D%3D",
    "posted_at": "2027-01-01T15:15:41+00:00"
   },
   {
@@ -508,7 +525,7 @@
    "title": "Carte Graphique msi twin frozr GTX 750 TI n750ti 2 Giga OC GDDR5 Nvidia",
    "price_raw": "50.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962429678?_skw=carte+graphique&hash=item2756f212ee:g:zCsAAeSw0mxrN7yY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIl9FzEM3xZKfaPC8TjizZKij1WkOhwDVggKmp91yAx%2BmzIdDWsWL0kwiSrCoknnTcirdh1Qn51oexzW9wN1L5l60n1MPsyXKE6Ax%2F8vq2uA%2B8JC8N4duybstZ6Y%2FG7OdHE4qmimapJ%2Berp45MejPeRCjKoD2vmcSnpUvjr8%2BL6ByNwXVCBq0Q3%2BW69gDyggD1F1rC7zzOnGd%2Ba1qka49%2BWAKmgCkKGSfIzTZ77%2FlYYYJ%2F2ZdziyMfmGqwmDFkTIu%2FxMEJJUHrROExIASJL4zz%2B5wDjiWBzS0Evl8az1Q2%2Fyw%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962429678?_skw=carte+graphique&hash=item2756f212ee:g:zCsAAeSw0mxrN7yY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIl9FzEM3xZKfaPC8TjizZKij1WkOhwDVggKmp91yAx%2BmzIdDWsWL0kwiSrCoknnTcirdh1Qn51oexzW9wN1L5l60n1MPsyXKE6Ax%2F8vq2uA%2B8JC8N4duybstZ6Y%2FG7OdF983PEJCbb4hpIkNngAh1JEIhQsHbH0U5dVX8aC1R%2BzwKBcqrDEKcaCQ7Kiq1n4ZX8NNW49DEbeNDtsj2x5%2FJtj3HoimMPsQjNnQNIqcM9v83%2FayfIOERY%2FSexaTzotlzuaVzv04ivog%2BAoB1G08i%2BVlTftjCC4bP%2FdavodTSt2A%3D%3D",
    "posted_at": "2027-01-01T14:50:53+00:00"
   },
   {
@@ -529,7 +546,7 @@
    "title": "Carte Graphique Gigabyte GeForce GTX 750 Ti OC 2GB GDDR5",
    "price_raw": "55.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962334217?_skw=carte+graphique&hash=item2756f09e09:g:e1IAAeSwzOhrN6~M&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLnxNxh4jX35iZm0VDuf7k1sIkwLU0qWSRc%2Fay4m%2B9eXxo5KuDVEqBwbYGsuw7ahVrfBv7SkmneL2GkMyAy4qhb2xHuUf2bFWOk30jt4I1oVQOycMquBGD6nZEgMdCSf3ymYxHU%2Fc0n3%2FsVQFWiX5IzMIRybCTZJAww16hoK3W313U2LPEtjN%2BBrjnfotTx13pokYlUS9D5sTSKxE9n4UnE1E0726g%2Ft8nUjgtvojTFpp4RoSblLmVeIW0kGmU9B7JWjlaCZVB%2F0%2F5BUjlKdFy20BswHM8VA056i7jMfFMn4A%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962334217?_skw=carte+graphique&hash=item2756f09e09:g:e1IAAeSwzOhrN6~M&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLnxNxh4jX35iZm0VDuf7k1sIkwLU0qWSRc%2Fay4m%2B9eXxo5KuDVEqBwbYGsuw7ahVrfBv7SkmneL2GkMyAy4qhb2xHuUf2bFWOk30jt4I1oVQOycMquBGD6nZEgMdCSf3xnoaqa58EVxEswkHVcJDgiVVAIi1xbNi3wWIl9WPNWq9%2FXYBrTJAKhulv1Tnj%2FqHoPnPC7J7flQ1GAugbCGsZBBI5rRN6%2BgiTPcIaptXEexqQtXY3iX8XphlqlK3EQE2ueUCLMXD3ozjv9Y0FpvfLTJAZYT6V4Cfs8wCwW%2FQnp2A%3D%3D",
    "posted_at": "2027-01-01T13:53:25+00:00"
   },
   {
@@ -564,8 +581,15 @@
    "title": "[Macif] Ecran PC Incurvée 34\" Alienware AW3426DW - QD-OLED Penta Tandem, 280Hz, 0.03ms, True Black 500, 1300 nits, Dolby Atmos",
    "price_raw": "671,97€",
    "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/macif-avantage-ecran-pc-incurvee-34-alienware-aw3426dw-qd-oled-penta-tandem-280hz-003ms-true-black-500-1300-nits-dolby-atmos-3497023?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=macif-avantage-ecran-pc-incurvee-34-alienware-aw3426dw-qd-oled-penta-tandem-280hz-003ms-true-black-500-1300-nits-dolby-atmos-3497023",
+   "url": "https://www.dealabs.com/bons-plans/macif-avantage-ecran-pc-incurvee-34-alienware-aw3426dw-qd-oled-penta-tandem-280hz-003ms-true-black-500-1300-nits-dolby-atmos-3497023?utm_source=rss&utm_medium=rss&utm_campaign=group-ecrans&utm_content=macif-avantage-ecran-pc-incurvee-34-alienware-aw3426dw-qd-oled-penta-tandem-280hz-003ms-true-black-500-1300-nits-dolby-atmos-3497023",
    "posted_at": "2027-01-01T11:16:01+00:00"
+  },
+  {
+   "title": "Samsung RAM DDR5 SODIMM (Laptop) 1 x 16GB + adapter UDIMM Desktop",
+   "price_raw": "177.50 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/880253650681?_skw=ddr5&hash=itemccf334c6f9:g:3Y0AAeSwmwlrN41w",
+   "posted_at": "2027-01-01T11:29:44+00:00"
   },
   {
    "title": "SSD Externe SATA Intenso TX100 - 2 To",
@@ -741,17 +765,10 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/imprimante-multifonction-epson-ecotank-et-2911-3496359?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=imprimante-multifonction-epson-ecotank-et-2911-3496359",
    "posted_at": "2026-12-31T11:29:53+00:00"
-  },
-  {
-   "title": "Lot de 4 prises connectées SONOFF S60ZBTPF – Zigbee 3.0, 16 A, suivi de consommation, répéteur Zigbee",
-   "price_raw": "39,39€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/lot-de-4-prises-connectees-sonoff-s60zbtpf-zigbee-30-16-a-suivi-de-consommation-repeteur-zigbee-3496350?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=lot-de-4-prises-connectees-sonoff-s60zbtpf-zigbee-30-16-a-suivi-de-consommation-repeteur-zigbee-3496350",
-   "posted_at": "2026-12-31T10:34:51+00:00"
   }
  ],
  "stats": {
-  "listings_seen": 1358,
-  "models_with_reference": 51
+  "listings_seen": 1357,
+  "models_with_reference": 52
  }
 }
