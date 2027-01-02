@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-02T10:38:00Z",
+ "generated_at": "2027-01-02T11:08:00Z",
  "version": 1,
  "sources": {
   "dealabs": {
    "status": "ok",
    "items": 332,
-   "last_ok": "2027-01-02T10:38:00.680704+00:00"
+   "last_ok": "2027-01-02T11:08:00.689934+00:00"
   },
   "reddit": {
    "status": "down",
@@ -14,13 +14,13 @@
   },
   "ebay": {
    "status": "ok",
-   "items": 354,
-   "last_ok": "2027-01-02T10:38:00.680704+00:00"
+   "items": 357,
+   "last_ok": "2027-01-02T11:08:00.689934+00:00"
   },
   "dealabs_verif": {
    "status": "ok",
-   "items": 3,
-   "last_ok": "2027-01-02T10:38:00.680704+00:00"
+   "items": 27,
+   "last_ok": "2027-01-02T11:08:00.689934+00:00"
   }
  },
  "watchlist": [
@@ -137,9 +137,9 @@
    "discount_pct": 39.3,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 141 avis)",
+   "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG",
+   "url": "https://www.ebay.fr/itm/198863695996?_skw=ddr4&hash=item2e4d33307c:g:ndQAAeSw5RdqiLPG&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiItNInXpCfavtJc7zFoNio8NWLC3ym0IuFcOwKyXkicBJn%2BJ3uyaXM0jKZGkqGt89BCJPriX%2BGIg9UsayIyJxsvutVgEk94uwMtU5gnfFyljQa1w57AUyqRUNNBwDyzSW0YgV3hvQ4taODzMPb7FBKq9gOkawVbxBvMNlmANW11jdNa4uai1%2FOFn1WdKriTwbNQEkI2u018E1w%2Fzaqlq%2F8Qm3cXZQdBssloQrA5WyKzMWNR7dIE4VJ3G3BY1vU%2BBLc0GzR36AVAWD%2FnEU%2Ba%2FWMZ",
    "posted_at": "2026-12-12T13:37:37+00:00"
   },
   {
@@ -205,7 +205,7 @@
    "discount_pct": 32.2,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · letresup (100,0 %, 141 avis)",
+   "merchant": "eBay · letresup (100,0 %, 143 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/198685861034?_skw=ddr4&hash=item2e4299a4aa:g:ndQAAeSw5RdqiLPG",
    "posted_at": "2026-10-03T18:54:25+00:00"
@@ -218,7 +218,7 @@
    "price_eur": 18.68,
    "shipping_eur": 0.0,
    "effective_eur": 18.68,
-   "median_eur": 27.33,
+   "median_eur": 27.36,
    "discount_pct": 31.7,
    "target_hit": false,
    "suspect": false,
@@ -243,6 +243,23 @@
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/860274173470?_skw=ddr4&hash=itemc84c56261e:g:CvEAAeSwCNxrM4JH",
    "posted_at": "2026-12-29T09:50:47+00:00"
+  },
+  {
+   "title": "Acer FA100 SSD NVMe PCIe 3.0 M.2 2280 1 To, disque interne Gen3x4 pour PC",
+   "model": "SSD:NVMe-1To",
+   "category": "SSD",
+   "condition": "new",
+   "price_eur": 113.99,
+   "shipping_eur": 0.0,
+   "effective_eur": 113.99,
+   "median_eur": 162.05,
+   "discount_pct": 29.7,
+   "target_hit": false,
+   "suspect": false,
+   "merchant": "eBay · stphcoh_0 (pro)",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/900200051501?_skw=ssd&hash=itemd1981ab32d:g:aVgAAeSwTH1rMD3g&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJfQfWRXxdxbKkB0TG98%2Fhx%2F9VWrmvQ0ElDEdUHmMXW1UfIAMO%2BnHqirlNdSw6W5HKz3C%2FAwnnlaCFSbBDPuYhP9kxqSPwv%2BS%2Fn9xk%2Fiam%2ByHixpygjl0CQrfcBPBYqZHZYJn63yaE38m%2FSlA9QwCN6m6VtbBEdan%2Fx%2BsZyS40StOl9qM4qGnyfauxmKypmETZSodNIFznEPW%2BwrzGb6W%2FUs%2FtaITVMeCQlXNy9KaTbIdyDirniWYVjoclivIrmaltgqUwiesaKdmmfHlATE5zO",
+   "posted_at": "2026-12-26T22:23:04+00:00"
   },
   {
    "title": "Asrock Rack B450D4U-V1LQ5 - AMD B450 - DDR4 RAM - Bto Carte Mère Socket AM4",
@@ -324,7 +341,7 @@
    "discount_pct": 20.7,
    "target_hit": false,
    "suspect": false,
-   "merchant": "eBay · apoas79 (100,0 %, 101 avis)",
+   "merchant": "eBay · apoas79 (100,0 %, 107 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168943011217?_skw=ddr5&hash=item2755c9c591:g:0TkAAeSw63drKrW6",
    "posted_at": "2026-12-22T17:38:32+00:00"
@@ -375,7 +392,7 @@
    "discount_pct": 93.8,
    "target_hit": true,
    "suspect": true,
-   "merchant": "eBay · tchillk (100,0 %, 449 avis)",
+   "merchant": "eBay · tchillk (100,0 %, 451 avis)",
    "source": "ebay",
    "url": "https://www.ebay.fr/itm/168932524513?_skw=RTX+4070+Super&hash=item275529c1e1:g:tPEAAeSwXNVrGAPx",
    "posted_at": "2026-12-17T05:38:47+00:00"
@@ -428,13 +445,13 @@
    "suspect": true,
    "merchant": "eBay · pc-reco (pro)",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlfgvt9BVN7P24QoRJL2%2F9Be32QTvOrmlRzMD9XUSFR3nlGrVwe1ZPv0Z7T%2Bk%2F4g6SHqR8ILloHtBBmhMJzr98scFFaQxpd3bM4N326Ur%2Ft4XprGnG4XAv%2BOB9KfrmgFA53ZWz6YZpZxsPz9YRk%2FbYai",
+   "url": "https://www.ebay.fr/itm/128214299898?_skw=ddr4&hash=item1dda2af4fa:g:7BoAAeSwQa5rBaNU&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiJD1ekkl2jMt15w2fvsWfj38JWwvrZl1QZYd7nV5ns3Ida60QgP95XGTTH%2FJbW81lcGH8iRCWCyrGTtTTDCjCSqyXjc6UhA6T%2FmN3SzwAQxk3yDkbDvUosYUyUB2c5mnlcI2n7594BUqx9TftDWwHzlkkcOtyqraeGcak2Y6cZv4A97PQN5T3GeQfY0PAwp9mPD6tv9FYFcBnMb%2FZvvJb%2FoOhCnd9qV9AOAQ0vk3HmXy9Uok2iAwgRIDXs0VdaYdD3j3yuqMkur5Oj99nCMCf9u",
    "posted_at": "2026-11-24T14:51:28+00:00"
   }
  ],
  "unclassified": [
   {
-   "title": "PC Portable - Acer Aspire 14 AI, A14-A71M",
+   "title": "PC Portable 14\" Acer Aspire 14 AI, A14-A71M",
    "price_raw": "969,99€",
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/pc-portable-acer-aspire-14-ai-a14-a71m-3497676?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-portable-acer-aspire-14-ai-a14-a71m-3497676",
@@ -467,20 +484,6 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/firebat-mini-pc-a6-amd-ryzen-7-7735hs-16-go-de-ram-lpddr5-ssd-512-go-windows-11-3497626?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=firebat-mini-pc-a6-amd-ryzen-7-7735hs-16-go-de-ram-lpddr5-ssd-512-go-windows-11-3497626",
    "posted_at": "2027-01-02T09:40:55+00:00"
-  },
-  {
-   "title": "Carte mère Lenovo – Intel Core i5-1135G7, NVIDIA MX450 – Réf. 5B21K59866",
-   "price_raw": "109.90 EUR",
-   "source": "ebay",
-   "url": "https://www.ebay.fr/itm/840270201453?_skw=carte+m%C3%A8re&hash=itemc3a401c26d:g:TXIAAeSwdOxrOMec",
-   "posted_at": "2027-01-02T09:50:16+00:00"
-  },
-  {
-   "title": "realme GT 8 Pro 5G Version Européenne Processeur Snapdragon 8 Elite(payement via paypal)",
-   "price_raw": "559,27€",
-   "source": "dealabs",
-   "url": "https://www.dealabs.com/bons-plans/realme-gt-8-pro-5g-version-europeenne-processeur-snapdragon-8-elitepayement-via-paypal-3497508?utm_source=rss&utm_medium=rss&utm_campaign=group-processeurs&utm_content=realme-gt-8-pro-5g-version-europeenne-processeur-snapdragon-8-elitepayement-via-paypal-3497508",
-   "posted_at": "2027-01-02T00:51:42+00:00"
   },
   {
    "title": "Adaptateur USB 3.0 vers Ethernet TP-Link Gigabit - UE306 Format Pliable, Plug & Play",
@@ -563,35 +566,35 @@
    "title": "lot de 5 Cartes Graphique toutes marques ( voir photo ) de 1 Giga fonctionnelles",
    "price_raw": "100.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962470019?_skw=carte+graphique&hash=item2756f2b083:g:1C8AAeSwTLxrN8Lw&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiI%2FmsqFjdb17gD4awRKOizPkjhkRM8j9VQO71KmFUjhfmAksVUR%2FNuaUGJADMFzDlf6j1qOPG95jJidB5FTLQF7CBjjp1zn7dwWdC8NAecF1kMiADzjSnZMYb1RyxHu0Na0xQyHYTK%2FYoBqbX5Fi4%2BkvFhmoDAZFsBHvPVZM4XmVwk4r0DnXfA4C8Ee%2B%2Bj7%2FqqGp08dZTvemR8dVHhVWCBB18RQqlsMSOEM8IWmnGi2ngMCGuG6taVKbfr8Cv3bARiSQrCH2v3jAa%2FDepD9TkWkdaf89SJxzZIykRww4piTSQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962470019?_skw=carte+graphique&hash=item2756f2b083:g:1C8AAeSwTLxrN8Lw&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiI%2FmsqFjdb17gD4awRKOizPkjhkRM8j9VQO71KmFUjhfmAksVUR%2FNuaUGJADMFzDlf6j1qOPG95jJidB5FTLQF7CBjjp1zn7dwWdC8NAecF1kMiADzjSnZMYb1RyxHu0NZpv2%2BMMKLlBxP8ETfuOn4oz%2BK%2BMz7l%2F6TwAAQ013Cs5xvhUCJQd43Sp7D7EwxPJgZtISo1vTzLBVxOwRf3s7DsU9zuwHC5Wx%2BFxxmEp9trCpNq4EgxBTsJ1POcOdmgXYX%2Ff6Uf%2BqSyNv4cd5dmhdam6pwi5gb9CBvy%2FYQ49qVMqw%3D%3D",
    "posted_at": "2027-01-01T15:15:41+00:00"
   },
   {
    "title": "Carte Graphique MSI Geforce GT 1030 AERO ITX 2 Giga OC GDDR5 Nvidia",
    "price_raw": "55.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962423592?_skw=carte+graphique&hash=item2756f1fb28:g:7fMAAeSwoBZrN7uR&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJ8QtwBMXfzcCpDnyq%2FxGvo9T%2FeRG3WgAfTXqCkRUm5nTXr%2FEmC%2FBiCNjiAkFSm1E2TWHSUlvz1VELGpRNNJzCJUrpEawdy7LNVKJdxVJe7Rab3Rg0MDQqby7L20W%2B7AoGx5PrxsAtSBIhy5mJT2PLgVlT51Bst9YWIfNqftYGMqJt71nwDQGoYkYus8u8a0rEZRoyMDnBCPmeia5IS2%2Ftg0Ms3f32Tuutd%2BqBkdE2cRahqNd4VkiZdxOdHzRA6nH59ieD9wcEfpakjiNS%2BNA818ysETnVvUAs%2B9G%2BHRa3wOg%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962423592?_skw=carte+graphique&hash=item2756f1fb28:g:7fMAAeSwoBZrN7uR&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJ8QtwBMXfzcCpDnyq%2FxGvo9T%2FeRG3WgAfTXqCkRUm5nTXr%2FEmC%2FBiCNjiAkFSm1E2TWHSUlvz1VELGpRNNJzCJUrpEawdy7LNVKJdxVJe7Rab3Rg0MDQqby7L20W%2B7AoGdC8xvdzoNWAUljFwracnFjbCts9QVn0%2FW4kXlQgKOC%2FHev5J16MwmDOOHWSt1zfSWV5VNiOqIzOlLN%2F6RSIh7Zk7Us6D8HDOgV5CyP0RhiwpYngd8IvjnF9uLUgsTOHChESDqGDVy6RjF%2F9jprHKRD8urOmFn6w0vY9QhNu%2Bj4g%3D%3D",
    "posted_at": "2027-01-01T14:47:18+00:00"
   },
   {
    "title": "Carte Graphique msi twin frozr GTX 750 TI n750ti 2 Giga OC GDDR5 Nvidia",
    "price_raw": "50.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962429678?_skw=carte+graphique&hash=item2756f212ee:g:zCsAAeSw0mxrN7yY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIl9FzEM3xZKfaPC8TjizZKij1WkOhwDVggKmp91yAx%2BmzIdDWsWL0kwiSrCoknnTcirdh1Qn51oexzW9wN1L5l60n1MPsyXKE6Ax%2F8vq2uA%2B8JC8N4duybstZ6Y%2FG7OdEfTkQYIv5Ho%2BWy3bGzpo%2B0P5fEA4A%2BxRbbfb4nNLneFdVveDSdg0USktFGa3E7Kd07MW6cJf%2Bm3GgKSNobAQkk9IFa0CPwXQCpH4Sw61EHU9dKVFuawDIlGPHeMioZLFIsgVj9LjKycsF7zsQsntEIrwJVAgyoFfVN6qRpQrKHCA%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962429678?_skw=carte+graphique&hash=item2756f212ee:g:zCsAAeSw0mxrN7yY&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIl9FzEM3xZKfaPC8TjizZKij1WkOhwDVggKmp91yAx%2BmzIdDWsWL0kwiSrCoknnTcirdh1Qn51oexzW9wN1L5l60n1MPsyXKE6Ax%2F8vq2uA%2B8JC8N4duybstZ6Y%2FG7OdFMb2pu%2FY5%2F3OSrCrJpsv%2BtKD2Zy4h94wZdIbnGcOmcl6l7NOhHJgw44e42cdwlsZQjUcc%2FiaAarKNhwKVXJlIhx2tB29%2B9UFXbqP%2B2aWpxaFt%2B4hwxxIMz5s%2FT7bZY%2B%2FhY6bLaeF2bqRL%2FMmac3D58EvxRjw85ns3Ny7C3s4yznA%3D%3D",
    "posted_at": "2027-01-01T14:50:53+00:00"
   },
   {
    "title": "Carte Graphique Inno3D iChill GTX 960 2GB Ultra asus",
    "price_raw": "60.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962363584?_skw=carte+graphique&hash=item2756f110c0:g:jbUAAeSwVRZrN7Ha&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK2hBrtNfQNVDvqMxo11VFbH4lFiq5ITp2aSUMhSSeOIT%2FGipPRHVp2Dc%2B6Ebh3dYfs2trNSFZIe1ThQv2KjnzM77nAUU%2B8J%2BFVB6hiGGsdgpi0eDFJf8eGJuWZLN5%2F7x9evUNnOEqXZmCEBlXv9LHa7WPYIRvslk69ovEnFotPjn5bEZsjmoona8knZpdt5e9q8d81ROsHd6EUFrfN4wx1qDFNkxqfGps28i9%2Bb1O4oELOlwvKNAFvtKvutAhgZq9lVcCCgudHre0416kSd153F35CCBRYjy68sXBpWycLIA%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962363584?_skw=carte+graphique&hash=item2756f110c0:g:jbUAAeSwVRZrN7Ha&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK2hBrtNfQNVDvqMxo11VFbH4lFiq5ITp2aSUMhSSeOIT%2FGipPRHVp2Dc%2B6Ebh3dYfs2trNSFZIe1ThQv2KjnzM77nAUU%2B8J%2BFVB6hiGGsdgpi0eDFJf8eGJuWZLN5%2F7x9v69JzhQ9iH0HuD810GZcPjsfPos3M6DPluVtOYzLKKYTnRDdUacPm2pNoCuS5cLFgvFZSisl0g9NSCgoGAKlI%2BfArZakqwd%2FaQ2PVpHOTZrL%2BEwG5IHnN9RpFLzK62M2T0yob4Y0NQFzxDDwmDkTfwbxlpzArxwKG%2F47wNmg5Cg%3D%3D",
    "posted_at": "2027-01-01T14:12:59+00:00"
   },
   {
    "title": "Carte Graphique Gigabyte GeForce GTX 750 Ti OC 2GB GDDR5",
    "price_raw": "55.00 EUR",
    "source": "ebay",
-   "url": "https://www.ebay.fr/itm/168962334217?_skw=carte+graphique&hash=item2756f09e09:g:e1IAAeSwzOhrN6~M&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLnxNxh4jX35iZm0VDuf7k1sIkwLU0qWSRc%2Fay4m%2B9eXxo5KuDVEqBwbYGsuw7ahVrfBv7SkmneL2GkMyAy4qhb2xHuUf2bFWOk30jt4I1oVQOycMquBGD6nZEgMdCSf3x0Xz1NnrYKhfnxDZvmGFF0INIaIAzU4LgO8UNNFRKXs3pUQuLLHpE8WvUxn8tkk3PAcy%2FRGcgzK5wa69bwr3Ep%2BcWw%2Bb7cpq%2FbtGIw%2BaBNJxRSw1enbXhO3%2B6zxWpw8R3rGsqyrIaHtDUgeqsiuB0u9Yybp9n9KP4Rl90115v9qQ%3D%3D",
+   "url": "https://www.ebay.fr/itm/168962334217?_skw=carte+graphique&hash=item2756f09e09:g:e1IAAeSwzOhrN6~M&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLnxNxh4jX35iZm0VDuf7k1sIkwLU0qWSRc%2Fay4m%2B9eXxo5KuDVEqBwbYGsuw7ahVrfBv7SkmneL2GkMyAy4qhb2xHuUf2bFWOk30jt4I1oVQOycMquBGD6nZEgMdCSf3waixxot1Z7NGbC8rG3W4hFduJ7seysNwhSuK1R5lkJmo2KJXxTgi3H%2BwqULvK2Sv3IGq8a70PCJza2Ez3JXtB9KqcU6JCCjw6pxYGWGpYF9yQz%2BQ%2BMW%2BxEFRd8bX5QZ7YfOrt6OdJS013sDus7HCNdljUA502cFjmzdmUUbcGA%2Bw%3D%3D",
    "posted_at": "2027-01-01T13:53:25+00:00"
   },
   {
@@ -782,10 +785,24 @@
    "source": "dealabs",
    "url": "https://www.dealabs.com/bons-plans/epic-games-mark-of-the-deep-gratuit-sur-mobile-dematerialise-3496541?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=epic-games-mark-of-the-deep-gratuit-sur-mobile-dematerialise-3496541",
    "posted_at": "2026-12-31T15:20:51+00:00"
+  },
+  {
+   "title": "Processeur AMD Althon 64 3500+ 2.2Ghz Socket 939 - ADA3500DAA4BP",
+   "price_raw": "7.59 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/138043058209?_skw=processeur&hash=item202401e821:g:pAMAAeSwCRJrNmlz",
+   "posted_at": "2026-12-31T14:42:51+00:00"
+  },
+  {
+   "title": "Carte Mère Toshiba Tecra A11-119 avec Processeur i5 Ventilo USB   FHNSY1",
+   "price_raw": "26.70 EUR",
+   "source": "ebay",
+   "url": "https://www.ebay.fr/itm/267887123656?_skw=carte+m%C3%A8re&hash=item3e5f511cc8:g:lbIAAeSwl59rMokJ",
+   "posted_at": "2026-12-31T14:30:18+00:00"
   }
  ],
  "stats": {
   "listings_seen": 1364,
-  "models_with_reference": 51
+  "models_with_reference": 52
  }
 }
